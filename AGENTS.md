@@ -13,11 +13,11 @@
 
 # 学习记录
 
-- 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据对话定位 demo, 代为执行 `python3 tools/learning.py learn <id或路径>`. 支持多个 demo; 每次确认后更新按文件夹层级展开到 demo.cpp 的进度表. 指代不明确时询问具体文件.
+- 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据对话定位 demo, 代为执行 `python3 tools/learning.py learn <id或路径>`. 支持多个 demo; 每次确认后更新按文件夹层级缩进到 demo.cpp 的树形学习清单. 指代不明确时询问具体文件.
 - 时间自动保存为 `MM-DD HH:MM`, 使用本机时区. 学完以用户确认为依据.
-- 查看进度或开始后续学习任务时执行 `python3 tools/learning.py progress`, 按需打开 `codex-output/learning/README.md`. `index` 和 `check` 也会刷新已有记录的进度表.
+- 查看进度或开始后续学习任务时执行 `python3 tools/learning.py progress`, 按需打开 根目录 `LEARNING.md`. `index` 和 `check` 也会刷新已有记录的进度表.
 - 完整 CPP 内容的 SHA-256 与学习时一致则显示已学习, 有变化则显示待复习. 复习确认后更新记录. 稳定 id 关联学习记录.
-- 学习记录与进度表保存在本地 `codex-output/learning/`, 由 Git 忽略.
+- 根目录 `LEARNING.md` 是正式的树形学习清单, 每次学习确认或进度刷新时自动更新. 内容指纹与时间保存在本地 `codex-output/learning/progress.json`, 由 Git 忽略.
 
 # 文件存放规则
 

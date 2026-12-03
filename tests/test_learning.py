@@ -37,7 +37,7 @@ class LearningTests(unittest.TestCase):
             learning.learn(targets or ['value'], self.root, self.now)
 
     def table(self):
-        return (learning.directory(self.root) / 'README.md').read_text()
+        return (self.root / 'LEARNING.md').read_text()
 
     def test_confirmation_records_time_without_year_and_source_stays_unchanged(self):
         original = self.path.read_bytes()
@@ -45,7 +45,7 @@ class LearningTests(unittest.TestCase):
         record = learning.read_records(self.root)[self.demo['id']]
         self.assertEqual(record['learned_at'], '12-03 09:05')
         self.assertIn('[x] 已学习', self.table())
-        self.assertIn('../../basic/values/value.cpp', self.table())
+        self.assertIn('](basic/values/value.cpp)', self.table())
         self.assertNotIn('2026', self.table())
         self.assertEqual(original, self.path.read_bytes())
 
@@ -75,26 +75,44 @@ class LearningTests(unittest.TestCase):
         self.assertIn('[ ] 未学习', self.table())
         self.assertFalse((learning.directory(self.root) / 'progress.json').exists())
 
-    def test_hierarchy_table_lists_basic_before_advanced_and_every_demo_once(self):
+    def test_tree_lists_basic_before_advanced_and_every_demo_once(self):
         basic = dict(self.demo, path='basic/values/value.cpp')
         advanced = dict(basic, id='advanced.lambdas.capture',
                         path='advanced/cpp11/lambdas/capture.cpp')
         table = learning.render([advanced, basic], {}, self.root)
-        self.assertIn('| 一级目录 | 二级目录 | 三级目录 | Demo | 状态 | 学习时间 |', table)
-        self.assertIn('| `basic/` | `values/` |  | [value.cpp]', table)
-        self.assertIn('| `advanced/` | `cpp11/` | `lambdas/` | [capture.cpp]', table)
+        self.assertIn('- basic/\n  - values/\n    - [value.cpp]', table)
+        self.assertIn('- advanced/\n  - cpp11/\n    - lambdas/\n      - [capture.cpp]', table)
+        self.assertNotIn('|', table)
         self.assertLess(table.index('[value.cpp]'), table.index('[capture.cpp]'))
         self.assertEqual(table.count('[value.cpp]'), 1)
         self.assertEqual(table.count('[capture.cpp]'), 1)
 
     def test_learning_immediately_updates_matching_table_row(self):
         learning.refresh(root=self.root)
-        self.assertIn('| [ ] 未学习 |  |', self.table())
+        self.assertIn('[ ] 未学习', self.table())
         self.learn()
         row = next(line for line in self.table().splitlines() if '[value.cpp]' in line)
-        self.assertIn('| `basic/` | `values/` |  |', row)
-        self.assertIn('| [x] 已学习 | 12-03 09:05 |', row)
+        self.assertTrue(row.startswith('    - [value.cpp]'))
+        self.assertIn('[x] 已学习 12-03 09:05', row)
         self.assertNotIn('[ ] 未学习', self.table())
+
+    def test_directory_is_shown_once_for_multiple_demos(self):
+        demo = dict(self.demo, path='basic/values/value.cpp')
+        second = dict(demo, id='basic.values.other', path='basic/values/other.cpp')
+        tree = learning.render([demo, second], {}, self.root)
+        self.assertEqual(tree.count('- basic/'), 1)
+        self.assertEqual(tree.count('  - values/'), 1)
+        self.assertIn('    - [other.cpp]', tree)
+
+    def test_refresh_migrates_legacy_view_and_keeps_records(self):
+        self.learn()
+        before = learning.read_records(self.root)
+        legacy = learning.directory(self.root) / 'README.md'
+        legacy.write_text('# 学习进度\nold view\n')
+        learning.refresh(root=self.root)
+        self.assertFalse(legacy.exists())
+        self.assertEqual(before, learning.read_records(self.root))
+        self.assertIn('[x] 已学习', self.table())
 
     def test_selection_by_id_path_filename_and_absolute_path(self):
         demos = handbook.collect(self.root)

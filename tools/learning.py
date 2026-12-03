@@ -69,10 +69,9 @@ def resolve(target, demos, root):
 
 
 def render(demos, records, root):
-    lines = ['# 学习进度', '', '时间使用本机时区, 格式为 MM-DD HH:MM.', '',
-             '| 一级目录 | 二级目录 | 三级目录 | Demo | 状态 | 学习时间 |',
-             '| --- | --- | --- | --- | --- | --- |']
+    lines = ['# 学习进度', '', '时间使用本机时区, 格式为 MM-DD HH:MM.', '']
     learned = review = 0
+    previous = ()
     for demo in sorted(demos, key=lambda demo: (demo['path'].startswith('advanced/'), demo['path'])):
         record = records.get(demo['id'])
         if record is None:
@@ -83,20 +82,28 @@ def render(demos, records, root):
         else:
             state, timestamp = '[ ] 待复习', record['learned_at']
             review += 1
-        link = handbook.demo_link(demo, 'codex-output/learning')
-        folders = [f'`{part}/`' for part in Path(demo['path']).parts[:-1]]
-        folders += [''] * (3 - len(folders))
-        lines.append('| ' + ' | '.join(folders + [link, state, timestamp]) + ' |')
+        folders = Path(demo['path']).parts[:-1]
+        for depth, folder in enumerate(folders):
+            if folders[:depth + 1] != previous[:depth + 1]:
+                lines.append('  ' * depth + f'- {folder}/')
+        link = handbook.demo_link(demo, '.')
+        suffix = f' {timestamp}' if timestamp else ''
+        lines.append('  ' * len(folders) + f'- {link} {state}{suffix}')
+        previous = folders
     lines[2:2] = [f'已学习 {learned} / {len(demos)}, 待复习 {review}.', '']
     return '\n'.join(lines) + '\n'
 
 
 def refresh(demos=None, root=handbook.ROOT, existing_only=False):
-    if existing_only and not (directory(root) / 'progress.json').exists():
+    if existing_only and not ((directory(root) / 'progress.json').exists()
+                              or (root / 'LEARNING.md').exists()):
         return
     demos = handbook.collect(root) if demos is None else demos
     records = read_records(root)
-    atomic_write(directory(root) / 'README.md', render(demos, records, root))
+    atomic_write(root / 'LEARNING.md', render(demos, records, root))
+    legacy = directory(root) / 'README.md'
+    if legacy.exists() and legacy.read_text(encoding='utf-8').startswith('# 学习进度\n'):
+        legacy.unlink()
 
 
 def learn(targets, root=handbook.ROOT, now=None):
@@ -124,7 +131,7 @@ def main():
             learn(args.demos)
         else:
             refresh()
-        print(directory(handbook.ROOT) / 'README.md')
+        print(handbook.ROOT / 'LEARNING.md')
     except (handbook.HandbookError, OSError) as error:
         print(f'ERROR: {error}', file=sys.stderr)
         return 1
