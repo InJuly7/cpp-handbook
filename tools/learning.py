@@ -69,18 +69,19 @@ def resolve(target, demos, root):
 
 
 def render(demos, records, root):
-    lines = ['# 学习进度', '', '时间使用本机时区, 格式为 MM-DD HH:MM.', '']
+    lines = ['# 学习进度', '', '时间使用本机时区, 格式为 MM-DD HH:MM.', '',
+             '\u2705 已学习, \u2b1c 未学习, \U0001f504 待复习.', '']
     learned = review = 0
     previous = ()
     for demo in sorted(demos, key=lambda demo: (demo['path'].startswith('advanced/'), demo['path'])):
         record = records.get(demo['id'])
         if record is None:
-            state, timestamp = '[ ] 未学习', ''
+            state, timestamp = '\u2b1c', ''
         elif record['sha256'] == fingerprint(demo, root):
-            state, timestamp = '[x] 已学习', record['learned_at']
+            state, timestamp = '\u2705', record['learned_at']
             learned += 1
         else:
-            state, timestamp = '[ ] 待复习', record['learned_at']
+            state, timestamp = '\U0001f504', record['learned_at']
             review += 1
         folders = Path(demo['path']).parts[:-1]
         for depth, folder in enumerate(folders):
