@@ -10,10 +10,16 @@
     "bitwise"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.01_values.constants",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+  ],
+  "knowledge_points": [
+    "无符号左移与右移",
+    "按位与, 或, 异或和取反",
+    "标志位设置与清除"
   ]
 }
 */

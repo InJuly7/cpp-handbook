@@ -10,10 +10,17 @@
     "sort_search"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.05_arrays.array",
+    "basic.06_pointers.pointer_arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/lower_bound.html"
+  ],
+  "knowledge_points": [
+    "sort 升序排列",
+    "binary_search",
+    "lower_bound 与 upper_bound",
+    "重复值区间"
   ]
 }
 */

@@ -12,7 +12,8 @@
         "basic.01_values.scope",
         "basic.01_values.enum_typedef",
         "basic.01_values.literals"
-      ]
+      ],
+      "summary": "认识变量的创建与赋值, 基本类型, 常量, 作用域, 枚举和字面量."
     },
     {
       "id": "02_operators",
@@ -26,7 +27,8 @@
         "basic.02_operators.bitwise",
         "basic.02_operators.conditional",
         "basic.02_operators.conversions"
-      ]
+      ],
+      "summary": "练习四则运算, 比较与逻辑判断, 自增, 位运算和类型转换."
     },
     {
       "id": "03_control_flow",
@@ -39,7 +41,8 @@
         "basic.03_control_flow.while_loop",
         "basic.03_control_flow.do_while",
         "basic.03_control_flow.break_continue"
-      ]
+      ],
+      "summary": "用分支选择执行路径, 用循环重复计算, 用 break 和 continue 控制循环."
     },
     {
       "id": "04_functions",
@@ -53,7 +56,8 @@
         "basic.04_functions.overloading",
         "basic.04_functions.recursion",
         "basic.04_functions.function_pointer"
-      ]
+      ],
+      "summary": "把计算封装为函数, 掌握值与引用传参, 重载, 默认参数, 递归和回调."
     },
     {
       "id": "05_arrays",
@@ -64,7 +68,8 @@
         "basic.05_arrays.multidimensional",
         "basic.05_arrays.c_string",
         "basic.05_arrays.array_parameter"
-      ]
+      ],
+      "summary": "使用一维与二维数组, 理解字符序列终止符和数组参数的长度传递."
     },
     {
       "id": "06_pointers",
@@ -76,7 +81,8 @@
         "basic.06_pointers.pointer_arithmetic",
         "basic.06_pointers.void_pointer",
         "basic.06_pointers.pointer_to_pointer"
-      ]
+      ],
+      "summary": "通过地址访问对象, 区分指针与 const, 练习数组内指针运算和多级指针."
     },
     {
       "id": "07_classes",
@@ -92,7 +98,8 @@
         "basic.07_classes.friend",
         "basic.07_classes.operator_overload",
         "basic.07_classes.explicit_conversion"
-      ]
+      ],
+      "summary": "从结构体组织数据到类封装状态, 学习构造, 成员接口, 友元和运算符重载."
     },
     {
       "id": "08_lifetime",
@@ -106,7 +113,8 @@
         "basic.08_lifetime.new_array",
         "basic.08_lifetime.raii",
         "basic.08_lifetime.rule_of_three"
-      ]
+      ],
+      "summary": "观察对象构造, 拷贝, 赋值与析构, 管理动态资源, 建立 RAII 和深拷贝模型."
     },
     {
       "id": "09_inheritance",
@@ -119,7 +127,8 @@
         "basic.09_inheritance.virtual_destructor",
         "basic.09_inheritance.dynamic_cast",
         "basic.09_inheritance.slicing"
-      ]
+      ],
+      "summary": "理解基类与派生类关系, 通过虚函数使用多态接口, 识别切片和安全转换."
     },
     {
       "id": "10_templates",
@@ -131,7 +140,8 @@
         "basic.10_templates.non_type_parameter",
         "basic.10_templates.specialization",
         "basic.10_templates.dependent_typename"
-      ]
+      ],
+      "summary": "将类型与常量作为模板参数, 学习参数推导, 特化和依赖类型."
     },
     {
       "id": "11_exceptions",
@@ -141,7 +151,8 @@
         "basic.11_exceptions.throw_catch",
         "basic.11_exceptions.stack_unwinding",
         "basic.11_exceptions.rethrow"
-      ]
+      ],
+      "summary": "练习异常抛出, 捕获与重抛, 观察栈展开时自动对象的析构."
     },
     {
       "id": "12_organization",
@@ -152,7 +163,8 @@
         "basic.12_organization.static_local",
         "basic.12_organization.preprocessor",
         "basic.12_organization.inline_function"
-      ]
+      ],
+      "summary": "用命名空间组织名字, 用局部静态变量保存状态, 认识预处理与 inline."
     },
     {
       "id": "13_strings",
@@ -162,7 +174,8 @@
         "basic.13_strings.string_operations",
         "basic.13_strings.string_search",
         "basic.13_strings.cstring_operations"
-      ]
+      ],
+      "summary": "操作 std::string 与 C 字符串, 练习拼接, 搜索, 截取和缓冲区管理."
     },
     {
       "id": "14_containers",
@@ -178,7 +191,8 @@
         "basic.14_containers.stack",
         "basic.14_containers.queue",
         "basic.14_containers.priority_queue"
-      ]
+      ],
+      "summary": "比较顺序容器, 关联容器与容器适配器的插入, 访问, 删除和取出规则."
     },
     {
       "id": "15_algorithms",
@@ -194,7 +208,8 @@
         "basic.15_algorithms.functor_transform",
         "basic.15_algorithms.unique",
         "basic.15_algorithms.numeric_algorithms"
-      ]
+      ],
+      "summary": "通过迭代器描述区间, 使用标准算法完成查找, 排序, 转换和逻辑删除."
     },
     {
       "id": "16_utilities",
@@ -207,7 +222,8 @@
         "basic.16_utilities.complex",
         "basic.16_utilities.valarray",
         "basic.16_utilities.math"
-      ]
+      ],
+      "summary": "使用 pair, 数值范围查询, 位集合, 复数, 数值数组和数学函数."
     },
     {
       "id": "17_streams",
@@ -218,7 +234,8 @@
         "basic.17_streams.stream_state",
         "basic.17_streams.getline",
         "basic.17_streams.formatting"
-      ]
+      ],
+      "summary": "在内存字符串上进行格式化与解析, 处理失败状态, 整行读取和输出格式."
     },
     {
       "id": "18_language_topics",
@@ -231,7 +248,8 @@
         "basic.18_language_topics.rtti",
         "basic.18_language_topics.value_initialization",
         "basic.18_language_topics.mutable"
-      ]
+      ],
+      "summary": "补充 union, 成员指针, const_cast, RTTI, 值初始化和 mutable."
     },
     {
       "id": "19_library_topics",
@@ -244,7 +262,8 @@
         "basic.19_library_topics.time_format",
         "basic.19_library_topics.locale",
         "basic.19_library_topics.function_adapters"
-      ]
+      ],
+      "summary": "补充原始存储管理, 字符与数值转换, 固定日期格式化, locale 和函数适配器."
     }
   ]
 }

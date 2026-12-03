@@ -10,10 +10,15 @@
     "pointer_to_pointer"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.06_pointers.address_dereference",
+    "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "二级指针",
+    "通过指针参数修改调用方指针"
   ]
 }
 */

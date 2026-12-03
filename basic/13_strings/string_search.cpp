@@ -10,10 +10,16 @@
     "string_search"
   ],
   "prerequisites": [
-    "basic.05_arrays.c_string"
+    "basic.13_strings.string_operations"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/basic_string.html"
+  ],
+  "knowledge_points": [
+    "find 与 npos",
+    "substr 截取",
+    "replace 替换",
+    "erase 删除"
   ]
 }
 */

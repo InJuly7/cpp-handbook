@@ -10,10 +10,16 @@
     "class_template"
   ],
   "prerequisites": [
-    "basic.04_functions.overloading"
+    "basic.07_classes.constructor",
+    "basic.04_functions.const_reference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/class_template.html"
+  ],
+  "knowledge_points": [
+    "类模板定义",
+    "按类型实例化",
+    "const 引用读取保存的值"
   ]
 }
 */

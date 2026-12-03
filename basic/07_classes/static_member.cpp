@@ -10,10 +10,16 @@
     "static_member"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.constructor",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/static.html"
+  ],
+  "knowledge_points": [
+    "所有对象共享静态成员",
+    "类外定义静态数据",
+    "静态成员函数"
   ]
 }
 */

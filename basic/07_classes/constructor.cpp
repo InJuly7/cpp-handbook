@@ -10,10 +10,15 @@
     "constructor"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.encapsulation"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/initializer_list.html"
+  ],
+  "knowledge_points": [
+    "带参数构造函数",
+    "成员初始化列表",
+    "构造实参决定对象状态"
   ]
 }
 */

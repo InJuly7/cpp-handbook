@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "取地址与解引用",
+    "通过指针修改对象",
+    "零指针初始化"
   ]
 }
 */

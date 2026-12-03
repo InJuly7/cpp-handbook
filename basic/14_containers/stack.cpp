@@ -10,10 +10,16 @@
     "stack"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.vector"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/stack.html"
+  ],
+  "knowledge_points": [
+    "后进先出",
+    "push 与 pop",
+    "top 访问栈顶",
+    "empty 与 size"
   ]
 }
 */

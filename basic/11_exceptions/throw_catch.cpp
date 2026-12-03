@@ -10,10 +10,18 @@
     "throw_catch"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.04_functions.value_parameters",
+    "basic.03_control_flow.if_else",
+    "basic.04_functions.const_reference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/throw.html"
+  ],
+  "knowledge_points": [
+    "throw 标准异常",
+    "try 与 catch",
+    "按 const 引用捕获",
+    "what() 读取错误信息"
   ]
 }
 */

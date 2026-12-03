@@ -10,10 +10,16 @@
     "encapsulation"
   ],
   "prerequisites": [
+    "basic.07_classes.struct",
     "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/classes.html"
+  ],
+  "knowledge_points": [
+    "class 私有数据",
+    "public 接口",
+    "成员函数读写对象状态"
   ]
 }
 */

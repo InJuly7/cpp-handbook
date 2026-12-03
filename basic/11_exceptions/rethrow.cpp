@@ -10,10 +10,16 @@
     "rethrow"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.11_exceptions.throw_catch",
+    "basic.09_inheritance.base_class"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/throw.html"
+  ],
+  "knowledge_points": [
+    "按基类引用捕获",
+    "throw 重抛原异常",
+    "外层按原类型捕获"
   ]
 }
 */

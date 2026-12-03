@@ -10,10 +10,16 @@
     "const_member"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.constructor",
+    "basic.01_values.constants"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/member_functions.html"
+  ],
+  "knowledge_points": [
+    "const 成员函数",
+    "const 对象调用只读接口",
+    "可变对象调用修改接口"
   ]
 }
 */

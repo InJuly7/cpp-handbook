@@ -10,10 +10,18 @@
     "multi_containers"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.set",
+    "basic.14_containers.map",
+    "basic.16_utilities.pair",
+    "basic.15_algorithms.iterator_range"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/multimap.html"
+  ],
+  "knowledge_points": [
+    "multiset 与 multimap 允许重复键",
+    "count 统计",
+    "equal_range 遍历同键区间"
   ]
 }
 */

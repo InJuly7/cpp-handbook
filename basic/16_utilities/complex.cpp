@@ -10,10 +10,16 @@
     "complex"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/numeric/complex.html"
+  ],
+  "knowledge_points": [
+    "实部与虚部",
+    "复数加法",
+    "conj 共轭",
+    "复数乘法"
   ]
 }
 */

@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/inline.html"
+  ],
+  "knowledge_points": [
+    "inline 函数声明",
+    "正常函数调用",
+    "内联展开属于编译器决策"
   ]
 }
 */

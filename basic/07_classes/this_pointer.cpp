@@ -10,10 +10,16 @@
     "this_pointer"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.constructor",
+    "basic.04_functions.reference_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/this.html"
+  ],
+  "knowledge_points": [
+    "this 指向当前对象",
+    "返回 *this 的引用",
+    "链式成员调用"
   ]
 }
 */

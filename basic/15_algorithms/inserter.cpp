@@ -10,10 +10,16 @@
     "inserter"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "basic.15_algorithms.iterator_range"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/iterator/back_inserter.html"
+  ],
+  "knowledge_points": [
+    "back_inserter 输出迭代器",
+    "copy 复制区间",
+    "复制时自动扩展目标容器"
   ]
 }
 */

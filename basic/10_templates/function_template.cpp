@@ -10,10 +10,16 @@
     "function_template"
   ],
   "prerequisites": [
-    "basic.04_functions.overloading"
+    "basic.04_functions.overloading",
+    "basic.02_operators.conditional"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/function_template.html"
+  ],
+  "knowledge_points": [
+    "template 类型参数",
+    "从实参推导类型",
+    "显式指定模板实参"
   ]
 }
 */

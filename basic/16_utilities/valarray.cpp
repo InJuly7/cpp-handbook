@@ -10,10 +10,16 @@
     "valarray"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.05_arrays.array",
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/numeric/valarray.html"
+  ],
+  "knowledge_points": [
+    "由数组构造 valarray",
+    "逐元素乘法",
+    "sum 求和"
   ]
 }
 */

@@ -10,10 +10,17 @@
     "copy_assignment"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "basic.07_classes.this_pointer"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/as_operator.html"
+  ],
+  "knowledge_points": [
+    "operator=",
+    "返回当前对象引用",
+    "赋值给已有对象",
+    "自赋值"
   ]
 }
 */

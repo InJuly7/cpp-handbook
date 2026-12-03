@@ -10,10 +10,16 @@
     "dynamic_cast"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.09_inheritance.virtual_function",
+    "basic.06_pointers.address_dereference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/dynamic_cast.html"
+  ],
+  "knowledge_points": [
+    "多态基类",
+    "dynamic_cast 安全向下转换",
+    "成功指针与失败零指针"
   ]
 }
 */

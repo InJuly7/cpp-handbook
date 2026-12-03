@@ -10,10 +10,17 @@
     "strtol"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.05_arrays.c_string",
+    "basic.06_pointers.pointer_to_pointer"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/byte/strtol.html"
+  ],
+  "knowledge_points": [
+    "十进制字符串转 long",
+    "end 定位未转换部分",
+    "errno 检查",
+    "无转换时的返回值"
   ]
 }
 */

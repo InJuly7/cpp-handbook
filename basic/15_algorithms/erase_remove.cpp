@@ -10,10 +10,16 @@
     "erase_remove"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "basic.15_algorithms.iterator_range"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/remove.html"
+  ],
+  "knowledge_points": [
+    "remove 压缩保留元素",
+    "逻辑尾部与物理大小",
+    "erase 真正删除尾部"
   ]
 }
 */

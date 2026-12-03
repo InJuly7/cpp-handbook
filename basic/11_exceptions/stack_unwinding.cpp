@@ -10,10 +10,16 @@
     "stack_unwinding"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.11_exceptions.throw_catch",
+    "basic.08_lifetime.destructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/raii.html"
+  ],
+  "knowledge_points": [
+    "异常展开自动对象栈",
+    "展开时调用析构",
+    "catch 接收异常值"
   ]
 }
 */

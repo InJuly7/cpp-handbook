@@ -10,10 +10,16 @@
     "bitset"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.bitwise"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/bitset.html"
+  ],
+  "knowledge_points": [
+    "固定数量的位",
+    "test 与 count",
+    "set, reset 和 flip",
+    "to_ulong"
   ]
 }
 */

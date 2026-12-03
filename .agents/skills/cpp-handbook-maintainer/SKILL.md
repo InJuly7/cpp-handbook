@@ -12,13 +12,16 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
    - C++11 起的特性放 `advanced/cpp11`, `cpp14`, `cpp17`, `cpp20`, `cpp23` 或 `cpp26`. 例如智能指针和 Lambda 从 C++11 开始, `make_unique` 需要 C++14.
    - 编译器选项不改变知识归属. 不为迁就编译器改标版本.
 
-3. 编写独立 CPP, 以代码和少量中文注释展示知识, 不写配套文字教程. 标点, 空格和代码符号一律使用半角形式, 中文文字保留.
+3. 使用主题名.cpp 编写独立示例, 以代码和少量中文注释展示知识, 不写配套文字教程. 标点, 空格和代码符号一律使用半角形式, 中文文字保留.
    - 每个文件可直接独立编译运行, 只依赖标准库头文件, 不引用项目文件, 其他 demo, 第三方库或外部输入.
    - 包括元信息, 注释和空行在内不超过 200 行. 超出时拆成各自独立的主题.
    - 用 `assert` 验证结果, C++11 起也可用 `static_assert`. 不靠 `printf`, `cout` 等打印观察结果. 必需操作先执行, 再断言结果.
    - 不执行未定义行为, 不断言未指定行为, 平台固定大小, 地址或优化效果. 错误用法只用不执行的简短注释标记.
 
-4. 沿用顶部 `/* demo-meta ... */` JSON: `id`, `title`, `standard`, `section`, `kind`, `tags`, `prerequisites`, `references`. id 使用 `basic.<section>.<filename>` 或 `advanced.<section>.<filename>`, 保持稳定. 前置知识只影响阅读顺序. references 指向实际查阅的具体 cppreference 页面. 新增基础条目同步 `curriculum.json`, 用工具生成 `basic/README.md` 和 `index.json`.
+4. 维护元信息与学习导览:
+   - 顶部 `demo-meta` JSON 包含 id, title, standard, section, kind, tags, knowledge_points, prerequisites, references. id 使用 `basic.<section>.<filename>` 或 `advanced.<section>.<filename>`, 保持稳定.
+   - knowledge_points 列出代码实际展示的小知识点, prerequisites 引用具体先修 CPP 的稳定 id, references 指向实际查阅的具体 cppreference 页面.
+   - `curriculum.json` 保存基础学习顺序与章节 summary. 用工具生成 `basic/README.md` 章节导览, 各主题 `README.md` 和 `index.json`. 主题 README 列出 demo, 小知识点和先修 .cpp 链接.
 
 5. 验证后通过 `codex/` 分支向 `https://github.com/InJuly7/cpp-handbook` 提交 PR. 任何新增 CPP 的请求都走此流程, 包括学习特性, 理解概念和整理示例; 修改或移动 demo 也一样. 不直接推送默认分支, 不自行合并 PR.
    - 执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`.

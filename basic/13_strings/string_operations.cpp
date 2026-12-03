@@ -14,6 +14,13 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/basic_string.html"
+  ],
+  "knowledge_points": [
+    "std::string 构造",
+    "字符串拼接",
+    "size 与 empty",
+    "下标读写",
+    "重复字符构造"
   ]
 }
 */

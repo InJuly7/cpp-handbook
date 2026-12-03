@@ -10,10 +10,17 @@
     "member_pointer"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.07_classes.struct",
+    "basic.04_functions.function_pointer"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "数据成员指针",
+    "成员函数指针",
+    ".* 访问成员",
+    ".* 调用成员函数"
   ]
 }
 */

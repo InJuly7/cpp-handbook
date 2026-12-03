@@ -10,10 +10,16 @@
     "find_count"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.05_arrays.array",
+    "basic.06_pointers.pointer_arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/find.html"
+  ],
+  "knowledge_points": [
+    "find 返回首个匹配位置",
+    "未找到时返回尾后位置",
+    "count 统计匹配个数"
   ]
 }
 */

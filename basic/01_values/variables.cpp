@@ -12,6 +12,11 @@
   "prerequisites": [],
   "references": [
     "https://en.cppreference.com/w/cpp/language/initialization.html"
+  ],
+  "knowledge_points": [
+    "复制初始化与直接初始化",
+    "变量赋值",
+    "计算结果保存为独立值"
   ]
 }
 */

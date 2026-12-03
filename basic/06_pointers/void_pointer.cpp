@@ -10,10 +10,16 @@
     "void_pointer"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.06_pointers.address_dereference",
+    "basic.02_operators.conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "对象指针转 void*",
+    "static_cast 恢复原类型",
+    "经恢复后的指针写入"
   ]
 }
 */

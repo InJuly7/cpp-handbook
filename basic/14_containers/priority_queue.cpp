@@ -10,10 +10,17 @@
     "priority_queue"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.queue",
+    "basic.02_operators.comparison"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/priority_queue.html"
+  ],
+  "knowledge_points": [
+    "按优先级取出",
+    "默认最大值优先",
+    "top 查询",
+    "pop 后更新最大值"
   ]
 }
 */

@@ -10,10 +10,15 @@
     "const_cast"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.06_pointers.pointer_const"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/const_cast.html"
+  ],
+  "knowledge_points": [
+    "移除指针视图上的 const",
+    "修改原本可变的对象",
+    "真正 const 对象的写入边界"
   ]
 }
 */

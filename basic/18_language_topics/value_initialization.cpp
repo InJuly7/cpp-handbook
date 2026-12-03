@@ -10,10 +10,16 @@
     "value_initialization"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.07_classes.struct",
+    "basic.01_values.constants"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/value_initialization.html"
+  ],
+  "knowledge_points": [
+    "空括号值初始化",
+    "标量零初始化",
+    "聚合成员的值初始化"
   ]
 }
 */

@@ -10,10 +10,15 @@
     "value_parameters"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/functions.html"
+  ],
+  "knowledge_points": [
+    "函数定义与调用",
+    "形参的按值复制",
+    "返回计算结果"
   ]
 }
 */

@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/scope.html"
+  ],
+  "knowledge_points": [
+    "块作用域",
+    "同名局部变量遮蔽",
+    "离开内层作用域后的名字查找"
   ]
 }
 */

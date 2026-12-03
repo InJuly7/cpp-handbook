@@ -10,10 +10,17 @@
     "math"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.arithmetic",
+    "basic.02_operators.comparison"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/numeric/math.html"
+  ],
+  "knowledge_points": [
+    "sqrt 平方根",
+    "fabs 绝对值",
+    "误差容限比较",
+    "floor 与 ceil"
   ]
 }
 */

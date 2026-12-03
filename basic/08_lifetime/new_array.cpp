@@ -10,10 +10,16 @@
     "new_array"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.08_lifetime.new_delete",
+    "basic.05_arrays.array"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/delete.html"
+  ],
+  "knowledge_points": [
+    "new[] 值初始化数组元素",
+    "下标访问",
+    "delete[] 释放数组"
   ]
 }
 */

@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/if.html"
+  ],
+  "knowledge_points": [
+    "if 与 else if",
+    "else 分支",
+    "按条件赋值"
   ]
 }
 */

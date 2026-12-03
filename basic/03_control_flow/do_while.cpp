@@ -10,10 +10,14 @@
     "do_while"
   ],
   "prerequisites": [
-    "basic.02_operators.comparison"
+    "basic.03_control_flow.while_loop"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/do.html"
+  ],
+  "knowledge_points": [
+    "先执行循环体再判断",
+    "条件为假时仍执行一次"
   ]
 }
 */

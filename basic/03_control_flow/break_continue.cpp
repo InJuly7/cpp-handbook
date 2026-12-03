@@ -10,10 +10,16 @@
     "break_continue"
   ],
   "prerequisites": [
-    "basic.02_operators.comparison"
+    "basic.03_control_flow.if_else",
+    "basic.03_control_flow.for_loop"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/break.html"
+  ],
+  "knowledge_points": [
+    "break 终止循环",
+    "continue 跳过当前轮",
+    "筛选后累计"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "numeric_algorithms"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.05_arrays.array",
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/accumulate.html"
+  ],
+  "knowledge_points": [
+    "accumulate 累加",
+    "partial_sum 部分和",
+    "inner_product 内积"
   ]
 }
 */

@@ -10,10 +10,17 @@
     "specialization"
   ],
   "prerequisites": [
-    "basic.04_functions.overloading"
+    "basic.10_templates.class_template",
+    "basic.01_values.enum_typedef"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/partial_specialization.html"
+  ],
+  "knowledge_points": [
+    "类模板主模板",
+    "指针类型偏特化",
+    "int 全特化",
+    "用枚举常量区分类别"
   ]
 }
 */

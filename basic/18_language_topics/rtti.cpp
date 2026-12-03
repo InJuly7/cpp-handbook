@@ -10,10 +10,15 @@
     "rtti"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.09_inheritance.virtual_function"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/typeid.html"
+  ],
+  "knowledge_points": [
+    "typeid 查询多态对象动态类型",
+    "type_info 比较",
+    "基类引用保留派生类型"
   ]
 }
 */

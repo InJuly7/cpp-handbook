@@ -10,10 +10,16 @@
     "new_delete"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.06_pointers.address_dereference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/new.html"
+  ],
+  "knowledge_points": [
+    "new 分配并初始化单个对象",
+    "解引用访问",
+    "delete 释放",
+    "指针置零"
   ]
 }
 */

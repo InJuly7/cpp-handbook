@@ -10,10 +10,17 @@
     "list"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.vector",
+    "basic.06_pointers.address_dereference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/list.html"
+  ],
+  "knowledge_points": [
+    "list 迭代器",
+    "节点间移动",
+    "splice 转移节点",
+    "转移后的源容器"
   ]
 }
 */

@@ -10,10 +10,17 @@
     "iterator_range"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.14_containers.list",
+    "basic.03_control_flow.for_loop"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/iterator.html"
+  ],
+  "knowledge_points": [
+    "begin 与 end 半开区间",
+    "const_iterator 遍历",
+    "advance 移动",
+    "distance 计算距离"
   ]
 }
 */

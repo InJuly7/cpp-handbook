@@ -10,10 +10,15 @@
     "conversions"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/static_cast.html"
+  ],
+  "knowledge_points": [
+    "整数隐式转浮点",
+    "static_cast 显式转换",
+    "浮点转整数截断"
   ]
 }
 */

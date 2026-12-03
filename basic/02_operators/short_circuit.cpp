@@ -10,10 +10,16 @@
     "short_circuit"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.comparison",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_logical.html"
+  ],
+  "knowledge_points": [
+    "逻辑与和逻辑或的短路",
+    "先检查除数",
+    "被跳过的副作用"
   ]
 }
 */

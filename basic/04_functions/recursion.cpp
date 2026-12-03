@@ -10,10 +10,16 @@
     "recursion"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.value_parameters",
+    "basic.03_control_flow.if_else"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/functions.html"
+  ],
+  "knowledge_points": [
+    "函数递归调用",
+    "递归终止条件",
+    "阶乘的边界输入"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "copy_constructor"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "basic.07_classes.const_member"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
+  ],
+  "knowledge_points": [
+    "拷贝构造函数",
+    "const 引用拷贝源",
+    "拷贝后对象独立修改"
   ]
 }
 */

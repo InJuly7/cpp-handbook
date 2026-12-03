@@ -10,10 +10,17 @@
     "set"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.10_templates.class_template",
+    "basic.16_utilities.pair"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/set.html"
+  ],
+  "knowledge_points": [
+    "有序唯一键",
+    "insert 返回迭代器与成功标志",
+    "find 与 count",
+    "按键删除"
   ]
 }
 */

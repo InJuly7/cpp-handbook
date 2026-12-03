@@ -10,10 +10,16 @@
     "function_adapters"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.15_algorithms.functor_transform",
+    "basic.15_algorithms.find_count"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional/bind12.html"
+  ],
+  "knowledge_points": [
+    "greater 比较函数对象",
+    "bind2nd 绑定第二个参数",
+    "find_if 应用谓词"
   ]
 }
 */

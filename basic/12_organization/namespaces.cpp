@@ -14,6 +14,12 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/namespace.html"
+  ],
+  "knowledge_points": [
+    "命名空间定义",
+    "限定名字访问",
+    "namespace 别名",
+    "using 声明"
   ]
 }
 */

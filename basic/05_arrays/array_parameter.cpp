@@ -10,10 +10,18 @@
     "array_parameter"
   ],
   "prerequisites": [
-    "basic.03_control_flow.for_loop"
+    "basic.05_arrays.array",
+    "basic.06_pointers.pointer_const",
+    "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/array.html"
+  ],
+  "knowledge_points": [
+    "数组实参转换为指针",
+    "显式传入长度",
+    "const 指针参数",
+    "数组求和"
   ]
 }
 */

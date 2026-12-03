@@ -10,10 +10,15 @@
     "reference_parameters"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/reference.html"
+  ],
+  "knowledge_points": [
+    "引用参数",
+    "通过引用交换实参",
+    "引用作为对象别名"
   ]
 }
 */

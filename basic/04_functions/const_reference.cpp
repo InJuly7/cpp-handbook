@@ -10,10 +10,16 @@
     "const_reference"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.reference_parameters",
+    "basic.13_strings.string_operations"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/reference.html"
+  ],
+  "knowledge_points": [
+    "const 引用形参",
+    "接受已有字符串与临时字符串",
+    "size() 查询长度"
   ]
 }
 */

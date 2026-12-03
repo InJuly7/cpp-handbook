@@ -10,10 +10,16 @@
     "reverse_iterator"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "basic.15_algorithms.iterator_range"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/iterator/reverse_iterator.html"
+  ],
+  "knowledge_points": [
+    "rbegin 与 rend",
+    "反向递增的访问次序",
+    "随机访问迭代器距离"
   ]
 }
 */

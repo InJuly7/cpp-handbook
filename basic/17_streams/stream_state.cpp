@@ -10,10 +10,16 @@
     "stream_state"
   ],
   "prerequisites": [
-    "basic.13_strings.string_operations"
+    "basic.17_streams.string_stream"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/io/ios_base/iostate.html"
+  ],
+  "knowledge_points": [
+    "提取失败与 fail()",
+    "clear() 重置状态",
+    "重新读取原输入",
+    "连续提取"
   ]
 }
 */

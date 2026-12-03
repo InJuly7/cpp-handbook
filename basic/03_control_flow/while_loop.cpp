@@ -10,10 +10,16 @@
     "while_loop"
   ],
   "prerequisites": [
-    "basic.02_operators.comparison"
+    "basic.02_operators.comparison",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/while.html"
+  ],
+  "knowledge_points": [
+    "循环前判断条件",
+    "循环状态更新",
+    "终止条件"
   ]
 }
 */

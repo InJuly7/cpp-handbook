@@ -7,7 +7,7 @@
 | `basic/` | C++11 之前的语言与标准库知识 |
 | `advanced/cpp11` ... `advanced/cpp26` | 按实际所需的最高标准分类, 随学习需求补充 |
 
-`curriculum.json` 定义基础主线与补充专题的学习顺序. CPP 顶部的 `demo-meta` 保存主题, 标准, 标签, 前置知识和 cppreference 链接. [基础目录](basic/README.md)及 [index.json](index.json) 由元信息生成.
+`curriculum.json` 定义基础主线与补充专题的学习顺序. CPP 顶部的 `demo-meta` 保存主题, 标准, 小知识点, 前置知识和 cppreference 链接. [基础导览](basic/README.md)介绍各文件夹主题, 每个主题目录的 README 列出 demo, 小知识点和先修 .cpp 链接. 导览, 主题 README 及 [index.json](index.json) 统一生成.
 
 ```sh
 python3 tools/handbook.py index

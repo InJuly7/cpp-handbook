@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/union.html"
+  ],
+  "knowledge_points": [
+    "union 成员共享存储",
+    "切换活动成员",
+    "只读取活动成员"
   ]
 }
 */

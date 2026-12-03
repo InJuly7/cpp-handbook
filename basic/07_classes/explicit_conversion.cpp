@@ -10,10 +10,15 @@
     "explicit_conversion"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.constructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/explicit.html"
+  ],
+  "knowledge_points": [
+    "explicit 单参数构造函数",
+    "直接构造",
+    "显式创建临时对象"
   ]
 }
 */

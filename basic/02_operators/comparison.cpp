@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_comparison.html"
+  ],
+  "knowledge_points": [
+    "相等与不等",
+    "大小比较",
+    "逻辑与, 或, 非"
   ]
 }
 */

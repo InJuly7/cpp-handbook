@@ -10,10 +10,16 @@
     "for_loop"
   ],
   "prerequisites": [
-    "basic.02_operators.comparison"
+    "basic.02_operators.comparison",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/for.html"
+  ],
+  "knowledge_points": [
+    "初始化, 条件与递增",
+    "循环累计",
+    "嵌套循环"
   ]
 }
 */
