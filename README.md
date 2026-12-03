@@ -2,6 +2,10 @@
 
 从[基础目录](basic/README.md)开始. 每个 CPP 是一个独立示例, 用代码, 少量注释和断言学习.
 
+学习时告诉 Codex "for_loop 学完了" 或 "这个学完了", Codex 根据当前对话代为记录. 时间自动使用本机时区, 只保存月日时分. 说 "查看学习进度" 可以打开本地进度表. 文件内容变化后显示待复习, 复习确认后更新标记. `index` 和 `check` 自动刷新已有学习记录的进度表.
+
+底层命令: `python3 tools/learning.py learn for_loop` 和 `python3 tools/learning.py progress`. 支持稳定 id, 路径或唯一文件名; 一次可记录多个 demo. 数据和进度表保存到本地 `codex-output/learning/`, 由 Git 忽略.
+
 | 目录 | 内容 |
 | --- | --- |
 | `basic/` | C++11 之前的语言与标准库知识 |

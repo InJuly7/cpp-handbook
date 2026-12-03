@@ -257,6 +257,12 @@ def index_or_check(mode, root=ROOT):
             path.write_text(content, encoding='utf-8')
         elif not path.exists() or path.read_text(encoding='utf-8') != content:
             raise HandbookError(f'{name}: stale or missing; run python3 tools/handbook.py index')
+    if __package__:
+        from . import learning
+    else:
+        sys.modules.setdefault('handbook', sys.modules[__name__])
+        import learning
+    learning.refresh(demos, root, existing_only=True)
     print(f'{mode}: {len(demos)} demos, {len(sections)} basic / '
           f'{len(advanced_sections)} advanced sections OK')
     return demos

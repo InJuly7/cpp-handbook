@@ -11,6 +11,14 @@
 - 修改后执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`, 并用 GCC 和 Clang 的严格标准模式运行所有受影响示例. 完整基础区交付时运行全部示例.
 - 优先使用仓库技能 `.agents/skills/cpp-handbook-maintainer/SKILL.md` 处理后续学习与维护请求.
 
+# 学习记录
+
+- 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据对话定位 demo, 代为执行 `python3 tools/learning.py learn <id或路径>`. 支持多个 demo; 指代不明确时询问具体文件.
+- 时间自动保存为 `MM-DD HH:MM`, 使用本机时区. 学完以用户确认为依据.
+- 查看进度或开始后续学习任务时执行 `python3 tools/learning.py progress`, 按需打开 `codex-output/learning/README.md`. `index` 和 `check` 也会刷新已有记录的进度表.
+- 完整 CPP 内容的 SHA-256 与学习时一致则显示已学习, 有变化则显示待复习. 复习确认后更新记录. 稳定 id 关联学习记录.
+- 学习记录与进度表保存在本地 `codex-output/learning/`, 由 Git 忽略.
+
 # 文件存放规则
 
 - Codex 生成的分析文档, 报告, 临时脚本, 测试输出及其他辅助文件统一放在项目根目录的 `codex-output/`, 可按任务建立子目录.
