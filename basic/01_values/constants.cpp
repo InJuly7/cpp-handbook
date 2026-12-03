@@ -1,0 +1,29 @@
+/* demo-meta
+{
+  "id": "basic.01_values.constants",
+  "title": "常量与常量表达式",
+  "standard": "c++98",
+  "section": "01_values",
+  "kind": "language",
+  "tags": [
+    "values",
+    "constants"
+  ],
+  "prerequisites": [
+    "basic.01_values.variables"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/cv.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+int main() {
+    const int count = 3;
+    int values[count] = {2, 4, 6};
+    assert(values[count - 1] == 6);
+    const double scale = 0.5;
+    assert(scale * 8.0 == 4.0);
+}

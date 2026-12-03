@@ -1,0 +1,39 @@
+/* demo-meta
+{
+  "id": "basic.09_inheritance.base_class",
+  "title": "公有继承与基类初始化",
+  "standard": "c++98",
+  "section": "09_inheritance",
+  "kind": "language",
+  "tags": [
+    "inheritance",
+    "base_class"
+  ],
+  "prerequisites": [
+    "basic.07_classes.constructor"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/derived_class.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+class Base {
+    int value_;
+public:
+    explicit Base(int value) : value_(value) {}
+    int value() const { return value_; }
+};
+class Derived : public Base {
+public:
+    explicit Derived(int value) : Base(value) {}
+    int twice() const { return value() * 2; }
+};
+
+int main() {
+    Derived object(4);
+    const Base& base = object;
+    assert(base.value() == 4 && object.twice() == 8);
+}

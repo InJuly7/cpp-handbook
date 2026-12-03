@@ -1,0 +1,32 @@
+/* demo-meta
+{
+  "id": "basic.15_algorithms.numeric_algorithms",
+  "title": "累加与部分和",
+  "standard": "c++98",
+  "section": "15_algorithms",
+  "kind": "library",
+  "tags": [
+    "algorithms",
+    "numeric_algorithms"
+  ],
+  "prerequisites": [
+    "basic.14_containers.vector"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/algorithm/accumulate.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <numeric>
+
+int main() {
+    int values[] = {1, 2, 3};
+    int sum = std::accumulate(values, values + 3, 0);
+    int partial[3] = {0, 0, 0};
+    std::partial_sum(values, values + 3, partial);
+    assert(sum == 6);
+    assert(partial[0] == 1 && partial[1] == 3 && partial[2] == 6);
+    assert(std::inner_product(values, values + 3, values, 0) == 14);
+}

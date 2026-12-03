@@ -1,0 +1,31 @@
+/* demo-meta
+{
+  "id": "basic.16_utilities.complex",
+  "title": "complex 复数运算",
+  "standard": "c++98",
+  "section": "16_utilities",
+  "kind": "library",
+  "tags": [
+    "utilities",
+    "complex"
+  ],
+  "prerequisites": [
+    "basic.01_values.fundamental_types"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/numeric/complex.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <complex>
+
+int main() {
+    std::complex<double> a(1.0, 2.0);
+    std::complex<double> b(3.0, 0.0);
+    std::complex<double> sum = a + b;
+    assert(sum.real() == 4.0 && sum.imag() == 2.0);
+    std::complex<double> product = a * std::conj(a);
+    assert(product.real() == 5.0 && product.imag() == 0.0);
+}

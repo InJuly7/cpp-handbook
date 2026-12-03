@@ -1,0 +1,2131 @@
+{
+  "version": 1,
+  "demos": [
+    {
+      "id": "basic.01_values.constants",
+      "title": "常量与常量表达式",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "constants"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/cv.html"
+      ],
+      "path": "basic/01_values/constants.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.01_values.enum_typedef",
+      "title": "枚举与类型别名",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "enum_typedef"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/enum.html"
+      ],
+      "path": "basic/01_values/enum_typedef.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.01_values.fundamental_types",
+      "title": "整数浮点字符和布尔值",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "fundamental_types"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/types.html"
+      ],
+      "path": "basic/01_values/fundamental_types.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.01_values.literals",
+      "title": "字面量与转义字符",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "literals"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/escape.html"
+      ],
+      "path": "basic/01_values/literals.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.01_values.scope",
+      "title": "块作用域与遮蔽",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "scope"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/scope.html"
+      ],
+      "path": "basic/01_values/scope.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.01_values.variables",
+      "title": "变量初始化与赋值",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "variables"
+      ],
+      "prerequisites": [],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/initialization.html"
+      ],
+      "path": "basic/01_values/variables.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.02_operators.arithmetic",
+      "title": "四则运算与余数",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "arithmetic"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/02_operators/arithmetic.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.02_operators.assignment_increment",
+      "title": "复合赋值与自增",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "assignment_increment"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_incdec.html"
+      ],
+      "path": "basic/02_operators/assignment_increment.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.02_operators.bitwise",
+      "title": "位运算与标志位",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "bitwise"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/02_operators/bitwise.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.02_operators.comparison",
+      "title": "比较与逻辑运算",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "comparison"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_comparison.html"
+      ],
+      "path": "basic/02_operators/comparison.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.02_operators.conditional",
+      "title": "条件运算符",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "conditional"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_other.html"
+      ],
+      "path": "basic/02_operators/conditional.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.02_operators.conversions",
+      "title": "数值转换与 static_cast",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "conversions"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/static_cast.html"
+      ],
+      "path": "basic/02_operators/conversions.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.02_operators.short_circuit",
+      "title": "逻辑短路求值",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "short_circuit"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_logical.html"
+      ],
+      "path": "basic/02_operators/short_circuit.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.03_control_flow.break_continue",
+      "title": "跳过与终止循环",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "break_continue"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/break.html"
+      ],
+      "path": "basic/03_control_flow/break_continue.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.03_control_flow.do_while",
+      "title": "do while 至少执行一次",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "do_while"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/do.html"
+      ],
+      "path": "basic/03_control_flow/do_while.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.03_control_flow.for_loop",
+      "title": "for 循环累计",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "for_loop"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/for.html"
+      ],
+      "path": "basic/03_control_flow/for_loop.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.03_control_flow.if_else",
+      "title": "if 与 else 分支",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "if_else"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/if.html"
+      ],
+      "path": "basic/03_control_flow/if_else.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.03_control_flow.switch",
+      "title": "switch 与 break",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "switch"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/switch.html"
+      ],
+      "path": "basic/03_control_flow/switch.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.03_control_flow.while_loop",
+      "title": "while 循环条件",
+      "standard": "c++98",
+      "section": "03_control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "while_loop"
+      ],
+      "prerequisites": [
+        "basic.02_operators.comparison"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/while.html"
+      ],
+      "path": "basic/03_control_flow/while_loop.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.04_functions.const_reference",
+      "title": "常量引用参数",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "const_reference"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html"
+      ],
+      "path": "basic/04_functions/const_reference.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.04_functions.default_arguments",
+      "title": "默认实参",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "default_arguments"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/default_arguments.html"
+      ],
+      "path": "basic/04_functions/default_arguments.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.04_functions.function_pointer",
+      "title": "函数指针与回调",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "function_pointer"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/04_functions/function_pointer.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.04_functions.overloading",
+      "title": "函数重载",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "overloading"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
+      ],
+      "path": "basic/04_functions/overloading.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.04_functions.recursion",
+      "title": "递归与终止条件",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "recursion"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/functions.html"
+      ],
+      "path": "basic/04_functions/recursion.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.04_functions.reference_parameters",
+      "title": "引用参数修改实参",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "reference_parameters"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html"
+      ],
+      "path": "basic/04_functions/reference_parameters.cpp",
+      "lines": 37
+    },
+    {
+      "id": "basic.04_functions.value_parameters",
+      "title": "按值传参和返回值",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "value_parameters"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/functions.html"
+      ],
+      "path": "basic/04_functions/value_parameters.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.05_arrays.array",
+      "title": "数组初始化与遍历",
+      "standard": "c++98",
+      "section": "05_arrays",
+      "kind": "language",
+      "tags": [
+        "arrays",
+        "array"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/array.html"
+      ],
+      "path": "basic/05_arrays/array.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.05_arrays.array_parameter",
+      "title": "数组参数与显式长度",
+      "standard": "c++98",
+      "section": "05_arrays",
+      "kind": "language",
+      "tags": [
+        "arrays",
+        "array_parameter"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/array.html"
+      ],
+      "path": "basic/05_arrays/array_parameter.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.05_arrays.c_string",
+      "title": "字符数组与终止符",
+      "standard": "c++98",
+      "section": "05_arrays",
+      "kind": "library",
+      "tags": [
+        "arrays",
+        "c_string"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/byte/strlen.html"
+      ],
+      "path": "basic/05_arrays/c_string.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.05_arrays.multidimensional",
+      "title": "二维数组",
+      "standard": "c++98",
+      "section": "05_arrays",
+      "kind": "language",
+      "tags": [
+        "arrays",
+        "multidimensional"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/array.html"
+      ],
+      "path": "basic/05_arrays/multidimensional.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.06_pointers.address_dereference",
+      "title": "取地址与解引用",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "address_dereference"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/06_pointers/address_dereference.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.06_pointers.pointer_arithmetic",
+      "title": "数组内指针运算",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "pointer_arithmetic"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/06_pointers/pointer_arithmetic.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.06_pointers.pointer_const",
+      "title": "指针与 const",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "pointer_const"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/06_pointers/pointer_const.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.06_pointers.pointer_to_pointer",
+      "title": "二级指针修改指向",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "pointer_to_pointer"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/06_pointers/pointer_to_pointer.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.06_pointers.void_pointer",
+      "title": "void 指针恢复原类型",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "void_pointer"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/06_pointers/void_pointer.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.07_classes.const_member",
+      "title": "const 成员函数",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "const_member"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/member_functions.html"
+      ],
+      "path": "basic/07_classes/const_member.cpp",
+      "lines": 37
+    },
+    {
+      "id": "basic.07_classes.constructor",
+      "title": "构造函数与初始化列表",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "constructor"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/initializer_list.html"
+      ],
+      "path": "basic/07_classes/constructor.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.07_classes.encapsulation",
+      "title": "类的封装与成员函数",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "encapsulation"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/classes.html"
+      ],
+      "path": "basic/07_classes/encapsulation.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.07_classes.explicit_conversion",
+      "title": "explicit 构造函数",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "explicit_conversion"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/explicit.html"
+      ],
+      "path": "basic/07_classes/explicit_conversion.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.07_classes.friend",
+      "title": "友元函数访问私有成员",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "friend"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/friend.html"
+      ],
+      "path": "basic/07_classes/friend.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.07_classes.operator_overload",
+      "title": "运算符重载",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "operator_overload"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operators.html"
+      ],
+      "path": "basic/07_classes/operator_overload.cpp",
+      "lines": 40
+    },
+    {
+      "id": "basic.07_classes.static_member",
+      "title": "静态数据与成员函数",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "static_member"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/static.html"
+      ],
+      "path": "basic/07_classes/static_member.cpp",
+      "lines": 38
+    },
+    {
+      "id": "basic.07_classes.struct",
+      "title": "结构体聚合初始化",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "struct"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/aggregate_initialization.html"
+      ],
+      "path": "basic/07_classes/struct.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.07_classes.this_pointer",
+      "title": "this 指针与链式调用",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "this_pointer"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/this.html"
+      ],
+      "path": "basic/07_classes/this_pointer.cpp",
+      "lines": 38
+    },
+    {
+      "id": "basic.08_lifetime.copy_assignment",
+      "title": "拷贝赋值与自赋值",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "language",
+      "tags": [
+        "lifetime",
+        "copy_assignment"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/as_operator.html"
+      ],
+      "path": "basic/08_lifetime/copy_assignment.cpp",
+      "lines": 42
+    },
+    {
+      "id": "basic.08_lifetime.copy_constructor",
+      "title": "拷贝构造独立对象",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "language",
+      "tags": [
+        "lifetime",
+        "copy_constructor"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
+      ],
+      "path": "basic/08_lifetime/copy_constructor.cpp",
+      "lines": 37
+    },
+    {
+      "id": "basic.08_lifetime.destructor",
+      "title": "作用域结束与析构顺序",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "language",
+      "tags": [
+        "lifetime",
+        "destructor"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/destructor.html"
+      ],
+      "path": "basic/08_lifetime/destructor.cpp",
+      "lines": 39
+    },
+    {
+      "id": "basic.08_lifetime.new_array",
+      "title": "动态数组与 delete[]",
+      "standard": "c++03",
+      "section": "08_lifetime",
+      "kind": "language",
+      "tags": [
+        "lifetime",
+        "new_array"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/delete.html"
+      ],
+      "path": "basic/08_lifetime/new_array.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.08_lifetime.new_delete",
+      "title": "动态对象与释放",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "language",
+      "tags": [
+        "lifetime",
+        "new_delete"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/new.html"
+      ],
+      "path": "basic/08_lifetime/new_delete.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.08_lifetime.raii",
+      "title": "RAII 与禁止拷贝的资源所有者",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "idiom",
+      "tags": [
+        "lifetime",
+        "raii"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/raii.html"
+      ],
+      "path": "basic/08_lifetime/raii.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.08_lifetime.rule_of_three",
+      "title": "资源类的深拷贝",
+      "standard": "c++98",
+      "section": "08_lifetime",
+      "kind": "idiom",
+      "tags": [
+        "lifetime",
+        "rule_of_three"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
+      ],
+      "path": "basic/08_lifetime/rule_of_three.cpp",
+      "lines": 46
+    },
+    {
+      "id": "basic.09_inheritance.abstract_class",
+      "title": "纯虚函数与抽象接口",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "abstract_class"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/abstract_class.html"
+      ],
+      "path": "basic/09_inheritance/abstract_class.cpp",
+      "lines": 39
+    },
+    {
+      "id": "basic.09_inheritance.base_class",
+      "title": "公有继承与基类初始化",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "base_class"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/derived_class.html"
+      ],
+      "path": "basic/09_inheritance/base_class.cpp",
+      "lines": 39
+    },
+    {
+      "id": "basic.09_inheritance.dynamic_cast",
+      "title": "运行时安全向下转换",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "dynamic_cast"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/dynamic_cast.html"
+      ],
+      "path": "basic/09_inheritance/dynamic_cast.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.09_inheritance.slicing",
+      "title": "按值复制基类产生切片",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "slicing"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/derived_class.html"
+      ],
+      "path": "basic/09_inheritance/slicing.cpp",
+      "lines": 37
+    },
+    {
+      "id": "basic.09_inheritance.virtual_destructor",
+      "title": "通过基类指针析构",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "virtual_destructor"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/destructor.html"
+      ],
+      "path": "basic/09_inheritance/virtual_destructor.cpp",
+      "lines": 39
+    },
+    {
+      "id": "basic.09_inheritance.virtual_function",
+      "title": "虚函数动态分派",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "virtual_function"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/virtual.html"
+      ],
+      "path": "basic/09_inheritance/virtual_function.cpp",
+      "lines": 37
+    },
+    {
+      "id": "basic.10_templates.class_template",
+      "title": "类模板",
+      "standard": "c++98",
+      "section": "10_templates",
+      "kind": "language",
+      "tags": [
+        "templates",
+        "class_template"
+      ],
+      "prerequisites": [
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/class_template.html"
+      ],
+      "path": "basic/10_templates/class_template.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.10_templates.dependent_typename",
+      "title": "依赖类型与 typename",
+      "standard": "c++98",
+      "section": "10_templates",
+      "kind": "language",
+      "tags": [
+        "templates",
+        "dependent_typename"
+      ],
+      "prerequisites": [
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/dependent_name.html"
+      ],
+      "path": "basic/10_templates/dependent_typename.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.10_templates.function_template",
+      "title": "函数模板与参数推导",
+      "standard": "c++98",
+      "section": "10_templates",
+      "kind": "language",
+      "tags": [
+        "templates",
+        "function_template"
+      ],
+      "prerequisites": [
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/function_template.html"
+      ],
+      "path": "basic/10_templates/function_template.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.10_templates.non_type_parameter",
+      "title": "非类型模板参数与数组引用",
+      "standard": "c++98",
+      "section": "10_templates",
+      "kind": "language",
+      "tags": [
+        "templates",
+        "non_type_parameter"
+      ],
+      "prerequisites": [
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/template_parameters.html"
+      ],
+      "path": "basic/10_templates/non_type_parameter.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.10_templates.specialization",
+      "title": "类模板全特化与偏特化",
+      "standard": "c++98",
+      "section": "10_templates",
+      "kind": "language",
+      "tags": [
+        "templates",
+        "specialization"
+      ],
+      "prerequisites": [
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/partial_specialization.html"
+      ],
+      "path": "basic/10_templates/specialization.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.11_exceptions.rethrow",
+      "title": "重抛保留原异常",
+      "standard": "c++98",
+      "section": "11_exceptions",
+      "kind": "language",
+      "tags": [
+        "exceptions",
+        "rethrow"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/throw.html"
+      ],
+      "path": "basic/11_exceptions/rethrow.cpp",
+      "lines": 42
+    },
+    {
+      "id": "basic.11_exceptions.stack_unwinding",
+      "title": "异常展开与自动析构",
+      "standard": "c++98",
+      "section": "11_exceptions",
+      "kind": "idiom",
+      "tags": [
+        "exceptions",
+        "stack_unwinding"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/raii.html"
+      ],
+      "path": "basic/11_exceptions/stack_unwinding.cpp",
+      "lines": 40
+    },
+    {
+      "id": "basic.11_exceptions.throw_catch",
+      "title": "抛出与捕获异常",
+      "standard": "c++98",
+      "section": "11_exceptions",
+      "kind": "language",
+      "tags": [
+        "exceptions",
+        "throw_catch"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/throw.html"
+      ],
+      "path": "basic/11_exceptions/throw_catch.cpp",
+      "lines": 41
+    },
+    {
+      "id": "basic.12_organization.inline_function",
+      "title": "inline 函数",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "inline_function"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/inline.html"
+      ],
+      "path": "basic/12_organization/inline_function.cpp",
+      "lines": 28
+    },
+    {
+      "id": "basic.12_organization.namespaces",
+      "title": "命名空间与别名",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "namespaces"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/namespace.html"
+      ],
+      "path": "basic/12_organization/namespaces.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.12_organization.preprocessor",
+      "title": "宏与条件编译",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "preprocessor"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
+      ],
+      "path": "basic/12_organization/preprocessor.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.12_organization.static_local",
+      "title": "局部静态变量",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "static_local"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/storage_duration.html"
+      ],
+      "path": "basic/12_organization/static_local.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.13_strings.cstring_operations",
+      "title": "C 字符串复制与连接",
+      "standard": "c++98",
+      "section": "13_strings",
+      "kind": "library",
+      "tags": [
+        "strings",
+        "cstring_operations"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.c_string"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/byte.html"
+      ],
+      "path": "basic/13_strings/cstring_operations.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.13_strings.string_operations",
+      "title": "string 构造访问与拼接",
+      "standard": "c++98",
+      "section": "13_strings",
+      "kind": "library",
+      "tags": [
+        "strings",
+        "string_operations"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.c_string"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/basic_string.html"
+      ],
+      "path": "basic/13_strings/string_operations.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.13_strings.string_search",
+      "title": "string 查找与子串",
+      "standard": "c++98",
+      "section": "13_strings",
+      "kind": "library",
+      "tags": [
+        "strings",
+        "string_search"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.c_string"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/basic_string.html"
+      ],
+      "path": "basic/13_strings/string_search.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.14_containers.deque",
+      "title": "deque 双端插入",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "deque"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/deque.html"
+      ],
+      "path": "basic/14_containers/deque.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.14_containers.list",
+      "title": "list 节点转移",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "list"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/list.html"
+      ],
+      "path": "basic/14_containers/list.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.14_containers.map",
+      "title": "map 键值映射",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "map"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/map.html"
+      ],
+      "path": "basic/14_containers/map.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.14_containers.multi_containers",
+      "title": "允许重复键的关联容器",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "multi_containers"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/multimap.html"
+      ],
+      "path": "basic/14_containers/multi_containers.cpp",
+      "lines": 43
+    },
+    {
+      "id": "basic.14_containers.priority_queue",
+      "title": "priority_queue 优先取最大值",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "priority_queue"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/priority_queue.html"
+      ],
+      "path": "basic/14_containers/priority_queue.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.14_containers.queue",
+      "title": "queue 先进先出",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "queue"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/queue.html"
+      ],
+      "path": "basic/14_containers/queue.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.14_containers.set",
+      "title": "set 去重与排序",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "set"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/set.html"
+      ],
+      "path": "basic/14_containers/set.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.14_containers.stack",
+      "title": "stack 后进先出",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "stack"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/stack.html"
+      ],
+      "path": "basic/14_containers/stack.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.14_containers.vector",
+      "title": "vector 动态数组",
+      "standard": "c++98",
+      "section": "14_containers",
+      "kind": "library",
+      "tags": [
+        "containers",
+        "vector"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/vector.html"
+      ],
+      "path": "basic/14_containers/vector.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.15_algorithms.erase_remove",
+      "title": "erase remove 删除元素",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "idiom",
+      "tags": [
+        "algorithms",
+        "erase_remove"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/remove.html"
+      ],
+      "path": "basic/15_algorithms/erase_remove.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.15_algorithms.find_count",
+      "title": "查找与计数",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "find_count"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/find.html"
+      ],
+      "path": "basic/15_algorithms/find_count.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.15_algorithms.functor_transform",
+      "title": "函数对象与 transform",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "functor_transform"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/transform.html"
+      ],
+      "path": "basic/15_algorithms/functor_transform.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.15_algorithms.inserter",
+      "title": "插入迭代器",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "inserter"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/iterator/back_inserter.html"
+      ],
+      "path": "basic/15_algorithms/inserter.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.15_algorithms.iterator_range",
+      "title": "迭代器半开区间",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "iterator_range"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/iterator.html"
+      ],
+      "path": "basic/15_algorithms/iterator_range.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.15_algorithms.numeric_algorithms",
+      "title": "累加与部分和",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "numeric_algorithms"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/accumulate.html"
+      ],
+      "path": "basic/15_algorithms/numeric_algorithms.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.15_algorithms.reverse_iterator",
+      "title": "反向迭代器",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "reverse_iterator"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/iterator/reverse_iterator.html"
+      ],
+      "path": "basic/15_algorithms/reverse_iterator.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.15_algorithms.sort_search",
+      "title": "排序与二分查找",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "sort_search"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/lower_bound.html"
+      ],
+      "path": "basic/15_algorithms/sort_search.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.15_algorithms.unique",
+      "title": "unique 压缩相邻重复值",
+      "standard": "c++98",
+      "section": "15_algorithms",
+      "kind": "library",
+      "tags": [
+        "algorithms",
+        "unique"
+      ],
+      "prerequisites": [
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/algorithm/unique.html"
+      ],
+      "path": "basic/15_algorithms/unique.cpp",
+      "lines": 29
+    },
+    {
+      "id": "basic.16_utilities.bitset",
+      "title": "bitset 固定位数的位集合",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "bitset"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/bitset.html"
+      ],
+      "path": "basic/16_utilities/bitset.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.16_utilities.complex",
+      "title": "complex 复数运算",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "complex"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/complex.html"
+      ],
+      "path": "basic/16_utilities/complex.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.16_utilities.math",
+      "title": "cmath 与浮点误差容限",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "math"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/math.html"
+      ],
+      "path": "basic/16_utilities/math.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.16_utilities.numeric_limits",
+      "title": "查询数值类型范围",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "numeric_limits"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/numeric_limits.html"
+      ],
+      "path": "basic/16_utilities/numeric_limits.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.16_utilities.pair",
+      "title": "pair 与字典序比较",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "pair"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/pair.html"
+      ],
+      "path": "basic/16_utilities/pair.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.16_utilities.valarray",
+      "title": "valarray 逐元素运算",
+      "standard": "c++98",
+      "section": "16_utilities",
+      "kind": "library",
+      "tags": [
+        "utilities",
+        "valarray"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/valarray.html"
+      ],
+      "path": "basic/16_utilities/valarray.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.17_streams.formatting",
+      "title": "流格式控制",
+      "standard": "c++98",
+      "section": "17_streams",
+      "kind": "library",
+      "tags": [
+        "streams",
+        "formatting"
+      ],
+      "prerequisites": [
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/io/manip.html"
+      ],
+      "path": "basic/17_streams/formatting.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.17_streams.getline",
+      "title": "getline 读取内存中的一行",
+      "standard": "c++98",
+      "section": "17_streams",
+      "kind": "library",
+      "tags": [
+        "streams",
+        "getline"
+      ],
+      "prerequisites": [
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/basic_string/getline.html"
+      ],
+      "path": "basic/17_streams/getline.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.17_streams.stream_state",
+      "title": "流失败状态与恢复",
+      "standard": "c++98",
+      "section": "17_streams",
+      "kind": "library",
+      "tags": [
+        "streams",
+        "stream_state"
+      ],
+      "prerequisites": [
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/io/ios_base/iostate.html"
+      ],
+      "path": "basic/17_streams/stream_state.cpp",
+      "lines": 34
+    },
+    {
+      "id": "basic.17_streams.string_stream",
+      "title": "字符串流的格式化与解析",
+      "standard": "c++98",
+      "section": "17_streams",
+      "kind": "library",
+      "tags": [
+        "streams",
+        "string_stream"
+      ],
+      "prerequisites": [
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/io/basic_stringstream.html"
+      ],
+      "path": "basic/17_streams/string_stream.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.18_language_topics.const_cast",
+      "title": "恢复原本可变对象的可写视图",
+      "standard": "c++98",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "const_cast"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/const_cast.html"
+      ],
+      "path": "basic/18_language_topics/const_cast.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.18_language_topics.member_pointer",
+      "title": "成员指针",
+      "standard": "c++98",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "member_pointer"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/pointer.html"
+      ],
+      "path": "basic/18_language_topics/member_pointer.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.18_language_topics.mutable",
+      "title": "const 对象中的 mutable 缓存",
+      "standard": "c++98",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "mutable"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/cv.html"
+      ],
+      "path": "basic/18_language_topics/mutable.cpp",
+      "lines": 36
+    },
+    {
+      "id": "basic.18_language_topics.rtti",
+      "title": "typeid 查询多态对象类型",
+      "standard": "c++98",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "rtti"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/typeid.html"
+      ],
+      "path": "basic/18_language_topics/rtti.cpp",
+      "lines": 32
+    },
+    {
+      "id": "basic.18_language_topics.union",
+      "title": "union 当前活动成员",
+      "standard": "c++98",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "union"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/union.html"
+      ],
+      "path": "basic/18_language_topics/union.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.18_language_topics.value_initialization",
+      "title": "C++03 值初始化",
+      "standard": "c++03",
+      "section": "18_language_topics",
+      "kind": "language",
+      "tags": [
+        "language_topics",
+        "value_initialization"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/value_initialization.html"
+      ],
+      "path": "basic/18_language_topics/value_initialization.cpp",
+      "lines": 33
+    },
+    {
+      "id": "basic.19_library_topics.allocator",
+      "title": "allocator 分离分配与构造",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "allocator"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/memory/allocator.html"
+      ],
+      "path": "basic/19_library_topics/allocator.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.19_library_topics.character_classification",
+      "title": "字符分类与 unsigned char",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "character_classification"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/byte/isalpha.html"
+      ],
+      "path": "basic/19_library_topics/character_classification.cpp",
+      "lines": 31
+    },
+    {
+      "id": "basic.19_library_topics.function_adapters",
+      "title": "C++98 函数适配器",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "function_adapters"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/functional/bind12.html"
+      ],
+      "path": "basic/19_library_topics/function_adapters.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.19_library_topics.locale",
+      "title": "locale facet 字符分类",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "locale"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/locale/ctype.html"
+      ],
+      "path": "basic/19_library_topics/locale.cpp",
+      "lines": 30
+    },
+    {
+      "id": "basic.19_library_topics.strtol",
+      "title": "strtol 转换与结束位置",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "strtol"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/byte/strtol.html"
+      ],
+      "path": "basic/19_library_topics/strtol.cpp",
+      "lines": 35
+    },
+    {
+      "id": "basic.19_library_topics.time_format",
+      "title": "格式化固定日期",
+      "standard": "c++03",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "time_format"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/chrono/c/strftime.html"
+      ],
+      "path": "basic/19_library_topics/time_format.cpp",
+      "lines": 34
+    }
+  ]
+}

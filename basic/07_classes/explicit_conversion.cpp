@@ -1,0 +1,35 @@
+/* demo-meta
+{
+  "id": "basic.07_classes.explicit_conversion",
+  "title": "explicit 构造函数",
+  "standard": "c++98",
+  "section": "07_classes",
+  "kind": "language",
+  "tags": [
+    "classes",
+    "explicit_conversion"
+  ],
+  "prerequisites": [
+    "basic.04_functions.value_parameters"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/explicit.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+class Count {
+    int value_;
+public:
+    explicit Count(int value) : value_(value) {}
+    int value() const { return value_; }
+};
+
+int main() {
+    Count direct(3);
+    Count converted = Count(5);
+    assert(direct.value() == 3 && converted.value() == 5);
+    // Count implicit = 3; // explicit 要求显式构造.
+}
