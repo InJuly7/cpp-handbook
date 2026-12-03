@@ -16,3 +16,4 @@
 | [time_format.cpp](time_format.cpp): 格式化固定日期 | tm 日期字段约定; 固定日期初始化; strftime 格式字符串; 写入长度 | [struct.cpp](../07_classes/struct.cpp), [value_initialization.cpp](../18_language_topics/value_initialization.cpp), [c_string.cpp](../05_arrays/c_string.cpp) |
 | [locale.cpp](locale.cpp): locale facet 字符分类 | classic locale; use_facet 取得 ctype; 字符分类; 字母大小写转换 | [character_classification.cpp](character_classification.cpp), [const_reference.cpp](../04_functions/const_reference.cpp) |
 | [function_adapters.cpp](function_adapters.cpp): C++98 函数适配器 | greater 比较函数对象; bind2nd 绑定第二个参数; find_if 应用谓词 | [functor_transform.cpp](../15_algorithms/functor_transform.cpp), [find_count.cpp](../15_algorithms/find_count.cpp) |
+| [object_representation.cpp](object_representation.cpp): 通过字符缓冲区复制对象表示 | unsigned char 缓冲区容纳对象表示; memcpy 复制字节; 按原类型恢复值; 缓冲区大小由 sizeof 推导 | [sizeof_operator.cpp](../01_values/sizeof_operator.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) |

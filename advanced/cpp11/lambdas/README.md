@@ -9,3 +9,4 @@
 | Demo | 小知识点 | 先修 .cpp |
 | --- | --- | --- |
 | [lambda_captures.cpp](lambda_captures.cpp): Lambda 捕获与可变闭包 | 按值捕获保存快照;  按引用捕获修改外部变量;  mutable 修改闭包内部副本 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [reference_parameters.cpp](../../../basic/04_functions/reference_parameters.cpp) |
+| [lambda_results.cpp](lambda_results.cpp): Lambda 显式返回类型与分支结果 | 显式指定 Lambda 返回类型; 多分支返回同一结果类型; 花括号构造 pair 结果; 用结果字段表达成功与失败 | [lambda_captures.cpp](lambda_captures.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) |

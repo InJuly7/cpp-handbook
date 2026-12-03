@@ -16,3 +16,6 @@
 | [virtual_destructor.cpp](virtual_destructor.cpp): 通过基类指针析构 | 基类虚析构函数; 基类指针持有派生对象; delete 触发派生类析构 | [virtual_function.cpp](virtual_function.cpp), [new_delete.cpp](../08_lifetime/new_delete.cpp), [destructor.cpp](../08_lifetime/destructor.cpp) |
 | [dynamic_cast.cpp](dynamic_cast.cpp): 运行时安全向下转换 | 多态基类; dynamic_cast 安全向下转换; 成功指针与失败零指针 | [virtual_function.cpp](virtual_function.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) |
 | [slicing.cpp](slicing.cpp): 按值复制基类产生切片 | 按值复制基类部分; 基类值对象的虚调用; 基类引用保留动态类型 | [virtual_function.cpp](virtual_function.cpp), [copy_constructor.cpp](../08_lifetime/copy_constructor.cpp) |
+| [nonvirtual_hiding.cpp](nonvirtual_hiding.cpp): 非虚成员隐藏与静态类型 | 派生类同名非虚成员隐藏基类成员; 按表达式的静态类型选择非虚函数; 用限定名访问基类实现 | [base_class.cpp](base_class.cpp) |
+| [multiple_inheritance.cpp](multiple_inheritance.cpp): 多重继承与基类接口转换 | 通过两个公有基类接口访问同一对象; 各接口的虚函数分派; dynamic_cast 横向转换; 已知派生对象的安全向下转换 | [abstract_class.cpp](abstract_class.cpp), [dynamic_cast.cpp](dynamic_cast.cpp) |
+| [protected_members.cpp](protected_members.cpp): protected 成员与派生类接口 | 基类的 protected 状态; 派生类成员访问受保护成员; 通过公有接口读写状态 | [base_class.cpp](base_class.cpp), [encapsulation.cpp](../07_classes/encapsulation.cpp) |

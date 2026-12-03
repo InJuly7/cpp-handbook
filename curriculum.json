@@ -11,7 +11,9 @@
         "basic.01_values.constants",
         "basic.01_values.scope",
         "basic.01_values.enum_typedef",
-        "basic.01_values.literals"
+        "basic.01_values.literals",
+        "basic.01_values.sizeof_operator",
+        "basic.01_values.literal_suffixes"
       ],
       "summary": "认识变量的创建与赋值, 基本类型, 常量, 作用域, 枚举和字面量."
     },
@@ -26,7 +28,12 @@
         "basic.02_operators.assignment_increment",
         "basic.02_operators.bitwise",
         "basic.02_operators.conditional",
-        "basic.02_operators.conversions"
+        "basic.02_operators.conversions",
+        "basic.02_operators.boolean_conversions",
+        "basic.02_operators.unsigned_arithmetic",
+        "basic.02_operators.checked_narrowing",
+        "basic.02_operators.binary_fields",
+        "basic.02_operators.checked_signed_addition"
       ],
       "summary": "练习四则运算, 比较与逻辑判断, 自增, 位运算和类型转换."
     },
@@ -80,7 +87,11 @@
         "basic.06_pointers.pointer_const",
         "basic.06_pointers.pointer_arithmetic",
         "basic.06_pointers.void_pointer",
-        "basic.06_pointers.pointer_to_pointer"
+        "basic.06_pointers.pointer_to_pointer",
+        "basic.06_pointers.pointer_reference",
+        "basic.06_pointers.pointer_array",
+        "basic.06_pointers.array_pointer",
+        "basic.06_pointers.const_pointer_copy"
       ],
       "summary": "通过地址访问对象, 区分指针与 const, 练习数组内指针运算和多级指针."
     },
@@ -97,7 +108,8 @@
         "basic.07_classes.this_pointer",
         "basic.07_classes.friend",
         "basic.07_classes.operator_overload",
-        "basic.07_classes.explicit_conversion"
+        "basic.07_classes.explicit_conversion",
+        "basic.07_classes.out_of_class_members"
       ],
       "summary": "从结构体组织数据到类封装状态, 学习构造, 成员接口, 友元和运算符重载."
     },
@@ -126,7 +138,10 @@
         "basic.09_inheritance.abstract_class",
         "basic.09_inheritance.virtual_destructor",
         "basic.09_inheritance.dynamic_cast",
-        "basic.09_inheritance.slicing"
+        "basic.09_inheritance.slicing",
+        "basic.09_inheritance.nonvirtual_hiding",
+        "basic.09_inheritance.multiple_inheritance",
+        "basic.09_inheritance.protected_members"
       ],
       "summary": "理解基类与派生类关系, 通过虚函数使用多态接口, 识别切片和安全转换."
     },
@@ -162,9 +177,11 @@
         "basic.12_organization.namespaces",
         "basic.12_organization.static_local",
         "basic.12_organization.preprocessor",
-        "basic.12_organization.inline_function"
+        "basic.12_organization.inline_function",
+        "basic.12_organization.declaration_definition",
+        "basic.12_organization.include_guards"
       ],
-      "summary": "用命名空间组织名字, 用局部静态变量保存状态, 认识预处理与 inline."
+      "summary": "区分声明与定义, 用命名空间组织名字, 用局部静态变量保存状态, 认识预处理和包含保护."
     },
     {
       "id": "13_strings",
@@ -261,7 +278,8 @@
         "basic.19_library_topics.character_classification",
         "basic.19_library_topics.time_format",
         "basic.19_library_topics.locale",
-        "basic.19_library_topics.function_adapters"
+        "basic.19_library_topics.function_adapters",
+        "basic.19_library_topics.object_representation"
       ],
       "summary": "补充原始存储管理, 字符与数值转换, 固定日期格式化, locale 和函数适配器."
     }

@@ -1,0 +1,41 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.value_categories",
+  "title": "具名右值引用的值类别",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "value_categories"
+  ],
+  "knowledge_points": [
+    "右值引用绑定临时值",
+    "具名右值引用表达式是左值",
+    "std::move 生成右值表达式",
+    "重载验证表达式类别"
+  ],
+  "prerequisites": [
+    "advanced.object_model.forwarding_references",
+    "advanced.type_system.decltype"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/value_category.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+#include <utility>
+
+int category(int&) { return 1; }
+int category(int&&) { return 2; }
+int main() {
+    int&& named = 7;
+    static_assert(std::is_same<decltype(named), int&&>::value, "declared reference type");
+    static_assert(std::is_same<decltype((named)), int&>::value, "named expression is an lvalue");
+    assert(category(named) == 1);
+    assert(category(std::move(named)) == 2);
+    assert(category(3) == 2);
+}

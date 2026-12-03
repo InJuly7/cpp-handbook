@@ -11,3 +11,4 @@
 | [binary_literals.cpp](binary_literals.cpp): 二进制字面量 | 0b 前缀;  二进制位掩码;  字面量与移位表达式的对应 | [bitwise.cpp](../../../basic/02_operators/bitwise.cpp) |
 | [digit_separators.cpp](digit_separators.cpp): 数字分隔符 | 单引号分隔数字;  十进制分组;  十六进制分组;  分隔符保持数值不变 | [literals.cpp](../../../basic/01_values/literals.cpp) |
 | [relaxed_constexpr.cpp](relaxed_constexpr.cpp): constexpr 函数中的循环 | 局部变量参与编译期计算;  循环更新状态;  编译期与运行期复用函数 | [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp), [for_loop.cpp](../../../basic/03_control_flow/for_loop.cpp) |
+| [constexpr_member_mutation.cpp](constexpr_member_mutation.cpp): constexpr 成员函数修改对象 | 非 const 的 constexpr 成员函数; 常量求值过程中修改局部对象; 返回修改后的状态; 同一接口的运行期调用 | [constexpr_class.cpp](../../cpp11/constant_evaluation/constexpr_class.cpp), [relaxed_constexpr.cpp](relaxed_constexpr.cpp) |

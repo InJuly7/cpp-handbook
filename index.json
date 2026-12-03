@@ -2,6 +2,58 @@
   "version": 1,
   "demos": [
     {
+      "id": "advanced.constant_evaluation.const_and_constexpr",
+      "title": "const 与常量表达式",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "const_and_constexpr"
+      ],
+      "knowledge_points": [
+        "const 对象可由普通函数初始化",
+        "constexpr 初始化要求常量表达式",
+        "constexpr 值用于静态断言"
+      ],
+      "prerequisites": [
+        "basic.01_values.constants",
+        "advanced.constant_evaluation.constexpr_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constant_expression.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/const_and_constexpr.cpp",
+      "lines": 36
+    },
+    {
+      "id": "advanced.constant_evaluation.constexpr_class",
+      "title": "constexpr 构造与字面值类",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_class"
+      ],
+      "knowledge_points": [
+        "constexpr 构造函数初始化成员",
+        "constexpr 成员函数读取状态",
+        "对象参与常量求值",
+        "成员结果作为非类型模板实参"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_function",
+        "basic.07_classes.constructor",
+        "advanced.library.std_array"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constexpr.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/constexpr_class.cpp",
+      "lines": 44
+    },
+    {
       "id": "advanced.constant_evaluation.constexpr_function",
       "title": "constexpr 常量与函数",
       "standard": "c++11",
@@ -25,6 +77,58 @@
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_function.cpp",
       "lines": 36
+    },
+    {
+      "id": "advanced.constant_evaluation.constexpr_pointers",
+      "title": "constexpr 指针与引用",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_pointers"
+      ],
+      "knowledge_points": [
+        "静态存储期对象地址作为常量表达式",
+        "constexpr 指针本身为 const",
+        "所指对象可独立限定 const",
+        "常量表达式引用绑定已有对象"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_function",
+        "basic.06_pointers.pointer_const"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constant_expression.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/constexpr_pointers.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.constant_evaluation.constexpr_recursion",
+      "title": "constexpr 递归计算",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_recursion"
+      ],
+      "knowledge_points": [
+        "单返回表达式中的条件递归",
+        "递归终止条件",
+        "编译期常量结果",
+        "运行期实参调用同一函数"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_function",
+        "basic.04_functions.recursion"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constexpr.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/constexpr_recursion.cpp",
+      "lines": 38
     },
     {
       "id": "advanced.constant_evaluation.static_assert",
@@ -101,6 +205,61 @@
       "lines": 39
     },
     {
+      "id": "advanced.lambdas.lambda_results",
+      "title": "Lambda 显式返回类型与分支结果",
+      "standard": "c++11",
+      "section": "lambdas",
+      "kind": "language",
+      "tags": [
+        "lambdas",
+        "lambda_results"
+      ],
+      "knowledge_points": [
+        "显式指定 Lambda 返回类型",
+        "多分支返回同一结果类型",
+        "花括号构造 pair 结果",
+        "用结果字段表达成功与失败"
+      ],
+      "prerequisites": [
+        "advanced.lambdas.lambda_captures",
+        "advanced.type_system.trailing_return",
+        "basic.16_utilities.pair"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/lambda.html"
+      ],
+      "path": "advanced/cpp11/lambdas/lambda_results.cpp",
+      "lines": 42
+    },
+    {
+      "id": "advanced.library.binary16_decode",
+      "title": "二进制浮点编码的数学解码",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "binary16_decode"
+      ],
+      "knowledge_points": [
+        "拆分外部格式的符号位与字段",
+        "用 ldexp 计算有限值",
+        "解码正规数与次正规数",
+        "显式分类零与无穷及 NaN",
+        "通过字段记录符号"
+      ],
+      "prerequisites": [
+        "basic.02_operators.binary_fields",
+        "advanced.type_system.scoped_enums",
+        "advanced.library.integer_types"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/math/ldexp"
+      ],
+      "path": "advanced/cpp11/library/binary16_decode.cpp",
+      "lines": 86
+    },
+    {
       "id": "advanced.library.duration",
       "title": "chrono 时长与单位转换",
       "standard": "c++11",
@@ -124,6 +283,31 @@
       ],
       "path": "advanced/cpp11/library/duration.cpp",
       "lines": 38
+    },
+    {
+      "id": "advanced.library.integer_types",
+      "title": "可移植整数类型与最低位数",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "integer_types"
+      ],
+      "knowledge_points": [
+        "cstdint 提供至少 N 位的整数类型",
+        "numeric_limits 查询有效值位",
+        "intmax_t 与 uintmax_t 容纳宽整数",
+        "long long 的标准最低范围"
+      ],
+      "prerequisites": [
+        "basic.16_utilities.numeric_limits"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/integer.html"
+      ],
+      "path": "advanced/cpp11/library/integer_types.cpp",
+      "lines": 42
     },
     {
       "id": "advanced.library.mutex",
@@ -173,6 +357,32 @@
       ],
       "path": "advanced/cpp11/library/random_engine.cpp",
       "lines": 41
+    },
+    {
+      "id": "advanced.library.shared_ptr",
+      "title": "shared_ptr 共享所有权",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "shared_ptr"
+      ],
+      "knowledge_points": [
+        "make_shared 构造共享对象",
+        "拷贝共享同一资源",
+        "单线程下查询 use_count",
+        "reset 释放当前持有的所有权"
+      ],
+      "prerequisites": [
+        "advanced.library.unique_ptr",
+        "basic.08_lifetime.destructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
+      ],
+      "path": "advanced/cpp11/library/shared_ptr.cpp",
+      "lines": 43
     },
     {
       "id": "advanced.library.std_array",
@@ -275,6 +485,31 @@
       ],
       "path": "advanced/cpp11/library/string_conversions.cpp",
       "lines": 41
+    },
+    {
+      "id": "advanced.library.uniform_real_distribution",
+      "title": "实数随机分布",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "uniform_real_distribution"
+      ],
+      "knowledge_points": [
+        "固定种子让示例可重复运行",
+        "uniform_real_distribution 指定实数区间",
+        "a 与 b 查询分布参数",
+        "按分布契约检查采样范围"
+      ],
+      "prerequisites": [
+        "advanced.library.random_engine"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/random/uniform_real_distribution.html"
+      ],
+      "path": "advanced/cpp11/library/uniform_real_distribution.cpp",
+      "lines": 38
     },
     {
       "id": "advanced.library.unique_ptr",
@@ -478,6 +713,31 @@
       ],
       "path": "advanced/cpp11/metaprogramming/pack_expansion.cpp",
       "lines": 39
+    },
+    {
+      "id": "advanced.metaprogramming.polymorphic_traits",
+      "title": "多态类型的标准性质查询",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "polymorphic_traits"
+      ],
+      "knowledge_points": [
+        "is_polymorphic 检查虚函数性质",
+        "继承保留多态性质",
+        "has_virtual_destructor 检查虚析构接口"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.type_traits",
+        "basic.09_inheritance.virtual_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/is_polymorphic.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/polymorphic_traits.cpp",
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.type_traits",
@@ -801,6 +1061,34 @@
       "lines": 38
     },
     {
+      "id": "advanced.object_model.rule_of_five",
+      "title": "资源类的五个特殊成员函数",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "rule_of_five"
+      ],
+      "knowledge_points": [
+        "显式配套析构和拷贝操作",
+        "深拷贝保持独立资源",
+        "默认移动转移 unique_ptr",
+        "noexcept 移动接口",
+        "拷贝赋值先构造后交换"
+      ],
+      "prerequisites": [
+        "basic.08_lifetime.rule_of_three",
+        "advanced.library.unique_ptr",
+        "advanced.object_model.defaulted_functions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
+      ],
+      "path": "advanced/cpp11/object_model/rule_of_five.cpp",
+      "lines": 65
+    },
+    {
       "id": "advanced.object_model.thread_local",
       "title": "thread_local 线程独立状态",
       "standard": "c++11",
@@ -823,6 +1111,32 @@
         "https://en.cppreference.com/w/cpp/language/storage_duration.html"
       ],
       "path": "advanced/cpp11/object_model/thread_local.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.object_model.value_categories",
+      "title": "具名右值引用的值类别",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "value_categories"
+      ],
+      "knowledge_points": [
+        "右值引用绑定临时值",
+        "具名右值引用表达式是左值",
+        "std::move 生成右值表达式",
+        "重载验证表达式类别"
+      ],
+      "prerequisites": [
+        "advanced.object_model.forwarding_references",
+        "advanced.type_system.decltype"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/value_category.html"
+      ],
+      "path": "advanced/cpp11/object_model/value_categories.cpp",
       "lines": 41
     },
     {
@@ -1121,6 +1435,32 @@
       "lines": 35
     },
     {
+      "id": "advanced.constant_evaluation.constexpr_member_mutation",
+      "title": "constexpr 成员函数修改对象",
+      "standard": "c++14",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_member_mutation"
+      ],
+      "knowledge_points": [
+        "非 const 的 constexpr 成员函数",
+        "常量求值过程中修改局部对象",
+        "返回修改后的状态",
+        "同一接口的运行期调用"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_class",
+        "advanced.constant_evaluation.relaxed_constexpr"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constexpr.html"
+      ],
+      "path": "advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp",
+      "lines": 47
+    },
+    {
       "id": "advanced.constant_evaluation.digit_separators",
       "title": "数字分隔符",
       "standard": "c++14",
@@ -1243,6 +1583,33 @@
       ],
       "path": "advanced/cpp14/library/make_unique.cpp",
       "lines": 37
+    },
+    {
+      "id": "advanced.library.polymorphic_owners",
+      "title": "独占所有权的多态容器",
+      "standard": "c++14",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "polymorphic_owners"
+      ],
+      "knowledge_points": [
+        "容器保存 unique_ptr 基类指针",
+        "make_unique 创建派生对象",
+        "基类接口保留动态分派",
+        "作用域统一管理所有对象生命周期"
+      ],
+      "prerequisites": [
+        "advanced.library.make_unique",
+        "basic.09_inheritance.abstract_class",
+        "basic.14_containers.vector"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+      ],
+      "path": "advanced/cpp14/library/polymorphic_owners.cpp",
+      "lines": 50
     },
     {
       "id": "advanced.metaprogramming.integer_sequence",
@@ -1416,6 +1783,32 @@
       ],
       "path": "advanced/cpp17/attributes/nodiscard.cpp",
       "lines": 33
+    },
+    {
+      "id": "advanced.constant_evaluation.constexpr_array_generation",
+      "title": "编译期生成 array 内容",
+      "standard": "c++17",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_array_generation"
+      ],
+      "knowledge_points": [
+        "常量求值中构造局部 array",
+        "C++17 的可变下标访问参与 constexpr",
+        "循环生成元素",
+        "用静态断言检查表内容"
+      ],
+      "prerequisites": [
+        "advanced.library.std_array",
+        "advanced.constant_evaluation.relaxed_constexpr"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/array/operator_at.html"
+      ],
+      "path": "advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp",
+      "lines": 45
     },
     {
       "id": "advanced.library.optional",
@@ -1619,6 +2012,32 @@
       "lines": 38
     },
     {
+      "id": "advanced.object_model.guaranteed_copy_elision",
+      "title": "纯右值直接构造结果对象",
+      "standard": "c++17",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "guaranteed_copy_elision"
+      ],
+      "knowledge_points": [
+        "返回同类型纯右值",
+        "接收返回结果时直接构造",
+        "删除拷贝与移动仍可使用",
+        "区分语言保证与可选优化"
+      ],
+      "prerequisites": [
+        "advanced.object_model.deleted_functions",
+        "advanced.object_model.move_semantics"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/copy_elision.html"
+      ],
+      "path": "advanced/cpp17/object_model/guaranteed_copy_elision.cpp",
+      "lines": 42
+    },
+    {
       "id": "advanced.object_model.inline_variables",
       "title": "inline 变量与静态成员",
       "standard": "c++17",
@@ -1793,6 +2212,33 @@
       "lines": 39
     },
     {
+      "id": "basic.01_values.literal_suffixes",
+      "title": "字面量后缀与重载选择",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "literal_suffixes"
+      ],
+      "knowledge_points": [
+        "整数的 L 与 u 后缀",
+        "浮点数的 f 与 L 后缀",
+        "无后缀整数和浮点数的类型",
+        "通过函数重载验证类型"
+      ],
+      "prerequisites": [
+        "basic.01_values.literals",
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/integer_literal.html",
+        "https://en.cppreference.com/w/cpp/language/floating_literal.html"
+      ],
+      "path": "basic/01_values/literal_suffixes.cpp",
+      "lines": 44
+    },
+    {
       "id": "basic.01_values.literals",
       "title": "字面量与转义字符",
       "standard": "c++98",
@@ -1839,6 +2285,33 @@
       ],
       "path": "basic/01_values/scope.cpp",
       "lines": 35
+    },
+    {
+      "id": "basic.01_values.sizeof_operator",
+      "title": "sizeof 与未求值操作数",
+      "standard": "c++98",
+      "section": "01_values",
+      "kind": "language",
+      "tags": [
+        "values",
+        "sizeof_operator"
+      ],
+      "knowledge_points": [
+        "sizeof 查询类型和表达式的字节数",
+        "普通表达式操作数不被求值",
+        "数组长度由总大小与元素大小计算",
+        "字节的位数由 CHAR_BIT 查询"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types",
+        "basic.05_arrays.array",
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/sizeof.html"
+      ],
+      "path": "basic/01_values/sizeof_operator.cpp",
+      "lines": 42
     },
     {
       "id": "basic.01_values.variables",
@@ -1911,6 +2384,31 @@
       "lines": 40
     },
     {
+      "id": "basic.02_operators.binary_fields",
+      "title": "位掩码拆分与组合字段",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "binary_fields"
+      ],
+      "knowledge_points": [
+        "用移位与掩码拆分外部二进制格式",
+        "字段的相对位位置",
+        "从字段重新组合编码"
+      ],
+      "prerequisites": [
+        "basic.02_operators.bitwise",
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/02_operators/binary_fields.cpp",
+      "lines": 50
+    },
+    {
       "id": "basic.02_operators.bitwise",
       "title": "位运算与标志位",
       "standard": "c++98",
@@ -1934,6 +2432,83 @@
       ],
       "path": "basic/02_operators/bitwise.cpp",
       "lines": 39
+    },
+    {
+      "id": "basic.02_operators.boolean_conversions",
+      "title": "布尔值与算术类型转换",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "boolean_conversions"
+      ],
+      "knowledge_points": [
+        "零转换为 false",
+        "非零整数和浮点数转换为 true",
+        "true 与 false 转换为 1 与 0"
+      ],
+      "prerequisites": [
+        "basic.01_values.fundamental_types",
+        "basic.02_operators.conversions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
+      ],
+      "path": "basic/02_operators/boolean_conversions.cpp",
+      "lines": 38
+    },
+    {
+      "id": "basic.02_operators.checked_narrowing",
+      "title": "整数收窄前的范围检查",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "checked_narrowing"
+      ],
+      "knowledge_points": [
+        "查询目标类型可表示范围",
+        "转换前检查上下界",
+        "成功时保存转换结果",
+        "失败时保留原有输出值"
+      ],
+      "prerequisites": [
+        "basic.02_operators.conversions",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
+      ],
+      "path": "basic/02_operators/checked_narrowing.cpp",
+      "lines": 48
+    },
+    {
+      "id": "basic.02_operators.checked_signed_addition",
+      "title": "有符号加法的边界检查",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "checked_signed_addition"
+      ],
+      "knowledge_points": [
+        "先检查正数相加的上界",
+        "先检查负数相加的下界",
+        "仅在可表示时执行加法",
+        "拒绝溢出时保留输出值"
+      ],
+      "prerequisites": [
+        "basic.02_operators.arithmetic",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/02_operators/checked_signed_addition.cpp",
+      "lines": 47
     },
     {
       "id": "basic.02_operators.comparison",
@@ -2031,6 +2606,32 @@
       ],
       "path": "basic/02_operators/short_circuit.cpp",
       "lines": 38
+    },
+    {
+      "id": "basic.02_operators.unsigned_arithmetic",
+      "title": "无符号运算与模转换",
+      "standard": "c++98",
+      "section": "02_operators",
+      "kind": "language",
+      "tags": [
+        "operators",
+        "unsigned_arithmetic"
+      ],
+      "knowledge_points": [
+        "无符号加法按值域取模",
+        "零减一得到最大无符号值",
+        "负整数转无符号类型",
+        "通过 numeric_limits 查询边界"
+      ],
+      "prerequisites": [
+        "basic.02_operators.arithmetic",
+        "basic.16_utilities.numeric_limits"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+      ],
+      "path": "basic/02_operators/unsigned_arithmetic.cpp",
+      "lines": 40
     },
     {
       "id": "basic.03_control_flow.break_continue",
@@ -2478,6 +3079,57 @@
       "lines": 36
     },
     {
+      "id": "basic.06_pointers.array_pointer",
+      "title": "指向数组的指针",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "array_pointer"
+      ],
+      "knowledge_points": [
+        "用括号声明数组指针",
+        "解引用后得到整行数组",
+        "指针递增跨越一个数组元素",
+        "用元素类型计算行长度"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.multidimensional",
+        "basic.06_pointers.pointer_arithmetic"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/array.html"
+      ],
+      "path": "basic/06_pointers/array_pointer.cpp",
+      "lines": 39
+    },
+    {
+      "id": "basic.06_pointers.const_pointer_copy",
+      "title": "复制指针时的 const 层次",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "const_pointer_copy"
+      ],
+      "knowledge_points": [
+        "复制时允许去掉指针本身的 const",
+        "复制保留所指对象的 const",
+        "副本可以独立改换指向"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.pointer_const",
+        "basic.02_operators.conversions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
+      ],
+      "path": "basic/06_pointers/const_pointer_copy.cpp",
+      "lines": 40
+    },
+    {
       "id": "basic.06_pointers.pointer_arithmetic",
       "title": "数组内指针运算",
       "standard": "c++98",
@@ -2504,6 +3156,31 @@
       "lines": 42
     },
     {
+      "id": "basic.06_pointers.pointer_array",
+      "title": "指针数组",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "pointer_array"
+      ],
+      "knowledge_points": [
+        "数组元素类型为指针",
+        "下标取得指针后解引用",
+        "不同元素访问不同对象"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.array",
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/array.html"
+      ],
+      "path": "basic/06_pointers/pointer_array.cpp",
+      "lines": 37
+    },
+    {
       "id": "basic.06_pointers.pointer_const",
       "title": "指针与 const",
       "standard": "c++98",
@@ -2527,6 +3204,31 @@
       ],
       "path": "basic/06_pointers/pointer_const.cpp",
       "lines": 40
+    },
+    {
+      "id": "basic.06_pointers.pointer_reference",
+      "title": "指针的引用",
+      "standard": "c++98",
+      "section": "06_pointers",
+      "kind": "language",
+      "tags": [
+        "pointers",
+        "pointer_reference"
+      ],
+      "knowledge_points": [
+        "int*& 绑定指针变量",
+        "通过引用参数改变调用方指向",
+        "通过新指向修改目标对象"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html"
+      ],
+      "path": "basic/06_pointers/pointer_reference.cpp",
+      "lines": 37
     },
     {
       "id": "basic.06_pointers.pointer_to_pointer",
@@ -2724,6 +3426,31 @@
       ],
       "path": "basic/07_classes/operator_overload.cpp",
       "lines": 47
+    },
+    {
+      "id": "basic.07_classes.out_of_class_members",
+      "title": "类外定义成员函数",
+      "standard": "c++98",
+      "section": "07_classes",
+      "kind": "language",
+      "tags": [
+        "classes",
+        "out_of_class_members"
+      ],
+      "knowledge_points": [
+        "类内声明构造函数和成员函数",
+        "用作用域限定符定义成员",
+        "const 声明与定义保持一致"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor",
+        "basic.07_classes.const_member"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/member_functions.html"
+      ],
+      "path": "basic/07_classes/out_of_class_members.cpp",
+      "lines": 43
     },
     {
       "id": "basic.07_classes.static_member",
@@ -3054,6 +3781,81 @@
       "lines": 41
     },
     {
+      "id": "basic.09_inheritance.multiple_inheritance",
+      "title": "多重继承与基类接口转换",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "multiple_inheritance"
+      ],
+      "knowledge_points": [
+        "通过两个公有基类接口访问同一对象",
+        "各接口的虚函数分派",
+        "dynamic_cast 横向转换",
+        "已知派生对象的安全向下转换"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.abstract_class",
+        "basic.09_inheritance.dynamic_cast"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/derived_class.html"
+      ],
+      "path": "basic/09_inheritance/multiple_inheritance.cpp",
+      "lines": 58
+    },
+    {
+      "id": "basic.09_inheritance.nonvirtual_hiding",
+      "title": "非虚成员隐藏与静态类型",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "nonvirtual_hiding"
+      ],
+      "knowledge_points": [
+        "派生类同名非虚成员隐藏基类成员",
+        "按表达式的静态类型选择非虚函数",
+        "用限定名访问基类实现"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.base_class"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/derived_class.html"
+      ],
+      "path": "basic/09_inheritance/nonvirtual_hiding.cpp",
+      "lines": 40
+    },
+    {
+      "id": "basic.09_inheritance.protected_members",
+      "title": "protected 成员与派生类接口",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "protected_members"
+      ],
+      "knowledge_points": [
+        "基类的 protected 状态",
+        "派生类成员访问受保护成员",
+        "通过公有接口读写状态"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.base_class",
+        "basic.07_classes.encapsulation"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/access.html"
+      ],
+      "path": "basic/09_inheritance/protected_members.cpp",
+      "lines": 45
+    },
+    {
       "id": "basic.09_inheritance.slicing",
       "title": "按值复制基类产生切片",
       "standard": "c++98",
@@ -3331,6 +4133,57 @@
       ],
       "path": "basic/11_exceptions/throw_catch.cpp",
       "lines": 49
+    },
+    {
+      "id": "basic.12_organization.declaration_definition",
+      "title": "声明与定义",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "declaration_definition"
+      ],
+      "knowledge_points": [
+        "extern 变量声明",
+        "函数原型先于调用",
+        "在同一翻译单元提供唯一定义",
+        "通过函数更新全局对象"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables",
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/definition.html"
+      ],
+      "path": "basic/12_organization/declaration_definition.cpp",
+      "lines": 41
+    },
+    {
+      "id": "basic.12_organization.include_guards",
+      "title": "包含保护的条件编译机制",
+      "standard": "c++98",
+      "section": "12_organization",
+      "kind": "language",
+      "tags": [
+        "organization",
+        "include_guards"
+      ],
+      "knowledge_points": [
+        "ifndef 查询保护宏",
+        "define 标记已处理的声明",
+        "重复处理同一保护块时保留一次定义"
+      ],
+      "prerequisites": [
+        "basic.12_organization.preprocessor",
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
+      ],
+      "path": "basic/12_organization/include_guards.cpp",
+      "lines": 43
     },
     {
       "id": "basic.12_organization.inline_function",
@@ -4468,6 +5321,32 @@
       ],
       "path": "basic/19_library_topics/locale.cpp",
       "lines": 37
+    },
+    {
+      "id": "basic.19_library_topics.object_representation",
+      "title": "通过字符缓冲区复制对象表示",
+      "standard": "c++98",
+      "section": "19_library_topics",
+      "kind": "library",
+      "tags": [
+        "library_topics",
+        "object_representation"
+      ],
+      "knowledge_points": [
+        "unsigned char 缓冲区容纳对象表示",
+        "memcpy 复制字节",
+        "按原类型恢复值",
+        "缓冲区大小由 sizeof 推导"
+      ],
+      "prerequisites": [
+        "basic.01_values.sizeof_operator",
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/byte/memcpy.html"
+      ],
+      "path": "basic/19_library_topics/object_representation.cpp",
+      "lines": 38
     },
     {
       "id": "basic.19_library_topics.strtol",

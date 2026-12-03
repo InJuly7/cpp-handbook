@@ -17,3 +17,7 @@
 | [random_engine.cpp](random_engine.cpp): 随机引擎与分布 | 固定种子创建引擎;  相同引擎状态产生相同序列;  整数分布的闭区间边界 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [for_loop.cpp](../../../basic/03_control_flow/for_loop.cpp) |
 | [mutex.cpp](mutex.cpp): 互斥量与作用域锁 | lock_guard 作用域管理互斥量;  unique_lock 查询所有权;  显式解锁 | [raii.cpp](../../../basic/08_lifetime/raii.cpp) |
 | [string_conversions.cpp](string_conversions.cpp): 字符串与数值转换 | to_string 创建十进制字符串;  stoi 解析前缀并报告位置;  非法输入的异常 | [string_operations.cpp](../../../basic/13_strings/string_operations.cpp), [throw_catch.cpp](../../../basic/11_exceptions/throw_catch.cpp) |
+| [shared_ptr.cpp](shared_ptr.cpp): shared_ptr 共享所有权 | make_shared 构造共享对象; 拷贝共享同一资源; 单线程下查询 use_count; reset 释放当前持有的所有权 | [unique_ptr.cpp](unique_ptr.cpp), [destructor.cpp](../../../basic/08_lifetime/destructor.cpp) |
+| [binary16_decode.cpp](binary16_decode.cpp): 二进制浮点编码的数学解码 | 拆分外部格式的符号位与字段; 用 ldexp 计算有限值; 解码正规数与次正规数; 显式分类零与无穷及 NaN; 通过字段记录符号 | [binary_fields.cpp](../../../basic/02_operators/binary_fields.cpp), [scoped_enums.cpp](../type_system/scoped_enums.cpp), [integer_types.cpp](integer_types.cpp) |
+| [integer_types.cpp](integer_types.cpp): 可移植整数类型与最低位数 | cstdint 提供至少 N 位的整数类型; numeric_limits 查询有效值位; intmax_t 与 uintmax_t 容纳宽整数; long long 的标准最低范围 | [numeric_limits.cpp](../../../basic/16_utilities/numeric_limits.cpp) |
+| [uniform_real_distribution.cpp](uniform_real_distribution.cpp): 实数随机分布 | 固定种子让示例可重复运行; uniform_real_distribution 指定实数区间; a 与 b 查询分布参数; 按分布契约检查采样范围 | [random_engine.cpp](random_engine.cpp) |

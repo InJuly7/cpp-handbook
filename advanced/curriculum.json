@@ -38,7 +38,9 @@
         "advanced.object_model.forwarding_references",
         "advanced.object_model.perfect_forwarding",
         "advanced.object_model.noexcept",
-        "advanced.object_model.thread_local"
+        "advanced.object_model.thread_local",
+        "advanced.object_model.value_categories",
+        "advanced.object_model.rule_of_five"
       ]
     },
     {
@@ -55,7 +57,8 @@
         "advanced.metaprogramming.declval",
         "advanced.metaprogramming.expression_sfinae",
         "advanced.metaprogramming.conditional_type",
-        "advanced.metaprogramming.integral_constant"
+        "advanced.metaprogramming.integral_constant",
+        "advanced.metaprogramming.polymorphic_traits"
       ]
     },
     {
@@ -67,7 +70,11 @@
       "demos": [
         "advanced.constant_evaluation.constexpr_function",
         "advanced.constant_evaluation.static_assert",
-        "advanced.constant_evaluation.user_literals"
+        "advanced.constant_evaluation.user_literals",
+        "advanced.constant_evaluation.constexpr_pointers",
+        "advanced.constant_evaluation.constexpr_class",
+        "advanced.constant_evaluation.constexpr_recursion",
+        "advanced.constant_evaluation.const_and_constexpr"
       ]
     },
     {
@@ -77,7 +84,8 @@
       "summary": "用闭包表达局部计算, 理解捕获状态与参数类型推导.",
       "track": "core",
       "demos": [
-        "advanced.lambdas.lambda_captures"
+        "advanced.lambdas.lambda_captures",
+        "advanced.lambdas.lambda_results"
       ]
     },
     {
@@ -95,7 +103,11 @@
         "advanced.library.duration",
         "advanced.library.random_engine",
         "advanced.library.mutex",
-        "advanced.library.string_conversions"
+        "advanced.library.string_conversions",
+        "advanced.library.shared_ptr",
+        "advanced.library.binary16_decode",
+        "advanced.library.integer_types",
+        "advanced.library.uniform_real_distribution"
       ]
     },
     {
@@ -139,7 +151,8 @@
       "summary": "使用标准容器, 资源管理, 可调用包装器和其他独立工具.",
       "track": "core",
       "demos": [
-        "advanced.library.make_unique"
+        "advanced.library.make_unique",
+        "advanced.library.polymorphic_owners"
       ]
     },
     {
@@ -151,7 +164,8 @@
       "demos": [
         "advanced.constant_evaluation.binary_literals",
         "advanced.constant_evaluation.digit_separators",
-        "advanced.constant_evaluation.relaxed_constexpr"
+        "advanced.constant_evaluation.relaxed_constexpr",
+        "advanced.constant_evaluation.constexpr_member_mutation"
       ]
     },
     {
@@ -198,7 +212,8 @@
       "track": "core",
       "demos": [
         "advanced.object_model.inline_variables",
-        "advanced.object_model.nested_namespaces"
+        "advanced.object_model.nested_namespaces",
+        "advanced.object_model.guaranteed_copy_elision"
       ]
     },
     {
@@ -221,6 +236,16 @@
       "demos": [
         "advanced.library.optional",
         "advanced.library.variant"
+      ]
+    },
+    {
+      "id": "constant_evaluation",
+      "title": "常量求值",
+      "standard": "c++17",
+      "summary": "用支持 constexpr 的标准容器接口生成并验证编译期数据.",
+      "track": "core",
+      "demos": [
+        "advanced.constant_evaluation.constexpr_array_generation"
       ]
     }
   ]

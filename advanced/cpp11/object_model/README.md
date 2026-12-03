@@ -20,3 +20,5 @@
 | [perfect_forwarding.cpp](perfect_forwarding.cpp): 完美转发保持值类别 | 转发引用接收实参;  std::forward 保留左值与右值;  重载验证转发结果 | [forwarding_references.cpp](forwarding_references.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) |
 | [noexcept.cpp](noexcept.cpp): noexcept 说明与查询 | noexcept 声明不抛出;  noexcept 表达式查询;  根据被调用函数传播异常说明 | [function_pointer.cpp](../../../basic/04_functions/function_pointer.cpp) |
 | [thread_local.cpp](thread_local.cpp): thread_local 线程独立状态 | 每个线程单独初始化;  线程内状态跨调用保留;  join 后验证线程间隔离 | [lambda_captures.cpp](../lambdas/lambda_captures.cpp), [static_local.cpp](../../../basic/12_organization/static_local.cpp) |
+| [value_categories.cpp](value_categories.cpp): 具名右值引用的值类别 | 右值引用绑定临时值; 具名右值引用表达式是左值; std::move 生成右值表达式; 重载验证表达式类别 | [forwarding_references.cpp](forwarding_references.cpp), [decltype.cpp](../type_system/decltype.cpp) |
+| [rule_of_five.cpp](rule_of_five.cpp): 资源类的五个特殊成员函数 | 显式配套析构和拷贝操作; 深拷贝保持独立资源; 默认移动转移 unique_ptr; noexcept 移动接口; 拷贝赋值先构造后交换 | [rule_of_three.cpp](../../../basic/08_lifetime/rule_of_three.cpp), [unique_ptr.cpp](../library/unique_ptr.cpp), [defaulted_functions.cpp](defaulted_functions.cpp) |

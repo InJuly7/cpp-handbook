@@ -19,7 +19,7 @@
 | [09_inheritance/](09_inheritance/README.md) | 继承与多态 | 理解基类与派生类关系, 通过虚函数使用多态接口, 识别切片和安全转换. |
 | [10_templates/](10_templates/README.md) | 模板 | 将类型与常量作为模板参数, 学习参数推导, 特化和依赖类型. |
 | [11_exceptions/](11_exceptions/README.md) | 异常 | 练习异常抛出, 捕获与重抛, 观察栈展开时自动对象的析构. |
-| [12_organization/](12_organization/README.md) | 命名与预处理 | 用命名空间组织名字, 用局部静态变量保存状态, 认识预处理与 inline. |
+| [12_organization/](12_organization/README.md) | 命名与预处理 | 区分声明与定义, 用命名空间组织名字, 用局部静态变量保存状态, 认识预处理和包含保护. |
 | [13_strings/](13_strings/README.md) | 字符串 | 操作 std::string 与 C 字符串, 练习拼接, 搜索, 截取和缓冲区管理. |
 | [14_containers/](14_containers/README.md) | 容器 | 比较顺序容器, 关联容器与容器适配器的插入, 访问, 删除和取出规则. |
 | [15_algorithms/](15_algorithms/README.md) | 迭代器与算法 | 通过迭代器描述区间, 使用标准算法完成查找, 排序, 转换和逻辑删除. |
