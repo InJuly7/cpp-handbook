@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.type_traits",
+  "title": "标准类型萃取",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "type_traits"
+  ],
+  "knowledge_points": [
+    "类型条件的 value",
+    " remove_reference 去掉引用",
+    " decay 将数组类型退化为指针"
+  ],
+  "prerequisites": [
+    "advanced.type_system.type_aliases",
+    "basic.10_templates.dependent_typename"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/types/is_same.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+int main() {
+    static_assert(std::is_integral<int>::value, "integer");
+    static_assert(!std::is_integral<double>::value, "floating point");
+    using Value = std::remove_reference<int&>::type;
+    using Pointer = std::decay<int[3]>::type;
+    static_assert(std::is_same<Value, int>::value, "remove reference");
+    static_assert(std::is_same<Pointer, int*>::value, "array decay");
+}

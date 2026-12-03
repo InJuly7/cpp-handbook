@@ -1,0 +1,38 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.noexcept",
+  "title": "noexcept 说明与查询",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "noexcept"
+  ],
+  "knowledge_points": [
+    "noexcept 声明不抛出",
+    " noexcept 表达式查询",
+    " 根据被调用函数传播异常说明"
+  ],
+  "prerequisites": [
+    "basic.04_functions.function_pointer"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/noexcept_spec.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+int safe() noexcept { return 3; }
+int ordinary() { return 5; }
+template<class F>
+int call(F operation) noexcept(noexcept(operation())) { return operation(); }
+struct Safe { int operator()() const noexcept { return 3; } };
+int main() {
+    static_assert(noexcept(safe()), "nonthrowing declaration");
+    static_assert(!noexcept(ordinary()), "potentially throwing declaration");
+    static_assert(noexcept(call(Safe{})), "propagated specification");
+    assert(call(Safe{}) == 3);
+}

@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "type_system",
+      "title": "类型与声明",
+      "standard": "c++11",
+      "summary": "掌握类型推导, 声明与初始化规则, 用断言验证值与类型.",
+      "track": "core",
+      "demos": [
+        "advanced.type_system.auto_deduction",
+        "advanced.type_system.decltype",
+        "advanced.type_system.trailing_return",
+        "advanced.type_system.type_aliases",
+        "advanced.type_system.scoped_enums",
+        "advanced.type_system.nullptr",
+        "advanced.type_system.alignment",
+        "advanced.type_system.list_initialization",
+        "advanced.type_system.initializer_list",
+        "advanced.type_system.range_for"
+      ]
+    },
+    {
+      "id": "object_model",
+      "title": "对象与接口",
+      "standard": "c++11",
+      "summary": "学习构造, 移动, 接口约束与对象状态管理.",
+      "track": "core",
+      "demos": [
+        "advanced.object_model.explicit_conversion",
+        "advanced.object_model.defaulted_functions",
+        "advanced.object_model.deleted_functions",
+        "advanced.object_model.override_final",
+        "advanced.object_model.inherited_constructors",
+        "advanced.object_model.delegating_constructors",
+        "advanced.object_model.default_member_initializers",
+        "advanced.object_model.move_semantics",
+        "advanced.object_model.forwarding_references",
+        "advanced.object_model.perfect_forwarding",
+        "advanced.object_model.noexcept",
+        "advanced.object_model.thread_local"
+      ]
+    },
+    {
+      "id": "metaprogramming",
+      "title": "模板与类型计算",
+      "standard": "c++11",
+      "summary": "使用模板参数, 类型条件和编译期分支表达通用计算.",
+      "track": "core",
+      "demos": [
+        "advanced.metaprogramming.variadic_templates",
+        "advanced.metaprogramming.pack_expansion",
+        "advanced.metaprogramming.type_traits",
+        "advanced.metaprogramming.enable_if",
+        "advanced.metaprogramming.declval",
+        "advanced.metaprogramming.expression_sfinae",
+        "advanced.metaprogramming.conditional_type",
+        "advanced.metaprogramming.integral_constant"
+      ]
+    },
+    {
+      "id": "constant_evaluation",
+      "title": "常量求值",
+      "standard": "c++11",
+      "summary": "区分编译期求值和运行期调用, 练习字面量与常量表达式.",
+      "track": "core",
+      "demos": [
+        "advanced.constant_evaluation.constexpr_function",
+        "advanced.constant_evaluation.static_assert",
+        "advanced.constant_evaluation.user_literals"
+      ]
+    },
+    {
+      "id": "lambdas",
+      "title": "Lambda",
+      "standard": "c++11",
+      "summary": "用闭包表达局部计算, 理解捕获状态与参数类型推导.",
+      "track": "core",
+      "demos": [
+        "advanced.lambdas.lambda_captures"
+      ]
+    },
+    {
+      "id": "library",
+      "title": "标准库工具",
+      "standard": "c++11",
+      "summary": "使用标准容器, 资源管理, 可调用包装器和其他独立工具.",
+      "track": "core",
+      "demos": [
+        "advanced.library.std_array",
+        "advanced.library.std_tuple",
+        "advanced.library.unique_ptr",
+        "advanced.library.std_function",
+        "advanced.library.unordered_containers",
+        "advanced.library.duration",
+        "advanced.library.random_engine",
+        "advanced.library.mutex",
+        "advanced.library.string_conversions"
+      ]
+    },
+    {
+      "id": "type_system",
+      "title": "类型与声明",
+      "standard": "c++14",
+      "summary": "掌握类型推导, 声明与初始化规则, 用断言验证值与类型.",
+      "track": "core",
+      "demos": [
+        "advanced.type_system.return_deduction",
+        "advanced.type_system.decltype_auto"
+      ]
+    },
+    {
+      "id": "lambdas",
+      "title": "Lambda",
+      "standard": "c++14",
+      "summary": "用闭包表达局部计算, 理解捕获状态与参数类型推导.",
+      "track": "core",
+      "demos": [
+        "advanced.lambdas.generic_lambda",
+        "advanced.lambdas.init_capture"
+      ]
+    },
+    {
+      "id": "metaprogramming",
+      "title": "模板与类型计算",
+      "standard": "c++14",
+      "summary": "使用模板参数, 类型条件和编译期分支表达通用计算.",
+      "track": "core",
+      "demos": [
+        "advanced.metaprogramming.variable_templates",
+        "advanced.metaprogramming.integer_sequence",
+        "advanced.metaprogramming.trait_aliases"
+      ]
+    },
+    {
+      "id": "library",
+      "title": "标准库工具",
+      "standard": "c++14",
+      "summary": "使用标准容器, 资源管理, 可调用包装器和其他独立工具.",
+      "track": "core",
+      "demos": [
+        "advanced.library.make_unique"
+      ]
+    },
+    {
+      "id": "constant_evaluation",
+      "title": "常量求值",
+      "standard": "c++14",
+      "summary": "区分编译期求值和运行期调用, 练习字面量与常量表达式.",
+      "track": "core",
+      "demos": [
+        "advanced.constant_evaluation.binary_literals",
+        "advanced.constant_evaluation.digit_separators",
+        "advanced.constant_evaluation.relaxed_constexpr"
+      ]
+    },
+    {
+      "id": "attributes",
+      "title": "标准属性",
+      "standard": "c++14",
+      "summary": "通过属性表达接口约定和编译诊断意图.",
+      "track": "core",
+      "demos": [
+        "advanced.attributes.deprecated_attribute"
+      ]
+    },
+    {
+      "id": "metaprogramming",
+      "title": "模板与类型计算",
+      "standard": "c++17",
+      "summary": "使用模板参数, 类型条件和编译期分支表达通用计算.",
+      "track": "core",
+      "demos": [
+        "advanced.metaprogramming.if_constexpr",
+        "advanced.metaprogramming.fold_expression",
+        "advanced.metaprogramming.auto_nttp",
+        "advanced.metaprogramming.void_t",
+        "advanced.metaprogramming.logical_traits",
+        "advanced.metaprogramming.trait_variables"
+      ]
+    },
+    {
+      "id": "type_system",
+      "title": "类型与声明",
+      "standard": "c++17",
+      "summary": "掌握类型推导, 声明与初始化规则, 用断言验证值与类型.",
+      "track": "core",
+      "demos": [
+        "advanced.type_system.class_template_deduction",
+        "advanced.type_system.structured_bindings"
+      ]
+    },
+    {
+      "id": "object_model",
+      "title": "对象与接口",
+      "standard": "c++17",
+      "summary": "学习构造, 移动, 接口约束与对象状态管理.",
+      "track": "core",
+      "demos": [
+        "advanced.object_model.inline_variables",
+        "advanced.object_model.nested_namespaces"
+      ]
+    },
+    {
+      "id": "attributes",
+      "title": "标准属性",
+      "standard": "c++17",
+      "summary": "通过属性表达接口约定和编译诊断意图.",
+      "track": "core",
+      "demos": [
+        "advanced.attributes.nodiscard",
+        "advanced.attributes.maybe_unused"
+      ]
+    },
+    {
+      "id": "library",
+      "title": "标准库工具",
+      "standard": "c++17",
+      "summary": "使用标准容器, 资源管理, 可调用包装器和其他独立工具.",
+      "track": "core",
+      "demos": [
+        "advanced.library.optional",
+        "advanced.library.variant"
+      ]
+    }
+  ]
+}

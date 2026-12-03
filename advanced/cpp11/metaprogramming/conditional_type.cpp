@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.conditional_type",
+  "title": "conditional 编译期选择类型",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "conditional_type"
+  ],
+  "knowledge_points": [
+    "布尔条件选择两种类型",
+    " 通过 type 取得结果",
+    " 验证两个选择分支"
+  ],
+  "prerequisites": [
+    "advanced.type_system.type_aliases",
+    "advanced.metaprogramming.type_traits"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/types/conditional.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+template<bool Wide>
+using Number = typename std::conditional<Wide, double, int>::type;
+int main() {
+    static_assert(std::is_same<Number<true>, double>::value, "wide choice");
+    static_assert(std::is_same<Number<false>, int>::value, "narrow choice");
+    Number<true> value = 0.5;
+    assert(value == 0.5);
+}

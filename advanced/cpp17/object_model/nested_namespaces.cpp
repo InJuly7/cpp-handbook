@@ -1,0 +1,32 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.nested_namespaces",
+  "title": "嵌套命名空间简写",
+  "standard": "c++17",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "nested_namespaces"
+  ],
+  "knowledge_points": [
+    "用 :: 定义嵌套命名空间",
+    " 限定名调用",
+    " 重新打开已有命名空间"
+  ],
+  "prerequisites": [
+    "basic.12_organization.namespaces"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/namespace.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+namespace app::text { int width() { return 3; } }
+namespace app::text { int height() { return 2; } }
+int main() {
+    assert(app::text::width() * app::text::height() == 6);
+}

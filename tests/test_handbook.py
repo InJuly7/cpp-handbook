@@ -180,6 +180,33 @@ class HandbookTests(unittest.TestCase):
         self.assertIn('a &#124; b', readme)
         self.assertIn('x &lt; y &amp;&amp; y &gt; z', readme)
 
+    def test_reference_cpp_tree_is_outside_demo_collection(self):
+        reference = self.root / 'reference' / 'library.cpp'
+        reference.parent.mkdir()
+        reference.write_text('int unrelated;\n')
+        self.assertEqual(len(handbook.collect(self.root)), 1)
+
+    def test_advanced_readmes_cover_standard_and_topic_directories(self):
+        extra = dict(self.meta, id='advanced.templates.sample', section='templates',
+                     standard='c++17', prerequisites=[self.meta['id']])
+        path = self.root / 'advanced/cpp17/templates/sample.cpp'
+        path.parent.mkdir(parents=True)
+        path.write_text('/* demo-meta\n' + json.dumps(extra) + '\n*/\n' + self.code)
+        curriculum = {'version': 1, 'sections': [dict(id='templates', title='模板',
+            summary='模板编译期计算.', standard='c++17', track='core', demos=[extra['id']])]}
+        (self.root / 'advanced/curriculum.json').write_text(json.dumps(curriculum))
+        with redirect_stdout(StringIO()):
+            handbook.index_or_check('index', self.root)
+            handbook.index_or_check('check', self.root)
+        for name in ('advanced/README.md', 'advanced/cpp17/README.md',
+                     'advanced/cpp17/templates/README.md'):
+            self.assertTrue((self.root / name).is_file())
+        chapter = (path.parent / 'README.md').read_text()
+        self.assertIn('../../../basic/01_values/value.cpp', chapter)
+        (path.parent / 'README.md').unlink()
+        with self.assertRaisesRegex(handbook.HandbookError, 'stale or missing'):
+            handbook.index_or_check('check', self.root)
+
     def args(self, **kwargs):
         return argparse.Namespace(compiler='g++', section=None, id=None, sanitize=False, **kwargs)
 
