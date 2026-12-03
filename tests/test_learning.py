@@ -75,6 +75,27 @@ class LearningTests(unittest.TestCase):
         self.assertIn('[ ] 未学习', self.table())
         self.assertFalse((learning.directory(self.root) / 'progress.json').exists())
 
+    def test_hierarchy_table_lists_basic_before_advanced_and_every_demo_once(self):
+        basic = dict(self.demo, path='basic/values/value.cpp')
+        advanced = dict(basic, id='advanced.lambdas.capture',
+                        path='advanced/cpp11/lambdas/capture.cpp')
+        table = learning.render([advanced, basic], {}, self.root)
+        self.assertIn('| 一级目录 | 二级目录 | 三级目录 | Demo | 状态 | 学习时间 |', table)
+        self.assertIn('| `basic/` | `values/` |  | [value.cpp]', table)
+        self.assertIn('| `advanced/` | `cpp11/` | `lambdas/` | [capture.cpp]', table)
+        self.assertLess(table.index('[value.cpp]'), table.index('[capture.cpp]'))
+        self.assertEqual(table.count('[value.cpp]'), 1)
+        self.assertEqual(table.count('[capture.cpp]'), 1)
+
+    def test_learning_immediately_updates_matching_table_row(self):
+        learning.refresh(root=self.root)
+        self.assertIn('| [ ] 未学习 |  |', self.table())
+        self.learn()
+        row = next(line for line in self.table().splitlines() if '[value.cpp]' in line)
+        self.assertIn('| `basic/` | `values/` |  |', row)
+        self.assertIn('| [x] 已学习 | 12-03 09:05 |', row)
+        self.assertNotIn('[ ] 未学习', self.table())
+
     def test_selection_by_id_path_filename_and_absolute_path(self):
         demos = handbook.collect(self.root)
         for target in (self.demo['id'], 'basic/values/value.cpp', 'value.cpp', 'value', str(self.path)):

@@ -70,9 +70,10 @@ def resolve(target, demos, root):
 
 def render(demos, records, root):
     lines = ['# 学习进度', '', '时间使用本机时区, 格式为 MM-DD HH:MM.', '',
-             '| Demo | 状态 | 学习时间 |', '| --- | --- | --- |']
+             '| 一级目录 | 二级目录 | 三级目录 | Demo | 状态 | 学习时间 |',
+             '| --- | --- | --- | --- | --- | --- |']
     learned = review = 0
-    for demo in demos:
+    for demo in sorted(demos, key=lambda demo: (demo['path'].startswith('advanced/'), demo['path'])):
         record = records.get(demo['id'])
         if record is None:
             state, timestamp = '[ ] 未学习', ''
@@ -83,7 +84,9 @@ def render(demos, records, root):
             state, timestamp = '[ ] 待复习', record['learned_at']
             review += 1
         link = handbook.demo_link(demo, 'codex-output/learning')
-        lines.append(f'| {link} | {state} | {timestamp} |')
+        folders = [f'`{part}/`' for part in Path(demo['path']).parts[:-1]]
+        folders += [''] * (3 - len(folders))
+        lines.append('| ' + ' | '.join(folders + [link, state, timestamp]) + ' |')
     lines[2:2] = [f'已学习 {learned} / {len(demos)}, 待复习 {review}.', '']
     return '\n'.join(lines) + '\n'
 

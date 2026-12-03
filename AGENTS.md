@@ -13,7 +13,7 @@
 
 # 学习记录
 
-- 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据对话定位 demo, 代为执行 `python3 tools/learning.py learn <id或路径>`. 支持多个 demo; 指代不明确时询问具体文件.
+- 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据对话定位 demo, 代为执行 `python3 tools/learning.py learn <id或路径>`. 支持多个 demo; 每次确认后更新按文件夹层级展开到 demo.cpp 的进度表. 指代不明确时询问具体文件.
 - 时间自动保存为 `MM-DD HH:MM`, 使用本机时区. 学完以用户确认为依据.
 - 查看进度或开始后续学习任务时执行 `python3 tools/learning.py progress`, 按需打开 `codex-output/learning/README.md`. `index` 和 `check` 也会刷新已有记录的进度表.
 - 完整 CPP 内容的 SHA-256 与学习时一致则显示已学习, 有变化则显示待复习. 复习确认后更新记录. 稳定 id 关联学习记录.
