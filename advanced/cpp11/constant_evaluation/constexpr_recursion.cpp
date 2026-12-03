@@ -1,0 +1,38 @@
+/* demo-meta
+{
+  "id": "advanced.constant_evaluation.constexpr_recursion",
+  "title": "constexpr 递归计算",
+  "standard": "c++11",
+  "section": "constant_evaluation",
+  "kind": "language",
+  "tags": [
+    "constant_evaluation",
+    "constexpr_recursion"
+  ],
+  "knowledge_points": [
+    "单返回表达式中的条件递归",
+    "递归终止条件",
+    "编译期常量结果",
+    "运行期实参调用同一函数"
+  ],
+  "prerequisites": [
+    "advanced.constant_evaluation.constexpr_function",
+    "basic.04_functions.recursion"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/constexpr.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+constexpr unsigned int digit_sum(unsigned int value) {
+    return value < 10u ? value : value % 10u + digit_sum(value / 10u);
+}
+int main() {
+    static_assert(digit_sum(0) == 0, "termination case");
+    static_assert(digit_sum(456) == 15, "recursive constant result");
+    unsigned int input = 123;
+    assert(digit_sum(input) == 6);
+}

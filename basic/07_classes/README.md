@@ -19,3 +19,4 @@
 | [friend.cpp](friend.cpp): 友元函数访问私有成员 | 友元函数声明; 非成员函数访问私有数据 | [encapsulation.cpp](encapsulation.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) |
 | [operator_overload.cpp](operator_overload.cpp): 运算符重载 | 非成员 operator+; operator==; 自定义类型的值运算 | [struct.cpp](struct.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp), [comparison.cpp](../02_operators/comparison.cpp) |
 | [explicit_conversion.cpp](explicit_conversion.cpp): explicit 构造函数 | explicit 单参数构造函数; 直接构造; 显式创建临时对象 | [constructor.cpp](constructor.cpp) |
+| [out_of_class_members.cpp](out_of_class_members.cpp): 类外定义成员函数 | 类内声明构造函数和成员函数; 用作用域限定符定义成员; const 声明与定义保持一致 | [constructor.cpp](constructor.cpp), [const_member.cpp](const_member.cpp) |

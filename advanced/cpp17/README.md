@@ -11,3 +11,4 @@
 | [object_model/](object_model/README.md) | 对象与接口 | 学习构造, 移动, 接口约束与对象状态管理. |
 | [attributes/](attributes/README.md) | 标准属性 | 通过属性表达接口约定和编译诊断意图. |
 | [library/](library/README.md) | 标准库工具 | 使用标准容器, 资源管理, 可调用包装器和其他独立工具. |
+| [constant_evaluation/](constant_evaluation/README.md) | 常量求值 | 用支持 constexpr 的标准容器接口生成并验证编译期数据. |

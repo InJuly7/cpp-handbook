@@ -16,3 +16,4 @@
 | [expression_sfinae.cpp](expression_sfinae.cpp): 表达式 SFINAE 检测成员 | decltype 检查成员表达式;  有效表达式保留候选;  省略号重载提供回退 | [declval.cpp](declval.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [integral_constant.cpp](integral_constant.cpp) |
 | [conditional_type.cpp](conditional_type.cpp): conditional 编译期选择类型 | 布尔条件选择两种类型;  通过 type 取得结果;  验证两个选择分支 | [type_aliases.cpp](../type_system/type_aliases.cpp), [type_traits.cpp](type_traits.cpp) |
 | [integral_constant.cpp](integral_constant.cpp): integral_constant 把值编码为类型 | value 暴露编译期常量;  不同常量形成不同类型;  用 true_type 与 false_type 做标签分派 | [type_aliases.cpp](../type_system/type_aliases.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) |
+| [polymorphic_traits.cpp](polymorphic_traits.cpp): 多态类型的标准性质查询 | is_polymorphic 检查虚函数性质; 继承保留多态性质; has_virtual_destructor 检查虚析构接口 | [type_traits.cpp](type_traits.cpp), [virtual_function.cpp](../../../basic/09_inheritance/virtual_function.cpp) |

@@ -16,3 +16,5 @@
 | [scope.cpp](scope.cpp): 块作用域与遮蔽 | 块作用域; 同名局部变量遮蔽; 离开内层作用域后的名字查找 | [variables.cpp](variables.cpp) |
 | [enum_typedef.cpp](enum_typedef.cpp): 枚举与类型别名 | 无作用域枚举; 枚举值递增; typedef 类型别名; 枚举转整数 | [fundamental_types.cpp](fundamental_types.cpp), [conversions.cpp](../02_operators/conversions.cpp) |
 | [literals.cpp](literals.cpp): 字面量与转义字符 | 十进制, 十六进制与八进制; 换行转义; 字符串终止符 | [fundamental_types.cpp](fundamental_types.cpp) |
+| [sizeof_operator.cpp](sizeof_operator.cpp): sizeof 与未求值操作数 | sizeof 查询类型和表达式的字节数; 普通表达式操作数不被求值; 数组长度由总大小与元素大小计算; 字节的位数由 CHAR_BIT 查询 | [fundamental_types.cpp](fundamental_types.cpp), [array.cpp](../05_arrays/array.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) |
+| [literal_suffixes.cpp](literal_suffixes.cpp): 字面量后缀与重载选择 | 整数的 L 与 u 后缀; 浮点数的 f 与 L 后缀; 无后缀整数和浮点数的类型; 通过函数重载验证类型 | [literals.cpp](literals.cpp), [overloading.cpp](../04_functions/overloading.cpp) |

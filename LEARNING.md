@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 0 / 181, 待复习 0.
+已学习 0 / 215, 待复习 0.
 
 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -11,17 +11,24 @@
     - [constants.cpp](basic/01_values/constants.cpp) ⬜
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ⬜
     - [fundamental_types.cpp](basic/01_values/fundamental_types.cpp) ⬜
+    - [literal_suffixes.cpp](basic/01_values/literal_suffixes.cpp) ⬜
     - [literals.cpp](basic/01_values/literals.cpp) ⬜
     - [scope.cpp](basic/01_values/scope.cpp) ⬜
+    - [sizeof_operator.cpp](basic/01_values/sizeof_operator.cpp) ⬜
     - [variables.cpp](basic/01_values/variables.cpp) ⬜
   - 02_operators/
     - [arithmetic.cpp](basic/02_operators/arithmetic.cpp) ⬜
     - [assignment_increment.cpp](basic/02_operators/assignment_increment.cpp) ⬜
+    - [binary_fields.cpp](basic/02_operators/binary_fields.cpp) ⬜
     - [bitwise.cpp](basic/02_operators/bitwise.cpp) ⬜
+    - [boolean_conversions.cpp](basic/02_operators/boolean_conversions.cpp) ⬜
+    - [checked_narrowing.cpp](basic/02_operators/checked_narrowing.cpp) ⬜
+    - [checked_signed_addition.cpp](basic/02_operators/checked_signed_addition.cpp) ⬜
     - [comparison.cpp](basic/02_operators/comparison.cpp) ⬜
     - [conditional.cpp](basic/02_operators/conditional.cpp) ⬜
     - [conversions.cpp](basic/02_operators/conversions.cpp) ⬜
     - [short_circuit.cpp](basic/02_operators/short_circuit.cpp) ⬜
+    - [unsigned_arithmetic.cpp](basic/02_operators/unsigned_arithmetic.cpp) ⬜
   - 03_control_flow/
     - [break_continue.cpp](basic/03_control_flow/break_continue.cpp) ⬜
     - [do_while.cpp](basic/03_control_flow/do_while.cpp) ⬜
@@ -44,8 +51,12 @@
     - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ⬜
   - 06_pointers/
     - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ⬜
+    - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ⬜
+    - [const_pointer_copy.cpp](basic/06_pointers/const_pointer_copy.cpp) ⬜
     - [pointer_arithmetic.cpp](basic/06_pointers/pointer_arithmetic.cpp) ⬜
+    - [pointer_array.cpp](basic/06_pointers/pointer_array.cpp) ⬜
     - [pointer_const.cpp](basic/06_pointers/pointer_const.cpp) ⬜
+    - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ⬜
     - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ⬜
     - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ⬜
   - 07_classes/
@@ -55,6 +66,7 @@
     - [explicit_conversion.cpp](basic/07_classes/explicit_conversion.cpp) ⬜
     - [friend.cpp](basic/07_classes/friend.cpp) ⬜
     - [operator_overload.cpp](basic/07_classes/operator_overload.cpp) ⬜
+    - [out_of_class_members.cpp](basic/07_classes/out_of_class_members.cpp) ⬜
     - [static_member.cpp](basic/07_classes/static_member.cpp) ⬜
     - [struct.cpp](basic/07_classes/struct.cpp) ⬜
     - [this_pointer.cpp](basic/07_classes/this_pointer.cpp) ⬜
@@ -70,6 +82,9 @@
     - [abstract_class.cpp](basic/09_inheritance/abstract_class.cpp) ⬜
     - [base_class.cpp](basic/09_inheritance/base_class.cpp) ⬜
     - [dynamic_cast.cpp](basic/09_inheritance/dynamic_cast.cpp) ⬜
+    - [multiple_inheritance.cpp](basic/09_inheritance/multiple_inheritance.cpp) ⬜
+    - [nonvirtual_hiding.cpp](basic/09_inheritance/nonvirtual_hiding.cpp) ⬜
+    - [protected_members.cpp](basic/09_inheritance/protected_members.cpp) ⬜
     - [slicing.cpp](basic/09_inheritance/slicing.cpp) ⬜
     - [virtual_destructor.cpp](basic/09_inheritance/virtual_destructor.cpp) ⬜
     - [virtual_function.cpp](basic/09_inheritance/virtual_function.cpp) ⬜
@@ -84,6 +99,8 @@
     - [stack_unwinding.cpp](basic/11_exceptions/stack_unwinding.cpp) ⬜
     - [throw_catch.cpp](basic/11_exceptions/throw_catch.cpp) ⬜
   - 12_organization/
+    - [declaration_definition.cpp](basic/12_organization/declaration_definition.cpp) ⬜
+    - [include_guards.cpp](basic/12_organization/include_guards.cpp) ⬜
     - [inline_function.cpp](basic/12_organization/inline_function.cpp) ⬜
     - [namespaces.cpp](basic/12_organization/namespaces.cpp) ⬜
     - [preprocessor.cpp](basic/12_organization/preprocessor.cpp) ⬜
@@ -136,24 +153,34 @@
     - [character_classification.cpp](basic/19_library_topics/character_classification.cpp) ⬜
     - [function_adapters.cpp](basic/19_library_topics/function_adapters.cpp) ⬜
     - [locale.cpp](basic/19_library_topics/locale.cpp) ⬜
+    - [object_representation.cpp](basic/19_library_topics/object_representation.cpp) ⬜
     - [strtol.cpp](basic/19_library_topics/strtol.cpp) ⬜
     - [time_format.cpp](basic/19_library_topics/time_format.cpp) ⬜
 - advanced/
   - cpp11/
     - constant_evaluation/
+      - [const_and_constexpr.cpp](advanced/cpp11/constant_evaluation/const_and_constexpr.cpp) ⬜
+      - [constexpr_class.cpp](advanced/cpp11/constant_evaluation/constexpr_class.cpp) ⬜
       - [constexpr_function.cpp](advanced/cpp11/constant_evaluation/constexpr_function.cpp) ⬜
+      - [constexpr_pointers.cpp](advanced/cpp11/constant_evaluation/constexpr_pointers.cpp) ⬜
+      - [constexpr_recursion.cpp](advanced/cpp11/constant_evaluation/constexpr_recursion.cpp) ⬜
       - [static_assert.cpp](advanced/cpp11/constant_evaluation/static_assert.cpp) ⬜
       - [user_literals.cpp](advanced/cpp11/constant_evaluation/user_literals.cpp) ⬜
     - lambdas/
       - [lambda_captures.cpp](advanced/cpp11/lambdas/lambda_captures.cpp) ⬜
+      - [lambda_results.cpp](advanced/cpp11/lambdas/lambda_results.cpp) ⬜
     - library/
+      - [binary16_decode.cpp](advanced/cpp11/library/binary16_decode.cpp) ⬜
       - [duration.cpp](advanced/cpp11/library/duration.cpp) ⬜
+      - [integer_types.cpp](advanced/cpp11/library/integer_types.cpp) ⬜
       - [mutex.cpp](advanced/cpp11/library/mutex.cpp) ⬜
       - [random_engine.cpp](advanced/cpp11/library/random_engine.cpp) ⬜
+      - [shared_ptr.cpp](advanced/cpp11/library/shared_ptr.cpp) ⬜
       - [std_array.cpp](advanced/cpp11/library/std_array.cpp) ⬜
       - [std_function.cpp](advanced/cpp11/library/std_function.cpp) ⬜
       - [std_tuple.cpp](advanced/cpp11/library/std_tuple.cpp) ⬜
       - [string_conversions.cpp](advanced/cpp11/library/string_conversions.cpp) ⬜
+      - [uniform_real_distribution.cpp](advanced/cpp11/library/uniform_real_distribution.cpp) ⬜
       - [unique_ptr.cpp](advanced/cpp11/library/unique_ptr.cpp) ⬜
       - [unordered_containers.cpp](advanced/cpp11/library/unordered_containers.cpp) ⬜
     - metaprogramming/
@@ -163,6 +190,7 @@
       - [expression_sfinae.cpp](advanced/cpp11/metaprogramming/expression_sfinae.cpp) ⬜
       - [integral_constant.cpp](advanced/cpp11/metaprogramming/integral_constant.cpp) ⬜
       - [pack_expansion.cpp](advanced/cpp11/metaprogramming/pack_expansion.cpp) ⬜
+      - [polymorphic_traits.cpp](advanced/cpp11/metaprogramming/polymorphic_traits.cpp) ⬜
       - [type_traits.cpp](advanced/cpp11/metaprogramming/type_traits.cpp) ⬜
       - [variadic_templates.cpp](advanced/cpp11/metaprogramming/variadic_templates.cpp) ⬜
     - object_model/
@@ -177,7 +205,9 @@
       - [noexcept.cpp](advanced/cpp11/object_model/noexcept.cpp) ⬜
       - [override_final.cpp](advanced/cpp11/object_model/override_final.cpp) ⬜
       - [perfect_forwarding.cpp](advanced/cpp11/object_model/perfect_forwarding.cpp) ⬜
+      - [rule_of_five.cpp](advanced/cpp11/object_model/rule_of_five.cpp) ⬜
       - [thread_local.cpp](advanced/cpp11/object_model/thread_local.cpp) ⬜
+      - [value_categories.cpp](advanced/cpp11/object_model/value_categories.cpp) ⬜
     - type_system/
       - [alignment.cpp](advanced/cpp11/type_system/alignment.cpp) ⬜
       - [auto_deduction.cpp](advanced/cpp11/type_system/auto_deduction.cpp) ⬜
@@ -194,6 +224,7 @@
       - [deprecated_attribute.cpp](advanced/cpp14/attributes/deprecated_attribute.cpp) ⬜
     - constant_evaluation/
       - [binary_literals.cpp](advanced/cpp14/constant_evaluation/binary_literals.cpp) ⬜
+      - [constexpr_member_mutation.cpp](advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp) ⬜
       - [digit_separators.cpp](advanced/cpp14/constant_evaluation/digit_separators.cpp) ⬜
       - [relaxed_constexpr.cpp](advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp) ⬜
     - lambdas/
@@ -201,6 +232,7 @@
       - [init_capture.cpp](advanced/cpp14/lambdas/init_capture.cpp) ⬜
     - library/
       - [make_unique.cpp](advanced/cpp14/library/make_unique.cpp) ⬜
+      - [polymorphic_owners.cpp](advanced/cpp14/library/polymorphic_owners.cpp) ⬜
     - metaprogramming/
       - [integer_sequence.cpp](advanced/cpp14/metaprogramming/integer_sequence.cpp) ⬜
       - [trait_aliases.cpp](advanced/cpp14/metaprogramming/trait_aliases.cpp) ⬜
@@ -212,6 +244,8 @@
     - attributes/
       - [maybe_unused.cpp](advanced/cpp17/attributes/maybe_unused.cpp) ⬜
       - [nodiscard.cpp](advanced/cpp17/attributes/nodiscard.cpp) ⬜
+    - constant_evaluation/
+      - [constexpr_array_generation.cpp](advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp) ⬜
     - library/
       - [optional.cpp](advanced/cpp17/library/optional.cpp) ⬜
       - [variant.cpp](advanced/cpp17/library/variant.cpp) ⬜
@@ -223,6 +257,7 @@
       - [trait_variables.cpp](advanced/cpp17/metaprogramming/trait_variables.cpp) ⬜
       - [void_t.cpp](advanced/cpp17/metaprogramming/void_t.cpp) ⬜
     - object_model/
+      - [guaranteed_copy_elision.cpp](advanced/cpp17/object_model/guaranteed_copy_elision.cpp) ⬜
       - [inline_variables.cpp](advanced/cpp17/object_model/inline_variables.cpp) ⬜
       - [nested_namespaces.cpp](advanced/cpp17/object_model/nested_namespaces.cpp) ⬜
     - type_system/

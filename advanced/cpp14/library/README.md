@@ -9,3 +9,4 @@
 | Demo | 小知识点 | 先修 .cpp |
 | --- | --- | --- |
 | [make_unique.cpp](make_unique.cpp): make_unique 创建独占对象 | 创建单个对象;  创建值初始化数组;  通过 unique_ptr 管理生命周期 | [unique_ptr.cpp](../../cpp11/library/unique_ptr.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp) |
+| [polymorphic_owners.cpp](polymorphic_owners.cpp): 独占所有权的多态容器 | 容器保存 unique_ptr 基类指针; make_unique 创建派生对象; 基类接口保留动态分派; 作用域统一管理所有对象生命周期 | [make_unique.cpp](make_unique.cpp), [abstract_class.cpp](../../../basic/09_inheritance/abstract_class.cpp), [vector.cpp](../../../basic/14_containers/vector.cpp) |

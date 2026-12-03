@@ -10,3 +10,4 @@
 | --- | --- | --- |
 | [inline_variables.cpp](inline_variables.cpp): inline 变量与静态成员 | inline constexpr 命名空间变量;  inline static 类成员;  多个对象共享静态状态 | [static_member.cpp](../../../basic/07_classes/static_member.cpp), [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp) |
 | [nested_namespaces.cpp](nested_namespaces.cpp): 嵌套命名空间简写 | 用 :: 定义嵌套命名空间;  限定名调用;  重新打开已有命名空间 | [namespaces.cpp](../../../basic/12_organization/namespaces.cpp) |
+| [guaranteed_copy_elision.cpp](guaranteed_copy_elision.cpp): 纯右值直接构造结果对象 | 返回同类型纯右值; 接收返回结果时直接构造; 删除拷贝与移动仍可使用; 区分语言保证与可选优化 | [deleted_functions.cpp](../../cpp11/object_model/deleted_functions.cpp), [move_semantics.cpp](../../cpp11/object_model/move_semantics.cpp) |
