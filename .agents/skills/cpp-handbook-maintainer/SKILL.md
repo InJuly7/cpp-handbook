@@ -7,6 +7,8 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
 
 分析文档, 报告, 临时脚本和测试输出放在根目录 `codex-output/` 的任务子目录, 仅在本地保留. 运行工具时显式指定输出目录. 现有项目文件原位修改, 正式源码和配置按项目结构存放; 用户指定路径优先.
 
+学习记录: 用户说 "学完了", "学会了" 或 "记录已学习" 时, 根据当前对话确定 demo, 执行 `python3 tools/learning.py learn <id或路径>` 并给出简短结果. 支持一次记录多个 demo, 每次确认后自动更新根目录 `LEARNING.md` 中按文件夹层级缩进到 demo.cpp 的树形学习清单. 指代不明确时只询问具体文件. 时间自动记录为 `MM-DD HH:MM`. 查看进度或开始后续学习任务时执行 `python3 tools/learning.py progress`, 可打开本地进度表. 以用户确认作为学完依据. 文件内容改变后自动显示待复习, 复习确认后重新记录. 正式学习清单位于根目录 `LEARNING.md`, 内容指纹与时间保存在本地 `codex-output/learning/progress.json`.
+
 1. 读取仓库 `AGENTS.md`, `curriculum.json` 和相关 demo. 按本次学习问题选一个明确主题, 查阅具体 cppreference 页面确认引入版本.
 
 2. 按文件实际所需的最高标准分类, 同步目录和 `standard` 元信息:
