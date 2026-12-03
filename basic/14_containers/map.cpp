@@ -10,10 +10,17 @@
     "map"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.10_templates.class_template",
+    "basic.13_strings.string_operations"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/map.html"
+  ],
+  "knowledge_points": [
+    "键值映射",
+    "operator[] 访问与插入",
+    "缺失键的初始值",
+    "find 查询"
   ]
 }
 */

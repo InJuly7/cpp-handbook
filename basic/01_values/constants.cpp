@@ -10,10 +10,15 @@
     "constants"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.01_values.fundamental_types"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/cv.html"
+  ],
+  "knowledge_points": [
+    "const 常量",
+    "整型常量表达式作为数组长度",
+    "浮点常量"
   ]
 }
 */

@@ -14,6 +14,12 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/numeric_limits.html"
+  ],
+  "knowledge_points": [
+    "数值类型特征",
+    "整数范围",
+    "浮点最小正规正数",
+    "epsilon"
   ]
 }
 */

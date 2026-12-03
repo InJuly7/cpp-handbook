@@ -10,10 +10,15 @@
     "switch"
   ],
   "prerequisites": [
-    "basic.02_operators.comparison"
+    "basic.01_values.variables"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/switch.html"
+  ],
+  "knowledge_points": [
+    "整数条件分派",
+    "多个 case 共用分支",
+    "break 与 default"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "pointer_const"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.06_pointers.address_dereference",
+    "basic.01_values.constants"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "指向常量的指针",
+    "指针本身为 const",
+    "两者同时为 const"
   ]
 }
 */

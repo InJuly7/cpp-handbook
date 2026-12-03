@@ -10,10 +10,18 @@
     "time_format"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.07_classes.struct",
+    "basic.18_language_topics.value_initialization",
+    "basic.05_arrays.c_string"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/chrono/c/strftime.html"
+  ],
+  "knowledge_points": [
+    "tm 日期字段约定",
+    "固定日期初始化",
+    "strftime 格式字符串",
+    "写入长度"
   ]
 }
 */

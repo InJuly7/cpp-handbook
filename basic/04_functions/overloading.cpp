@@ -10,10 +10,15 @@
     "overloading"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.value_parameters",
+    "basic.01_values.fundamental_types"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
+  ],
+  "knowledge_points": [
+    "同名函数不同参数类型",
+    "根据 int 或 double 实参选择重载"
   ]
 }
 */

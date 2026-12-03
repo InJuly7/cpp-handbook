@@ -10,10 +10,15 @@
     "literals"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.01_values.fundamental_types"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/escape.html"
+  ],
+  "knowledge_points": [
+    "十进制, 十六进制与八进制",
+    "换行转义",
+    "字符串终止符"
   ]
 }
 */

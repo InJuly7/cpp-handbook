@@ -14,6 +14,12 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/vector.html"
+  ],
+  "knowledge_points": [
+    "push_back 与 pop_back",
+    "size 与下标访问",
+    "front 与 back",
+    "insert 与 erase"
   ]
 }
 */

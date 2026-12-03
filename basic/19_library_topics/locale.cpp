@@ -10,10 +10,17 @@
     "locale"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.19_library_topics.character_classification",
+    "basic.04_functions.const_reference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/locale/ctype.html"
+  ],
+  "knowledge_points": [
+    "classic locale",
+    "use_facet 取得 ctype",
+    "字符分类",
+    "字母大小写转换"
   ]
 }
 */

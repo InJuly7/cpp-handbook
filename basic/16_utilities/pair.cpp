@@ -10,10 +10,17 @@
     "pair"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.07_classes.struct",
+    "basic.02_operators.comparison"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/pair.html"
+  ],
+  "knowledge_points": [
+    "pair 保存两个值",
+    "make_pair 推导类型",
+    "first 与 second",
+    "字典序比较"
   ]
 }
 */

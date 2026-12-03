@@ -10,10 +10,15 @@
     "mutable"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.07_classes.const_member"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/cv.html"
+  ],
+  "knowledge_points": [
+    "mutable 成员",
+    "const 成员函数更新辅助状态",
+    "const 对象保留只读接口"
   ]
 }
 */

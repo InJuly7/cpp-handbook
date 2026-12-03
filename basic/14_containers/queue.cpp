@@ -10,10 +10,16 @@
     "queue"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.deque"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/queue.html"
+  ],
+  "knowledge_points": [
+    "先进先出",
+    "push 与 pop",
+    "front 与 back",
+    "size"
   ]
 }
 */

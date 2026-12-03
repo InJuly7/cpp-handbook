@@ -10,10 +10,17 @@
     "allocator"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.08_lifetime.new_delete",
+    "basic.08_lifetime.destructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/allocator.html"
+  ],
+  "knowledge_points": [
+    "allocate 分配原始存储",
+    "construct 构造对象",
+    "destroy 析构",
+    "deallocate 释放存储"
   ]
 }
 */

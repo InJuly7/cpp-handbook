@@ -10,10 +10,16 @@
     "unique"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.05_arrays.array",
+    "basic.06_pointers.pointer_arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/unique.html"
+  ],
+  "knowledge_points": [
+    "只压缩相邻重复元素",
+    "返回新的逻辑尾部",
+    "检查保留区间"
   ]
 }
 */

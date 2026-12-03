@@ -10,10 +10,17 @@
     "rule_of_three"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.08_lifetime.raii",
+    "basic.08_lifetime.copy_constructor",
+    "basic.08_lifetime.copy_assignment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
+  ],
+  "knowledge_points": [
+    "析构, 拷贝构造与拷贝赋值配套",
+    "动态资源深拷贝",
+    "拷贝后独立修改"
   ]
 }
 */

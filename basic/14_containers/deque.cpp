@@ -10,10 +10,16 @@
     "deque"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.14_containers.vector"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/deque.html"
+  ],
+  "knowledge_points": [
+    "push_front 与 push_back",
+    "两端访问",
+    "pop_front",
+    "下标随机访问"
   ]
 }
 */

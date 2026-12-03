@@ -10,10 +10,17 @@
     "pointer_arithmetic"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.06_pointers.address_dereference",
+    "basic.05_arrays.array"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+  ],
+  "knowledge_points": [
+    "数组到指针转换",
+    "数组内偏移与距离",
+    "尾后指针",
+    "半开区间遍历"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "dependent_typename"
   ],
   "prerequisites": [
-    "basic.04_functions.overloading"
+    "basic.10_templates.class_template",
+    "basic.14_containers.vector"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/dependent_name.html"
+  ],
+  "knowledge_points": [
+    "依赖于模板参数的嵌套类型",
+    "typename 消歧义",
+    "使用容器 value_type"
   ]
 }
 */

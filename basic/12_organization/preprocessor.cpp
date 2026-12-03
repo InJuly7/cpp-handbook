@@ -10,10 +10,15 @@
     "preprocessor"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.01_values.constants"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
+  ],
+  "knowledge_points": [
+    "对象式宏",
+    "#if 与 #else 选择编译分支",
+    "#undef 结束宏定义"
   ]
 }
 */

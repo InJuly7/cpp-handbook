@@ -10,10 +10,18 @@
     "cstring_operations"
   ],
   "prerequisites": [
-    "basic.05_arrays.c_string"
+    "basic.05_arrays.c_string",
+    "basic.06_pointers.pointer_arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/byte.html"
+  ],
+  "knowledge_points": [
+    "strcat 拼接",
+    "strcpy 复制",
+    "strcmp 比较",
+    "strchr 定位",
+    "缓冲区容量"
   ]
 }
 */

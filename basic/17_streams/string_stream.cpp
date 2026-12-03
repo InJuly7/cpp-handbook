@@ -14,6 +14,12 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/io/basic_stringstream.html"
+  ],
+  "knowledge_points": [
+    "ostringstream 写入",
+    "str() 取得字符串",
+    "istringstream 解析",
+    ">> 提取多个值"
   ]
 }
 */

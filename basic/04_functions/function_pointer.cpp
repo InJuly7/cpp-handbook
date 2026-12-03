@@ -10,10 +10,17 @@
     "function_pointer"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.value_parameters",
+    "basic.06_pointers.address_dereference"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/pointer.html"
+  ],
+  "knowledge_points": [
+    "函数指针声明",
+    "函数地址",
+    "通过函数指针调用",
+    "回调参数"
   ]
 }
 */

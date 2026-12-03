@@ -10,10 +10,15 @@
     "struct"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.01_values.variables"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/aggregate_initialization.html"
+  ],
+  "knowledge_points": [
+    "struct 数据成员",
+    "聚合初始化",
+    "通过成员访问表达式修改数据"
   ]
 }
 */

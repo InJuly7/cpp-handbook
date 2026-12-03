@@ -10,10 +10,16 @@
     "slicing"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.09_inheritance.virtual_function",
+    "basic.08_lifetime.copy_constructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/derived_class.html"
+  ],
+  "knowledge_points": [
+    "按值复制基类部分",
+    "基类值对象的虚调用",
+    "基类引用保留动态类型"
   ]
 }
 */

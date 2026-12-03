@@ -10,10 +10,17 @@
     "base_class"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "basic.04_functions.reference_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/derived_class.html"
+  ],
+  "knowledge_points": [
+    "public 继承",
+    "初始化基类",
+    "派生类调用基类接口",
+    "基类引用绑定派生对象"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "character_classification"
   ],
   "prerequisites": [
-    "basic.06_pointers.address_dereference"
+    "basic.01_values.fundamental_types",
+    "basic.02_operators.conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/byte/isalpha.html"
+  ],
+  "knowledge_points": [
+    "isdigit 与 isalpha",
+    "tolower",
+    "unsigned char 转换确保合法输入范围"
   ]
 }
 */

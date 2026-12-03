@@ -10,10 +10,15 @@
     "multidimensional"
   ],
   "prerequisites": [
-    "basic.03_control_flow.for_loop"
+    "basic.05_arrays.array"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/array.html"
+  ],
+  "knowledge_points": [
+    "二维数组初始化",
+    "行列下标",
+    "嵌套循环遍历"
   ]
 }
 */

@@ -10,10 +10,16 @@
     "functor_transform"
   ],
   "prerequisites": [
-    "basic.14_containers.vector"
+    "basic.07_classes.constructor",
+    "basic.05_arrays.array"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/transform.html"
+  ],
+  "knowledge_points": [
+    "operator() 函数对象",
+    "对象保存运算参数",
+    "transform 逐元素写入目标区间"
   ]
 }
 */

@@ -10,10 +10,15 @@
     "virtual_function"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.09_inheritance.base_class"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/virtual.html"
+  ],
+  "knowledge_points": [
+    "virtual 成员函数",
+    "派生类重写",
+    "通过基类引用动态分派"
   ]
 }
 */

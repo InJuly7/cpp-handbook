@@ -10,10 +10,17 @@
     "virtual_destructor"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.09_inheritance.virtual_function",
+    "basic.08_lifetime.new_delete",
+    "basic.08_lifetime.destructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/destructor.html"
+  ],
+  "knowledge_points": [
+    "基类虚析构函数",
+    "基类指针持有派生对象",
+    "delete 触发派生类析构"
   ]
 }
 */

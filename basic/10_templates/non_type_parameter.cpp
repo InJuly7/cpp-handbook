@@ -10,10 +10,17 @@
     "non_type_parameter"
   ],
   "prerequisites": [
-    "basic.04_functions.overloading"
+    "basic.10_templates.function_template",
+    "basic.05_arrays.array",
+    "basic.04_functions.reference_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/template_parameters.html"
+  ],
+  "knowledge_points": [
+    "整型非类型模板参数",
+    "数组引用形参",
+    "从实参数组推导长度"
   ]
 }
 */

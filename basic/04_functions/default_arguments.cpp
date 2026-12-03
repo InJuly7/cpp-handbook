@@ -10,10 +10,15 @@
     "default_arguments"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/default_arguments.html"
+  ],
+  "knowledge_points": [
+    "形参默认值",
+    "省略尾部实参",
+    "显式实参覆盖默认值"
   ]
 }
 */

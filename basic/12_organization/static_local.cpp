@@ -10,10 +10,17 @@
     "static_local"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.01_values.scope",
+    "basic.04_functions.value_parameters",
+    "basic.02_operators.assignment_increment"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/storage_duration.html"
+  ],
+  "knowledge_points": [
+    "局部静态变量初始化",
+    "状态跨调用保留",
+    "连续调用返回不同编号"
   ]
 }
 */

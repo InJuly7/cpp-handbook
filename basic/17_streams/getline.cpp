@@ -10,10 +10,17 @@
     "getline"
   ],
   "prerequisites": [
-    "basic.13_strings.string_operations"
+    "basic.17_streams.string_stream",
+    "basic.17_streams.stream_state"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/basic_string/getline.html"
+  ],
+  "knowledge_points": [
+    "getline 读取整行",
+    "换行符作为分隔",
+    "保留行内空格",
+    "EOF 与失败状态"
   ]
 }
 */

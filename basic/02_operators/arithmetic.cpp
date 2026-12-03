@@ -14,6 +14,11 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
+  ],
+  "knowledge_points": [
+    "加减乘除与取余",
+    "整数除法和浮点除法",
+    "运算优先级与括号"
   ]
 }
 */

@@ -10,10 +10,15 @@
     "assignment_increment"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.arithmetic"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_incdec.html"
+  ],
+  "knowledge_points": [
+    "复合赋值",
+    "后置自增返回旧值",
+    "前置自增返回新值"
   ]
 }
 */

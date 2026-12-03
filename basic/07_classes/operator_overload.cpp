@@ -10,10 +10,17 @@
     "operator_overload"
   ],
   "prerequisites": [
-    "basic.04_functions.value_parameters"
+    "basic.07_classes.struct",
+    "basic.04_functions.reference_parameters",
+    "basic.02_operators.comparison"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operators.html"
+  ],
+  "knowledge_points": [
+    "非成员 operator+",
+    "operator==",
+    "自定义类型的值运算"
   ]
 }
 */

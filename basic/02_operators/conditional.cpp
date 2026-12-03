@@ -10,10 +10,15 @@
     "conditional"
   ],
   "prerequisites": [
-    "basic.01_values.fundamental_types"
+    "basic.02_operators.comparison",
+    "basic.04_functions.reference_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/operator_other.html"
+  ],
+  "knowledge_points": [
+    "条件运算符选择结果",
+    "同类型左值分支返回引用"
   ]
 }
 */

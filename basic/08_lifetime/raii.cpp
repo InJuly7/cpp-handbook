@@ -10,10 +10,16 @@
     "raii"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.08_lifetime.new_delete",
+    "basic.08_lifetime.destructor"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/raii.html"
+  ],
+  "knowledge_points": [
+    "构造时取得资源",
+    "析构时释放资源",
+    "私有且未定义的拷贝操作限制复制"
   ]
 }
 */

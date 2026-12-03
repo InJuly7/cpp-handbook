@@ -10,10 +10,17 @@
     "array"
   ],
   "prerequisites": [
+    "basic.01_values.constants",
     "basic.03_control_flow.for_loop"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/array.html"
+  ],
+  "knowledge_points": [
+    "定长数组",
+    "部分初始化后的补零",
+    "sizeof 计算元素个数",
+    "下标遍历"
   ]
 }
 */

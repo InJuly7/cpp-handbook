@@ -10,10 +10,17 @@
     "enum_typedef"
   ],
   "prerequisites": [
-    "basic.01_values.variables"
+    "basic.01_values.fundamental_types",
+    "basic.02_operators.conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/enum.html"
+  ],
+  "knowledge_points": [
+    "无作用域枚举",
+    "枚举值递增",
+    "typedef 类型别名",
+    "枚举转整数"
   ]
 }
 */

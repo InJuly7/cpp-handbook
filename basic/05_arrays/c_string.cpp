@@ -10,10 +10,17 @@
     "c_string"
   ],
   "prerequisites": [
-    "basic.03_control_flow.for_loop"
+    "basic.05_arrays.array",
+    "basic.01_values.literals"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/string/byte/strlen.html"
+  ],
+  "knowledge_points": [
+    "可修改字符数组",
+    "末尾零字符",
+    "strlen 与 sizeof",
+    "strcmp 比较内容"
   ]
 }
 */

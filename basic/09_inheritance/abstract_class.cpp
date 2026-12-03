@@ -10,10 +10,16 @@
     "abstract_class"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.09_inheritance.virtual_function"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/abstract_class.html"
+  ],
+  "knowledge_points": [
+    "纯虚函数",
+    "抽象基类接口",
+    "派生类实现",
+    "通过接口调用"
   ]
 }
 */

@@ -10,10 +10,15 @@
     "friend"
   ],
   "prerequisites": [
+    "basic.07_classes.encapsulation",
     "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/friend.html"
+  ],
+  "knowledge_points": [
+    "友元函数声明",
+    "非成员函数访问私有数据"
   ]
 }
 */

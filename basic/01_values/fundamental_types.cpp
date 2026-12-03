@@ -14,6 +14,12 @@
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/types.html"
+  ],
+  "knowledge_points": [
+    "int 与 unsigned int",
+    "double",
+    "char 与 bool",
+    "sizeof(char)"
   ]
 }
 */

@@ -10,10 +10,17 @@
     "destructor"
   ],
   "prerequisites": [
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "basic.04_functions.reference_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/destructor.html"
+  ],
+  "knowledge_points": [
+    "自动对象的作用域",
+    "析构函数",
+    "逆构造顺序析构",
+    "引用记录析构轨迹"
   ]
 }
 */
