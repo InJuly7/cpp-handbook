@@ -1,0 +1,46 @@
+/* demo-meta
+{
+  "id": "basic.08_lifetime.rule_of_three",
+  "title": "资源类的深拷贝",
+  "standard": "c++98",
+  "section": "08_lifetime",
+  "kind": "idiom",
+  "tags": [
+    "lifetime",
+    "rule_of_three"
+  ],
+  "prerequisites": [
+    "basic.07_classes.constructor"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+class OwnedInt {
+    int* value_;
+public:
+    explicit OwnedInt(int value) : value_(new int(value)) {}
+    ~OwnedInt() { delete value_; }
+    OwnedInt(const OwnedInt& other) : value_(new int(*other.value_)) {}
+    OwnedInt& operator=(const OwnedInt& other) {
+        // 单个 int 的赋值也适用于自赋值.
+        *value_ = *other.value_;
+        return *this;
+    }
+    int get() const { return *value_; }
+    void set(int value) { *value_ = value; }
+};
+
+int main() {
+    OwnedInt a(3);
+    OwnedInt b(a);
+    b.set(8);
+    assert(a.get() == 3 && b.get() == 8);
+    a = b;
+    b.set(9);
+    assert(a.get() == 8 && b.get() == 9);
+}

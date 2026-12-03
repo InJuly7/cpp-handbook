@@ -1,0 +1,33 @@
+/* demo-meta
+{
+  "id": "basic.05_arrays.array",
+  "title": "数组初始化与遍历",
+  "standard": "c++98",
+  "section": "05_arrays",
+  "kind": "language",
+  "tags": [
+    "arrays",
+    "array"
+  ],
+  "prerequisites": [
+    "basic.03_control_flow.for_loop"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/array.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <cstddef>
+
+int main() {
+    int values[4] = {2, 4};
+    assert(values[2] == 0 && values[3] == 0);
+    const std::size_t count = sizeof(values) / sizeof(values[0]);
+    int sum = 0;
+    for (std::size_t i = 0; i < count; ++i) {
+        sum += values[i];
+    }
+    assert(count == 4 && sum == 6);
+}

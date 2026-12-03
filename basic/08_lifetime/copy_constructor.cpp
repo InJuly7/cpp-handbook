@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "basic.08_lifetime.copy_constructor",
+  "title": "拷贝构造独立对象",
+  "standard": "c++98",
+  "section": "08_lifetime",
+  "kind": "language",
+  "tags": [
+    "lifetime",
+    "copy_constructor"
+  ],
+  "prerequisites": [
+    "basic.07_classes.constructor"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+class Value {
+    int data_;
+public:
+    explicit Value(int data) : data_(data) {}
+    Value(const Value& other) : data_(other.data_) {}
+    int get() const { return data_; }
+    void set(int data) { data_ = data; }
+};
+
+int main() {
+    Value original(3);
+    Value copy(original);
+    copy.set(8);
+    assert(original.get() == 3 && copy.get() == 8);
+}

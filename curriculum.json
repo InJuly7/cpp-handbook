@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "01_values",
+      "title": "变量与类型",
+      "track": "core",
+      "demos": [
+        "basic.01_values.variables",
+        "basic.01_values.fundamental_types",
+        "basic.01_values.constants",
+        "basic.01_values.scope",
+        "basic.01_values.enum_typedef",
+        "basic.01_values.literals"
+      ]
+    },
+    {
+      "id": "02_operators",
+      "title": "运算与转换",
+      "track": "core",
+      "demos": [
+        "basic.02_operators.arithmetic",
+        "basic.02_operators.comparison",
+        "basic.02_operators.short_circuit",
+        "basic.02_operators.assignment_increment",
+        "basic.02_operators.bitwise",
+        "basic.02_operators.conditional",
+        "basic.02_operators.conversions"
+      ]
+    },
+    {
+      "id": "03_control_flow",
+      "title": "条件与循环",
+      "track": "core",
+      "demos": [
+        "basic.03_control_flow.if_else",
+        "basic.03_control_flow.switch",
+        "basic.03_control_flow.for_loop",
+        "basic.03_control_flow.while_loop",
+        "basic.03_control_flow.do_while",
+        "basic.03_control_flow.break_continue"
+      ]
+    },
+    {
+      "id": "04_functions",
+      "title": "函数",
+      "track": "core",
+      "demos": [
+        "basic.04_functions.value_parameters",
+        "basic.04_functions.reference_parameters",
+        "basic.04_functions.const_reference",
+        "basic.04_functions.default_arguments",
+        "basic.04_functions.overloading",
+        "basic.04_functions.recursion",
+        "basic.04_functions.function_pointer"
+      ]
+    },
+    {
+      "id": "05_arrays",
+      "title": "数组与字符序列",
+      "track": "core",
+      "demos": [
+        "basic.05_arrays.array",
+        "basic.05_arrays.multidimensional",
+        "basic.05_arrays.c_string",
+        "basic.05_arrays.array_parameter"
+      ]
+    },
+    {
+      "id": "06_pointers",
+      "title": "指针",
+      "track": "core",
+      "demos": [
+        "basic.06_pointers.address_dereference",
+        "basic.06_pointers.pointer_const",
+        "basic.06_pointers.pointer_arithmetic",
+        "basic.06_pointers.void_pointer",
+        "basic.06_pointers.pointer_to_pointer"
+      ]
+    },
+    {
+      "id": "07_classes",
+      "title": "结构体与类",
+      "track": "core",
+      "demos": [
+        "basic.07_classes.struct",
+        "basic.07_classes.encapsulation",
+        "basic.07_classes.constructor",
+        "basic.07_classes.const_member",
+        "basic.07_classes.static_member",
+        "basic.07_classes.this_pointer",
+        "basic.07_classes.friend",
+        "basic.07_classes.operator_overload",
+        "basic.07_classes.explicit_conversion"
+      ]
+    },
+    {
+      "id": "08_lifetime",
+      "title": "对象生命周期与资源",
+      "track": "core",
+      "demos": [
+        "basic.08_lifetime.destructor",
+        "basic.08_lifetime.copy_constructor",
+        "basic.08_lifetime.copy_assignment",
+        "basic.08_lifetime.new_delete",
+        "basic.08_lifetime.new_array",
+        "basic.08_lifetime.raii",
+        "basic.08_lifetime.rule_of_three"
+      ]
+    },
+    {
+      "id": "09_inheritance",
+      "title": "继承与多态",
+      "track": "core",
+      "demos": [
+        "basic.09_inheritance.base_class",
+        "basic.09_inheritance.virtual_function",
+        "basic.09_inheritance.abstract_class",
+        "basic.09_inheritance.virtual_destructor",
+        "basic.09_inheritance.dynamic_cast",
+        "basic.09_inheritance.slicing"
+      ]
+    },
+    {
+      "id": "10_templates",
+      "title": "模板",
+      "track": "core",
+      "demos": [
+        "basic.10_templates.function_template",
+        "basic.10_templates.class_template",
+        "basic.10_templates.non_type_parameter",
+        "basic.10_templates.specialization",
+        "basic.10_templates.dependent_typename"
+      ]
+    },
+    {
+      "id": "11_exceptions",
+      "title": "异常",
+      "track": "core",
+      "demos": [
+        "basic.11_exceptions.throw_catch",
+        "basic.11_exceptions.stack_unwinding",
+        "basic.11_exceptions.rethrow"
+      ]
+    },
+    {
+      "id": "12_organization",
+      "title": "命名与预处理",
+      "track": "core",
+      "demos": [
+        "basic.12_organization.namespaces",
+        "basic.12_organization.static_local",
+        "basic.12_organization.preprocessor",
+        "basic.12_organization.inline_function"
+      ]
+    },
+    {
+      "id": "13_strings",
+      "title": "字符串",
+      "track": "core",
+      "demos": [
+        "basic.13_strings.string_operations",
+        "basic.13_strings.string_search",
+        "basic.13_strings.cstring_operations"
+      ]
+    },
+    {
+      "id": "14_containers",
+      "title": "容器",
+      "track": "core",
+      "demos": [
+        "basic.14_containers.vector",
+        "basic.14_containers.deque",
+        "basic.14_containers.list",
+        "basic.14_containers.set",
+        "basic.14_containers.map",
+        "basic.14_containers.multi_containers",
+        "basic.14_containers.stack",
+        "basic.14_containers.queue",
+        "basic.14_containers.priority_queue"
+      ]
+    },
+    {
+      "id": "15_algorithms",
+      "title": "迭代器与算法",
+      "track": "core",
+      "demos": [
+        "basic.15_algorithms.iterator_range",
+        "basic.15_algorithms.reverse_iterator",
+        "basic.15_algorithms.inserter",
+        "basic.15_algorithms.sort_search",
+        "basic.15_algorithms.find_count",
+        "basic.15_algorithms.erase_remove",
+        "basic.15_algorithms.functor_transform",
+        "basic.15_algorithms.unique",
+        "basic.15_algorithms.numeric_algorithms"
+      ]
+    },
+    {
+      "id": "16_utilities",
+      "title": "数值与工具",
+      "track": "core",
+      "demos": [
+        "basic.16_utilities.pair",
+        "basic.16_utilities.numeric_limits",
+        "basic.16_utilities.bitset",
+        "basic.16_utilities.complex",
+        "basic.16_utilities.valarray",
+        "basic.16_utilities.math"
+      ]
+    },
+    {
+      "id": "17_streams",
+      "title": "内存流",
+      "track": "core",
+      "demos": [
+        "basic.17_streams.string_stream",
+        "basic.17_streams.stream_state",
+        "basic.17_streams.getline",
+        "basic.17_streams.formatting"
+      ]
+    },
+    {
+      "id": "18_language_topics",
+      "title": "语言补充专题",
+      "track": "supplement",
+      "demos": [
+        "basic.18_language_topics.union",
+        "basic.18_language_topics.member_pointer",
+        "basic.18_language_topics.const_cast",
+        "basic.18_language_topics.rtti",
+        "basic.18_language_topics.value_initialization",
+        "basic.18_language_topics.mutable"
+      ]
+    },
+    {
+      "id": "19_library_topics",
+      "title": "标准库补充专题",
+      "track": "supplement",
+      "demos": [
+        "basic.19_library_topics.allocator",
+        "basic.19_library_topics.strtol",
+        "basic.19_library_topics.character_classification",
+        "basic.19_library_topics.time_format",
+        "basic.19_library_topics.locale",
+        "basic.19_library_topics.function_adapters"
+      ]
+    }
+  ]
+}

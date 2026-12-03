@@ -1,0 +1,39 @@
+/* demo-meta
+{
+  "id": "basic.08_lifetime.destructor",
+  "title": "作用域结束与析构顺序",
+  "standard": "c++98",
+  "section": "08_lifetime",
+  "kind": "language",
+  "tags": [
+    "lifetime",
+    "destructor"
+  ],
+  "prerequisites": [
+    "basic.07_classes.constructor"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/destructor.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+class Guard {
+    int id_;
+    int& trace_;
+public:
+    Guard(int id, int& trace) : id_(id), trace_(trace) {}
+    ~Guard() { trace_ = trace_ * 10 + id_; }
+};
+
+int main() {
+    int trace = 0;
+    {
+        Guard first(1, trace);
+        Guard second(2, trace);
+        assert(trace == 0);
+    }
+    assert(trace == 21);
+}

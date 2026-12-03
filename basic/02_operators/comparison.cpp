@@ -1,0 +1,31 @@
+/* demo-meta
+{
+  "id": "basic.02_operators.comparison",
+  "title": "比较与逻辑运算",
+  "standard": "c++98",
+  "section": "02_operators",
+  "kind": "language",
+  "tags": [
+    "operators",
+    "comparison"
+  ],
+  "prerequisites": [
+    "basic.01_values.fundamental_types"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/operator_comparison.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+int main() {
+    int score = 80;
+    assert(score == 80);
+    assert(score != 60);
+    assert(score > 60 && score < 90);
+    assert(score >= 80 && score <= 80);
+    assert(score < 60 || score == 80);
+    assert(!(score < 60));
+}

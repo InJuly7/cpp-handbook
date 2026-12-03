@@ -1,0 +1,35 @@
+/* demo-meta
+{
+  "id": "basic.18_language_topics.union",
+  "title": "union 当前活动成员",
+  "standard": "c++98",
+  "section": "18_language_topics",
+  "kind": "language",
+  "tags": [
+    "language_topics",
+    "union"
+  ],
+  "prerequisites": [
+    "basic.07_classes.struct"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/union.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+union Value {
+    int number;
+    double fraction;
+};
+
+int main() {
+    Value value;
+    value.number = 7;
+    assert(value.number == 7);
+    value.fraction = 0.5;
+    assert(value.fraction == 0.5);
+    // 只读取当前活动成员.
+}
