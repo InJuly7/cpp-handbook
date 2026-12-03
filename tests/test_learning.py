@@ -44,7 +44,7 @@ class LearningTests(unittest.TestCase):
         self.learn()
         record = learning.read_records(self.root)[self.demo['id']]
         self.assertEqual(record['learned_at'], '12-03 09:05')
-        self.assertIn('[x] 已学习', self.table())
+        self.assertIn('\u2705', self.table())
         self.assertIn('](basic/values/value.cpp)', self.table())
         self.assertNotIn('2026', self.table())
         self.assertEqual(original, self.path.read_bytes())
@@ -54,12 +54,12 @@ class LearningTests(unittest.TestCase):
         old = learning.read_records(self.root)
         self.path.write_text(self.path.read_text() + '// changed\n')
         learning.refresh(root=self.root)
-        self.assertIn('[ ] 待复习', self.table())
-        self.assertNotIn('[x] 已学习', self.table())
+        self.assertIn('\U0001f504', self.table())
+        self.assertNotIn('value.cpp) \u2705', self.table())
         self.assertEqual(old, learning.read_records(self.root))
         self.now = datetime(2027, 1, 2, 10, 30)
         self.learn()
-        self.assertIn('[x] 已学习', self.table())
+        self.assertIn('\u2705', self.table())
         self.assertIn('01-02 10:30', self.table())
 
     def test_index_and_check_refresh_changed_progress(self):
@@ -68,11 +68,11 @@ class LearningTests(unittest.TestCase):
         with redirect_stdout(StringIO()):
             handbook.index_or_check('index', self.root)
             handbook.index_or_check('check', self.root)
-        self.assertIn('[ ] 待复习', self.table())
+        self.assertIn('\U0001f504', self.table())
 
     def test_unlearned_progress_has_no_confirmation_side_effect(self):
         learning.refresh(root=self.root)
-        self.assertIn('[ ] 未学习', self.table())
+        self.assertIn('\u2b1c', self.table())
         self.assertFalse((learning.directory(self.root) / 'progress.json').exists())
 
     def test_tree_lists_basic_before_advanced_and_every_demo_once(self):
@@ -89,12 +89,12 @@ class LearningTests(unittest.TestCase):
 
     def test_learning_immediately_updates_matching_table_row(self):
         learning.refresh(root=self.root)
-        self.assertIn('[ ] 未学习', self.table())
+        self.assertIn('\u2b1c', self.table())
         self.learn()
         row = next(line for line in self.table().splitlines() if '[value.cpp]' in line)
         self.assertTrue(row.startswith('    - [value.cpp]'))
-        self.assertIn('[x] 已学习 12-03 09:05', row)
-        self.assertNotIn('[ ] 未学习', self.table())
+        self.assertIn('\u2705 12-03 09:05', row)
+        self.assertNotIn('value.cpp) \u2b1c', self.table())
 
     def test_directory_is_shown_once_for_multiple_demos(self):
         demo = dict(self.demo, path='basic/values/value.cpp')
@@ -112,7 +112,7 @@ class LearningTests(unittest.TestCase):
         learning.refresh(root=self.root)
         self.assertFalse(legacy.exists())
         self.assertEqual(before, learning.read_records(self.root))
-        self.assertIn('[x] 已学习', self.table())
+        self.assertIn('\u2705', self.table())
 
     def test_selection_by_id_path_filename_and_absolute_path(self):
         demos = handbook.collect(self.root)
@@ -134,7 +134,7 @@ class LearningTests(unittest.TestCase):
         self.path.rename(moved)
         demo = dict(self.demo, path='basic/other/value.cpp')
         rendered = learning.render([demo], learning.read_records(self.root), self.root)
-        self.assertIn('[x] 已学习', rendered)
+        self.assertIn('\u2705', rendered)
 
     def test_corrupt_records_are_preserved(self):
         path = learning.directory(self.root) / 'progress.json'
@@ -160,7 +160,7 @@ class LearningTests(unittest.TestCase):
         self.path.write_text(self.path.read_text() + '// changed via CLI test\n')
         indexed = run('handbook.py', 'index')
         self.assertEqual(indexed.returncode, 0, indexed.stderr)
-        self.assertIn('[ ] 待复习', self.table())
+        self.assertIn('\U0001f504', self.table())
         path = learning.directory(self.root) / 'progress.json'
         path.write_text('{broken')
         checked = run('handbook.py', 'check')
