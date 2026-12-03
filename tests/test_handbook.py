@@ -12,7 +12,9 @@ from tools import handbook
 
 class HandbookTests(unittest.TestCase):
     def setUp(self):
-        self.directory = tempfile.TemporaryDirectory()
+        output = Path(__file__).resolve().parents[1] / 'codex-output' / 'tests'
+        output.mkdir(parents=True, exist_ok=True)
+        self.directory = tempfile.TemporaryDirectory(dir=output)
         self.addCleanup(self.directory.cleanup)
         self.root = Path(self.directory.name)
         self.path = self.root / 'basic' / '01_values' / 'value.cpp'

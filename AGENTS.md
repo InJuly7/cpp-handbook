@@ -10,3 +10,11 @@
 - 学习顺序和知识领域相互独立; 同一领域可跨基础与高级部分, 避免复制同一 demo.
 - 修改后执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`, 并用 GCC 和 Clang 的严格标准模式运行所有受影响示例. 完整基础区交付时运行全部示例.
 - 优先使用仓库技能 `.agents/skills/cpp-handbook-maintainer/SKILL.md` 处理后续学习与维护请求.
+
+# 文件存放规则
+
+- Codex 生成的分析文档, 报告, 临时脚本, 测试输出及其他辅助文件统一放在项目根目录的 `codex-output/`, 可按任务建立子目录.
+- 运行工具时显式指定输出目录, 默认输出位置使用 `codex-output/`.
+- 修改现有项目文件时在原位置修改; 正式功能新增的源码和配置按项目结构存放.
+- 用户明确指定输出路径时, 使用用户指定的路径.
+- `codex-output/` 仅在本地保留, 由 Git 忽略; 提交内容包含正式项目文件.

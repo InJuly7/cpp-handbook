@@ -5,6 +5,8 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
 
 # C++ handbook 维护
 
+分析文档, 报告, 临时脚本和测试输出放在根目录 `codex-output/` 的任务子目录, 仅在本地保留. 运行工具时显式指定输出目录. 现有项目文件原位修改, 正式源码和配置按项目结构存放; 用户指定路径优先.
+
 1. 读取仓库 `AGENTS.md`, `curriculum.json` 和相关 demo. 按本次学习问题选一个明确主题, 查阅具体 cppreference 页面确认引入版本.
 
 2. 按文件实际所需的最高标准分类, 同步目录和 `standard` 元信息:

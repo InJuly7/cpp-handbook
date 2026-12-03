@@ -272,7 +272,9 @@ def run_demos(demos, args, root=ROOT):
         raise HandbookError('no demos match the requested selection')
     if not shutil.which(args.compiler):
         raise HandbookError(f'compiler unavailable: {args.compiler}')
-    with tempfile.TemporaryDirectory(prefix='cpp-handbook-') as directory:
+    output = Path(getattr(args, 'output_dir', None) or root / 'codex-output' / 'runs').resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='cpp-handbook-', dir=output) as directory:
         for number, demo in enumerate(selected):
             executable = Path(directory) / f'demo-{number}'
             command = [args.compiler, '-std=' + demo['standard'], '-Wall', '-Wextra',
@@ -304,6 +306,7 @@ def main():
     parser.add_argument('--area', choices=('basic', 'advanced'))
     parser.add_argument('--standard', choices=STANDARDS)
     parser.add_argument('--sanitize', action='store_true')
+    parser.add_argument('--output-dir', type=Path, default=ROOT / 'codex-output' / 'runs')
     args = parser.parse_args()
     try:
         demos = index_or_check('check' if args.command == 'run' else args.command)

@@ -13,17 +13,17 @@
 python3 tools/handbook.py index
 python3 tools/handbook.py check
 python3 -m unittest discover -s tests
-python3 tools/handbook.py run --compiler g++
-python3 tools/handbook.py run --compiler clang++
-python3 tools/handbook.py run --compiler clang++ --sanitize
-python3 tools/handbook.py run --area advanced --compiler g++
-python3 tools/handbook.py run --standard c++17 --compiler clang++
-python3 tools/handbook.py run --section 03_control_flow
-python3 tools/handbook.py run --id basic.03_control_flow.for_loop
+python3 tools/handbook.py run --compiler g++ --output-dir codex-output/runs
+python3 tools/handbook.py run --compiler clang++ --output-dir codex-output/runs
+python3 tools/handbook.py run --compiler clang++ --sanitize --output-dir codex-output/runs
+python3 tools/handbook.py run --area advanced --compiler g++ --output-dir codex-output/runs
+python3 tools/handbook.py run --standard c++17 --compiler clang++ --output-dir codex-output/runs
+python3 tools/handbook.py run --section 03_control_flow --output-dir codex-output/runs
+python3 tools/handbook.py run --id basic.03_control_flow.for_loop --output-dir codex-output/runs
 ```
 
-单文件编译: `g++ -std=c++98 -Wall -Wextra -Werror -pedantic-errors basic/03_control_flow/for_loop.cpp -o /tmp/demo`, 然后运行 `/tmp/demo`. 编译标准取自文件元信息, 保持断言启用.
+单文件编译: `mkdir -p codex-output/manual`, 然后执行 `g++ -std=c++98 -Wall -Wextra -Werror -pedantic-errors basic/03_control_flow/for_loop.cpp -o codex-output/manual/demo`, 再运行 `codex-output/manual/demo`. 编译标准取自文件元信息, 保持断言启用.
 
 所有 CPP 变更通过 `codex/` 分支提交 PR. CI 检查元信息, 行数, 半角符号, 索引与基础清单, 并用 GCC, Clang 和 ASan/UBSan 编译运行示例. 默认分支的 PR 限制由仓库管理员在 GitHub Rulesets 中配置.
 
-[源码知识点检索记录](reports/README.md)保存参考源码的检索范围与主题线索. 学习内容从[高级主题](advanced/README.md)进入.
+分析文档, 报告和测试产物存放在本地 `codex-output/`. 源码检索命令使用 `--output codex-output/source-review/source_features.json` 指定报告路径. 学习内容从[高级主题](advanced/README.md)进入.

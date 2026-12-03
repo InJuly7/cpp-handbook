@@ -199,7 +199,7 @@ def report_readme(report, index, output_directory):
                     f'`{source_position}` | {links} |')
     rows += ['', '本次 C++20, C++23 和 C++26 规则均无命中. 已有基础知识通过 demo 的先修链接复用.', '',
              '重新检索: `python3 tools/scan_cpp_features.py cutlass --index index.json '
-             '--output reports/source_features.json`.', '']
+             '--output codex-output/source-review/source_features.json`.', '']
     return '\n'.join(rows)
 
 
