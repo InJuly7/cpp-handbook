@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.decltype",
+  "title": "decltype 与表达式类型",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "decltype"
+  ],
+  "knowledge_points": [
+    "decltype 查询类型",
+    " 未加括号的名字保留声明类型",
+    " 左值表达式产生引用类型"
+  ],
+  "prerequisites": [
+    "basic.04_functions.reference_parameters"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/decltype.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+int main() {
+    int value = 3;
+    decltype(value) copy = value;
+    decltype((value)) alias = value;
+    static_assert(std::is_same<decltype(copy), int>::value, "declared type");
+    static_assert(std::is_same<decltype(alias), int&>::value, "lvalue expression");
+    alias = 8;
+    assert(value == 8 && copy == 3);
+}

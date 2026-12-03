@@ -5,6 +5,8 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
 
 # C++ handbook 维护
 
+分析文档, 报告, 临时脚本和测试输出放在根目录 `codex-output/` 的任务子目录, 仅在本地保留. 运行工具时显式指定输出目录. 现有项目文件原位修改, 正式源码和配置按项目结构存放; 用户指定路径优先.
+
 1. 读取仓库 `AGENTS.md`, `curriculum.json` 和相关 demo. 按本次学习问题选一个明确主题, 查阅具体 cppreference 页面确认引入版本.
 
 2. 按文件实际所需的最高标准分类, 同步目录和 `standard` 元信息:
@@ -21,7 +23,7 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
 4. 维护元信息与学习导览:
    - 顶部 `demo-meta` JSON 包含 id, title, standard, section, kind, tags, knowledge_points, prerequisites, references. id 使用 `basic.<section>.<filename>` 或 `advanced.<section>.<filename>`, 保持稳定.
    - knowledge_points 列出代码实际展示的小知识点, prerequisites 引用具体先修 CPP 的稳定 id, references 指向实际查阅的具体 cppreference 页面.
-   - `curriculum.json` 保存基础学习顺序与章节 summary. 用工具生成 `basic/README.md` 章节导览, 各主题 `README.md` 和 `index.json`. 主题 README 列出 demo, 小知识点和先修 .cpp 链接.
+   - `curriculum.json` 和 `advanced/curriculum.json` 保存学习顺序与章节 summary. 用工具生成基础与高级导览, 各标准和主题的 `README.md` 及 `index.json`. 主题 README 列出 demo, 小知识点和先修 .cpp 链接.
 
 5. 验证后通过 `codex/` 分支向 `https://github.com/InJuly7/cpp-handbook` 提交 PR. 任何新增 CPP 的请求都走此流程, 包括学习特性, 理解概念和整理示例; 修改或移动 demo 也一样. 不直接推送默认分支, 不自行合并 PR.
    - 执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`.

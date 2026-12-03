@@ -1,0 +1,39 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.type_aliases",
+  "title": "using 与别名模板",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "type_aliases"
+  ],
+  "knowledge_points": [
+    "using 定义类型别名",
+    " 别名模板接收类型参数",
+    " 别名保持原类型身份"
+  ],
+  "prerequisites": [
+    "basic.01_values.enum_typedef",
+    "basic.10_templates.class_template"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/type_alias.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <vector>
+#include <type_traits>
+
+using Count = unsigned int;
+template<class T>
+using Sequence = std::vector<T>;
+int main() {
+    Sequence<int> values(3, 7);
+    Count count = 3;
+    static_assert(std::is_same<Sequence<int>, std::vector<int>>::value, "same type");
+    assert(values.size() == count && values[0] == 7);
+}

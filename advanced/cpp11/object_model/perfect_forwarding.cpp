@@ -1,0 +1,38 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.perfect_forwarding",
+  "title": "完美转发保持值类别",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "perfect_forwarding"
+  ],
+  "knowledge_points": [
+    "转发引用接收实参",
+    " std::forward 保留左值与右值",
+    " 重载验证转发结果"
+  ],
+  "prerequisites": [
+    "advanced.object_model.forwarding_references",
+    "basic.04_functions.overloading"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/utility/forward.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <utility>
+
+int category(int&) { return 1; }
+int category(int&&) { return 2; }
+template<class T>
+int relay(T&& value) { return category(std::forward<T>(value)); }
+int main() {
+    int value = 3;
+    assert(relay(value) == 1);
+    assert(relay(3) == 2);
+}

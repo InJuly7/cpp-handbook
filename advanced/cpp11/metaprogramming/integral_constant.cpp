@@ -1,0 +1,38 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.integral_constant",
+  "title": "integral_constant 把值编码为类型",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "integral_constant"
+  ],
+  "knowledge_points": [
+    "value 暴露编译期常量",
+    " 不同常量形成不同类型",
+    " 用 true_type 与 false_type 做标签分派"
+  ],
+  "prerequisites": [
+    "advanced.type_system.type_aliases",
+    "basic.04_functions.overloading"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/types/integral_constant.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+int select(std::true_type) { return 1; }
+int select(std::false_type) { return 2; }
+int main() {
+    using Count = std::integral_constant<int, 3>;
+    static_assert(Count::value == 3, "encoded constant");
+    static_assert(!std::is_same<Count, std::integral_constant<int, 4>>::value, "distinct types");
+    assert(select(std::true_type{}) == 1);
+    assert(select(std::false_type{}) == 2);
+}

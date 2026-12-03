@@ -1,0 +1,41 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.explicit_conversion",
+  "title": "显式类型转换函数",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "explicit_conversion"
+  ],
+  "knowledge_points": [
+    "explicit operator bool",
+    " 条件上下文转换",
+    " 显式 static_cast 转换"
+  ],
+  "prerequisites": [
+    "basic.07_classes.explicit_conversion"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/explicit.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+class Flag {
+    bool value_;
+public:
+    explicit Flag(bool value) : value_(value) {}
+    explicit operator bool() const { return value_; }
+};
+int main() {
+    Flag flag(true);
+    bool entered = false;
+    if (flag) { entered = true; }
+    static_assert(!std::is_convertible<Flag, bool>::value, "explicit conversion");
+    assert(entered && static_cast<bool>(flag));
+}

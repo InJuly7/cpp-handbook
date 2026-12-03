@@ -2,6 +2,1722 @@
   "version": 1,
   "demos": [
     {
+      "id": "advanced.constant_evaluation.constexpr_function",
+      "title": "constexpr 常量与函数",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "constexpr_function"
+      ],
+      "knowledge_points": [
+        "constexpr 变量",
+        " 单返回语句的 constexpr 函数",
+        " 同一函数也接收运行时值"
+      ],
+      "prerequisites": [
+        "basic.01_values.constants",
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constexpr.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/constexpr_function.cpp",
+      "lines": 36
+    },
+    {
+      "id": "advanced.constant_evaluation.static_assert",
+      "title": "static_assert 编译期断言",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "static_assert"
+      ],
+      "knowledge_points": [
+        "常量表达式断言",
+        " 类型条件断言",
+        " 诊断消息"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.type_traits",
+        "basic.10_templates.non_type_parameter"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/static_assert.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/static_assert.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.constant_evaluation.user_literals",
+      "title": "用户定义字面量",
+      "standard": "c++11",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "user_literals"
+      ],
+      "knowledge_points": [
+        "以下划线开头的自定义后缀",
+        " 整数字面量参数",
+        " constexpr 单位转换"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/user_literal.html"
+      ],
+      "path": "advanced/cpp11/constant_evaluation/user_literals.cpp",
+      "lines": 34
+    },
+    {
+      "id": "advanced.lambdas.lambda_captures",
+      "title": "Lambda 捕获与可变闭包",
+      "standard": "c++11",
+      "section": "lambdas",
+      "kind": "language",
+      "tags": [
+        "lambdas",
+        "lambda_captures"
+      ],
+      "knowledge_points": [
+        "按值捕获保存快照",
+        " 按引用捕获修改外部变量",
+        " mutable 修改闭包内部副本"
+      ],
+      "prerequisites": [
+        "advanced.type_system.auto_deduction",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/lambda.html"
+      ],
+      "path": "advanced/cpp11/lambdas/lambda_captures.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.library.duration",
+      "title": "chrono 时长与单位转换",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "duration"
+      ],
+      "knowledge_points": [
+        "duration 的计数与周期",
+        " duration_cast 转换单位",
+        " 时长加法",
+        " 整数单位转换截断"
+      ],
+      "prerequisites": [
+        "basic.02_operators.conversions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/chrono/duration.html"
+      ],
+      "path": "advanced/cpp11/library/duration.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.library.mutex",
+      "title": "互斥量与作用域锁",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "mutex"
+      ],
+      "knowledge_points": [
+        "lock_guard 作用域管理互斥量",
+        " unique_lock 查询所有权",
+        " 显式解锁"
+      ],
+      "prerequisites": [
+        "basic.08_lifetime.raii"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/thread/mutex.html"
+      ],
+      "path": "advanced/cpp11/library/mutex.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.library.random_engine",
+      "title": "随机引擎与分布",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "random_engine"
+      ],
+      "knowledge_points": [
+        "固定种子创建引擎",
+        " 相同引擎状态产生相同序列",
+        " 整数分布的闭区间边界"
+      ],
+      "prerequisites": [
+        "advanced.type_system.auto_deduction",
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/numeric/random.html"
+      ],
+      "path": "advanced/cpp11/library/random_engine.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.library.std_array",
+      "title": "array 固定大小容器",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "std_array"
+      ],
+      "knowledge_points": [
+        "固定元素数量",
+        " 双层花括号初始化",
+        " size 与 at 访问",
+        " 与原生数组的类型区别"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.array"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/array.html"
+      ],
+      "path": "advanced/cpp11/library/std_array.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.library.std_function",
+      "title": "function 保存可调用对象",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "std_function"
+      ],
+      "knowledge_points": [
+        "保存普通函数",
+        " 保存捕获 Lambda",
+        " 重新绑定可调用对象",
+        " 检查空包装器"
+      ],
+      "prerequisites": [
+        "advanced.lambdas.lambda_captures",
+        "basic.04_functions.function_pointer"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/functional/function.html"
+      ],
+      "path": "advanced/cpp11/library/std_function.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.library.std_tuple",
+      "title": "tuple 异构值与解包",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "std_tuple"
+      ],
+      "knowledge_points": [
+        "make_tuple 创建异构值",
+        " get 按索引访问",
+        " tuple_size 查询元素数",
+        " tie 赋值到已有变量"
+      ],
+      "prerequisites": [
+        "basic.16_utilities.pair",
+        "advanced.type_system.decltype"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/tuple.html"
+      ],
+      "path": "advanced/cpp11/library/std_tuple.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.library.string_conversions",
+      "title": "字符串与数值转换",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "string_conversions"
+      ],
+      "knowledge_points": [
+        "to_string 创建十进制字符串",
+        " stoi 解析前缀并报告位置",
+        " 非法输入的异常"
+      ],
+      "prerequisites": [
+        "basic.13_strings.string_operations",
+        "basic.11_exceptions.throw_catch"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/string/basic_string/stol.html"
+      ],
+      "path": "advanced/cpp11/library/string_conversions.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.library.unique_ptr",
+      "title": "unique_ptr 独占资源",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "unique_ptr"
+      ],
+      "knowledge_points": [
+        "独占所有权",
+        " std::move 转移所有权",
+        " reset 释放并替换资源",
+        " release 移交原始指针"
+      ],
+      "prerequisites": [
+        "advanced.object_model.move_semantics",
+        "basic.08_lifetime.raii"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+      ],
+      "path": "advanced/cpp11/library/unique_ptr.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.library.unordered_containers",
+      "title": "无序关联容器",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "unordered_containers"
+      ],
+      "knowledge_points": [
+        "unordered_map 的键值访问",
+        " unordered_set 去重",
+        " find 与 count",
+        " 按键验证结果"
+      ],
+      "prerequisites": [
+        "basic.14_containers.map",
+        "advanced.type_system.list_initialization"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/container/unordered_map.html"
+      ],
+      "path": "advanced/cpp11/library/unordered_containers.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.metaprogramming.conditional_type",
+      "title": "conditional 编译期选择类型",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "conditional_type"
+      ],
+      "knowledge_points": [
+        "布尔条件选择两种类型",
+        " 通过 type 取得结果",
+        " 验证两个选择分支"
+      ],
+      "prerequisites": [
+        "advanced.type_system.type_aliases",
+        "advanced.metaprogramming.type_traits"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/conditional.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/conditional_type.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.metaprogramming.declval",
+      "title": "declval 用于未求值表达式",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "declval"
+      ],
+      "knowledge_points": [
+        "为不可默认构造类型生成表达式",
+        " decltype 查询成员调用结果",
+        " declval 只用于未求值上下文"
+      ],
+      "prerequisites": [
+        "advanced.type_system.decltype",
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/declval.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/declval.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.metaprogramming.enable_if",
+      "title": "enable_if 与条件重载",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "enable_if"
+      ],
+      "knowledge_points": [
+        "根据类型条件生成返回类型",
+        " 替换失败移除候选",
+        " 选择整数或浮点重载"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.type_traits",
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/enable_if.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/enable_if.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.metaprogramming.expression_sfinae",
+      "title": "表达式 SFINAE 检测成员",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "expression_sfinae"
+      ],
+      "knowledge_points": [
+        "decltype 检查成员表达式",
+        " 有效表达式保留候选",
+        " 省略号重载提供回退"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.declval",
+        "advanced.type_system.trailing_return",
+        "advanced.metaprogramming.integral_constant"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/sfinae.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/expression_sfinae.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.metaprogramming.integral_constant",
+      "title": "integral_constant 把值编码为类型",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "integral_constant"
+      ],
+      "knowledge_points": [
+        "value 暴露编译期常量",
+        " 不同常量形成不同类型",
+        " 用 true_type 与 false_type 做标签分派"
+      ],
+      "prerequisites": [
+        "advanced.type_system.type_aliases",
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/integral_constant.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/integral_constant.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.metaprogramming.pack_expansion",
+      "title": "参数包展开",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "pack_expansion"
+      ],
+      "knowledge_points": [
+        "函数参数包",
+        " 在初始化列表中展开表达式",
+        " 展开结果构造标准数组"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.variadic_templates",
+        "advanced.library.std_array"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/pack_expansion.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.metaprogramming.type_traits",
+      "title": "标准类型萃取",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "type_traits"
+      ],
+      "knowledge_points": [
+        "类型条件的 value",
+        " remove_reference 去掉引用",
+        " decay 将数组类型退化为指针"
+      ],
+      "prerequisites": [
+        "advanced.type_system.type_aliases",
+        "basic.10_templates.dependent_typename"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/is_same.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/type_traits.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.metaprogramming.variadic_templates",
+      "title": "可变参数模板与参数包大小",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "variadic_templates",
+        "sizeof_pack"
+      ],
+      "knowledge_points": [
+        "类型参数包",
+        " sizeof... 查询包大小",
+        " 空包与多个类型实例化"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/variadic_templates.cpp",
+      "lines": 34
+    },
+    {
+      "id": "advanced.object_model.default_member_initializers",
+      "title": "默认成员初始化器",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "default_member_initializers"
+      ],
+      "knowledge_points": [
+        "在成员声明处提供初始值",
+        " 构造函数初始化列表覆盖默认值",
+        " 默认值用于其余成员"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor",
+        "advanced.object_model.defaulted_functions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/data_members.html"
+      ],
+      "path": "advanced/cpp11/object_model/default_member_initializers.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.object_model.defaulted_functions",
+      "title": "显式默认特殊成员函数",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "defaulted_functions"
+      ],
+      "knowledge_points": [
+        "= default 请求默认实现",
+        " 默认构造",
+        " 默认拷贝构造与赋值"
+      ],
+      "prerequisites": [
+        "basic.08_lifetime.copy_constructor",
+        "basic.08_lifetime.copy_assignment",
+        "advanced.type_system.list_initialization"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/default_constructor.html"
+      ],
+      "path": "advanced/cpp11/object_model/defaulted_functions.cpp",
+      "lines": 43
+    },
+    {
+      "id": "advanced.object_model.delegating_constructors",
+      "title": "委托构造函数",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "delegating_constructors"
+      ],
+      "knowledge_points": [
+        "同类构造函数委托",
+        " 目标构造函数先初始化",
+        " 统一默认参数状态"
+      ],
+      "prerequisites": [
+        "basic.07_classes.constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/initializer_list.html"
+      ],
+      "path": "advanced/cpp11/object_model/delegating_constructors.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.object_model.deleted_functions",
+      "title": "删除函数限制接口",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "deleted_functions"
+      ],
+      "knowledge_points": [
+        "= delete 声明不可用操作",
+        " 禁止拷贝",
+        " 类型萃取检查可构造性"
+      ],
+      "prerequisites": [
+        "advanced.object_model.defaulted_functions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/function.html"
+      ],
+      "path": "advanced/cpp11/object_model/deleted_functions.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.object_model.explicit_conversion",
+      "title": "显式类型转换函数",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "explicit_conversion"
+      ],
+      "knowledge_points": [
+        "explicit operator bool",
+        " 条件上下文转换",
+        " 显式 static_cast 转换"
+      ],
+      "prerequisites": [
+        "basic.07_classes.explicit_conversion"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/explicit.html"
+      ],
+      "path": "advanced/cpp11/object_model/explicit_conversion.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.object_model.forwarding_references",
+      "title": "转发引用与引用折叠",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "forwarding_references"
+      ],
+      "knowledge_points": [
+        "T&& 接收左值与右值",
+        " 左值实参推导 T 为引用",
+        " 引用折叠保持左值"
+      ],
+      "prerequisites": [
+        "basic.10_templates.function_template",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html"
+      ],
+      "path": "advanced/cpp11/object_model/forwarding_references.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.object_model.inherited_constructors",
+      "title": "继承构造函数",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "inherited_constructors"
+      ],
+      "knowledge_points": [
+        "using Base::Base",
+        " 复用基类带参构造",
+        " 访问构造后的基类状态"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.base_class"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/using_declaration.html"
+      ],
+      "path": "advanced/cpp11/object_model/inherited_constructors.cpp",
+      "lines": 36
+    },
+    {
+      "id": "advanced.object_model.move_semantics",
+      "title": "移动与有效的移后对象",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "move_semantics"
+      ],
+      "knowledge_points": [
+        "std::move 转为右值表达式",
+        " 移动构造标准容器",
+        " 重新赋值后使用移后对象"
+      ],
+      "prerequisites": [
+        "advanced.type_system.list_initialization",
+        "basic.08_lifetime.copy_constructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/move.html"
+      ],
+      "path": "advanced/cpp11/object_model/move_semantics.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.object_model.noexcept",
+      "title": "noexcept 说明与查询",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "noexcept"
+      ],
+      "knowledge_points": [
+        "noexcept 声明不抛出",
+        " noexcept 表达式查询",
+        " 根据被调用函数传播异常说明"
+      ],
+      "prerequisites": [
+        "basic.04_functions.function_pointer"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/noexcept_spec.html"
+      ],
+      "path": "advanced/cpp11/object_model/noexcept.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.object_model.override_final",
+      "title": "override 与 final",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "override_final"
+      ],
+      "knowledge_points": [
+        "override 检查虚函数重写",
+        " final 结束继承",
+        " 基类引用的动态分派"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.virtual_function",
+        "advanced.object_model.defaulted_functions"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/virtual.html"
+      ],
+      "path": "advanced/cpp11/object_model/override_final.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.object_model.perfect_forwarding",
+      "title": "完美转发保持值类别",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "perfect_forwarding"
+      ],
+      "knowledge_points": [
+        "转发引用接收实参",
+        " std::forward 保留左值与右值",
+        " 重载验证转发结果"
+      ],
+      "prerequisites": [
+        "advanced.object_model.forwarding_references",
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/forward.html"
+      ],
+      "path": "advanced/cpp11/object_model/perfect_forwarding.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.object_model.thread_local",
+      "title": "thread_local 线程独立状态",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "thread_local"
+      ],
+      "knowledge_points": [
+        "每个线程单独初始化",
+        " 线程内状态跨调用保留",
+        " join 后验证线程间隔离"
+      ],
+      "prerequisites": [
+        "advanced.lambdas.lambda_captures",
+        "basic.12_organization.static_local"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/storage_duration.html"
+      ],
+      "path": "advanced/cpp11/object_model/thread_local.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.type_system.alignment",
+      "title": "alignas 与 alignof",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "alignment"
+      ],
+      "knowledge_points": [
+        "alignas 指定对齐要求",
+        " alignof 查询对齐要求",
+        " 使用另一类型的对齐要求"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/alignas.html"
+      ],
+      "path": "advanced/cpp11/type_system/alignment.cpp",
+      "lines": 33
+    },
+    {
+      "id": "advanced.type_system.auto_deduction",
+      "title": "auto 类型推导",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "auto_deduction"
+      ],
+      "knowledge_points": [
+        "auto 按初始化表达式推导",
+        " 按值推导去掉顶层 const",
+        " auto& 保留引用"
+      ],
+      "prerequisites": [
+        "basic.01_values.constants",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/auto.html"
+      ],
+      "path": "advanced/cpp11/type_system/auto_deduction.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.type_system.decltype",
+      "title": "decltype 与表达式类型",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "decltype"
+      ],
+      "knowledge_points": [
+        "decltype 查询类型",
+        " 未加括号的名字保留声明类型",
+        " 左值表达式产生引用类型"
+      ],
+      "prerequisites": [
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/decltype.html"
+      ],
+      "path": "advanced/cpp11/type_system/decltype.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.type_system.initializer_list",
+      "title": "initializer_list 列表参数",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "initializer_list"
+      ],
+      "knowledge_points": [
+        "接收花括号元素序列",
+        " 遍历只读元素",
+        " 空列表的累计结果"
+      ],
+      "prerequisites": [
+        "advanced.type_system.list_initialization",
+        "advanced.type_system.range_for"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/initializer_list.html"
+      ],
+      "path": "advanced/cpp11/type_system/initializer_list.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.type_system.list_initialization",
+      "title": "列表初始化",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "list_initialization"
+      ],
+      "knowledge_points": [
+        "花括号初始化标量",
+        " 空列表零初始化",
+        " 花括号初始化聚合",
+        " 收窄转换的编译边界"
+      ],
+      "prerequisites": [
+        "basic.07_classes.struct"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/list_initialization.html"
+      ],
+      "path": "advanced/cpp11/type_system/list_initialization.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.type_system.nullptr",
+      "title": "nullptr 与空指针重载",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "nullptr"
+      ],
+      "knowledge_points": [
+        "nullptr_t 独立类型",
+        " 隐式转换为对象指针",
+        " 与整数 0 的重载差异"
+      ],
+      "prerequisites": [
+        "basic.06_pointers.address_dereference",
+        "basic.04_functions.overloading"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/nullptr.html"
+      ],
+      "path": "advanced/cpp11/type_system/nullptr.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.type_system.range_for",
+      "title": "范围 for 循环",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "range_for"
+      ],
+      "knowledge_points": [
+        "按值遍历复制元素",
+        " 引用遍历修改元素",
+        " const 引用遍历只读元素"
+      ],
+      "prerequisites": [
+        "basic.05_arrays.array",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/range-for.html"
+      ],
+      "path": "advanced/cpp11/type_system/range_for.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.type_system.scoped_enums",
+      "title": "枚举类与底层类型",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "scoped_enums"
+      ],
+      "knowledge_points": [
+        "enum class 限定枚举名",
+        " 显式选择底层整数类型",
+        " 显式转换取得整数值"
+      ],
+      "prerequisites": [
+        "basic.01_values.enum_typedef"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/enum.html"
+      ],
+      "path": "advanced/cpp11/type_system/scoped_enums.cpp",
+      "lines": 35
+    },
+    {
+      "id": "advanced.type_system.trailing_return",
+      "title": "尾置返回类型",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "trailing_return"
+      ],
+      "knowledge_points": [
+        "auto 占位返回类型",
+        " 箭头后的返回类型",
+        " 在 decltype 中使用形参名"
+      ],
+      "prerequisites": [
+        "advanced.type_system.decltype",
+        "basic.10_templates.function_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/function.html"
+      ],
+      "path": "advanced/cpp11/type_system/trailing_return.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.type_system.type_aliases",
+      "title": "using 与别名模板",
+      "standard": "c++11",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "type_aliases"
+      ],
+      "knowledge_points": [
+        "using 定义类型别名",
+        " 别名模板接收类型参数",
+        " 别名保持原类型身份"
+      ],
+      "prerequisites": [
+        "basic.01_values.enum_typedef",
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/type_alias.html"
+      ],
+      "path": "advanced/cpp11/type_system/type_aliases.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.attributes.deprecated_attribute",
+      "title": "deprecated 标记弃用接口",
+      "standard": "c++14",
+      "section": "attributes",
+      "kind": "language",
+      "tags": [
+        "attributes",
+        "deprecated_attribute"
+      ],
+      "knowledge_points": [
+        "deprecated 声明",
+        " 附带迁移消息",
+        " 使用替代接口"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/attributes/deprecated.html"
+      ],
+      "path": "advanced/cpp14/attributes/deprecated_attribute.cpp",
+      "lines": 33
+    },
+    {
+      "id": "advanced.constant_evaluation.binary_literals",
+      "title": "二进制字面量",
+      "standard": "c++14",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "binary_literals"
+      ],
+      "knowledge_points": [
+        "0b 前缀",
+        " 二进制位掩码",
+        " 字面量与移位表达式的对应"
+      ],
+      "prerequisites": [
+        "basic.02_operators.bitwise"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/integer_literal.html"
+      ],
+      "path": "advanced/cpp14/constant_evaluation/binary_literals.cpp",
+      "lines": 35
+    },
+    {
+      "id": "advanced.constant_evaluation.digit_separators",
+      "title": "数字分隔符",
+      "standard": "c++14",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "digit_separators"
+      ],
+      "knowledge_points": [
+        "单引号分隔数字",
+        " 十进制分组",
+        " 十六进制分组",
+        " 分隔符保持数值不变"
+      ],
+      "prerequisites": [
+        "basic.01_values.literals"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/integer_literal.html"
+      ],
+      "path": "advanced/cpp14/constant_evaluation/digit_separators.cpp",
+      "lines": 34
+    },
+    {
+      "id": "advanced.constant_evaluation.relaxed_constexpr",
+      "title": "constexpr 函数中的循环",
+      "standard": "c++14",
+      "section": "constant_evaluation",
+      "kind": "language",
+      "tags": [
+        "constant_evaluation",
+        "relaxed_constexpr"
+      ],
+      "knowledge_points": [
+        "局部变量参与编译期计算",
+        " 循环更新状态",
+        " 编译期与运行期复用函数"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.constexpr_function",
+        "basic.03_control_flow.for_loop"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constexpr.html"
+      ],
+      "path": "advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.lambdas.generic_lambda",
+      "title": "泛型 Lambda",
+      "standard": "c++14",
+      "section": "lambdas",
+      "kind": "language",
+      "tags": [
+        "lambdas",
+        "generic_lambda"
+      ],
+      "knowledge_points": [
+        "auto 形参使调用运算符成为模板",
+        " 不同类型分别实例化",
+        " 返回类型随表达式推导"
+      ],
+      "prerequisites": [
+        "advanced.lambdas.lambda_captures",
+        "advanced.type_system.return_deduction"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/lambda.html"
+      ],
+      "path": "advanced/cpp14/lambdas/generic_lambda.cpp",
+      "lines": 35
+    },
+    {
+      "id": "advanced.lambdas.init_capture",
+      "title": "Lambda 初始化捕获",
+      "standard": "c++14",
+      "section": "lambdas",
+      "kind": "language",
+      "tags": [
+        "lambdas",
+        "init_capture"
+      ],
+      "knowledge_points": [
+        "捕获时声明新名字",
+        " 用表达式初始化闭包成员",
+        " mutable 更新捕获状态"
+      ],
+      "prerequisites": [
+        "advanced.lambdas.lambda_captures"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/lambda.html"
+      ],
+      "path": "advanced/cpp14/lambdas/init_capture.cpp",
+      "lines": 35
+    },
+    {
+      "id": "advanced.library.make_unique",
+      "title": "make_unique 创建独占对象",
+      "standard": "c++14",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "make_unique"
+      ],
+      "knowledge_points": [
+        "创建单个对象",
+        " 创建值初始化数组",
+        " 通过 unique_ptr 管理生命周期"
+      ],
+      "prerequisites": [
+        "advanced.library.unique_ptr",
+        "advanced.type_system.auto_deduction"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique.html"
+      ],
+      "path": "advanced/cpp14/library/make_unique.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.metaprogramming.integer_sequence",
+      "title": "整数序列与索引展开",
+      "standard": "c++14",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "integer_sequence"
+      ],
+      "knowledge_points": [
+        "make_index_sequence 生成索引类型包",
+        " index_sequence 接收索引",
+        " 按索引展开 tuple 元素"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.pack_expansion",
+        "advanced.library.std_tuple"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/integer_sequence.html"
+      ],
+      "path": "advanced/cpp14/metaprogramming/integer_sequence.cpp",
+      "lines": 40
+    },
+    {
+      "id": "advanced.metaprogramming.trait_aliases",
+      "title": "类型萃取的 _t 别名",
+      "standard": "c++14",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "trait_aliases"
+      ],
+      "knowledge_points": [
+        "remove_reference_t 简化 type 访问",
+        " conditional_t 按条件选类型",
+        " enable_if_t 表达约束"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.enable_if",
+        "advanced.metaprogramming.conditional_type"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/enable_if.html"
+      ],
+      "path": "advanced/cpp14/metaprogramming/trait_aliases.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.metaprogramming.variable_templates",
+      "title": "变量模板",
+      "standard": "c++14",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "variable_templates"
+      ],
+      "knowledge_points": [
+        "按类型参数定义变量",
+        " constexpr 变量模板作为编译期条件",
+        " 自定义 _v 名称"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.type_traits",
+        "advanced.constant_evaluation.constexpr_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/variable_template.html"
+      ],
+      "path": "advanced/cpp14/metaprogramming/variable_templates.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.type_system.decltype_auto",
+      "title": "decltype(auto) 保留返回引用",
+      "standard": "c++14",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "decltype_auto"
+      ],
+      "knowledge_points": [
+        "decltype(auto) 采用 decltype 规则",
+        " 带括号的左值返回引用",
+        " auto 按值返回形成对照"
+      ],
+      "prerequisites": [
+        "advanced.type_system.decltype",
+        "advanced.type_system.return_deduction"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/auto.html"
+      ],
+      "path": "advanced/cpp14/type_system/decltype_auto.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.type_system.return_deduction",
+      "title": "函数返回类型推导",
+      "standard": "c++14",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "return_deduction"
+      ],
+      "knowledge_points": [
+        "auto 返回类型由 return 推导",
+        " 模板实例分别推导结果",
+        " 按值返回去掉引用"
+      ],
+      "prerequisites": [
+        "advanced.type_system.auto_deduction",
+        "basic.10_templates.function_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/auto.html"
+      ],
+      "path": "advanced/cpp14/type_system/return_deduction.cpp",
+      "lines": 36
+    },
+    {
+      "id": "advanced.attributes.maybe_unused",
+      "title": "maybe_unused 标记预留变量",
+      "standard": "c++17",
+      "section": "attributes",
+      "kind": "language",
+      "tags": [
+        "attributes",
+        "maybe_unused"
+      ],
+      "knowledge_points": [
+        "预留变量声明",
+        " 抑制未使用诊断",
+        " 正常使用其他变量"
+      ],
+      "prerequisites": [
+        "basic.01_values.variables"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/attributes/maybe_unused.html"
+      ],
+      "path": "advanced/cpp17/attributes/maybe_unused.cpp",
+      "lines": 32
+    },
+    {
+      "id": "advanced.attributes.nodiscard",
+      "title": "nodiscard 返回值约定",
+      "standard": "c++17",
+      "section": "attributes",
+      "kind": "language",
+      "tags": [
+        "attributes",
+        "nodiscard"
+      ],
+      "knowledge_points": [
+        "nodiscard 标记返回值",
+        " 正常保存调用结果",
+        " 用返回值验证状态"
+      ],
+      "prerequisites": [
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/attributes/nodiscard.html"
+      ],
+      "path": "advanced/cpp17/attributes/nodiscard.cpp",
+      "lines": 33
+    },
+    {
+      "id": "advanced.library.optional",
+      "title": "optional 表示可缺失的值",
+      "standard": "c++17",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "optional"
+      ],
+      "knowledge_points": [
+        "空状态与有值状态",
+        " value_or 提供回退",
+        " emplace 构造值",
+        " reset 回到空状态"
+      ],
+      "prerequisites": [
+        "basic.08_lifetime.destructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/optional.html"
+      ],
+      "path": "advanced/cpp17/library/optional.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.library.variant",
+      "title": "variant 保存多种候选类型",
+      "standard": "c++17",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "variant"
+      ],
+      "knowledge_points": [
+        "monostate 作为初始状态",
+        " 按类型赋值切换候选",
+        " holds_alternative 查询",
+        " get_if 安全访问"
+      ],
+      "prerequisites": [
+        "advanced.type_system.nullptr",
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/variant.html"
+      ],
+      "path": "advanced/cpp17/library/variant.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.metaprogramming.auto_nttp",
+      "title": "auto 非类型模板参数",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "auto_nttp"
+      ],
+      "knowledge_points": [
+        "推导非类型参数的类型",
+        " 用整数与布尔值实例化",
+        " 常量的类型和值都参与模板身份"
+      ],
+      "prerequisites": [
+        "basic.10_templates.non_type_parameter",
+        "advanced.type_system.auto_deduction"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/template_parameters.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/auto_nttp.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.metaprogramming.fold_expression",
+      "title": "折叠表达式",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "fold_expression"
+      ],
+      "knowledge_points": [
+        "二元折叠展开加法",
+        " 初始值处理空包",
+        " 逻辑与折叠的空包单位元"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.variadic_templates",
+        "advanced.constant_evaluation.constexpr_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/fold.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/fold_expression.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.metaprogramming.if_constexpr",
+      "title": "if constexpr 编译期分支",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "if_constexpr"
+      ],
+      "knowledge_points": [
+        "根据类型条件选择分支",
+        " 未选分支延后实例化",
+        " 各类型形成有效接口"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.type_traits",
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/if.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/if_constexpr.cpp",
+      "lines": 42
+    },
+    {
+      "id": "advanced.metaprogramming.logical_traits",
+      "title": "逻辑类型萃取与短路实例化",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "logical_traits"
+      ],
+      "knowledge_points": [
+        "conjunction 组合类型条件",
+        " disjunction 与 negation",
+        " 短路避免查询后续未定义类型"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.integral_constant",
+        "advanced.metaprogramming.type_traits"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/conjunction.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/logical_traits.cpp",
+      "lines": 39
+    },
+    {
+      "id": "advanced.metaprogramming.trait_variables",
+      "title": "标准类型萃取的 _v 常量",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "trait_variables"
+      ],
+      "knowledge_points": [
+        "标准 _v 形式直接取得布尔值",
+        " is_same_v 比较类型",
+        " tuple_size_v 取得元素数量"
+      ],
+      "prerequisites": [
+        "advanced.metaprogramming.variable_templates",
+        "advanced.library.std_tuple"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/is_same.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/trait_variables.cpp",
+      "lines": 36
+    },
+    {
+      "id": "advanced.metaprogramming.void_t",
+      "title": "void_t 检测嵌套类型",
+      "standard": "c++17",
+      "section": "metaprogramming",
+      "kind": "language",
+      "tags": [
+        "metaprogramming",
+        "void_t"
+      ],
+      "knowledge_points": [
+        "void_t 把有效类型映射为 void",
+        " 部分特化进行检测",
+        " 缺少成员时回退主模板"
+      ],
+      "prerequisites": [
+        "basic.10_templates.specialization",
+        "advanced.metaprogramming.integral_constant"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/void_t.html"
+      ],
+      "path": "advanced/cpp17/metaprogramming/void_t.cpp",
+      "lines": 38
+    },
+    {
+      "id": "advanced.object_model.inline_variables",
+      "title": "inline 变量与静态成员",
+      "standard": "c++17",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "inline_variables"
+      ],
+      "knowledge_points": [
+        "inline constexpr 命名空间变量",
+        " inline static 类成员",
+        " 多个对象共享静态状态"
+      ],
+      "prerequisites": [
+        "basic.07_classes.static_member",
+        "advanced.constant_evaluation.constexpr_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/inline.html"
+      ],
+      "path": "advanced/cpp17/object_model/inline_variables.cpp",
+      "lines": 37
+    },
+    {
+      "id": "advanced.object_model.nested_namespaces",
+      "title": "嵌套命名空间简写",
+      "standard": "c++17",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "nested_namespaces"
+      ],
+      "knowledge_points": [
+        "用 :: 定义嵌套命名空间",
+        " 限定名调用",
+        " 重新打开已有命名空间"
+      ],
+      "prerequisites": [
+        "basic.12_organization.namespaces"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/namespace.html"
+      ],
+      "path": "advanced/cpp17/object_model/nested_namespaces.cpp",
+      "lines": 32
+    },
+    {
+      "id": "advanced.type_system.class_template_deduction",
+      "title": "类模板实参推导",
+      "standard": "c++17",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "class_template_deduction"
+      ],
+      "knowledge_points": [
+        "构造实参参与模板推导",
+        " 隐式推导指引",
+        " 从已有对象复制时推导类模板实参"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template",
+        "advanced.type_system.decltype"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/class_template_argument_deduction.html"
+      ],
+      "path": "advanced/cpp17/type_system/class_template_deduction.cpp",
+      "lines": 41
+    },
+    {
+      "id": "advanced.type_system.structured_bindings",
+      "title": "结构化绑定",
+      "standard": "c++17",
+      "section": "type_system",
+      "kind": "language",
+      "tags": [
+        "type_system",
+        "structured_bindings"
+      ],
+      "knowledge_points": [
+        "按值拆解 pair",
+        " 引用绑定原对象成员",
+        " 通过绑定名修改原对象"
+      ],
+      "prerequisites": [
+        "advanced.type_system.auto_deduction",
+        "basic.16_utilities.pair"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/structured_binding.html"
+      ],
+      "path": "advanced/cpp17/type_system/structured_bindings.cpp",
+      "lines": 39
+    },
+    {
       "id": "basic.01_values.constants",
       "title": "常量与常量表达式",
       "standard": "c++98",

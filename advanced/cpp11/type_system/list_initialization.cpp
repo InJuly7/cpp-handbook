@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.list_initialization",
+  "title": "列表初始化",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "list_initialization"
+  ],
+  "knowledge_points": [
+    "花括号初始化标量",
+    " 空列表零初始化",
+    " 花括号初始化聚合",
+    " 收窄转换的编译边界"
+  ],
+  "prerequisites": [
+    "basic.07_classes.struct"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/list_initialization.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+struct Point { int x; int y; };
+int main() {
+    int zero{};
+    int count{3};
+    Point point{2, 4};
+    assert(zero == 0 && count == 3);
+    assert(point.x == 2 && point.y == 4);
+    // int narrowed{2.5}; // 收窄转换要求编译器诊断.
+}

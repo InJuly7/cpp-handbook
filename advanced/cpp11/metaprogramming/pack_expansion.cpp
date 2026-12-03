@@ -1,0 +1,39 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.pack_expansion",
+  "title": "参数包展开",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "pack_expansion"
+  ],
+  "knowledge_points": [
+    "函数参数包",
+    " 在初始化列表中展开表达式",
+    " 展开结果构造标准数组"
+  ],
+  "prerequisites": [
+    "advanced.metaprogramming.variadic_templates",
+    "advanced.library.std_array"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <array>
+
+template<class... Ts>
+std::array<int, sizeof...(Ts)> doubled(Ts... values) {
+    return {{(static_cast<int>(values) * 2)...}};
+}
+int main() {
+    std::array<int, 3> values = doubled(1, 2, 3);
+    assert(values[0] == 2 && values[2] == 6);
+    std::array<int, 0> empty = doubled();
+    assert(empty.empty());
+}

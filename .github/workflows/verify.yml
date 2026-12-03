@@ -9,6 +9,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
 jobs:
   policy:
     name: Policy
@@ -32,7 +35,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 tools/handbook.py run --compiler '${{ matrix.compiler }}'
+      - run: python3 tools/handbook.py run --compiler '${{ matrix.compiler }}' --output-dir codex-output/ci/demos
   sanitizers:
     name: Sanitizers
     runs-on: ubuntu-24.04
@@ -41,4 +44,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 tools/handbook.py run --compiler clang++ --sanitize
+      - run: python3 tools/handbook.py run --compiler clang++ --sanitize --output-dir codex-output/ci/sanitizers

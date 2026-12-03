@@ -1,0 +1,39 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.forwarding_references",
+  "title": "转发引用与引用折叠",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "forwarding_references"
+  ],
+  "knowledge_points": [
+    "T&& 接收左值与右值",
+    " 左值实参推导 T 为引用",
+    " 引用折叠保持左值"
+  ],
+  "prerequisites": [
+    "basic.10_templates.function_template",
+    "basic.04_functions.reference_parameters"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/reference.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+template<class T>
+bool receives_lvalue(T&&) { return std::is_lvalue_reference<T>::value; }
+int main() {
+    int value = 3;
+    bool from_lvalue = receives_lvalue(value);
+    bool from_rvalue = receives_lvalue(3);
+    using Lvalue = int&;
+    static_assert(std::is_same<Lvalue&&, int&>::value, "reference collapsing");
+    assert(from_lvalue && !from_rvalue);
+}

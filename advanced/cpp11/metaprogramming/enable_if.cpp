@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.enable_if",
+  "title": "enable_if 与条件重载",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "enable_if"
+  ],
+  "knowledge_points": [
+    "根据类型条件生成返回类型",
+    " 替换失败移除候选",
+    " 选择整数或浮点重载"
+  ],
+  "prerequisites": [
+    "advanced.metaprogramming.type_traits",
+    "basic.04_functions.overloading"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/types/enable_if.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+template<class T>
+typename std::enable_if<std::is_integral<T>::value, int>::type category(T) { return 1; }
+template<class T>
+typename std::enable_if<std::is_floating_point<T>::value, int>::type category(T) { return 2; }
+int main() {
+    assert(category(3) == 1);
+    assert(category(0.5) == 2);
+}

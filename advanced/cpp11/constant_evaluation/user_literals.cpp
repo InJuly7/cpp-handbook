@@ -1,0 +1,34 @@
+/* demo-meta
+{
+  "id": "advanced.constant_evaluation.user_literals",
+  "title": "用户定义字面量",
+  "standard": "c++11",
+  "section": "constant_evaluation",
+  "kind": "language",
+  "tags": [
+    "constant_evaluation",
+    "user_literals"
+  ],
+  "knowledge_points": [
+    "以下划线开头的自定义后缀",
+    " 整数字面量参数",
+    " constexpr 单位转换"
+  ],
+  "prerequisites": [
+    "advanced.constant_evaluation.constexpr_function"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/user_literal.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+constexpr unsigned long long operator"" _minutes(unsigned long long value) {
+    return value * 60;
+}
+int main() {
+    constexpr unsigned long long seconds = 3_minutes;
+    static_assert(seconds == 180, "unit conversion");
+}

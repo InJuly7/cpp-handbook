@@ -1,0 +1,34 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.variadic_templates",
+  "title": "可变参数模板与参数包大小",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "variadic_templates",
+    "sizeof_pack"
+  ],
+  "knowledge_points": [
+    "类型参数包",
+    " sizeof... 查询包大小",
+    " 空包与多个类型实例化"
+  ],
+  "prerequisites": [
+    "basic.10_templates.class_template"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
+  ]
+}
+*/
+
+#include <cassert>
+
+template<class... Ts>
+struct Types { static constexpr unsigned count = sizeof...(Ts); };
+int main() {
+    static_assert(Types<>::count == 0, "empty pack");
+    static_assert(Types<int, double, char>::count == 3, "three types");
+}
