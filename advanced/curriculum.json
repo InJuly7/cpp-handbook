@@ -17,7 +17,22 @@
         "advanced.type_system.alignment",
         "advanced.type_system.list_initialization",
         "advanced.type_system.initializer_list",
-        "advanced.type_system.range_for"
+        "advanced.type_system.range_for",
+        "advanced.type_system.auto_reference_forms",
+        "advanced.type_system.auto_brace_deduction",
+        "advanced.type_system.subscript_return_types",
+        "advanced.type_system.auto_native_types",
+        "advanced.type_system.proxy_snapshot",
+        "advanced.type_system.explicit_numeric_initializer",
+        "advanced.type_system.initializer_constructor_priority",
+        "advanced.type_system.list_conversion_constructor",
+        "advanced.type_system.factory_initialization_syntax",
+        "advanced.type_system.object_or_function_declaration",
+        "advanced.type_system.nullptr_template_calls",
+        "advanced.type_system.alias_dependent_types",
+        "advanced.type_system.enum_forward_declarations",
+        "advanced.type_system.enum_tuple_indices",
+        "advanced.type_system.decltype_expression_categories"
       ]
     },
     {
@@ -40,7 +55,32 @@
         "advanced.object_model.noexcept",
         "advanced.object_model.thread_local",
         "advanced.object_model.value_categories",
-        "advanced.object_model.rule_of_five"
+        "advanced.object_model.rule_of_five",
+        "advanced.object_model.deleted_overloads",
+        "advanced.object_model.ref_qualified_access",
+        "advanced.object_model.override_qualifiers",
+        "advanced.object_model.move_if_noexcept_selection",
+        "advanced.object_model.conditional_swap_noexcept",
+        "advanced.object_model.implicit_move_generation",
+        "advanced.object_model.member_templates_special_members",
+        "advanced.object_model.unique_pimpl",
+        "advanced.object_model.shared_incomplete_type",
+        "advanced.object_model.move_cast_semantics",
+        "advanced.object_model.forwarding_reference_boundaries",
+        "advanced.object_model.forwarding_setter",
+        "advanced.object_model.return_move_eligibility",
+        "advanced.object_model.forwarding_overload_priority",
+        "advanced.object_model.forwarding_constructor_priority",
+        "advanced.object_model.typed_overload_alternatives",
+        "advanced.object_model.constrained_forwarding_constructor",
+        "advanced.object_model.reference_collapsing",
+        "advanced.object_model.move_copy_fallback",
+        "advanced.object_model.forwarding_initializer_lists",
+        "advanced.object_model.forwarding_function_names",
+        "advanced.object_model.bit_field_forwarding",
+        "advanced.object_model.value_parameter_sink",
+        "advanced.object_model.assignment_parameter_strategies",
+        "advanced.object_model.destructor_exception_specification"
       ]
     },
     {
@@ -58,7 +98,10 @@
         "advanced.metaprogramming.expression_sfinae",
         "advanced.metaprogramming.conditional_type",
         "advanced.metaprogramming.integral_constant",
-        "advanced.metaprogramming.polymorphic_traits"
+        "advanced.metaprogramming.polymorphic_traits",
+        "advanced.metaprogramming.deduced_type_checks",
+        "advanced.metaprogramming.deleted_specializations",
+        "advanced.metaprogramming.integral_tag_dispatch"
       ]
     },
     {
@@ -74,7 +117,9 @@
         "advanced.constant_evaluation.constexpr_pointers",
         "advanced.constant_evaluation.constexpr_class",
         "advanced.constant_evaluation.constexpr_recursion",
-        "advanced.constant_evaluation.const_and_constexpr"
+        "advanced.constant_evaluation.const_and_constexpr",
+        "advanced.constant_evaluation.constexpr_array_extent",
+        "advanced.constant_evaluation.constexpr_composition"
       ]
     },
     {
@@ -85,7 +130,16 @@
       "track": "core",
       "demos": [
         "advanced.lambdas.lambda_captures",
-        "advanced.lambdas.lambda_results"
+        "advanced.lambdas.lambda_results",
+        "advanced.lambdas.escaping_value_capture",
+        "advanced.lambdas.this_capture_lifetime",
+        "advanced.lambdas.static_storage_access",
+        "advanced.lambdas.closure_types",
+        "advanced.lambdas.move_owned_functor",
+        "advanced.lambdas.bind_move_storage",
+        "advanced.lambdas.bind_evaluation_time",
+        "advanced.lambdas.bind_reference_storage",
+        "advanced.lambdas.bind_generic_callable"
       ]
     },
     {
@@ -107,7 +161,51 @@
         "advanced.library.shared_ptr",
         "advanced.library.binary16_decode",
         "advanced.library.integer_types",
-        "advanced.library.uniform_real_distribution"
+        "advanced.library.uniform_real_distribution",
+        "advanced.library.const_iterator_positions",
+        "advanced.library.adl_readonly_begin",
+        "advanced.library.const_member_cache",
+        "advanced.library.const_atomic_counter",
+        "advanced.library.unique_custom_deleters",
+        "advanced.library.unique_to_shared",
+        "advanced.library.unique_array_ownership",
+        "advanced.library.shared_custom_deleters",
+        "advanced.library.shared_from_this",
+        "advanced.library.weak_lock",
+        "advanced.library.weak_cache",
+        "advanced.library.weak_observers",
+        "advanced.library.weak_backlinks",
+        "advanced.library.factory_initializer_lists",
+        "advanced.library.shared_factory_allocation",
+        "advanced.library.array_element_moves",
+        "advanced.library.emplace_positions",
+        "advanced.library.emplace_immovable",
+        "advanced.library.regex_emplacement",
+        "advanced.library.emplace_owned_resource"
+      ]
+    },
+    {
+      "id": "concurrency",
+      "title": "并发与任务",
+      "standard": "c++11",
+      "summary": "用同步机制管理线程生命周期, 传递任务结果和发布共享数据.",
+      "track": "core",
+      "demos": [
+        "advanced.concurrency.future_results",
+        "advanced.concurrency.async_launch_policies",
+        "advanced.concurrency.future_deferred_status",
+        "advanced.concurrency.forced_async",
+        "advanced.concurrency.thread_joinable_states",
+        "advanced.concurrency.joining_thread",
+        "advanced.concurrency.future_scope_exit",
+        "advanced.concurrency.packaged_task_thread",
+        "advanced.concurrency.shared_future_results",
+        "advanced.concurrency.one_shot_signal",
+        "advanced.concurrency.condition_variable_predicate",
+        "advanced.concurrency.broadcast_release_guard",
+        "advanced.concurrency.atomic_read_modify_write",
+        "advanced.concurrency.atomic_value_snapshot",
+        "advanced.concurrency.atomic_publication"
       ]
     },
     {
@@ -118,7 +216,9 @@
       "track": "core",
       "demos": [
         "advanced.type_system.return_deduction",
-        "advanced.type_system.decltype_auto"
+        "advanced.type_system.decltype_auto",
+        "advanced.type_system.forwarded_access",
+        "advanced.type_system.auto_deduction_contexts"
       ]
     },
     {
@@ -129,7 +229,11 @@
       "track": "core",
       "demos": [
         "advanced.lambdas.generic_lambda",
-        "advanced.lambdas.init_capture"
+        "advanced.lambdas.init_capture",
+        "advanced.lambdas.member_init_capture",
+        "advanced.lambdas.move_capture",
+        "advanced.lambdas.generic_forwarding_wrapper",
+        "advanced.lambdas.lambda_bind_predicates"
       ]
     },
     {
@@ -152,7 +256,11 @@
       "track": "core",
       "demos": [
         "advanced.library.make_unique",
-        "advanced.library.polymorphic_owners"
+        "advanced.library.polymorphic_owners",
+        "advanced.library.nonmember_const_iterators",
+        "advanced.library.unique_polymorphic_factory",
+        "advanced.library.factory_exception_safety",
+        "advanced.library.chrono_literals"
       ]
     },
     {
@@ -235,7 +343,9 @@
       "track": "core",
       "demos": [
         "advanced.library.optional",
-        "advanced.library.variant"
+        "advanced.library.variant",
+        "advanced.library.shared_array",
+        "advanced.library.weak_from_this"
       ]
     },
     {

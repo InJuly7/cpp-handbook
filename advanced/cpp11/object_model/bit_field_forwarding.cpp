@@ -1,0 +1,43 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.bit_field_forwarding",
+  "title": "位域转发前提取普通值",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "bit_field_forwarding"
+  ],
+  "knowledge_points": [
+    "位域只验证值而非存储布局",
+    "const 引用绑定位域值的临时副本",
+    "提取普通整数后再通过引用转发",
+    "转发副本和原位域可独立改变"
+  ],
+  "prerequisites": [
+    "advanced.object_model.perfect_forwarding",
+    "basic.02_operators.conversions"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/bit_field.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <utility>
+
+struct Flags { unsigned count : 6; };
+unsigned consume(unsigned value) { return value; }
+template<class T> unsigned relay(T&& value) { return consume(std::forward<T>(value)); }
+int main() {
+    Flags flags{};
+    flags.count = 17;
+    const unsigned& snapshot = flags.count;
+    auto copy = static_cast<unsigned>(flags.count);
+    unsigned result = relay(copy);
+    flags.count = 9;
+    assert(snapshot == 17 && result == 17 && copy == 17 && flags.count == 9);
+    // relay(flags.count); 非 const 引用无法直接绑定位域.
+}

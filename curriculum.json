@@ -62,7 +62,8 @@
         "basic.04_functions.default_arguments",
         "basic.04_functions.overloading",
         "basic.04_functions.recursion",
-        "basic.04_functions.function_pointer"
+        "basic.04_functions.function_pointer",
+        "basic.04_functions.copy_before_filter"
       ],
       "summary": "把计算封装为函数, 掌握值与引用传参, 重载, 默认参数, 递归和回调."
     },
@@ -109,7 +110,9 @@
         "basic.07_classes.friend",
         "basic.07_classes.operator_overload",
         "basic.07_classes.explicit_conversion",
-        "basic.07_classes.out_of_class_members"
+        "basic.07_classes.out_of_class_members",
+        "basic.07_classes.lazy_expression_value",
+        "basic.07_classes.static_const_definition"
       ],
       "summary": "从结构体组织数据到类封装状态, 学习构造, 成员接口, 友元和运算符重载."
     },
@@ -154,7 +157,10 @@
         "basic.10_templates.class_template",
         "basic.10_templates.non_type_parameter",
         "basic.10_templates.specialization",
-        "basic.10_templates.dependent_typename"
+        "basic.10_templates.dependent_typename",
+        "basic.10_templates.deduction_qualifiers",
+        "basic.10_templates.deduction_value_cv",
+        "basic.10_templates.deduction_decay"
       ],
       "summary": "将类型与常量作为模板参数, 学习参数推导, 特化和依赖类型."
     },
@@ -264,7 +270,9 @@
         "basic.18_language_topics.const_cast",
         "basic.18_language_topics.rtti",
         "basic.18_language_topics.value_initialization",
-        "basic.18_language_topics.mutable"
+        "basic.18_language_topics.mutable",
+        "basic.18_language_topics.typeid_qualifiers",
+        "basic.18_language_topics.volatile_access"
       ],
       "summary": "补充 union, 成员指针, const_cast, RTTI, 值初始化和 mutable."
     },

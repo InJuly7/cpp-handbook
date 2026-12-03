@@ -1,0 +1,41 @@
+/* demo-meta
+{
+  "id": "advanced.lambdas.bind_reference_storage",
+  "title": "bind 的副本与显式引用保存",
+  "standard": "c++11",
+  "section": "lambdas",
+  "kind": "language",
+  "tags": [
+    "lambdas",
+    "bind_reference_storage"
+  ],
+  "knowledge_points": [
+    "普通 bind 实参按衰退后的类型保存",
+    "std::ref 请求引用语义",
+    "Lambda 的值捕获和引用捕获明确表达依赖",
+    "存储方式独立于目标函数形参的 const 引用"
+  ],
+  "prerequisites": [
+    "advanced.lambdas.lambda_captures",
+    "advanced.lambdas.bind_move_storage"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <functional>
+
+int read(const int& value) { return value; }
+int main() {
+    int value = 3;
+    auto copied = std::bind(read, value);
+    auto referenced = std::bind(read, std::ref(value));
+    auto snapshot = [value] { return read(value); };
+    auto live = [&value] { return read(value); };
+    value = 8;
+    assert(copied() == 3 && snapshot() == 3);
+    assert(referenced() == 8 && live() == 8);
+}

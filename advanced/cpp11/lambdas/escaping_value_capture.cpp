@@ -1,0 +1,45 @@
+/* demo-meta
+{
+  "id": "advanced.lambdas.escaping_value_capture",
+  "title": "让捕获值与闭包一起存活",
+  "standard": "c++11",
+  "section": "lambdas",
+  "kind": "language",
+  "tags": [
+    "lambdas",
+    "escaping_value_capture"
+  ],
+  "knowledge_points": [
+    "按值捕获保存工厂中的局部数据",
+    "返回闭包后仍可使用快照",
+    "同步算法中的引用捕获依赖当前作用域"
+  ],
+  "prerequisites": [
+    "advanced.lambdas.lambda_captures",
+    "advanced.library.std_function"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/lambda.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <algorithm>
+#include <functional>
+#include <vector>
+
+std::function<bool(int)> make_filter() {
+    int divisor = 3;
+    return [divisor](int value) { return value % divisor == 0; };
+}
+int main() {
+    auto saved = make_filter();
+    assert(saved(9) && !saved(10));
+    int divisor = 2;
+    std::vector<int> values{4, 6, 8};
+    bool all = std::all_of(values.begin(), values.end(),
+        [&divisor](int value) { return value % divisor == 0; });
+    assert(all);
+    // 返回 [&divisor] 闭包会让它依赖已经结束的局部变量生命周期.
+}

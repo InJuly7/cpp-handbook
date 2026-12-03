@@ -17,3 +17,4 @@
 | [overloading.cpp](overloading.cpp): 函数重载 | 同名函数不同参数类型; 根据 int 或 double 实参选择重载 | [value_parameters.cpp](value_parameters.cpp), [fundamental_types.cpp](../01_values/fundamental_types.cpp) |
 | [recursion.cpp](recursion.cpp): 递归与终止条件 | 函数递归调用; 递归终止条件; 阶乘的边界输入 | [value_parameters.cpp](value_parameters.cpp), [if_else.cpp](../03_control_flow/if_else.cpp) |
 | [function_pointer.cpp](function_pointer.cpp): 函数指针与回调 | 函数指针声明; 函数地址; 通过函数指针调用; 回调参数 | [value_parameters.cpp](value_parameters.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) |
+| [copy_before_filter.cpp](copy_before_filter.cpp): 形参构造发生在函数体判断之前 | 按值传入左值时先拷贝形参; 函数体过滤无法撤销已发生的拷贝; const 引用在过滤前保持原对象 | [copy_constructor.cpp](../08_lifetime/copy_constructor.cpp), [const_reference.cpp](const_reference.cpp) |

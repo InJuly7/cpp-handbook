@@ -1,0 +1,47 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.forwarding_function_names",
+  "title": "转发重载函数和函数模板",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "forwarding_function_names"
+  ],
+  "knowledge_points": [
+    "目标函数指针类型可筛选重载集",
+    "转发前显式提供函数签名",
+    "显式模板实参确定函数实例",
+    "static_cast 使用目标签名消除歧义"
+  ],
+  "prerequisites": [
+    "advanced.object_model.perfect_forwarding",
+    "basic.04_functions.function_pointer"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/overloaded_address.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <utility>
+
+int transform(int value) { return value + 2; }
+int transform(int value, int offset) { return value + offset; }
+template<class T> T double_value(T value) { return value + value; }
+using Function = int (*)(int);
+int apply(Function function) { return function(4); }
+template<class T> int relay(T&& function) { return apply(std::forward<T>(function)); }
+int main() {
+    int direct = apply(transform);
+    Function selected = transform;
+    int forwarded = relay(selected);
+    int cast = relay(static_cast<Function>(transform));
+    int instantiated = relay(double_value<int>);
+    int deduced_instance = relay(static_cast<Function>(double_value));
+    assert(direct == 6 && forwarded == 6 && cast == 6);
+    assert(instantiated == 8 && deduced_instance == 8);
+    // relay(transform); 重载集本身无法确定 T.
+}
