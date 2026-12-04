@@ -12,3 +12,4 @@
 | --- | --- | --- | --- |
 | [nodiscard.cpp](nodiscard.cpp): nodiscard 返回值约定 | nodiscard 标记返回值;  正常保存调用结果;  用返回值验证状态 | [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [ ] |
 | [maybe_unused.cpp](maybe_unused.cpp): maybe_unused 标记预留变量 | 预留变量声明;  抑制未使用诊断;  正常使用其他变量 | [variables.cpp](../../../basic/01_values/variables.cpp) | [ ] |
+| [fallthrough.cpp](fallthrough.cpp): fallthrough 标记有意贯穿 | 带分号的 fallthrough 空语句; 贯穿执行后续 case 而不重新匹配; break 结束贯穿路径 | [switch.cpp](../../../basic/03_control_flow/switch.cpp), [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [ ] |
