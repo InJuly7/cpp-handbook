@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.binary_fields",
-  "learned": false,
+  "learned": true,
   "title": "位掩码拆分与组合字段",
   "standard": "c++98",
   "section": "02_operators",

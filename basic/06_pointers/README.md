@@ -12,7 +12,7 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [address_dereference.cpp](address_dereference.cpp): 取地址与解引用 | 取地址与解引用; 通过指针修改对象; 零指针初始化 | [variables.cpp](../01_values/variables.cpp) | [ ] |
+| [address_dereference.cpp](address_dereference.cpp): 取地址与解引用 | 取地址与解引用; 通过指针修改对象; 零指针初始化 | [variables.cpp](../01_values/variables.cpp) | [x] |
 | [pointer_const.cpp](pointer_const.cpp): 指针与 const | 指向常量的指针; 指针本身为 const; 两者同时为 const | [address_dereference.cpp](address_dereference.cpp), [constants.cpp](../01_values/constants.cpp) | [ ] |
 | [pointer_arithmetic.cpp](pointer_arithmetic.cpp): 数组内指针运算 | 数组到指针转换; 数组内偏移与距离; 尾后指针; 半开区间遍历 | [address_dereference.cpp](address_dereference.cpp), [array.cpp](../05_arrays/array.cpp) | [ ] |
 | [void_pointer.cpp](void_pointer.cpp): void 指针恢复原类型 | 对象指针转 void*; static_cast 恢复原类型; 经恢复后的指针写入 | [address_dereference.cpp](address_dereference.cpp), [conversions.cpp](../02_operators/conversions.cpp) | [ ] |

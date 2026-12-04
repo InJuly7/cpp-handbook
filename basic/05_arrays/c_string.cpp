@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.c_string",
-  "learned": false,
+  "learned": true,
   "title": "字符数组与终止符",
   "standard": "c++98",
   "section": "05_arrays",

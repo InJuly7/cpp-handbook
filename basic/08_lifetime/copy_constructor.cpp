@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.copy_constructor",
-  "learned": false,
+  "learned": true,
   "title": "拷贝构造独立对象",
   "standard": "c++98",
   "section": "08_lifetime",

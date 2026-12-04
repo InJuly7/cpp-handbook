@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.const_reference",
-  "learned": false,
+  "learned": true,
   "title": "常量引用参数",
   "standard": "c++98",
   "section": "04_functions",

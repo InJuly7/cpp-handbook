@@ -12,11 +12,11 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [value_parameters.cpp](value_parameters.cpp): 按值传参和返回值 | 函数定义与调用; 形参的按值复制; 返回计算结果 | [arithmetic.cpp](../02_operators/arithmetic.cpp) | [ ] |
+| [value_parameters.cpp](value_parameters.cpp): 按值传参和返回值 | 函数定义与调用; 形参的按值复制; 返回计算结果 | [arithmetic.cpp](../02_operators/arithmetic.cpp) | [x] |
 | [reference_parameters.cpp](reference_parameters.cpp): 引用参数修改实参 | 引用参数; 通过引用交换实参; 引用作为对象别名 | [value_parameters.cpp](value_parameters.cpp) | [x] |
-| [const_reference.cpp](const_reference.cpp): 常量引用参数 | const 引用形参; 接受已有字符串与临时字符串; size() 查询长度 | [reference_parameters.cpp](reference_parameters.cpp), [string_operations.cpp](../13_strings/string_operations.cpp) | [ ] |
-| [default_arguments.cpp](default_arguments.cpp): 默认实参 | 形参默认值; 省略尾部实参; 显式实参覆盖默认值 | [value_parameters.cpp](value_parameters.cpp) | [ ] |
-| [overloading.cpp](overloading.cpp): 函数重载 | 同名函数不同参数类型; 根据 int 或 double 实参选择重载 | [value_parameters.cpp](value_parameters.cpp), [fundamental_types.cpp](../01_values/fundamental_types.cpp) | [ ] |
-| [recursion.cpp](recursion.cpp): 递归与终止条件 | 函数递归调用; 递归终止条件; 阶乘的边界输入 | [value_parameters.cpp](value_parameters.cpp), [if_else.cpp](../03_control_flow/if_else.cpp) | [ ] |
-| [function_pointer.cpp](function_pointer.cpp): 函数指针与回调 | 函数指针声明; 函数地址; 通过函数指针调用; 回调参数 | [value_parameters.cpp](value_parameters.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) | [ ] |
+| [const_reference.cpp](const_reference.cpp): 常量引用参数 | const 引用形参; 接受已有字符串与临时字符串; size() 查询长度 | [reference_parameters.cpp](reference_parameters.cpp), [string_operations.cpp](../13_strings/string_operations.cpp) | [x] |
+| [default_arguments.cpp](default_arguments.cpp): 默认实参 | 形参默认值; 省略尾部实参; 显式实参覆盖默认值 | [value_parameters.cpp](value_parameters.cpp) | [x] |
+| [overloading.cpp](overloading.cpp): 函数重载 | 同名函数不同参数类型; 根据 int 或 double 实参选择重载 | [value_parameters.cpp](value_parameters.cpp), [fundamental_types.cpp](../01_values/fundamental_types.cpp) | [x] |
+| [recursion.cpp](recursion.cpp): 递归与终止条件 | 函数递归调用; 递归终止条件; 阶乘的边界输入 | [value_parameters.cpp](value_parameters.cpp), [if_else.cpp](../03_control_flow/if_else.cpp) | [x] |
+| [function_pointer.cpp](function_pointer.cpp): 函数指针与回调 | 函数指针声明; 函数地址; 通过函数指针调用; 回调参数 | [value_parameters.cpp](value_parameters.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) | [x] |
 | [copy_before_filter.cpp](copy_before_filter.cpp): 形参构造发生在函数体判断之前 | 按值传入左值时先拷贝形参; 函数体过滤无法撤销已发生的拷贝; const 引用在过滤前保持原对象 | [copy_constructor.cpp](../08_lifetime/copy_constructor.cpp), [const_reference.cpp](const_reference.cpp) | [ ] |

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.switch",
-  "learned": false,
+  "learned": true,
   "title": "switch 与 break",
   "standard": "c++98",
   "section": "03_control_flow",

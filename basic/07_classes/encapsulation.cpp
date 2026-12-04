@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.encapsulation",
-  "learned": false,
+  "learned": true,
   "title": "类的封装与成员函数",
   "standard": "c++98",
   "section": "07_classes",

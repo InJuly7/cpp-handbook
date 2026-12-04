@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.short_circuit",
-  "learned": false,
+  "learned": true,
   "title": "逻辑短路求值",
   "standard": "c++98",
   "section": "02_operators",

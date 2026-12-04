@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.checked_narrowing",
-  "learned": false,
+  "learned": true,
   "title": "整数收窄前的范围检查",
   "standard": "c++98",
   "section": "02_operators",
