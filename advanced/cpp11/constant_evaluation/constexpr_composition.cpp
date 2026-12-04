@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_composition",
+  "learned": false,
   "title": "组合 constexpr 对象与函数",
   "standard": "c++11",
   "section": "constant_evaluation",

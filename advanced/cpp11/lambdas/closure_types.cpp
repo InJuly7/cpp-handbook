@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.closure_types",
+  "learned": false,
   "title": "闭包类型身份与副本状态",
   "standard": "c++11",
   "section": "lambdas",

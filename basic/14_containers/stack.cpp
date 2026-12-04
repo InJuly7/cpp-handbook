@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.stack",
+  "learned": false,
   "title": "stack 后进先出",
   "standard": "c++98",
   "section": "14_containers",

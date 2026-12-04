@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.polymorphic_traits",
+  "learned": false,
   "title": "多态类型的标准性质查询",
   "standard": "c++11",
   "section": "metaprogramming",

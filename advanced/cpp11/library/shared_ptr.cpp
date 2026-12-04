@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_ptr",
+  "learned": false,
   "title": "shared_ptr 共享所有权",
   "standard": "c++11",
   "section": "library",

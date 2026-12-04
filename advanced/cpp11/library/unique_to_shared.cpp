@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_to_shared",
+  "learned": false,
   "title": "从独占所有权升级为共享所有权",
   "standard": "c++11",
   "section": "library",

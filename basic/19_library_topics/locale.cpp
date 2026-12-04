@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.locale",
+  "learned": false,
   "title": "locale facet 字符分类",
   "standard": "c++98",
   "section": "19_library_topics",

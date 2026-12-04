@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_class",
+  "learned": false,
   "title": "constexpr 构造与字面值类",
   "standard": "c++11",
   "section": "constant_evaluation",

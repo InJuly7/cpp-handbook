@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.sizeof_operator",
+  "learned": true,
   "title": "sizeof 与未求值操作数",
   "standard": "c++98",
   "section": "01_values",

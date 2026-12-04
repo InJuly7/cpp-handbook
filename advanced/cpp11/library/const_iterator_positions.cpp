@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.const_iterator_positions",
+  "learned": false,
   "title": "使用 const_iterator 指定插入位置",
   "standard": "c++11",
   "section": "library",

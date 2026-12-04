@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.reference_collapsing",
+  "learned": false,
   "title": "引用折叠的四种组合与应用",
   "standard": "c++11",
   "section": "object_model",

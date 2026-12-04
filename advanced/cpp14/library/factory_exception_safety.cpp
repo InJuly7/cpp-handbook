@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.factory_exception_safety",
+  "learned": false,
   "title": "智能指针工厂与参数异常安全",
   "standard": "c++14",
   "section": "library",

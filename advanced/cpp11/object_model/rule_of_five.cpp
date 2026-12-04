@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.rule_of_five",
+  "learned": false,
   "title": "资源类的五个特殊成员函数",
   "standard": "c++11",
   "section": "object_model",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.typeid_qualifiers",
+  "learned": false,
   "title": "typeid 的引用与限定符规则",
   "standard": "c++98",
   "section": "18_language_topics",

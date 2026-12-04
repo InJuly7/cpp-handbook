@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.deduction_qualifiers",
+  "learned": false,
   "title": "引用和指针形参的类型推导",
   "standard": "c++98",
   "section": "10_templates",

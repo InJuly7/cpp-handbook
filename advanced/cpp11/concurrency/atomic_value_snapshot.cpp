@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.atomic_value_snapshot",
+  "learned": false,
   "title": "原子对象与普通数值快照",
   "standard": "c++11",
   "section": "concurrency",

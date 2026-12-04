@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.11_exceptions.rethrow",
+  "learned": false,
   "title": "重抛保留原异常",
   "standard": "c++98",
   "section": "11_exceptions",

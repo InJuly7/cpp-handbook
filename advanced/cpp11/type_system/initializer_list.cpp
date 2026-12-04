@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.initializer_list",
+  "learned": false,
   "title": "initializer_list 列表参数",
   "standard": "c++11",
   "section": "type_system",

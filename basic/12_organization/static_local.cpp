@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.static_local",
+  "learned": false,
   "title": "局部静态变量",
   "standard": "c++98",
   "section": "12_organization",

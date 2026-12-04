@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.emplace_immovable",
+  "learned": false,
   "title": "直接构造不可移动元素与键值部分",
   "standard": "c++11",
   "section": "library",

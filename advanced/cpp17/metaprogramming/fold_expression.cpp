@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.fold_expression",
+  "learned": false,
   "title": "折叠表达式",
   "standard": "c++17",
   "section": "metaprogramming",

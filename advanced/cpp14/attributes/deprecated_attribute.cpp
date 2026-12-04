@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.deprecated_attribute",
+  "learned": false,
   "title": "deprecated 标记弃用接口",
   "standard": "c++14",
   "section": "attributes",

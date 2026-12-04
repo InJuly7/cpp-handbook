@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.new_array",
+  "learned": false,
   "title": "动态数组与 delete[]",
   "standard": "c++03",
   "section": "08_lifetime",

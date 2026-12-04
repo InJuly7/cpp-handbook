@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.polymorphic_owners",
+  "learned": false,
   "title": "独占所有权的多态容器",
   "standard": "c++14",
   "section": "library",

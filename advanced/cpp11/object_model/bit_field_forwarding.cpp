@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.bit_field_forwarding",
+  "learned": false,
   "title": "位域转发前提取普通值",
   "standard": "c++11",
   "section": "object_model",

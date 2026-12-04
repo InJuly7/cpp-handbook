@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.variadic_templates",
+  "learned": false,
   "title": "可变参数模板与参数包大小",
   "standard": "c++11",
   "section": "metaprogramming",

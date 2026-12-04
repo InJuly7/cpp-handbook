@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.class_template_deduction",
+  "learned": false,
   "title": "类模板实参推导",
   "standard": "c++17",
   "section": "type_system",

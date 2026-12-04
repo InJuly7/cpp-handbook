@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.inserter",
+  "learned": false,
   "title": "插入迭代器",
   "standard": "c++98",
   "section": "15_algorithms",

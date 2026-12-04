@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.static_const_definition",
+  "learned": false,
   "title": "静态常量的值使用与引用使用",
   "standard": "c++98",
   "section": "07_classes",

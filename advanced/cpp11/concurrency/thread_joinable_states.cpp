@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.thread_joinable_states",
+  "learned": false,
   "title": "线程句柄的可结合状态",
   "standard": "c++11",
   "section": "concurrency",

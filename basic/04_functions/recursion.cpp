@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.recursion",
+  "learned": false,
   "title": "递归与终止条件",
   "standard": "c++98",
   "section": "04_functions",

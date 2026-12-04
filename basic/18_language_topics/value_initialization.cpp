@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.value_initialization",
+  "learned": false,
   "title": "C++03 值初始化",
   "standard": "c++03",
   "section": "18_language_topics",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_cache",
+  "learned": false,
   "title": "弱引用缓存按需复用对象",
   "standard": "c++11",
   "section": "library",

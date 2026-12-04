@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.function_adapters",
+  "learned": false,
   "title": "C++98 函数适配器",
   "standard": "c++98",
   "section": "19_library_topics",

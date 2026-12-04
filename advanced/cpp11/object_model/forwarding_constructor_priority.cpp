@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_constructor_priority",
+  "learned": false,
   "title": "转发构造函数与拷贝移动的竞争",
   "standard": "c++11",
   "section": "object_model",

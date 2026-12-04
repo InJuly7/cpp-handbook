@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.constructor",
+  "learned": true,
   "title": "构造函数与初始化列表",
   "standard": "c++98",
   "section": "07_classes",
@@ -31,6 +32,7 @@ class Rectangle {
 
    public:
     // 冒号后的成员初始化列表直接用构造实参初始化成员.
+    // 构造实参:调用构造函数时传入的实参
     Rectangle(int width, int height) : width_(width), height_(height) {}
     int area() const { return width_ * height_; }
 };

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.multidimensional",
+  "learned": false,
   "title": "二维数组",
   "standard": "c++98",
   "section": "05_arrays",

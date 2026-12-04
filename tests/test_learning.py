@@ -2,6 +2,8 @@ from contextlib import redirect_stdout
 from datetime import datetime
 from io import StringIO
 import json
+import re
+from itertools import product
 import os
 from pathlib import Path
 import shutil
@@ -20,7 +22,7 @@ class LearningTests(unittest.TestCase):
         temporary = tempfile.TemporaryDirectory(dir=output)
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
-        self.demo = dict(id='basic.values.value', title='变量', standard='c++98',
+        self.demo = dict(id='basic.values.value', learned=False, title='变量', standard='c++98',
                          section='values', kind='language', tags=['value'],
                          knowledge_points=['初始化'], prerequisites=[],
                          references=['https://en.cppreference.com/w/cpp/language/initialization.html'])
@@ -57,6 +59,27 @@ class LearningTests(unittest.TestCase):
             self.fail(f'missing README row: {path}')
         readme.write_text('\n'.join(lines) + '\n')
 
+    def set_cpp_mark(self, checked):
+        source = self.path.read_text()
+        self.path.write_text(re.sub(r'("learned"\s*:\s*)(true|false)',
+                                   lambda match: match[1] + str(checked).lower(), source, count=1))
+
+    def set_view_mark(self, checked):
+        view = self.root / 'LEARNING.md'
+        lines = view.read_text().splitlines()
+        for number, line in enumerate(lines):
+            if '[value.cpp]' in line:
+                lines[number] = re.sub(r'(\.cpp\)) .*$', lambda match: match[1] + (' ✅' if checked else ' ⬜'), line)
+        view.write_text('\n'.join(lines) + '\n')
+
+    def assert_synced(self, learned):
+        demo = handbook.load_demo(self.path, self.root)
+        self.assertEqual(demo['learned'], learned)
+        self.assertEqual(learning.read_readme_marks([demo], self.root)[demo['id']], learned)
+        self.assertEqual(learning.read_view(self.root)[demo['path']]['learned'], learned)
+        index = json.loads((self.root / 'index.json').read_text())
+        self.assertEqual(next(row for row in index['demos'] if row['id'] == demo['id'])['learned'], learned)
+
     def table(self):
         return (self.root / 'LEARNING.md').read_text()
 
@@ -81,18 +104,21 @@ class LearningTests(unittest.TestCase):
         self.write_demo(path, meta)
         return path, meta
 
-    def test_manual_mark_syncs_time_and_preserves_source(self):
+    def test_manual_mark_syncs_metadata_and_preserves_cpp_body(self):
         original = self.path.read_bytes()
         self.prepare_mark()
         record = learning.read_records(self.root)[self.demo['id']]
         self.assertEqual(record, {'learned': True, 'learned_at': '12-03 09:05'})
         self.assertIn('value.cpp) ✅ 12-03 09:05', self.table())
         self.assertNotIn('2026', self.table())
-        self.assertEqual(original, self.path.read_bytes())
+        self.assertEqual(original.split(b'*/', 1)[1], self.path.read_bytes().split(b'*/', 1)[1])
+        self.assert_synced(True)
 
-    def test_unchecked_row_overrides_cached_learned_state(self):
+    def test_all_three_unchecked_override_cached_learned_state(self):
         self.prepare_mark()
         self.mark(checked=False)
+        self.set_cpp_mark(False)
+        self.set_view_mark(False)
         self.refresh()
         self.assertIn('value.cpp) ⬜', self.table())
         self.assertIn('已学习 0 / 1, 未学习 1.', self.table())
@@ -114,23 +140,26 @@ class LearningTests(unittest.TestCase):
         cached = cache.read_bytes()
         with redirect_stdout(StringIO()):
             handbook.index_or_check('index', self.root)
-            handbook.index_or_check('check', self.root)
+            with self.assertRaisesRegex(handbook.HandbookError, 'learning states differ'):
+                handbook.index_or_check('check', self.root)
         self.assertIn('| [x] |', (self.path.parent / 'README.md').read_text())
         self.assertEqual(before, self.table())
         self.assertEqual(cached, cache.read_bytes())
         self.refresh()
         self.assertIn('value.cpp) ✅', self.table())
 
-    def test_check_accepts_manual_mark_and_leaves_progress_creation_to_sync(self):
+    def test_check_reports_conflict_and_leaves_progress_creation_to_sync(self):
         with redirect_stdout(StringIO()):
             handbook.index_or_check('index', self.root)
         self.mark()
-        with redirect_stdout(StringIO()):
+        with self.assertRaisesRegex(handbook.HandbookError, 'learning states differ'):
             handbook.index_or_check('check', self.root)
         self.assertFalse((self.root / 'LEARNING.md').exists())
         self.assertFalse((learning.directory(self.root) / 'progress.json').exists())
         self.refresh()
-        self.assertIn('value.cpp) ✅', self.table())
+        self.assert_synced(True)
+        with redirect_stdout(StringIO()):
+            handbook.index_or_check('check', self.root)
 
     def test_batch_marks_sync_basic_and_advanced_folder_totals(self):
         basic, _ = self.add_second()
@@ -210,12 +239,12 @@ class LearningTests(unittest.TestCase):
         self.refresh()
         self.assertIn('value.cpp) ✅ 12-03 09:05', self.table())
 
-    def test_readme_uncheck_wins_over_learning_view_after_cache_removal(self):
+    def test_learned_cpp_and_view_win_over_unchecked_readme_without_cache(self):
         self.prepare_mark()
         (learning.directory(self.root) / 'progress.json').unlink()
         self.mark(checked=False)
         self.refresh()
-        self.assertIn('value.cpp) ⬜', self.table())
+        self.assert_synced(True)
 
     def test_uppercase_mark_is_synced(self):
         self.refresh()
@@ -225,7 +254,7 @@ class LearningTests(unittest.TestCase):
 
     def test_repeated_refresh_is_idempotent(self):
         self.prepare_mark()
-        files = [self.root / 'LEARNING.md', self.path.parent / 'README.md',
+        files = [self.path, self.root / 'index.json', self.root / 'LEARNING.md', self.path.parent / 'README.md',
                  learning.directory(self.root) / 'progress.json']
         before = [(p.read_bytes(), p.stat().st_mtime_ns) for p in files]
         self.now = datetime(2027, 1, 2, 10, 30)
@@ -275,6 +304,51 @@ class LearningTests(unittest.TestCase):
             with self.assertRaises(handbook.HandbookError):
                 self.refresh()
             self.assertEqual(path.read_text(), content)
+
+    def test_all_three_source_combinations_use_learned_wins(self):
+        for cpp, readme, view in product((False, True), repeat=3):
+            with self.subTest(cpp=cpp, readme=readme, view=view):
+                self.refresh(reset_targets=['value'])
+                self.set_cpp_mark(cpp)
+                self.mark(checked=readme)
+                self.set_view_mark(view)
+                self.refresh()
+                self.assert_synced(cpp or readme or view)
+
+    def test_readme_and_view_learning_survive_cpp_uncheck(self):
+        self.prepare_mark()
+        self.set_cpp_mark(False)
+        self.refresh()
+        self.assert_synced(True)
+
+    def test_explicit_reset_clears_all_three_sources_and_stays_clear(self):
+        self.prepare_mark()
+        self.refresh(reset_targets=['value'])
+        self.assert_synced(False)
+        self.refresh()
+        self.assert_synced(False)
+
+    def test_learning_view_edit_updates_cpp_and_readme(self):
+        self.refresh()
+        self.set_view_mark(True)
+        self.refresh()
+        self.assert_synced(True)
+
+    def test_metadata_edit_updates_readme_and_learning_view(self):
+        self.refresh()
+        self.set_cpp_mark(True)
+        self.refresh()
+        self.assert_synced(True)
+
+    def test_bad_view_is_reported_without_overwriting_cpp_or_readme(self):
+        self.prepare_mark()
+        view = self.root / 'LEARNING.md'
+        view.write_text(view.read_text().replace('value.cpp) ✅', 'value.cpp) invalid'))
+        files = [self.path, self.path.parent / 'README.md', view]
+        before = [p.read_bytes() for p in files]
+        with self.assertRaisesRegex(handbook.HandbookError, 'learning state'):
+            self.refresh()
+        self.assertEqual(before, [p.read_bytes() for p in files])
 
     def test_cli_progress_and_targeted_code_reset(self):
         self.prepare_mark()

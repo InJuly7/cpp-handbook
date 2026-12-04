@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.dynamic_cast",
+  "learned": false,
   "title": "运行时安全向下转换",
   "standard": "c++98",
   "section": "09_inheritance",

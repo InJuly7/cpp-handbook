@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.value_parameter_sink",
+  "learned": false,
   "title": "按值接收并保存可拷贝参数",
   "standard": "c++11",
   "section": "object_model",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.generic_forwarding_wrapper",
+  "learned": false,
   "title": "泛型 Lambda 转发可调用对象和参数",
   "standard": "c++14",
   "section": "lambdas",

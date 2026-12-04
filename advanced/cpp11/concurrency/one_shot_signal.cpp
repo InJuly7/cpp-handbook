@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.one_shot_signal",
+  "learned": false,
   "title": "void future 传递一次性事件",
   "standard": "c++11",
   "section": "concurrency",

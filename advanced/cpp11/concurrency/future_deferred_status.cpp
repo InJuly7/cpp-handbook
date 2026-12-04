@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.future_deferred_status",
+  "learned": false,
   "title": "等待逻辑显式处理延迟状态",
   "standard": "c++11",
   "section": "concurrency",

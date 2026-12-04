@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.copy_assignment",
+  "learned": false,
   "title": "拷贝赋值与自赋值",
   "standard": "c++98",
   "section": "08_lifetime",

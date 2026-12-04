@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.static_member",
+  "learned": false,
   "title": "静态数据与成员函数",
   "standard": "c++98",
   "section": "07_classes",

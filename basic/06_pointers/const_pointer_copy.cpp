@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.const_pointer_copy",
+  "learned": false,
   "title": "复制指针时的 const 层次",
   "standard": "c++98",
   "section": "06_pointers",

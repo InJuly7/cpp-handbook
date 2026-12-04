@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_tuple",
+  "learned": false,
   "title": "tuple 异构值与解包",
   "standard": "c++11",
   "section": "library",

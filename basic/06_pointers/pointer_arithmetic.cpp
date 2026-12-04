@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_arithmetic",
+  "learned": false,
   "title": "数组内指针运算",
   "standard": "c++98",
   "section": "06_pointers",

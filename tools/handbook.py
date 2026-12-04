@@ -14,7 +14,7 @@ import unicodedata
 ROOT = Path(__file__).resolve().parents[1]
 STANDARDS = ('c++98', 'c++03', 'c++11', 'c++14', 'c++17', 'c++20', 'c++23', 'c++26')
 FIELDS = {'id', 'title', 'standard', 'section', 'kind', 'tags', 'knowledge_points',
-          'prerequisites', 'references'}
+          'prerequisites', 'references', 'learned'}
 META = re.compile(r'\A/\* demo-meta\s*(\{.*?\})\s*\*/', re.S)
 REFERENCE = re.compile(r'https://en\.cppreference\.com/(?:w/)?cpp/[^?#]+(?:#[^ ]+)?\Z')
 
@@ -30,9 +30,9 @@ def read_json(path):
         raise HandbookError(f'{path}: {error}') from error
 
 
-def load_demo(path, root=ROOT):
+def load_demo(path, root=ROOT, source=None):
     relative = path.relative_to(root).as_posix()
-    source = path.read_text(encoding='utf-8')
+    source = path.read_text(encoding='utf-8') if source is None else source
     match = META.match(source)
     if not match:
         raise HandbookError(f'{relative}: missing leading demo-meta JSON')
@@ -42,6 +42,8 @@ def load_demo(path, root=ROOT):
         raise HandbookError(f'{relative}: invalid metadata: {error}') from error
     if not isinstance(meta, dict) or set(meta) != FIELDS:
         raise HandbookError(f'{relative}: metadata fields must be {sorted(FIELDS)}')
+    if not isinstance(meta['learned'], bool):
+        raise HandbookError(f'{relative}: learned must be true or false')
     for key in ('id', 'title', 'standard', 'section', 'kind'):
         if not isinstance(meta[key], str) or not meta[key].strip():
             raise HandbookError(f'{relative}: {key} must be a nonempty string')
@@ -199,7 +201,7 @@ def generated(demos, sections, advanced_sections=(), learning_status=None):
         lines = [f'# {section["title"]}', '', marker, '', section['summary'], '',
                  '[基础导览](../README.md)', '',
                  '按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.', '',
-                 '学完后将已学习列的 `[ ]` 改为 `[x]`.', '',
+                 '学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.', '',
                  '| Demo | 小知识点 | 先修 .cpp | 已学习 |', '| --- | --- | --- | --- |']
         for ident in section['demos']:
             demo = by_id[ident]
@@ -229,7 +231,7 @@ def generated(demos, sections, advanced_sections=(), learning_status=None):
                 directory = f'advanced/{folder}/{section["id"]}'
                 topic_lines = [f'# {section["title"]}', '', marker, '', section['summary'], '',
                                f'[{label} 导览](../README.md)', '',
-                               '学完后将已学习列的 `[ ]` 改为 `[x]`.', '',
+                               '学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.', '',
                                '| Demo | 小知识点 | 先修 .cpp | 已学习 |', '| --- | --- | --- | --- |']
                 for ident in section['demos']:
                     demo = by_id[ident]
@@ -262,7 +264,7 @@ def index_or_check(mode, root=ROOT):
     else:
         sys.modules.setdefault('handbook', sys.modules[__name__])
         import learning
-    statuses = learning.read_statuses(demos, root)
+    statuses = learning.read_statuses(demos, root, require_consistent=(mode == 'check'))
     for name, content in generated(demos, sections, advanced_sections, statuses).items():
         path = root / name
         if mode == 'index':

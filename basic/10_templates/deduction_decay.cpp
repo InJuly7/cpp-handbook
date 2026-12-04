@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.deduction_decay",
+  "learned": false,
   "title": "数组和函数实参的退化推导",
   "standard": "c++98",
   "section": "10_templates",

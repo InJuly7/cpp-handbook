@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.break_continue",
+  "learned": false,
   "title": "跳过与终止循环",
   "standard": "c++98",
   "section": "03_control_flow",

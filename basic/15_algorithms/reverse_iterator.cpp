@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.reverse_iterator",
+  "learned": false,
   "title": "反向迭代器",
   "standard": "c++98",
   "section": "15_algorithms",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.address_dereference",
+  "learned": false,
   "title": "取地址与解引用",
   "standard": "c++98",
   "section": "06_pointers",

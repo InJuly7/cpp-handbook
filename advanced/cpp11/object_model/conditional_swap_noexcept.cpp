@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.conditional_swap_noexcept",
+  "learned": false,
   "title": "交换操作传播条件 noexcept",
   "standard": "c++11",
   "section": "object_model",

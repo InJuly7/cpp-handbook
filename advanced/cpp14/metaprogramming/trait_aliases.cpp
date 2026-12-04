@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.trait_aliases",
+  "learned": false,
   "title": "类型萃取的 _t 别名",
   "standard": "c++14",
   "section": "metaprogramming",

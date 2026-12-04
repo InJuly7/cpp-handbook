@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.move_capture",
+  "learned": false,
   "title": "移动捕获独占资源",
   "standard": "c++14",
   "section": "lambdas",

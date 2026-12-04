@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.forwarded_access",
+  "learned": false,
   "title": "转发容器与返回结果的生命周期",
   "standard": "c++14",
   "section": "type_system",

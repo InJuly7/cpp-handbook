@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_recursion",
+  "learned": false,
   "title": "constexpr 递归计算",
   "standard": "c++11",
   "section": "constant_evaluation",

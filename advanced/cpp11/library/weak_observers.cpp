@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_observers",
+  "learned": false,
   "title": "观察者列表使用非拥有引用",
   "standard": "c++11",
   "section": "library",

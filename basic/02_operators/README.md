@@ -8,7 +8,7 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-学完后将已学习列的 `[ ]` 改为 `[x]`.
+学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@
 | [assignment_increment.cpp](assignment_increment.cpp): 复合赋值与自增 | 复合赋值; 后置自增返回旧值; 前置自增返回新值 | [arithmetic.cpp](arithmetic.cpp) | [ ] |
 | [bitwise.cpp](bitwise.cpp): 位运算与标志位 | 无符号左移与右移; 按位与, 或, 异或和取反; 标志位设置与清除 | [constants.cpp](../01_values/constants.cpp), [assignment_increment.cpp](assignment_increment.cpp) | [ ] |
 | [conditional.cpp](conditional.cpp): 条件运算符 | 条件运算符选择结果; 同类型左值分支返回引用 | [comparison.cpp](comparison.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
-| [conversions.cpp](conversions.cpp): 数值转换与 static_cast | 整数隐式转浮点; static_cast 显式转换; 浮点转整数截断 | [arithmetic.cpp](arithmetic.cpp) | [ ] |
+| [conversions.cpp](conversions.cpp): 数值转换与 static_cast | 整数隐式转浮点; static_cast 显式转换; 浮点转整数截断 | [arithmetic.cpp](arithmetic.cpp) | [x] |
 | [boolean_conversions.cpp](boolean_conversions.cpp): 布尔值与算术类型转换 | 零转换为 false; 非零整数和浮点数转换为 true; true 与 false 转换为 1 与 0 | [fundamental_types.cpp](../01_values/fundamental_types.cpp), [conversions.cpp](conversions.cpp) | [ ] |
 | [unsigned_arithmetic.cpp](unsigned_arithmetic.cpp): 无符号运算与模转换 | 无符号加法按值域取模; 零减一得到最大无符号值; 负整数转无符号类型; 通过 numeric_limits 查询边界 | [arithmetic.cpp](arithmetic.cpp), [numeric_limits.cpp](../16_utilities/numeric_limits.cpp) | [ ] |
 | [checked_narrowing.cpp](checked_narrowing.cpp): 整数收窄前的范围检查 | 查询目标类型可表示范围; 转换前检查上下界; 成功时保存转换结果; 失败时保留原有输出值 | [conversions.cpp](conversions.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |

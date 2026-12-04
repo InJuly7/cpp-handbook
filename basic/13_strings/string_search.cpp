@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.13_strings.string_search",
+  "learned": false,
   "title": "string 查找与子串",
   "standard": "c++98",
   "section": "13_strings",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.class_template",
+  "learned": false,
   "title": "类模板",
   "standard": "c++98",
   "section": "10_templates",

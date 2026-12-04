@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_factory_allocation",
+  "learned": false,
   "title": "共享工厂与类专属分配函数",
   "standard": "c++11",
   "section": "library",

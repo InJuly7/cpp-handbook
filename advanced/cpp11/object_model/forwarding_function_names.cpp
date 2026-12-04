@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_function_names",
+  "learned": false,
   "title": "转发重载函数和函数模板",
   "standard": "c++11",
   "section": "object_model",

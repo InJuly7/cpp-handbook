@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.deleted_overloads",
+  "learned": false,
   "title": "删除重载限制隐式转换",
   "standard": "c++11",
   "section": "object_model",

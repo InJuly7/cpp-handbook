@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.typed_overload_alternatives",
+  "learned": false,
   "title": "通过明确类型和名称选择接口",
   "standard": "c++11",
   "section": "object_model",

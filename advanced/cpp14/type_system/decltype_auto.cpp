@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.decltype_auto",
+  "learned": false,
   "title": "decltype(auto) 保留返回引用",
   "standard": "c++14",
   "section": "type_system",

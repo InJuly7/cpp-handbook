@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_backlinks",
+  "learned": false,
   "title": "弱反向链接打破所有权环",
   "standard": "c++11",
   "section": "library",

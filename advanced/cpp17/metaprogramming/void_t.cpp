@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.void_t",
+  "learned": false,
   "title": "void_t 检测嵌套类型",
   "standard": "c++17",
   "section": "metaprogramming",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.do_while",
+  "learned": false,
   "title": "do while 至少执行一次",
   "standard": "c++98",
   "section": "03_control_flow",

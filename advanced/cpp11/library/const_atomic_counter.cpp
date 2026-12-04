@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.const_atomic_counter",
+  "learned": false,
   "title": "原子计数器记录 const 调用",
   "standard": "c++11",
   "section": "library",

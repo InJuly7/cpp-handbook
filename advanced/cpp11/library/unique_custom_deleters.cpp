@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_custom_deleters",
+  "learned": false,
   "title": "独占指针的删除器类型与异常清理",
   "standard": "c++11",
   "section": "library",

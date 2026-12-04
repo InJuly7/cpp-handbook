@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.shared_future_results",
+  "learned": false,
   "title": "多个 future 读取同一共享结果",
   "standard": "c++11",
   "section": "concurrency",

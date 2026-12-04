@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.enum_tuple_indices",
+  "learned": false,
   "title": "枚举值命名 tuple 索引",
   "standard": "c++11",
   "section": "type_system",

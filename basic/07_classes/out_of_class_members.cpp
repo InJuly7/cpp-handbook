@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.out_of_class_members",
+  "learned": false,
   "title": "类外定义成员函数",
   "standard": "c++98",
   "section": "07_classes",

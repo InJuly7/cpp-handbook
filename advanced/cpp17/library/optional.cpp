@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.optional",
+  "learned": false,
   "title": "optional 表示可缺失的值",
   "standard": "c++17",
   "section": "library",

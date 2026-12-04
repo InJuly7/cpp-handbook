@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.comparison",
+  "learned": false,
   "title": "比较与逻辑运算",
   "standard": "c++98",
   "section": "02_operators",

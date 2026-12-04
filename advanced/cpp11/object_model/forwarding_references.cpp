@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_references",
+  "learned": false,
   "title": "转发引用与引用折叠",
   "standard": "c++11",
   "section": "object_model",

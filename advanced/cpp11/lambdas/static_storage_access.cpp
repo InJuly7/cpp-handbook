@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.static_storage_access",
+  "learned": false,
   "title": "闭包访问静态存储期对象",
   "standard": "c++11",
   "section": "lambdas",

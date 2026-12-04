@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.factory_initializer_lists",
+  "learned": false,
   "title": "智能指针工厂转发列表对象",
   "standard": "c++11",
   "section": "library",

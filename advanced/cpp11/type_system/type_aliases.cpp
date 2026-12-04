@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.type_aliases",
+  "learned": false,
   "title": "using 与别名模板",
   "standard": "c++11",
   "section": "type_system",

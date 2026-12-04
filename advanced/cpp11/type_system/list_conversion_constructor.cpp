@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.list_conversion_constructor",
+  "learned": false,
   "title": "列表重载与拷贝移动构造的选择",
   "standard": "c++11",
   "section": "type_system",

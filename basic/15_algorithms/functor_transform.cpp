@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.functor_transform",
+  "learned": false,
   "title": "函数对象与 transform",
   "standard": "c++98",
   "section": "15_algorithms",

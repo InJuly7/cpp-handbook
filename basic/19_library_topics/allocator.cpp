@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.allocator",
+  "learned": false,
   "title": "allocator 分离分配与构造",
   "standard": "c++98",
   "section": "19_library_topics",

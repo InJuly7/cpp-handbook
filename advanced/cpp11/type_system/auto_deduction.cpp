@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_deduction",
+  "learned": false,
   "title": "auto 类型推导",
   "standard": "c++11",
   "section": "type_system",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.auto_nttp",
+  "learned": false,
   "title": "auto 非类型模板参数",
   "standard": "c++17",
   "section": "metaprogramming",

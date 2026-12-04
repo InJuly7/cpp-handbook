@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.init_capture",
+  "learned": false,
   "title": "Lambda 初始化捕获",
   "standard": "c++14",
   "section": "lambdas",

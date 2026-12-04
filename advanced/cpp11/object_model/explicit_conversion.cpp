@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.explicit_conversion",
+  "learned": false,
   "title": "显式类型转换函数",
   "standard": "c++11",
   "section": "object_model",

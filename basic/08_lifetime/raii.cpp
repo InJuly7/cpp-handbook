@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.raii",
+  "learned": false,
   "title": "RAII 与禁止拷贝的资源所有者",
   "standard": "c++98",
   "section": "08_lifetime",

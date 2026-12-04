@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.unique_pimpl",
+  "learned": false,
   "title": "在完整实现类型之后定义特殊成员",
   "standard": "c++11",
   "section": "object_model",

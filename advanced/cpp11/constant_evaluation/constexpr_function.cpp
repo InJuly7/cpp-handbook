@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_function",
+  "learned": false,
   "title": "constexpr 常量与函数",
   "standard": "c++11",
   "section": "constant_evaluation",

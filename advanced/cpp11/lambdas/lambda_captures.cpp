@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.lambda_captures",
+  "learned": false,
   "title": "Lambda 捕获与可变闭包",
   "standard": "c++11",
   "section": "lambdas",

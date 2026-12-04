@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.forced_async",
+  "learned": false,
   "title": "转发参数并固定异步策略",
   "standard": "c++11",
   "section": "concurrency",

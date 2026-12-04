@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.17_streams.string_stream",
+  "learned": false,
   "title": "字符串流的格式化与解析",
   "standard": "c++98",
   "section": "17_streams",

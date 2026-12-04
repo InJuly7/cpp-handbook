@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.deduction_value_cv",
+  "learned": false,
   "title": "按值推导中的限定符层次",
   "standard": "c++98",
   "section": "10_templates",

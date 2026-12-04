@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.lambda_bind_predicates",
+  "learned": false,
   "title": "Lambda 短路与 bind 谓词组合",
   "standard": "c++14",
   "section": "lambdas",

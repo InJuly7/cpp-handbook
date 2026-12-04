@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.factory_initialization_syntax",
+  "learned": false,
   "title": "工厂模板中的初始化语法",
   "standard": "c++11",
   "section": "type_system",

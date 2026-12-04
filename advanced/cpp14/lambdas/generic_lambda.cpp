@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.generic_lambda",
+  "learned": false,
   "title": "泛型 Lambda",
   "standard": "c++14",
   "section": "lambdas",

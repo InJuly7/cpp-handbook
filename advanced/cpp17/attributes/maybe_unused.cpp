@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.maybe_unused",
+  "learned": false,
   "title": "maybe_unused 标记预留变量",
   "standard": "c++17",
   "section": "attributes",

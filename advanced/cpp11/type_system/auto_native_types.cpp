@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_native_types",
+  "learned": false,
   "title": "auto 保留容器和闭包的实际类型",
   "standard": "c++11",
   "section": "type_system",

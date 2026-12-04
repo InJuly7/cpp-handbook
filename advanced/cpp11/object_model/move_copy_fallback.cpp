@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.move_copy_fallback",
+  "learned": false,
   "title": "移动请求与拷贝构造回退",
   "standard": "c++11",
   "section": "object_model",

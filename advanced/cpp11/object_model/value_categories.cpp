@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.value_categories",
+  "learned": false,
   "title": "具名右值引用的值类别",
   "standard": "c++11",
   "section": "object_model",

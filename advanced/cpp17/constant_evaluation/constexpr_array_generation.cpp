@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_array_generation",
+  "learned": false,
   "title": "编译期生成 array 内容",
   "standard": "c++17",
   "section": "constant_evaluation",

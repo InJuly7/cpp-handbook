@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.delegating_constructors",
+  "learned": false,
   "title": "委托构造函数",
   "standard": "c++11",
   "section": "object_model",

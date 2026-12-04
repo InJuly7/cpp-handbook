@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.expression_sfinae",
+  "learned": false,
   "title": "表达式 SFINAE 检测成员",
   "standard": "c++11",
   "section": "metaprogramming",

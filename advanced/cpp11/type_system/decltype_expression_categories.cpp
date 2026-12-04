@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.decltype_expression_categories",
+  "learned": false,
   "title": "decltype 的成员名称与值类别规则",
   "standard": "c++11",
   "section": "type_system",

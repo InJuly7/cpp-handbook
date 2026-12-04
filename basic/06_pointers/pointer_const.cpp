@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_const",
+  "learned": false,
   "title": "指针与 const",
   "standard": "c++98",
   "section": "06_pointers",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.return_move_eligibility",
+  "learned": false,
   "title": "返回局部对象和引用形参",
   "standard": "c++11",
   "section": "object_model",

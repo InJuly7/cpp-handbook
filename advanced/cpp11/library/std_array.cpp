@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_array",
+  "learned": false,
   "title": "array 固定大小容器",
   "standard": "c++11",
   "section": "library",

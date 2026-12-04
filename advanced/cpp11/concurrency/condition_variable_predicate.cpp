@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.condition_variable_predicate",
+  "learned": false,
   "title": "持久条件配合条件变量等待",
   "standard": "c++11",
   "section": "concurrency",

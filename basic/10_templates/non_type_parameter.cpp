@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.non_type_parameter",
+  "learned": false,
   "title": "非类型模板参数与数组引用",
   "standard": "c++98",
   "section": "10_templates",

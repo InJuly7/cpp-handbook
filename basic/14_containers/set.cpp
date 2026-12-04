@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.set",
+  "learned": false,
   "title": "set 去重与排序",
   "standard": "c++98",
   "section": "14_containers",

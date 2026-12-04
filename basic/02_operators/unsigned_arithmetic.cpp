@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.unsigned_arithmetic",
+  "learned": false,
   "title": "无符号运算与模转换",
   "standard": "c++98",
   "section": "02_operators",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.erase_remove",
+  "learned": false,
   "title": "erase remove 删除元素",
   "standard": "c++98",
   "section": "15_algorithms",

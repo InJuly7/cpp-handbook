@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.integral_tag_dispatch",
+  "learned": false,
   "title": "用类型标签分派整数和文本参数",
   "standard": "c++11",
   "section": "metaprogramming",

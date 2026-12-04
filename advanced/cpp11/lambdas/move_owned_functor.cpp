@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.move_owned_functor",
+  "learned": false,
   "title": "手写拥有独占资源的函数对象",
   "standard": "c++11",
   "section": "lambdas",

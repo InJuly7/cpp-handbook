@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.new_delete",
+  "learned": false,
   "title": "动态对象与释放",
   "standard": "c++98",
   "section": "08_lifetime",

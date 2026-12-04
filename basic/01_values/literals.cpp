@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.literals",
+  "learned": true,
   "title": "字面量与转义字符",
   "standard": "c++98",
   "section": "01_values",

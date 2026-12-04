@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.member_templates_special_members",
+  "learned": false,
   "title": "成员模板与隐式特殊成员",
   "standard": "c++11",
   "section": "object_model",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_brace_deduction",
+  "learned": false,
   "title": "auto 的直接列表和复制列表推导",
   "standard": "c++11",
   "section": "type_system",

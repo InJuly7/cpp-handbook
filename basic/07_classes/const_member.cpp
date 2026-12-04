@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.const_member",
+  "learned": false,
   "title": "const 成员函数",
   "standard": "c++98",
   "section": "07_classes",

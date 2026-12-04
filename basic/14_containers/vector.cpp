@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.vector",
+  "learned": false,
   "title": "vector 动态数组",
   "standard": "c++98",
   "section": "14_containers",

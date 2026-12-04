@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.atomic_publication",
+  "learned": false,
   "title": "原子标记发布普通数据",
   "standard": "c++11",
   "section": "concurrency",

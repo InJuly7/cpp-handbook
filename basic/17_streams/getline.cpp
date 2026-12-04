@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.17_streams.getline",
+  "learned": false,
   "title": "getline 读取内存中的一行",
   "standard": "c++98",
   "section": "17_streams",

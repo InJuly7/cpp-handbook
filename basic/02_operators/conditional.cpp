@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.conditional",
+  "learned": false,
   "title": "条件运算符",
   "standard": "c++98",
   "section": "02_operators",
@@ -32,6 +33,7 @@ int main() {
     int smaller = a < b ? a : b;
     assert(smaller == 3);
     // 两个分支都是同类型左值时, 结果也可直接绑定到选中的对象.
+    // 左值表达式指向一个具体对象
     int& selected = a < b ? a : b;
     selected = 7;
     assert(a == 7 && b == 5);

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.logical_traits",
+  "learned": false,
   "title": "逻辑类型萃取与短路实例化",
   "standard": "c++17",
   "section": "metaprogramming",

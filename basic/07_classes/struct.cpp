@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.struct",
+  "learned": true,
   "title": "结构体聚合初始化",
   "standard": "c++98",
   "section": "07_classes",
@@ -32,6 +33,7 @@ struct Point {
 
 int main() {
     // 聚合初始化按成员声明顺序给 x, y 赋初值.
+    // 按成员顺序初始化
     Point p = {2, 3};
     // 通过 对象.成员 访问和修改当前对象的数据.
     p.x += 4;

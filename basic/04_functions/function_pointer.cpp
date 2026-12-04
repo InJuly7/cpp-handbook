@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.function_pointer",
+  "learned": false,
   "title": "函数指针与回调",
   "standard": "c++98",
   "section": "04_functions",

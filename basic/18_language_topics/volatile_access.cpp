@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.volatile_access",
+  "learned": false,
   "title": "volatile 限定对象的显式访问",
   "standard": "c++98",
   "section": "18_language_topics",

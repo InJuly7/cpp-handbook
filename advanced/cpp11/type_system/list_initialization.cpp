@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.list_initialization",
+  "learned": false,
   "title": "列表初始化",
   "standard": "c++11",
   "section": "type_system",

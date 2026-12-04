@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.nullptr_template_calls",
+  "learned": false,
   "title": "模板调用中保留 nullptr 的指针语义",
   "standard": "c++11",
   "section": "type_system",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.bitset",
+  "learned": false,
   "title": "bitset 固定位数的位集合",
   "standard": "c++98",
   "section": "16_utilities",

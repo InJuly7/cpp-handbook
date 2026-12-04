@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.object_or_function_declaration",
+  "learned": false,
   "title": "空花括号构造与函数声明",
   "standard": "c++11",
   "section": "type_system",

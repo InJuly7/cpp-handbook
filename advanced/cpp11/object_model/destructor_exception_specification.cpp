@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.destructor_exception_specification",
+  "learned": false,
   "title": "析构函数的默认异常说明",
   "standard": "c++11",
   "section": "object_model",

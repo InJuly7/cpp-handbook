@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_overload_priority",
+  "learned": false,
   "title": "转发重载与整数提升的竞争",
   "standard": "c++11",
   "section": "object_model",

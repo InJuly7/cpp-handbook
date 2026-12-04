@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.member_init_capture",
+  "learned": false,
   "title": "初始化捕获保存成员值",
   "standard": "c++14",
   "section": "lambdas",

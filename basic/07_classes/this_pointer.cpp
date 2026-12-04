@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.this_pointer",
+  "learned": false,
   "title": "this 指针与链式调用",
   "standard": "c++98",
   "section": "07_classes",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.ref_qualified_access",
+  "learned": false,
   "title": "按对象值类别选择成员访问",
   "standard": "c++11",
   "section": "object_model",

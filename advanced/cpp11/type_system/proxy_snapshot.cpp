@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.proxy_snapshot",
+  "learned": false,
   "title": "代理对象与显式值快照",
   "standard": "c++11",
   "section": "type_system",

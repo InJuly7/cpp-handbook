@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.packaged_task_thread",
+  "learned": false,
   "title": "packaged_task 传递线程计算结果",
   "standard": "c++11",
   "section": "concurrency",

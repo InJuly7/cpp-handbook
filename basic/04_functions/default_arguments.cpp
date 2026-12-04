@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.default_arguments",
+  "learned": false,
   "title": "默认实参",
   "standard": "c++98",
   "section": "04_functions",

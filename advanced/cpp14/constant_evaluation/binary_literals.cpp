@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.binary_literals",
+  "learned": true,
   "title": "二进制字面量",
   "standard": "c++14",
   "section": "constant_evaluation",

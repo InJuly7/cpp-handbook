@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.11_exceptions.stack_unwinding",
+  "learned": false,
   "title": "异常展开与自动析构",
   "standard": "c++98",
   "section": "11_exceptions",

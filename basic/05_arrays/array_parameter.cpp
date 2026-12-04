@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.array_parameter",
+  "learned": false,
   "title": "数组参数与显式长度",
   "standard": "c++98",
   "section": "05_arrays",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_member_mutation",
+  "learned": false,
   "title": "constexpr 成员函数修改对象",
   "standard": "c++14",
   "section": "constant_evaluation",
