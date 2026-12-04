@@ -1,22 +1,22 @@
 # 学习进度
 
-已学习 1 / 324, 未学习 323.
+已学习 15 / 324, 未学习 309.
 
 目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
-- basic/ (demo 138, 1/137)
-  - 01_values/ (demo 8, 1/7)
+- basic/ (demo 138, 14/124)
+  - 01_values/ (demo 8, 8/0)
     - [constants.cpp](basic/01_values/constants.cpp) ✅ 12-03 17:33
-    - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ⬜
-    - [fundamental_types.cpp](basic/01_values/fundamental_types.cpp) ⬜
-    - [literal_suffixes.cpp](basic/01_values/literal_suffixes.cpp) ⬜
-    - [literals.cpp](basic/01_values/literals.cpp) ⬜
-    - [scope.cpp](basic/01_values/scope.cpp) ⬜
-    - [sizeof_operator.cpp](basic/01_values/sizeof_operator.cpp) ⬜
-    - [variables.cpp](basic/01_values/variables.cpp) ⬜
-  - 02_operators/ (demo 12, 0/12)
+    - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ✅ 12-04 11:40
+    - [fundamental_types.cpp](basic/01_values/fundamental_types.cpp) ✅ 12-04 11:40
+    - [literal_suffixes.cpp](basic/01_values/literal_suffixes.cpp) ✅ 12-04 11:40
+    - [literals.cpp](basic/01_values/literals.cpp) ✅ 12-04 11:40
+    - [scope.cpp](basic/01_values/scope.cpp) ✅ 12-04 11:40
+    - [sizeof_operator.cpp](basic/01_values/sizeof_operator.cpp) ✅ 12-04 11:40
+    - [variables.cpp](basic/01_values/variables.cpp) ✅ 12-04 11:40
+  - 02_operators/ (demo 12, 1/11)
     - [arithmetic.cpp](basic/02_operators/arithmetic.cpp) ⬜
     - [assignment_increment.cpp](basic/02_operators/assignment_increment.cpp) ⬜
     - [binary_fields.cpp](basic/02_operators/binary_fields.cpp) ⬜
@@ -26,7 +26,7 @@
     - [checked_signed_addition.cpp](basic/02_operators/checked_signed_addition.cpp) ⬜
     - [comparison.cpp](basic/02_operators/comparison.cpp) ⬜
     - [conditional.cpp](basic/02_operators/conditional.cpp) ⬜
-    - [conversions.cpp](basic/02_operators/conversions.cpp) ⬜
+    - [conversions.cpp](basic/02_operators/conversions.cpp) ✅ 12-04 11:40
     - [short_circuit.cpp](basic/02_operators/short_circuit.cpp) ⬜
     - [unsigned_arithmetic.cpp](basic/02_operators/unsigned_arithmetic.cpp) ⬜
   - 03_control_flow/ (demo 6, 0/6)
@@ -36,17 +36,17 @@
     - [if_else.cpp](basic/03_control_flow/if_else.cpp) ⬜
     - [switch.cpp](basic/03_control_flow/switch.cpp) ⬜
     - [while_loop.cpp](basic/03_control_flow/while_loop.cpp) ⬜
-  - 04_functions/ (demo 8, 0/8)
+  - 04_functions/ (demo 8, 1/7)
     - [const_reference.cpp](basic/04_functions/const_reference.cpp) ⬜
     - [copy_before_filter.cpp](basic/04_functions/copy_before_filter.cpp) ⬜
     - [default_arguments.cpp](basic/04_functions/default_arguments.cpp) ⬜
     - [function_pointer.cpp](basic/04_functions/function_pointer.cpp) ⬜
     - [overloading.cpp](basic/04_functions/overloading.cpp) ⬜
     - [recursion.cpp](basic/04_functions/recursion.cpp) ⬜
-    - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ⬜
+    - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ✅ 12-04 11:40
     - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ⬜
-  - 05_arrays/ (demo 4, 0/4)
-    - [array.cpp](basic/05_arrays/array.cpp) ⬜
+  - 05_arrays/ (demo 4, 1/3)
+    - [array.cpp](basic/05_arrays/array.cpp) ✅ 12-04 11:40
     - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ⬜
     - [c_string.cpp](basic/05_arrays/c_string.cpp) ⬜
     - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ⬜
@@ -60,9 +60,9 @@
     - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ⬜
     - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ⬜
     - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ⬜
-  - 07_classes/ (demo 12, 0/12)
+  - 07_classes/ (demo 12, 2/10)
     - [const_member.cpp](basic/07_classes/const_member.cpp) ⬜
-    - [constructor.cpp](basic/07_classes/constructor.cpp) ⬜
+    - [constructor.cpp](basic/07_classes/constructor.cpp) ✅ 12-04 11:40
     - [encapsulation.cpp](basic/07_classes/encapsulation.cpp) ⬜
     - [explicit_conversion.cpp](basic/07_classes/explicit_conversion.cpp) ⬜
     - [friend.cpp](basic/07_classes/friend.cpp) ⬜
@@ -71,7 +71,7 @@
     - [out_of_class_members.cpp](basic/07_classes/out_of_class_members.cpp) ⬜
     - [static_const_definition.cpp](basic/07_classes/static_const_definition.cpp) ⬜
     - [static_member.cpp](basic/07_classes/static_member.cpp) ⬜
-    - [struct.cpp](basic/07_classes/struct.cpp) ⬜
+    - [struct.cpp](basic/07_classes/struct.cpp) ✅ 12-04 11:40
     - [this_pointer.cpp](basic/07_classes/this_pointer.cpp) ⬜
   - 08_lifetime/ (demo 7, 0/7)
     - [copy_assignment.cpp](basic/08_lifetime/copy_assignment.cpp) ⬜
@@ -135,11 +135,11 @@
     - [reverse_iterator.cpp](basic/15_algorithms/reverse_iterator.cpp) ⬜
     - [sort_search.cpp](basic/15_algorithms/sort_search.cpp) ⬜
     - [unique.cpp](basic/15_algorithms/unique.cpp) ⬜
-  - 16_utilities/ (demo 6, 0/6)
+  - 16_utilities/ (demo 6, 1/5)
     - [bitset.cpp](basic/16_utilities/bitset.cpp) ⬜
     - [complex.cpp](basic/16_utilities/complex.cpp) ⬜
     - [math.cpp](basic/16_utilities/math.cpp) ⬜
-    - [numeric_limits.cpp](basic/16_utilities/numeric_limits.cpp) ⬜
+    - [numeric_limits.cpp](basic/16_utilities/numeric_limits.cpp) ✅ 12-04 11:40
     - [pair.cpp](basic/16_utilities/pair.cpp) ⬜
     - [valarray.cpp](basic/16_utilities/valarray.cpp) ⬜
   - 17_streams/ (demo 4, 0/4)
@@ -164,7 +164,7 @@
     - [object_representation.cpp](basic/19_library_topics/object_representation.cpp) ⬜
     - [strtol.cpp](basic/19_library_topics/strtol.cpp) ⬜
     - [time_format.cpp](basic/19_library_topics/time_format.cpp) ⬜
-- advanced/ (demo 186, 0/186)
+- advanced/ (demo 186, 1/185)
   - cpp11/ (demo 144, 0/144)
     - concurrency/ (demo 15, 0/15)
       - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ⬜
@@ -317,11 +317,11 @@
       - [subscript_return_types.cpp](advanced/cpp11/type_system/subscript_return_types.cpp) ⬜
       - [trailing_return.cpp](advanced/cpp11/type_system/trailing_return.cpp) ⬜
       - [type_aliases.cpp](advanced/cpp11/type_system/type_aliases.cpp) ⬜
-  - cpp14/ (demo 24, 0/24)
+  - cpp14/ (demo 24, 1/23)
     - attributes/ (demo 1, 0/1)
       - [deprecated_attribute.cpp](advanced/cpp14/attributes/deprecated_attribute.cpp) ⬜
-    - constant_evaluation/ (demo 4, 0/4)
-      - [binary_literals.cpp](advanced/cpp14/constant_evaluation/binary_literals.cpp) ⬜
+    - constant_evaluation/ (demo 4, 1/3)
+      - [binary_literals.cpp](advanced/cpp14/constant_evaluation/binary_literals.cpp) ✅ 12-04 11:40
       - [constexpr_member_mutation.cpp](advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp) ⬜
       - [digit_separators.cpp](advanced/cpp14/constant_evaluation/digit_separators.cpp) ⬜
       - [relaxed_constexpr.cpp](advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp) ⬜

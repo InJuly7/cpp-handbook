@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.user_literals",
+  "learned": false,
   "title": "用户定义字面量",
   "standard": "c++11",
   "section": "constant_evaluation",

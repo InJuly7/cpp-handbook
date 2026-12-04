@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.conditional_type",
+  "learned": false,
   "title": "conditional 编译期选择类型",
   "standard": "c++11",
   "section": "metaprogramming",

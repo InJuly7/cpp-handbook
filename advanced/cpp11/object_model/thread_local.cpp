@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.thread_local",
+  "learned": false,
   "title": "thread_local 线程独立状态",
   "standard": "c++11",
   "section": "object_model",

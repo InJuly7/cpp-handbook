@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_setter",
+  "learned": false,
   "title": "最后一次使用时转发参数",
   "standard": "c++11",
   "section": "object_model",

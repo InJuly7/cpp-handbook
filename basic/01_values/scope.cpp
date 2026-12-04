@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.scope",
+  "learned": true,
   "title": "块作用域与遮蔽",
   "standard": "c++98",
   "section": "01_values",

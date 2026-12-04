@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.guaranteed_copy_elision",
+  "learned": false,
   "title": "纯右值直接构造结果对象",
   "standard": "c++17",
   "section": "object_model",

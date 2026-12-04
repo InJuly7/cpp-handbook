@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.defaulted_functions",
+  "learned": false,
   "title": "显式默认特殊成员函数",
   "standard": "c++11",
   "section": "object_model",

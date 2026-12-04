@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.include_guards",
+  "learned": false,
   "title": "包含保护的条件编译机制",
   "standard": "c++98",
   "section": "12_organization",

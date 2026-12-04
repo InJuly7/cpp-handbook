@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.bitwise",
+  "learned": false,
   "title": "位运算与标志位",
   "standard": "c++98",
   "section": "02_operators",

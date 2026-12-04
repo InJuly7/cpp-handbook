@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_custom_deleters",
+  "learned": false,
   "title": "共享指针隐藏删除器类型",
   "standard": "c++11",
   "section": "library",

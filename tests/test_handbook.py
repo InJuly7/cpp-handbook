@@ -19,7 +19,7 @@ class HandbookTests(unittest.TestCase):
         self.root = Path(self.directory.name)
         self.path = self.root / 'basic' / '01_values' / 'value.cpp'
         self.path.parent.mkdir(parents=True)
-        self.meta = dict(id='basic.01_values.value', title='变量', standard='c++98',
+        self.meta = dict(id='basic.01_values.value', learned=False, title='变量', standard='c++98',
                          section='01_values', kind='language', tags=['value'],
                          knowledge_points=['变量初始化', '断言验证结果'], prerequisites=[],
                          references=['https://en.cppreference.com/w/cpp/language/initialization.html'])
@@ -45,6 +45,20 @@ class HandbookTests(unittest.TestCase):
         self.write()
         with self.assertRaisesRegex(handbook.HandbookError, 'stale'):
             handbook.index_or_check('check', self.root)
+
+    def test_learning_metadata_requires_boolean(self):
+        for value in (0, 1, 'true', None):
+            with self.subTest(value=value):
+                self.meta['learned'] = value
+                self.write()
+                with self.assertRaisesRegex(handbook.HandbookError, 'learned must be true or false'):
+                    handbook.collect(self.root)
+
+    def test_learning_metadata_is_required(self):
+        del self.meta['learned']
+        self.write()
+        with self.assertRaisesRegex(handbook.HandbookError, 'metadata fields'):
+            handbook.collect(self.root)
 
     def test_empty_collection_fails(self):
         self.path.unlink()

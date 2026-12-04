@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.strtol",
+  "learned": false,
   "title": "strtol 转换与结束位置",
   "standard": "c++98",
   "section": "19_library_topics",

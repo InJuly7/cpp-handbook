@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_array_ownership",
+  "learned": false,
   "title": "独占数组的访问与统一销毁",
   "standard": "c++11",
   "section": "library",

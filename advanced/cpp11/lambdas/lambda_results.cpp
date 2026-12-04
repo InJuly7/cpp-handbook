@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.lambda_results",
+  "learned": false,
   "title": "Lambda 显式返回类型与分支结果",
   "standard": "c++11",
   "section": "lambdas",

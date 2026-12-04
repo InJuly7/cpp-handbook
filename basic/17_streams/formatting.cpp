@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.17_streams.formatting",
+  "learned": false,
   "title": "流格式控制",
   "standard": "c++98",
   "section": "17_streams",

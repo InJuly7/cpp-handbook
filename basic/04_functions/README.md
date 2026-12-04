@@ -8,12 +8,12 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-学完后将已学习列的 `[ ]` 改为 `[x]`.
+学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
 | [value_parameters.cpp](value_parameters.cpp): 按值传参和返回值 | 函数定义与调用; 形参的按值复制; 返回计算结果 | [arithmetic.cpp](../02_operators/arithmetic.cpp) | [ ] |
-| [reference_parameters.cpp](reference_parameters.cpp): 引用参数修改实参 | 引用参数; 通过引用交换实参; 引用作为对象别名 | [value_parameters.cpp](value_parameters.cpp) | [ ] |
+| [reference_parameters.cpp](reference_parameters.cpp): 引用参数修改实参 | 引用参数; 通过引用交换实参; 引用作为对象别名 | [value_parameters.cpp](value_parameters.cpp) | [x] |
 | [const_reference.cpp](const_reference.cpp): 常量引用参数 | const 引用形参; 接受已有字符串与临时字符串; size() 查询长度 | [reference_parameters.cpp](reference_parameters.cpp), [string_operations.cpp](../13_strings/string_operations.cpp) | [ ] |
 | [default_arguments.cpp](default_arguments.cpp): 默认实参 | 形参默认值; 省略尾部实参; 显式实参覆盖默认值 | [value_parameters.cpp](value_parameters.cpp) | [ ] |
 | [overloading.cpp](overloading.cpp): 函数重载 | 同名函数不同参数类型; 根据 int 或 double 实参选择重载 | [value_parameters.cpp](value_parameters.cpp), [fundamental_types.cpp](../01_values/fundamental_types.cpp) | [ ] |

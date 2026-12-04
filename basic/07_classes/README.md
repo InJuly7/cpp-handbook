@@ -8,13 +8,13 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-学完后将已学习列的 `[ ]` 改为 `[x]`.
+学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [struct.cpp](struct.cpp): 结构体聚合初始化 | struct 数据成员; 聚合初始化; 通过成员访问表达式修改数据 | [variables.cpp](../01_values/variables.cpp) | [ ] |
+| [struct.cpp](struct.cpp): 结构体聚合初始化 | struct 数据成员; 聚合初始化; 通过成员访问表达式修改数据 | [variables.cpp](../01_values/variables.cpp) | [x] |
 | [encapsulation.cpp](encapsulation.cpp): 类的封装与成员函数 | class 私有数据; public 接口; 成员函数读写对象状态 | [struct.cpp](struct.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
-| [constructor.cpp](constructor.cpp): 构造函数与初始化列表 | 带参数构造函数; 成员初始化列表; 构造实参决定对象状态 | [encapsulation.cpp](encapsulation.cpp) | [ ] |
+| [constructor.cpp](constructor.cpp): 构造函数与初始化列表 | 带参数构造函数; 成员初始化列表; 构造实参决定对象状态 | [encapsulation.cpp](encapsulation.cpp) | [x] |
 | [const_member.cpp](const_member.cpp): const 成员函数 | const 成员函数; const 对象调用只读接口; 可变对象调用修改接口 | [constructor.cpp](constructor.cpp), [constants.cpp](../01_values/constants.cpp) | [ ] |
 | [static_member.cpp](static_member.cpp): 静态数据与成员函数 | 所有对象共享静态成员; 类外定义静态数据; 静态成员函数 | [constructor.cpp](constructor.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
 | [this_pointer.cpp](this_pointer.cpp): this 指针与链式调用 | this 指向当前对象; 返回 *this 的引用; 链式成员调用 | [constructor.cpp](constructor.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |

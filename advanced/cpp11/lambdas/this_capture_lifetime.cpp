@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.this_capture_lifetime",
+  "learned": false,
   "title": "捕获 this 与保存成员快照",
   "standard": "c++11",
   "section": "lambdas",

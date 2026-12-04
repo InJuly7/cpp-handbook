@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.decltype",
+  "learned": false,
   "title": "decltype 与表达式类型",
   "standard": "c++11",
   "section": "type_system",

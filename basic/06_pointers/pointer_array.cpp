@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_array",
+  "learned": false,
   "title": "指针数组",
   "standard": "c++98",
   "section": "06_pointers",

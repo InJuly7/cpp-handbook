@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.trait_variables",
+  "learned": false,
   "title": "标准类型萃取的 _v 常量",
   "standard": "c++17",
   "section": "metaprogramming",

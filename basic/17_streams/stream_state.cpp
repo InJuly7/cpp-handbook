@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.17_streams.stream_state",
+  "learned": false,
   "title": "流失败状态与恢复",
   "standard": "c++98",
   "section": "17_streams",

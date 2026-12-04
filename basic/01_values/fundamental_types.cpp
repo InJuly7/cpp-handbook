@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.fundamental_types",
+  "learned": true,
   "title": "整数浮点字符和布尔值",
   "standard": "c++98",
   "section": "01_values",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.const_cast",
+  "learned": false,
   "title": "恢复原本可变对象的可写视图",
   "standard": "c++98",
   "section": "18_language_topics",

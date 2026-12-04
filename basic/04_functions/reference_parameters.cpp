@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.reference_parameters",
+  "learned": true,
   "title": "引用参数修改实参",
   "standard": "c++98",
   "section": "04_functions",

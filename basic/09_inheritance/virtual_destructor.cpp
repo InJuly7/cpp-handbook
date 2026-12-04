@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.virtual_destructor",
+  "learned": false,
   "title": "通过基类指针析构",
   "standard": "c++98",
   "section": "09_inheritance",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.rtti",
+  "learned": false,
   "title": "typeid 查询多态对象类型",
   "standard": "c++98",
   "section": "18_language_topics",

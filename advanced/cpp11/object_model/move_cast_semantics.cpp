@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.move_cast_semantics",
+  "learned": false,
   "title": "move 的转换与 const 拷贝回退",
   "standard": "c++11",
   "section": "object_model",

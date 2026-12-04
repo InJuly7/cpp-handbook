@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.bind_generic_callable",
+  "learned": false,
   "title": "bind 保存具有模板调用运算符的对象",
   "standard": "c++11",
   "section": "lambdas",

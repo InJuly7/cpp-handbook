@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_polymorphic_factory",
+  "learned": false,
   "title": "工厂返回带局部删除器的独占指针",
   "standard": "c++14",
   "section": "library",

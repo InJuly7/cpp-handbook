@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.shared_incomplete_type",
+  "learned": false,
   "title": "共享指针成员与不完整类型",
   "standard": "c++11",
   "section": "object_model",

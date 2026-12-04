@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.scoped_enums",
+  "learned": false,
   "title": "枚举类与底层类型",
   "standard": "c++11",
   "section": "type_system",

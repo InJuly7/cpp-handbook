@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.character_classification",
+  "learned": false,
   "title": "字符分类与 unsigned char",
   "standard": "c++98",
   "section": "19_library_topics",

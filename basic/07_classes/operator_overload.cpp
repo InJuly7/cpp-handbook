@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.operator_overload",
+  "learned": false,
   "title": "运算符重载",
   "standard": "c++98",
   "section": "07_classes",

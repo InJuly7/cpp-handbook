@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_lock",
+  "learned": false,
   "title": "弱引用锁定与过期处理",
   "standard": "c++11",
   "section": "library",

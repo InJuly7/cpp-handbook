@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.inherited_constructors",
+  "learned": false,
   "title": "继承构造函数",
   "standard": "c++11",
   "section": "object_model",

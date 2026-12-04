@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.variables",
+  "learned": true,
   "title": "变量初始化与赋值",
   "standard": "c++98",
   "section": "01_values",

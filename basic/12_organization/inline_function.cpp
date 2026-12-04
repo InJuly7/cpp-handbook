@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.inline_function",
+  "learned": false,
   "title": "inline 函数",
   "standard": "c++98",
   "section": "12_organization",

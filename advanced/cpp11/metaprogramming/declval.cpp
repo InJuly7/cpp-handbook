@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.declval",
+  "learned": false,
   "title": "declval 用于未求值表达式",
   "standard": "c++11",
   "section": "metaprogramming",

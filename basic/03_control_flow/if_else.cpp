@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.if_else",
+  "learned": false,
   "title": "if 与 else 分支",
   "standard": "c++98",
   "section": "03_control_flow",

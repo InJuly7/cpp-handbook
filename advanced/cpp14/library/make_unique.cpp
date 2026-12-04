@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.make_unique",
+  "learned": false,
   "title": "make_unique 创建独占对象",
   "standard": "c++14",
   "section": "library",

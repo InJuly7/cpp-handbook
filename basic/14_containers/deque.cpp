@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.deque",
+  "learned": false,
   "title": "deque 双端插入",
   "standard": "c++98",
   "section": "14_containers",

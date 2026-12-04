@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.deduced_type_checks",
+  "learned": false,
   "title": "用静态断言核对推导类型",
   "standard": "c++11",
   "section": "metaprogramming",

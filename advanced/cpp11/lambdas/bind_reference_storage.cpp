@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.bind_reference_storage",
+  "learned": false,
   "title": "bind 的副本与显式引用保存",
   "standard": "c++11",
   "section": "lambdas",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.explicit_conversion",
+  "learned": false,
   "title": "explicit 构造函数",
   "standard": "c++98",
   "section": "07_classes",

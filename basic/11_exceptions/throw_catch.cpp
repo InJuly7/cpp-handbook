@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.11_exceptions.throw_catch",
+  "learned": false,
   "title": "抛出与捕获异常",
   "standard": "c++98",
   "section": "11_exceptions",

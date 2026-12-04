@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.iterator_range",
+  "learned": false,
   "title": "迭代器半开区间",
   "standard": "c++98",
   "section": "15_algorithms",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.dependent_typename",
+  "learned": false,
   "title": "依赖类型与 typename",
   "standard": "c++98",
   "section": "10_templates",

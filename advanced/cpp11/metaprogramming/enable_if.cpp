@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.enable_if",
+  "learned": false,
   "title": "enable_if 与条件重载",
   "standard": "c++11",
   "section": "metaprogramming",

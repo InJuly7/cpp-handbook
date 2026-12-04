@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.declaration_definition",
+  "learned": false,
   "title": "声明与定义",
   "standard": "c++98",
   "section": "12_organization",

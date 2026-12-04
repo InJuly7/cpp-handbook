@@ -23,18 +23,34 @@ def directory(root):
     return root / 'codex-output' / 'learning'
 
 
+def read_view(root):
+    path = root / 'LEARNING.md'
+    if not path.exists():
+        return {}
+    records = {}
+    for line in path.read_text(encoding='utf-8').splitlines():
+        match = re.match(r'^\s*- \[[^\]]+\.cpp\]\(([^)]+)\)\s+(.+)$', line)
+        if not match:
+            continue
+        target = Path(os.path.normpath(match[1])).as_posix()
+        state = re.fullmatch(r'(✅|⬜)(?: (\d{2}-\d{2} \d{2}:\d{2}))?\s*', match[2])
+        if state is None:
+            raise handbook.HandbookError(f'{path}: {target}: learning state must be ✅ or ⬜')
+        if target in records:
+            raise handbook.HandbookError(f'{path}: duplicate learning row for {target}')
+        records[target] = {'learned': state[1] == '✅', 'learned_at': state[2] or ''}
+    return records
+
+
 def read_records(root):
     path = directory(root) / 'progress.json'
     if not path.exists():
-        view = root / 'LEARNING.md'
         records = {}
-        if view.exists():
-            pattern = r'^\s*- \[[^\]]+\]\(([^)]+)\) ✅ (\d{2}-\d{2} \d{2}:\d{2})$'
-            for match in re.finditer(pattern, view.read_text(encoding='utf-8'), re.M):
-                parts = Path(match[1]).parts
-                if len(parts) in (3, 4) and parts[0] in ('basic', 'advanced'):
-                    ident = f'{parts[0]}.{parts[-2]}.{Path(parts[-1]).stem}'
-                    records[ident] = {'learned': True, 'learned_at': match[2]}
+        for target, record in read_view(root).items():
+            parts = Path(target).parts
+            if len(parts) in (3, 4) and parts[0] in ('basic', 'advanced'):
+                ident = f'{parts[0]}.{parts[-2]}.{Path(parts[-1]).stem}'
+                records[ident] = record
         return records
     data = handbook.read_json(path)
     if not isinstance(data, dict) or data.get('version') not in (1, 2) or not isinstance(data.get('demos'), dict):
@@ -74,9 +90,7 @@ def atomic_write(path, content):
             temporary.unlink(missing_ok=True)
 
 
-def read_statuses(demos, root):
-    """README marks win; cached stable IDs carry timestamps and moved rows."""
-    records = read_records(root)
+def read_readme_marks(demos, root):
     by_path = {demo['path']: demo['id'] for demo in demos}
     marks = {}
     readmes = sorted({root / Path(demo['path']).parent / 'README.md' for demo in demos})
@@ -106,9 +120,35 @@ def read_statuses(demos, root):
             if column >= len(cells) or not re.fullmatch(r'\[(?: |x|X)\]', cells[column]):
                 raise handbook.HandbookError(f'{readme}: {ident}: learning mark must be [ ] or [x]')
             marks[ident] = cells[column].lower() == '[x]'
-    return {demo['id']: {'learned': marks.get(demo['id'], records.get(demo['id'], {}).get('learned', False)),
-                         'learned_at': records.get(demo['id'], {}).get('learned_at', '')}
-            for demo in demos}
+    return marks
+
+
+def read_statuses(demos, root, require_consistent=False):
+    """Merge the three editable views; a learned mark wins a conflict."""
+    cached = read_records(root)
+    marks = read_readme_marks(demos, root)
+    views = read_view(root)
+    records = {}
+    for demo in demos:
+        ident = demo['id']
+        previous = cached.get(ident, {})
+        view = views.get(demo['path'], {})
+        sources = [demo['learned']]
+        if ident in marks:
+            sources.append(marks[ident])
+        if view:
+            sources.append(view['learned'])
+        # Carry the time cache across a move or the initial README migration.
+        if ident not in marks and not view:
+            sources.append(previous.get('learned', False))
+        learned = any(sources)
+        if require_consistent and any(state != learned for state in sources):
+            raise handbook.HandbookError(f'{demo["path"]}: learning states differ; run python3 tools/learning.py progress')
+        timestamp = view.get('learned_at', '') if view.get('learned') else ''
+        if not timestamp and (previous.get('learned') or not learned):
+            timestamp = previous.get('learned_at', '')
+        records[ident] = {'learned': learned, 'learned_at': timestamp}
+    return records
 
 
 def resolve(target, demos, root):
@@ -155,24 +195,35 @@ def render(demos, records, root):
 def refresh(demos=None, root=handbook.ROOT, now=None, reset_targets=()):
     demos = handbook.collect(root) if demos is None else demos
     selected = [resolve(target, demos, root) for target in reset_targets]
-    previous = read_records(root)
     records = read_statuses(demos, root)
     timestamp = (now or datetime.now().astimezone()).strftime('%m-%d %H:%M')
     for ident, record in records.items():
-        if record['learned'] and (not previous.get(ident, {}).get('learned') or not record['learned_at']):
+        if record['learned'] and not record['learned_at']:
             record['learned_at'] = timestamp
     for demo in selected:
         records[demo['id']]['learned'] = False
-    sections = handbook.validate_curriculum(demos, root)
-    advanced = handbook.validate_curriculum(demos, root, 'advanced')
-    outputs = handbook.generated(demos, sections, advanced, records)
-    # Validate and prepare everything before replacing any user-edited checkbox.
-    for name, content in outputs.items():
-        if name.endswith('/README.md'):
-            atomic_write(root / name, content)
+    sources = {}
+    updated = []
+    for demo in demos:
+        path = root / demo['path']
+        source = path.read_text(encoding='utf-8')
+        match = handbook.META.match(source)
+        header, replacements = re.subn(r'("learned"\s*:\s*)(true|false)',
+                                      lambda value: value[1] + str(records[demo['id']]['learned']).lower(), match[0])
+        if replacements != 1:
+            raise handbook.HandbookError(f'{path}: expected one learned field')
+        content = header + source[match.end():]
+        sources[demo['path']] = content
+        updated.append(handbook.load_demo(path, root, source=content))
+    sections = handbook.validate_curriculum(updated, root)
+    advanced = handbook.validate_curriculum(updated, root, 'advanced')
+    outputs = handbook.generated(updated, sections, advanced, records)
+    outputs['LEARNING.md'] = render(updated, records, root)
+    # Validate the whole batch before updating CPP metadata or user-edited marks.
+    for name, content in {**sources, **outputs}.items():
+        atomic_write(root / name, content)
     atomic_write(directory(root) / 'progress.json',
                  json.dumps({'version': 2, 'demos': records}, ensure_ascii=False, indent=2) + '\n')
-    atomic_write(root / 'LEARNING.md', render(demos, records, root))
     legacy = directory(root) / 'README.md'
     if legacy.exists() and legacy.read_text(encoding='utf-8').startswith('# 学习进度\n'):
         legacy.unlink()

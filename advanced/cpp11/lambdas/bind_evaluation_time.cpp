@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.bind_evaluation_time",
+  "learned": false,
   "title": "bind 实参保存与延迟求值",
   "standard": "c++11",
   "section": "lambdas",

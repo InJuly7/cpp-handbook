@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.conversions",
+  "learned": true,
   "title": "数值转换与 static_cast",
   "standard": "c++98",
   "section": "02_operators",

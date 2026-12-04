@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.list",
+  "learned": false,
   "title": "list 节点转移",
   "standard": "c++98",
   "section": "14_containers",

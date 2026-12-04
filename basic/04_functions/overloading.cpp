@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.overloading",
+  "learned": false,
   "title": "函数重载",
   "standard": "c++98",
   "section": "04_functions",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.specialization",
+  "learned": false,
   "title": "类模板全特化与偏特化",
   "standard": "c++98",
   "section": "10_templates",

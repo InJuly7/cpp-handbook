@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.arithmetic",
+  "learned": false,
   "title": "四则运算与余数",
   "standard": "c++98",
   "section": "02_operators",

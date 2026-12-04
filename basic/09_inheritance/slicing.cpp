@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.slicing",
+  "learned": false,
   "title": "按值复制基类产生切片",
   "standard": "c++98",
   "section": "09_inheritance",

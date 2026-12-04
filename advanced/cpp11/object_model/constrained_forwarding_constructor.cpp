@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.constrained_forwarding_constructor",
+  "learned": false,
   "title": "约束转发构造函数的候选范围",
   "standard": "c++11",
   "section": "object_model",

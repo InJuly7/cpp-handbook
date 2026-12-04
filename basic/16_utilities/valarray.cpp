@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.valarray",
+  "learned": false,
   "title": "valarray 逐元素运算",
   "standard": "c++98",
   "section": "16_utilities",

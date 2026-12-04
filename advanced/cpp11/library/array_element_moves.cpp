@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.array_element_moves",
+  "learned": false,
   "title": "array 逐元素转移所有权",
   "standard": "c++11",
   "section": "library",

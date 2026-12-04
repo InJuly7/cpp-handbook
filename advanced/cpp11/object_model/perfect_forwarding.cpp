@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.perfect_forwarding",
+  "learned": false,
   "title": "完美转发保持值类别",
   "standard": "c++11",
   "section": "object_model",

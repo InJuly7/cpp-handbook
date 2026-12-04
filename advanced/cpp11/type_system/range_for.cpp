@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.range_for",
+  "learned": false,
   "title": "范围 for 循环",
   "standard": "c++11",
   "section": "type_system",

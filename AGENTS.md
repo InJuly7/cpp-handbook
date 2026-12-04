@@ -5,7 +5,7 @@
 - CPP 使用主题名作为文件名. 一个 CPP 只讲一个明确主题, 可直接独立编译运行; 只依赖标准库, 不引用项目文件, 其他 demo, 外部输入或第三方库. 包括元信息和空行在内不超过 200 行.
 - 以代码, 少量中文注释, `assert` 为主; C++11 之后可用 `static_assert`. 不写配套长篇教程, 不通过打印观察结果. 不把求值所必需的操作放进 assert.
 - 不执行未定义行为, 不断言未指定行为, 平台固定大小, 地址或优化效果; 错误用法可用一行不执行的注释标记.
-- CPP 顶部的 `/* demo-meta ... */` JSON 是元信息唯一来源: id, title, standard, section, kind, tags, knowledge_points, prerequisites, references. id 稳定, references 指向具体 cppreference 页面.
+- CPP 顶部的 `/* demo-meta ... */` JSON 是元信息唯一来源: id, learned, title, standard, section, kind, tags, knowledge_points, prerequisites, references. id 稳定, references 指向具体 cppreference 页面.
 - `curriculum.json` 和 `advanced/curriculum.json` 分别是基础与高级主题清单; 新增条目需同步它. `curriculum.json` 的 summary 介绍章节主题; CPP 的 knowledge_points 列出小知识点, prerequisites 链接先修 CPP. `basic/README.md`, `advanced/README.md`, 各标准与主题目录的 `README.md` 和 `index.json` 统一生成.
 - 学习顺序和知识领域相互独立; 同一领域可跨基础与高级部分, 避免复制同一 demo.
 - 修改后执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`, 并用 GCC 和 Clang 的严格标准模式运行所有受影响示例. 完整基础区交付时运行全部示例.
@@ -13,11 +13,11 @@
 
 # 学习记录
 
-- 用户在主题文件夹 `README.md` 的 "已学习" 列手动把 `[ ]` 改为 `[x]`, 支持一次勾选多个 demo.
-- 提交 PR 前执行一次 `python3 tools/learning.py progress`, 扫描 README 勾选并刷新根目录 `LEARNING.md`. `index` 和 `check` 保留 README 勾选.
+- 用户可编辑 CPP 顶部元数据的 `learned: true/false`, 主题 `README.md` 的 `[x]/[ ]`, 或 `LEARNING.md` 的已学习/未学习图标.
+- 提交 PR 前执行一次 `python3 tools/learning.py progress`, 合并并同步三处状态. 任一处为已学习时, 三处统一为已学习. `check` 检查状态一致性并提示同步命令.
 - `LEARNING.md` 按文件夹层级缩进到 demo.cpp, 每级目录显示 demo 总数及已学习/未学习数量. demo 使用两种状态图标, 学习时间保存为本机时区的 `MM-DD HH:MM`.
-- 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...`, 将对应 demo 更新为未学习. 格式化, 注释整理, 用户自行修改和普通同步保留 README 中的状态.
-- README 勾选是学习状态来源, 稳定 id 关联本地时间缓存 `codex-output/learning/progress.json`. 新 demo 的初始状态为未学习.
+- 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...`, 将对应 demo 的三处状态设为未学习. 格式化, 注释整理和用户自行修改保留学习状态.
+- 新 demo 的 `learned` 初始值为 `false`. 稳定 id 关联本地时间缓存 `codex-output/learning/progress.json`.
 
 # 文件存放规则
 

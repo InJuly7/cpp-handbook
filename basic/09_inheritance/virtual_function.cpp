@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.virtual_function",
+  "learned": false,
   "title": "虚函数动态分派",
   "standard": "c++98",
   "section": "09_inheritance",

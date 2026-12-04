@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_from_this",
+  "learned": false,
   "title": "weak_from_this 与共享所有权前置条件",
   "standard": "c++17",
   "section": "library",

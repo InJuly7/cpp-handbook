@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.integer_types",
+  "learned": false,
   "title": "可移植整数类型与最低位数",
   "standard": "c++11",
   "section": "library",

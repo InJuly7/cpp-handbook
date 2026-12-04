@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.adl_readonly_begin",
+  "learned": false,
   "title": "通过 ADL 获取只读范围起点",
   "standard": "c++11",
   "section": "library",

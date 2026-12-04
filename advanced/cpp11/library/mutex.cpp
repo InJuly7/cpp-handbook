@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.mutex",
+  "learned": false,
   "title": "互斥量与作用域锁",
   "standard": "c++11",
   "section": "library",

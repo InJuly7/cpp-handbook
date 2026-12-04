@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.future_scope_exit",
+  "learned": false,
   "title": "future 析构与共享状态的来源",
   "standard": "c++11",
   "section": "concurrency",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_from_this",
+  "learned": false,
   "title": "从成员函数共享已有所有权",
   "standard": "c++11",
   "section": "library",

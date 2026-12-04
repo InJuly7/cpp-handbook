@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_function",
+  "learned": false,
   "title": "function 保存可调用对象",
   "standard": "c++11",
   "section": "library",

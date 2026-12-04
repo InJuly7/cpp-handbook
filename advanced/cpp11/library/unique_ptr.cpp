@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_ptr",
+  "learned": false,
   "title": "unique_ptr 独占资源",
   "standard": "c++11",
   "section": "library",

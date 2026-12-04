@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.abstract_class",
+  "learned": false,
   "title": "纯虚函数与抽象接口",
   "standard": "c++98",
   "section": "09_inheritance",

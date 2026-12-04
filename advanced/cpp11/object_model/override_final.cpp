@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.override_final",
+  "learned": false,
   "title": "override 与 final",
   "standard": "c++11",
   "section": "object_model",

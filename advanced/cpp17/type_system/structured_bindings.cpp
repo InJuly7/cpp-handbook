@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.structured_bindings",
+  "learned": false,
   "title": "结构化绑定",
   "standard": "c++17",
   "section": "type_system",

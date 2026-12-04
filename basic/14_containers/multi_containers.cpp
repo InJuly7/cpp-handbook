@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.multi_containers",
+  "learned": false,
   "title": "允许重复键的关联容器",
   "standard": "c++98",
   "section": "14_containers",

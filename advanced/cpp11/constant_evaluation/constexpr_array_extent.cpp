@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_array_extent",
+  "learned": false,
   "title": "编译期提取原生数组长度",
   "standard": "c++11",
   "section": "constant_evaluation",

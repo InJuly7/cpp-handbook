@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.bind_move_storage",
+  "learned": false,
   "title": "bind 保存移动资源并传入 Lambda",
   "standard": "c++11",
   "section": "lambdas",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.destructor",
+  "learned": false,
   "title": "作用域结束与析构顺序",
   "standard": "c++98",
   "section": "08_lifetime",

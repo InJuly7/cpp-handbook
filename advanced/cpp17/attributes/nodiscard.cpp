@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.nodiscard",
+  "learned": false,
   "title": "nodiscard 返回值约定",
   "standard": "c++17",
   "section": "attributes",

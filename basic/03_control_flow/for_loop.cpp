@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.for_loop",
+  "learned": false,
   "title": "for 循环累计",
   "standard": "c++98",
   "section": "03_control_flow",

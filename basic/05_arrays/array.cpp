@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.array",
+  "learned": true,
   "title": "数组初始化与遍历",
   "standard": "c++98",
   "section": "05_arrays",

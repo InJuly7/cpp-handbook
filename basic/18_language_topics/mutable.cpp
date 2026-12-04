@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.mutable",
+  "learned": false,
   "title": "const 对象中的 mutable 缓存",
   "standard": "c++98",
   "section": "18_language_topics",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.duration",
+  "learned": false,
   "title": "chrono 时长与单位转换",
   "standard": "c++11",
   "section": "library",

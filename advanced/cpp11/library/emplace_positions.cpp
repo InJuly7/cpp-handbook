@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.emplace_positions",
+  "learned": false,
   "title": "序列容器的置入位置接口",
   "standard": "c++11",
   "section": "library",

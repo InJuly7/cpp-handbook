@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.override_qualifiers",
+  "learned": false,
   "title": "虚函数重写的 cv 与引用限定",
   "standard": "c++11",
   "section": "object_model",

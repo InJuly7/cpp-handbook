@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.numeric_algorithms",
+  "learned": false,
   "title": "累加与部分和",
   "standard": "c++98",
   "section": "15_algorithms",

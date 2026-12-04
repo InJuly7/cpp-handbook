@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_initializer_lists",
+  "learned": false,
   "title": "花括号转发前提供明确类型",
   "standard": "c++11",
   "section": "object_model",

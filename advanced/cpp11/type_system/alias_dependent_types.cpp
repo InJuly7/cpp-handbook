@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.alias_dependent_types",
+  "learned": false,
   "title": "别名模板与依赖类型名称",
   "standard": "c++11",
   "section": "type_system",

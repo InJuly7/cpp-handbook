@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.async_launch_policies",
+  "learned": false,
   "title": "显式异步与延迟执行策略",
   "standard": "c++11",
   "section": "concurrency",

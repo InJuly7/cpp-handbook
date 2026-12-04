@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.initializer_constructor_priority",
+  "learned": false,
   "title": "列表构造函数的优先级与空列表",
   "standard": "c++11",
   "section": "type_system",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.pack_expansion",
+  "learned": false,
   "title": "参数包展开",
   "standard": "c++11",
   "section": "metaprogramming",

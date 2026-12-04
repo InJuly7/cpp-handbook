@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.inline_variables",
+  "learned": false,
   "title": "inline 变量与静态成员",
   "standard": "c++17",
   "section": "object_model",

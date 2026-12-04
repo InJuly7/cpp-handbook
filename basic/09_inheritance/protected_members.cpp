@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.protected_members",
+  "learned": false,
   "title": "protected 成员与派生类接口",
   "standard": "c++98",
   "section": "09_inheritance",

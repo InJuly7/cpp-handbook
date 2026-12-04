@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.type_traits",
+  "learned": false,
   "title": "标准类型萃取",
   "standard": "c++11",
   "section": "metaprogramming",

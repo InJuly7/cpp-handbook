@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.variant",
+  "learned": false,
   "title": "variant 保存多种候选类型",
   "standard": "c++17",
   "section": "library",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.const_member_cache",
+  "learned": false,
   "title": "互斥量保护 const 成员缓存",
   "standard": "c++11",
   "section": "library",

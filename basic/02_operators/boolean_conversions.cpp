@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.boolean_conversions",
+  "learned": false,
   "title": "布尔值与算术类型转换",
   "standard": "c++98",
   "section": "02_operators",

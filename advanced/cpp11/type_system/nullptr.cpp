@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.nullptr",
+  "learned": false,
   "title": "nullptr 与空指针重载",
   "standard": "c++11",
   "section": "type_system",

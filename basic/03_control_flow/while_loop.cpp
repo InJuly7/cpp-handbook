@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.while_loop",
+  "learned": false,
   "title": "while 循环条件",
   "standard": "c++98",
   "section": "03_control_flow",

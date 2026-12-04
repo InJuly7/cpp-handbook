@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.find_count",
+  "learned": false,
   "title": "查找与计数",
   "standard": "c++98",
   "section": "15_algorithms",

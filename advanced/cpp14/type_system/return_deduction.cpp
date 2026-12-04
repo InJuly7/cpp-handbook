@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.return_deduction",
+  "learned": false,
   "title": "函数返回类型推导",
   "standard": "c++14",
   "section": "type_system",

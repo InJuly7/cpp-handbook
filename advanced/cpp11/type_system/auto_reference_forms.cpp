@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_reference_forms",
+  "learned": false,
   "title": "auto 引用形式与退化规则",
   "standard": "c++11",
   "section": "type_system",

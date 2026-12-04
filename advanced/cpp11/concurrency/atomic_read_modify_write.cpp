@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.atomic_read_modify_write",
+  "learned": false,
   "title": "原子读改写与分步操作",
   "standard": "c++11",
   "section": "concurrency",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.assignment_parameter_strategies",
+  "learned": false,
   "title": "已有对象的引用赋值与按值接收",
   "standard": "c++11",
   "section": "object_model",

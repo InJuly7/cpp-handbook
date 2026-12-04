@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.object_representation",
+  "learned": false,
   "title": "通过字符缓冲区复制对象表示",
   "standard": "c++98",
   "section": "19_library_topics",

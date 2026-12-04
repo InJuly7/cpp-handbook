@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.union",
+  "learned": false,
   "title": "union 当前活动成员",
   "standard": "c++98",
   "section": "18_language_topics",

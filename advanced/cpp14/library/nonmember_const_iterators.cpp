@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.nonmember_const_iterators",
+  "learned": false,
   "title": "标准非成员只读迭代器接口",
   "standard": "c++14",
   "section": "library",

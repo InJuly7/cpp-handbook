@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.function_template",
+  "learned": false,
   "title": "函数模板与参数推导",
   "standard": "c++98",
   "section": "10_templates",

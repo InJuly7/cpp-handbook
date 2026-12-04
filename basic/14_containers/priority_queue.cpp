@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.priority_queue",
+  "learned": false,
   "title": "priority_queue 优先取最大值",
   "standard": "c++98",
   "section": "14_containers",

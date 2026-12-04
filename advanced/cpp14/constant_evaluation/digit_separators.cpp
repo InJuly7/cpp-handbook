@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.digit_separators",
+  "learned": false,
   "title": "数字分隔符",
   "standard": "c++14",
   "section": "constant_evaluation",

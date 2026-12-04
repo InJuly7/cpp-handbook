@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.chrono_literals",
+  "learned": false,
   "title": "标准时长字面量与单位转换",
   "standard": "c++14",
   "section": "library",

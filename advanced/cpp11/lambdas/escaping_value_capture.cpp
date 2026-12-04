@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.escaping_value_capture",
+  "learned": false,
   "title": "让捕获值与闭包一起存活",
   "standard": "c++11",
   "section": "lambdas",

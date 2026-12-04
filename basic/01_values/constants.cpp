@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.constants",
+  "learned": true,
   "title": "常量与常量表达式",
   "standard": "c++98",
   "section": "01_values",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.future_results",
+  "learned": false,
   "title": "通过 future 获取任务结果和异常",
   "standard": "c++11",
   "section": "concurrency",

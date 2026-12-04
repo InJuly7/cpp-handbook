@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.map",
+  "learned": false,
   "title": "map 键值映射",
   "standard": "c++98",
   "section": "14_containers",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_array",
+  "learned": false,
   "title": "C++17 的共享数组所有权",
   "standard": "c++17",
   "section": "library",

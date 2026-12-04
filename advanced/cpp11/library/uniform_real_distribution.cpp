@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.uniform_real_distribution",
+  "learned": false,
   "title": "实数随机分布",
   "standard": "c++11",
   "section": "library",

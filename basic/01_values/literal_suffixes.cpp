@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.literal_suffixes",
+  "learned": true,
   "title": "字面量后缀与重载选择",
   "standard": "c++98",
   "section": "01_values",

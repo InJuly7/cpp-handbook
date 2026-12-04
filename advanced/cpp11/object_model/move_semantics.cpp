@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.move_semantics",
+  "learned": false,
   "title": "移动与有效的移后对象",
   "standard": "c++11",
   "section": "object_model",

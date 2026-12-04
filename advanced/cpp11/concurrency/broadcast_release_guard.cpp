@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.broadcast_release_guard",
+  "learned": false,
   "title": "共享事件与异常路径释放等待者",
   "standard": "c++11",
   "section": "concurrency",

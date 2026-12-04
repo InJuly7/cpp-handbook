@@ -3,6 +3,7 @@
   "demos": [
     {
       "id": "advanced.concurrency.async_launch_policies",
+      "learned": false,
       "title": "显式异步与延迟执行策略",
       "standard": "c++11",
       "section": "concurrency",
@@ -25,10 +26,11 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/async_launch_policies.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.concurrency.atomic_publication",
+      "learned": false,
       "title": "原子标记发布普通数据",
       "standard": "c++11",
       "section": "concurrency",
@@ -50,10 +52,11 @@
         "https://en.cppreference.com/w/cpp/atomic/memory_order.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_publication.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.concurrency.atomic_read_modify_write",
+      "learned": false,
       "title": "原子读改写与分步操作",
       "standard": "c++11",
       "section": "concurrency",
@@ -75,10 +78,11 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_read_modify_write.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.concurrency.atomic_value_snapshot",
+      "learned": false,
       "title": "原子对象与普通数值快照",
       "standard": "c++11",
       "section": "concurrency",
@@ -101,10 +105,11 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_value_snapshot.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.concurrency.broadcast_release_guard",
+      "learned": false,
       "title": "共享事件与异常路径释放等待者",
       "standard": "c++11",
       "section": "concurrency",
@@ -127,10 +132,11 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/broadcast_release_guard.cpp",
-      "lines": 83
+      "lines": 84
     },
     {
       "id": "advanced.concurrency.condition_variable_predicate",
+      "learned": false,
       "title": "持久条件配合条件变量等待",
       "standard": "c++11",
       "section": "concurrency",
@@ -153,10 +159,11 @@
         "https://en.cppreference.com/w/cpp/thread/condition_variable.html"
       ],
       "path": "advanced/cpp11/concurrency/condition_variable_predicate.cpp",
-      "lines": 64
+      "lines": 65
     },
     {
       "id": "advanced.concurrency.forced_async",
+      "learned": false,
       "title": "转发参数并固定异步策略",
       "standard": "c++11",
       "section": "concurrency",
@@ -179,10 +186,11 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/forced_async.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.concurrency.future_deferred_status",
+      "learned": false,
       "title": "等待逻辑显式处理延迟状态",
       "standard": "c++11",
       "section": "concurrency",
@@ -204,10 +212,11 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_deferred_status.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.concurrency.future_results",
+      "learned": false,
       "title": "通过 future 获取任务结果和异常",
       "standard": "c++11",
       "section": "concurrency",
@@ -230,10 +239,11 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_results.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.concurrency.future_scope_exit",
+      "learned": false,
       "title": "future 析构与共享状态的来源",
       "standard": "c++11",
       "section": "concurrency",
@@ -255,10 +265,11 @@
         "https://en.cppreference.com/w/cpp/thread/future/~future.html"
       ],
       "path": "advanced/cpp11/concurrency/future_scope_exit.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.concurrency.joining_thread",
+      "learned": false,
       "title": "RAII 在线程退出路径上完成 join",
       "standard": "c++11",
       "section": "concurrency",
@@ -281,10 +292,11 @@
         "https://en.cppreference.com/w/cpp/thread/thread.html"
       ],
       "path": "advanced/cpp11/concurrency/joining_thread.cpp",
-      "lines": 76
+      "lines": 77
     },
     {
       "id": "advanced.concurrency.one_shot_signal",
+      "learned": false,
       "title": "void future 传递一次性事件",
       "standard": "c++11",
       "section": "concurrency",
@@ -307,10 +319,11 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/one_shot_signal.cpp",
-      "lines": 63
+      "lines": 64
     },
     {
       "id": "advanced.concurrency.packaged_task_thread",
+      "learned": false,
       "title": "packaged_task 传递线程计算结果",
       "standard": "c++11",
       "section": "concurrency",
@@ -333,10 +346,11 @@
         "https://en.cppreference.com/w/cpp/thread/packaged_task.html"
       ],
       "path": "advanced/cpp11/concurrency/packaged_task_thread.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.concurrency.shared_future_results",
+      "learned": false,
       "title": "多个 future 读取同一共享结果",
       "standard": "c++11",
       "section": "concurrency",
@@ -359,10 +373,11 @@
         "https://en.cppreference.com/w/cpp/thread/shared_future.html"
       ],
       "path": "advanced/cpp11/concurrency/shared_future_results.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.concurrency.thread_joinable_states",
+      "learned": false,
       "title": "线程句柄的可结合状态",
       "standard": "c++11",
       "section": "concurrency",
@@ -385,10 +400,11 @@
         "https://en.cppreference.com/w/cpp/thread/promise/set_value_at_thread_exit.html"
       ],
       "path": "advanced/cpp11/concurrency/thread_joinable_states.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.constant_evaluation.const_and_constexpr",
+      "learned": false,
       "title": "const 与常量表达式",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -410,10 +426,11 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/const_and_constexpr.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_extent",
+      "learned": false,
       "title": "编译期提取原生数组长度",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -435,10 +452,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.constant_evaluation.constexpr_class",
+      "learned": false,
       "title": "constexpr 构造与字面值类",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -462,10 +480,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_class.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.constant_evaluation.constexpr_composition",
+      "learned": false,
       "title": "组合 constexpr 对象与函数",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -488,10 +507,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_composition.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "advanced.constant_evaluation.constexpr_function",
+      "learned": false,
       "title": "constexpr 常量与函数",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -513,10 +533,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_function.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.constant_evaluation.constexpr_pointers",
+      "learned": false,
       "title": "constexpr 指针与引用",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -539,10 +560,11 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_pointers.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.constant_evaluation.constexpr_recursion",
+      "learned": false,
       "title": "constexpr 递归计算",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -565,10 +587,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_recursion.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.constant_evaluation.static_assert",
+      "learned": false,
       "title": "static_assert 编译期断言",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -590,10 +613,11 @@
         "https://en.cppreference.com/w/cpp/language/static_assert.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/static_assert.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.constant_evaluation.user_literals",
+      "learned": false,
       "title": "用户定义字面量",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -614,10 +638,11 @@
         "https://en.cppreference.com/w/cpp/language/user_literal.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/user_literals.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "advanced.lambdas.bind_evaluation_time",
+      "learned": false,
       "title": "bind 实参保存与延迟求值",
       "standard": "c++11",
       "section": "lambdas",
@@ -640,10 +665,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_evaluation_time.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.bind_generic_callable",
+      "learned": false,
       "title": "bind 保存具有模板调用运算符的对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -665,10 +691,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_generic_callable.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.lambdas.bind_move_storage",
+      "learned": false,
       "title": "bind 保存移动资源并传入 Lambda",
       "standard": "c++11",
       "section": "lambdas",
@@ -691,10 +718,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_move_storage.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.lambdas.bind_reference_storage",
+      "learned": false,
       "title": "bind 的副本与显式引用保存",
       "standard": "c++11",
       "section": "lambdas",
@@ -717,10 +745,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_reference_storage.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.lambdas.closure_types",
+      "learned": false,
       "title": "闭包类型身份与副本状态",
       "standard": "c++11",
       "section": "lambdas",
@@ -742,10 +771,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/closure_types.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.lambdas.escaping_value_capture",
+      "learned": false,
       "title": "让捕获值与闭包一起存活",
       "standard": "c++11",
       "section": "lambdas",
@@ -767,10 +797,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/escaping_value_capture.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.lambda_captures",
+      "learned": false,
       "title": "Lambda 捕获与可变闭包",
       "standard": "c++11",
       "section": "lambdas",
@@ -792,10 +823,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/lambda_captures.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.lambdas.lambda_results",
+      "learned": false,
       "title": "Lambda 显式返回类型与分支结果",
       "standard": "c++11",
       "section": "lambdas",
@@ -819,10 +851,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/lambda_results.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.move_owned_functor",
+      "learned": false,
       "title": "手写拥有独占资源的函数对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -844,10 +877,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional.html"
       ],
       "path": "advanced/cpp11/lambdas/move_owned_functor.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.static_storage_access",
+      "learned": false,
       "title": "闭包访问静态存储期对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -869,10 +903,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/static_storage_access.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.lambdas.this_capture_lifetime",
+      "learned": false,
       "title": "捕获 this 与保存成员快照",
       "standard": "c++11",
       "section": "lambdas",
@@ -894,10 +929,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/this_capture_lifetime.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.library.adl_readonly_begin",
+      "learned": false,
       "title": "通过 ADL 获取只读范围起点",
       "standard": "c++11",
       "section": "library",
@@ -919,10 +955,11 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp11/library/adl_readonly_begin.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.library.array_element_moves",
+      "learned": false,
       "title": "array 逐元素转移所有权",
       "standard": "c++11",
       "section": "library",
@@ -946,10 +983,11 @@
         "https://en.cppreference.com/w/cpp/container/array.html"
       ],
       "path": "advanced/cpp11/library/array_element_moves.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.library.binary16_decode",
+      "learned": false,
       "title": "二进制浮点编码的数学解码",
       "standard": "c++11",
       "section": "library",
@@ -974,10 +1012,11 @@
         "https://en.cppreference.com/w/cpp/numeric/math/ldexp"
       ],
       "path": "advanced/cpp11/library/binary16_decode.cpp",
-      "lines": 87
+      "lines": 88
     },
     {
       "id": "advanced.library.const_atomic_counter",
+      "learned": false,
       "title": "原子计数器记录 const 调用",
       "standard": "c++11",
       "section": "library",
@@ -1000,10 +1039,11 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"
       ],
       "path": "advanced/cpp11/library/const_atomic_counter.cpp",
-      "lines": 59
+      "lines": 60
     },
     {
       "id": "advanced.library.const_iterator_positions",
+      "learned": false,
       "title": "使用 const_iterator 指定插入位置",
       "standard": "c++11",
       "section": "library",
@@ -1026,10 +1066,11 @@
         "https://en.cppreference.com/w/cpp/container/vector/insert.html"
       ],
       "path": "advanced/cpp11/library/const_iterator_positions.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.library.const_member_cache",
+      "learned": false,
       "title": "互斥量保护 const 成员缓存",
       "standard": "c++11",
       "section": "library",
@@ -1052,10 +1093,11 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/const_member_cache.cpp",
-      "lines": 67
+      "lines": 68
     },
     {
       "id": "advanced.library.duration",
+      "learned": false,
       "title": "chrono 时长与单位转换",
       "standard": "c++11",
       "section": "library",
@@ -1077,10 +1119,11 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp11/library/duration.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.library.emplace_immovable",
+      "learned": false,
       "title": "直接构造不可移动元素与键值部分",
       "standard": "c++11",
       "section": "library",
@@ -1103,10 +1146,11 @@
         "https://en.cppreference.com/w/cpp/container/map/emplace.html"
       ],
       "path": "advanced/cpp11/library/emplace_immovable.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.library.emplace_owned_resource",
+      "learned": false,
       "title": "容器分配前先建立资源所有权",
       "standard": "c++11",
       "section": "library",
@@ -1130,10 +1174,11 @@
         "https://en.cppreference.com/w/cpp/named_req/Allocator.html"
       ],
       "path": "advanced/cpp11/library/emplace_owned_resource.cpp",
-      "lines": 89
+      "lines": 90
     },
     {
       "id": "advanced.library.emplace_positions",
+      "learned": false,
       "title": "序列容器的置入位置接口",
       "standard": "c++11",
       "section": "library",
@@ -1156,10 +1201,11 @@
         "https://en.cppreference.com/w/cpp/container/vector/emplace_back.html"
       ],
       "path": "advanced/cpp11/library/emplace_positions.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.library.factory_initializer_lists",
+      "learned": false,
       "title": "智能指针工厂转发列表对象",
       "standard": "c++11",
       "section": "library",
@@ -1181,10 +1227,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/factory_initializer_lists.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.integer_types",
+      "learned": false,
       "title": "可移植整数类型与最低位数",
       "standard": "c++11",
       "section": "library",
@@ -1206,10 +1253,11 @@
         "https://en.cppreference.com/w/cpp/types/integer.html"
       ],
       "path": "advanced/cpp11/library/integer_types.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.mutex",
+      "learned": false,
       "title": "互斥量与作用域锁",
       "standard": "c++11",
       "section": "library",
@@ -1230,10 +1278,11 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/mutex.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.library.random_engine",
+      "learned": false,
       "title": "随机引擎与分布",
       "standard": "c++11",
       "section": "library",
@@ -1255,10 +1304,11 @@
         "https://en.cppreference.com/w/cpp/numeric/random.html"
       ],
       "path": "advanced/cpp11/library/random_engine.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.regex_emplacement",
+      "learned": false,
       "title": "置入函数调用 explicit 构造函数",
       "standard": "c++11",
       "section": "library",
@@ -1281,10 +1331,11 @@
         "https://en.cppreference.com/w/cpp/regex/basic_regex/basic_regex.html"
       ],
       "path": "advanced/cpp11/library/regex_emplacement.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.library.shared_custom_deleters",
+      "learned": false,
       "title": "共享指针隐藏删除器类型",
       "standard": "c++11",
       "section": "library",
@@ -1307,10 +1358,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/shared_custom_deleters.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.library.shared_factory_allocation",
+      "learned": false,
       "title": "共享工厂与类专属分配函数",
       "standard": "c++11",
       "section": "library",
@@ -1333,10 +1385,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/shared_factory_allocation.cpp",
-      "lines": 64
+      "lines": 65
     },
     {
       "id": "advanced.library.shared_from_this",
+      "learned": false,
       "title": "从成员函数共享已有所有权",
       "standard": "c++11",
       "section": "library",
@@ -1359,10 +1412,11 @@
         "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"
       ],
       "path": "advanced/cpp11/library/shared_from_this.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.library.shared_ptr",
+      "learned": false,
       "title": "shared_ptr 共享所有权",
       "standard": "c++11",
       "section": "library",
@@ -1385,10 +1439,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/shared_ptr.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.library.std_array",
+      "learned": false,
       "title": "array 固定大小容器",
       "standard": "c++11",
       "section": "library",
@@ -1410,10 +1465,11 @@
         "https://en.cppreference.com/w/cpp/container/array.html"
       ],
       "path": "advanced/cpp11/library/std_array.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.library.std_function",
+      "learned": false,
       "title": "function 保存可调用对象",
       "standard": "c++11",
       "section": "library",
@@ -1436,10 +1492,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/function.html"
       ],
       "path": "advanced/cpp11/library/std_function.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.library.std_tuple",
+      "learned": false,
       "title": "tuple 异构值与解包",
       "standard": "c++11",
       "section": "library",
@@ -1462,10 +1519,11 @@
         "https://en.cppreference.com/w/cpp/utility/tuple.html"
       ],
       "path": "advanced/cpp11/library/std_tuple.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.library.string_conversions",
+      "learned": false,
       "title": "字符串与数值转换",
       "standard": "c++11",
       "section": "library",
@@ -1487,10 +1545,11 @@
         "https://en.cppreference.com/w/cpp/string/basic_string/stol.html"
       ],
       "path": "advanced/cpp11/library/string_conversions.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.library.uniform_real_distribution",
+      "learned": false,
       "title": "实数随机分布",
       "standard": "c++11",
       "section": "library",
@@ -1512,10 +1571,11 @@
         "https://en.cppreference.com/w/cpp/numeric/random/uniform_real_distribution.html"
       ],
       "path": "advanced/cpp11/library/uniform_real_distribution.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.library.unique_array_ownership",
+      "learned": false,
       "title": "独占数组的访问与统一销毁",
       "standard": "c++11",
       "section": "library",
@@ -1538,10 +1598,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_array_ownership.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.library.unique_custom_deleters",
+      "learned": false,
       "title": "独占指针的删除器类型与异常清理",
       "standard": "c++11",
       "section": "library",
@@ -1564,10 +1625,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_custom_deleters.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.library.unique_ptr",
+      "learned": false,
       "title": "unique_ptr 独占资源",
       "standard": "c++11",
       "section": "library",
@@ -1590,10 +1652,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_ptr.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.unique_to_shared",
+      "learned": false,
       "title": "从独占所有权升级为共享所有权",
       "standard": "c++11",
       "section": "library",
@@ -1616,10 +1679,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_to_shared.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.library.unordered_containers",
+      "learned": false,
       "title": "无序关联容器",
       "standard": "c++11",
       "section": "library",
@@ -1642,10 +1706,11 @@
         "https://en.cppreference.com/w/cpp/container/unordered_map.html"
       ],
       "path": "advanced/cpp11/library/unordered_containers.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.library.weak_backlinks",
+      "learned": false,
       "title": "弱反向链接打破所有权环",
       "standard": "c++11",
       "section": "library",
@@ -1667,10 +1732,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_backlinks.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.library.weak_cache",
+      "learned": false,
       "title": "弱引用缓存按需复用对象",
       "standard": "c++11",
       "section": "library",
@@ -1693,10 +1759,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_cache.cpp",
-      "lines": 65
+      "lines": 66
     },
     {
       "id": "advanced.library.weak_lock",
+      "learned": false,
       "title": "弱引用锁定与过期处理",
       "standard": "c++11",
       "section": "library",
@@ -1718,10 +1785,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_lock.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.library.weak_observers",
+      "learned": false,
       "title": "观察者列表使用非拥有引用",
       "standard": "c++11",
       "section": "library",
@@ -1743,10 +1811,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_observers.cpp",
-      "lines": 67
+      "lines": 68
     },
     {
       "id": "advanced.metaprogramming.conditional_type",
+      "learned": false,
       "title": "conditional 编译期选择类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1768,10 +1837,11 @@
         "https://en.cppreference.com/w/cpp/types/conditional.html"
       ],
       "path": "advanced/cpp11/metaprogramming/conditional_type.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.metaprogramming.declval",
+      "learned": false,
       "title": "declval 用于未求值表达式",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1793,10 +1863,11 @@
         "https://en.cppreference.com/w/cpp/utility/declval.html"
       ],
       "path": "advanced/cpp11/metaprogramming/declval.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.metaprogramming.deduced_type_checks",
+      "learned": false,
       "title": "用静态断言核对推导类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1818,10 +1889,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deduced_type_checks.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.metaprogramming.deleted_specializations",
+      "learned": false,
       "title": "删除函数模板的特定实例",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1843,10 +1915,11 @@
         "https://en.cppreference.com/w/cpp/language/template_specialization.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deleted_specializations.cpp",
-      "lines": 66
+      "lines": 67
     },
     {
       "id": "advanced.metaprogramming.enable_if",
+      "learned": false,
       "title": "enable_if 与条件重载",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1868,10 +1941,11 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp11/metaprogramming/enable_if.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.metaprogramming.expression_sfinae",
+      "learned": false,
       "title": "表达式 SFINAE 检测成员",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1894,10 +1968,11 @@
         "https://en.cppreference.com/w/cpp/language/sfinae.html"
       ],
       "path": "advanced/cpp11/metaprogramming/expression_sfinae.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.metaprogramming.integral_constant",
+      "learned": false,
       "title": "integral_constant 把值编码为类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1919,10 +1994,11 @@
         "https://en.cppreference.com/w/cpp/types/integral_constant.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_constant.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.metaprogramming.integral_tag_dispatch",
+      "learned": false,
       "title": "用类型标签分派整数和文本参数",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1945,10 +2021,11 @@
         "https://en.cppreference.com/w/cpp/types/is_integral.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp",
-      "lines": 62
+      "lines": 63
     },
     {
       "id": "advanced.metaprogramming.pack_expansion",
+      "learned": false,
       "title": "参数包展开",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1970,10 +2047,11 @@
         "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
       ],
       "path": "advanced/cpp11/metaprogramming/pack_expansion.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.polymorphic_traits",
+      "learned": false,
       "title": "多态类型的标准性质查询",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -1995,10 +2073,11 @@
         "https://en.cppreference.com/w/cpp/types/is_polymorphic.html"
       ],
       "path": "advanced/cpp11/metaprogramming/polymorphic_traits.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.metaprogramming.type_traits",
+      "learned": false,
       "title": "标准类型萃取",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2020,10 +2099,11 @@
         "https://en.cppreference.com/w/cpp/types/is_same.html"
       ],
       "path": "advanced/cpp11/metaprogramming/type_traits.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.metaprogramming.variadic_templates",
+      "learned": false,
       "title": "可变参数模板与参数包大小",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2045,10 +2125,11 @@
         "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
       ],
       "path": "advanced/cpp11/metaprogramming/variadic_templates.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.object_model.assignment_parameter_strategies",
+      "learned": false,
       "title": "已有对象的引用赋值与按值接收",
       "standard": "c++11",
       "section": "object_model",
@@ -2071,10 +2152,11 @@
         "https://en.cppreference.com/w/cpp/string/basic_string/operator%3D.html"
       ],
       "path": "advanced/cpp11/object_model/assignment_parameter_strategies.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.object_model.bit_field_forwarding",
+      "learned": false,
       "title": "位域转发前提取普通值",
       "standard": "c++11",
       "section": "object_model",
@@ -2097,10 +2179,11 @@
         "https://en.cppreference.com/w/cpp/language/bit_field.html"
       ],
       "path": "advanced/cpp11/object_model/bit_field_forwarding.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.object_model.conditional_swap_noexcept",
+      "learned": false,
       "title": "交换操作传播条件 noexcept",
       "standard": "c++11",
       "section": "object_model",
@@ -2123,10 +2206,11 @@
         "https://en.cppreference.com/w/cpp/algorithm/swap.html"
       ],
       "path": "advanced/cpp11/object_model/conditional_swap_noexcept.cpp",
-      "lines": 59
+      "lines": 60
     },
     {
       "id": "advanced.object_model.constrained_forwarding_constructor",
+      "learned": false,
       "title": "约束转发构造函数的候选范围",
       "standard": "c++11",
       "section": "object_model",
@@ -2150,10 +2234,11 @@
         "https://en.cppreference.com/w/cpp/types/is_constructible.html"
       ],
       "path": "advanced/cpp11/object_model/constrained_forwarding_constructor.cpp",
-      "lines": 63
+      "lines": 64
     },
     {
       "id": "advanced.object_model.default_member_initializers",
+      "learned": false,
       "title": "默认成员初始化器",
       "standard": "c++11",
       "section": "object_model",
@@ -2175,10 +2260,11 @@
         "https://en.cppreference.com/w/cpp/language/data_members.html"
       ],
       "path": "advanced/cpp11/object_model/default_member_initializers.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.object_model.defaulted_functions",
+      "learned": false,
       "title": "显式默认特殊成员函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2201,10 +2287,11 @@
         "https://en.cppreference.com/w/cpp/language/default_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/defaulted_functions.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.object_model.delegating_constructors",
+      "learned": false,
       "title": "委托构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2225,10 +2312,11 @@
         "https://en.cppreference.com/w/cpp/language/initializer_list.html"
       ],
       "path": "advanced/cpp11/object_model/delegating_constructors.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.deleted_functions",
+      "learned": false,
       "title": "删除函数限制接口",
       "standard": "c++11",
       "section": "object_model",
@@ -2249,10 +2337,11 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/deleted_functions.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.object_model.deleted_overloads",
+      "learned": false,
       "title": "删除重载限制隐式转换",
       "standard": "c++11",
       "section": "object_model",
@@ -2275,10 +2364,11 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/deleted_overloads.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.object_model.destructor_exception_specification",
+      "learned": false,
       "title": "析构函数的默认异常说明",
       "standard": "c++11",
       "section": "object_model",
@@ -2301,10 +2391,11 @@
         "https://en.cppreference.com/w/cpp/language/destructor.html"
       ],
       "path": "advanced/cpp11/object_model/destructor_exception_specification.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.object_model.explicit_conversion",
+      "learned": false,
       "title": "显式类型转换函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2325,10 +2416,11 @@
         "https://en.cppreference.com/w/cpp/language/explicit.html"
       ],
       "path": "advanced/cpp11/object_model/explicit_conversion.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.object_model.forwarding_constructor_priority",
+      "learned": false,
       "title": "转发构造函数与拷贝移动的竞争",
       "standard": "c++11",
       "section": "object_model",
@@ -2351,10 +2443,11 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_constructor_priority.cpp",
-      "lines": 58
+      "lines": 59
     },
     {
       "id": "advanced.object_model.forwarding_function_names",
+      "learned": false,
       "title": "转发重载函数和函数模板",
       "standard": "c++11",
       "section": "object_model",
@@ -2377,10 +2470,11 @@
         "https://en.cppreference.com/w/cpp/language/overloaded_address.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_function_names.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.object_model.forwarding_initializer_lists",
+      "learned": false,
       "title": "花括号转发前提供明确类型",
       "standard": "c++11",
       "section": "object_model",
@@ -2403,10 +2497,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_initializer_lists.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.object_model.forwarding_overload_priority",
+      "learned": false,
       "title": "转发重载与整数提升的竞争",
       "standard": "c++11",
       "section": "object_model",
@@ -2429,10 +2524,11 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_overload_priority.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.object_model.forwarding_reference_boundaries",
+      "learned": false,
       "title": "转发引用的推导与语法边界",
       "standard": "c++11",
       "section": "object_model",
@@ -2455,10 +2551,11 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_reference_boundaries.cpp",
-      "lines": 70
+      "lines": 71
     },
     {
       "id": "advanced.object_model.forwarding_references",
+      "learned": false,
       "title": "转发引用与引用折叠",
       "standard": "c++11",
       "section": "object_model",
@@ -2480,10 +2577,11 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_references.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.object_model.forwarding_setter",
+      "learned": false,
       "title": "最后一次使用时转发参数",
       "standard": "c++11",
       "section": "object_model",
@@ -2506,10 +2604,11 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_setter.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.object_model.implicit_move_generation",
+      "learned": false,
       "title": "隐式移动生成与析构声明",
       "standard": "c++11",
       "section": "object_model",
@@ -2532,10 +2631,11 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/implicit_move_generation.cpp",
-      "lines": 65
+      "lines": 66
     },
     {
       "id": "advanced.object_model.inherited_constructors",
+      "learned": false,
       "title": "继承构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2556,10 +2656,11 @@
         "https://en.cppreference.com/w/cpp/language/using_declaration.html"
       ],
       "path": "advanced/cpp11/object_model/inherited_constructors.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.object_model.member_templates_special_members",
+      "learned": false,
       "title": "成员模板与隐式特殊成员",
       "standard": "c++11",
       "section": "object_model",
@@ -2582,10 +2683,11 @@
         "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/member_templates_special_members.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.object_model.move_cast_semantics",
+      "learned": false,
       "title": "move 的转换与 const 拷贝回退",
       "standard": "c++11",
       "section": "object_model",
@@ -2608,10 +2710,11 @@
         "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/object_model/move_cast_semantics.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.object_model.move_copy_fallback",
+      "learned": false,
       "title": "移动请求与拷贝构造回退",
       "standard": "c++11",
       "section": "object_model",
@@ -2634,10 +2737,11 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/move_copy_fallback.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.object_model.move_if_noexcept_selection",
+      "learned": false,
       "title": "按异常保证选择移动或拷贝",
       "standard": "c++11",
       "section": "object_model",
@@ -2660,10 +2764,11 @@
         "https://en.cppreference.com/w/cpp/utility/move_if_noexcept.html"
       ],
       "path": "advanced/cpp11/object_model/move_if_noexcept_selection.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "advanced.object_model.move_semantics",
+      "learned": false,
       "title": "移动与有效的移后对象",
       "standard": "c++11",
       "section": "object_model",
@@ -2685,10 +2790,11 @@
         "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/object_model/move_semantics.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.object_model.noexcept",
+      "learned": false,
       "title": "noexcept 说明与查询",
       "standard": "c++11",
       "section": "object_model",
@@ -2709,10 +2815,11 @@
         "https://en.cppreference.com/w/cpp/language/noexcept_spec.html"
       ],
       "path": "advanced/cpp11/object_model/noexcept.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.object_model.override_final",
+      "learned": false,
       "title": "override 与 final",
       "standard": "c++11",
       "section": "object_model",
@@ -2734,10 +2841,11 @@
         "https://en.cppreference.com/w/cpp/language/virtual.html"
       ],
       "path": "advanced/cpp11/object_model/override_final.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.override_qualifiers",
+      "learned": false,
       "title": "虚函数重写的 cv 与引用限定",
       "standard": "c++11",
       "section": "object_model",
@@ -2760,10 +2868,11 @@
         "https://en.cppreference.com/w/cpp/language/override.html"
       ],
       "path": "advanced/cpp11/object_model/override_qualifiers.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.object_model.perfect_forwarding",
+      "learned": false,
       "title": "完美转发保持值类别",
       "standard": "c++11",
       "section": "object_model",
@@ -2785,10 +2894,11 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp11/object_model/perfect_forwarding.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.ref_qualified_access",
+      "learned": false,
       "title": "按对象值类别选择成员访问",
       "standard": "c++11",
       "section": "object_model",
@@ -2811,10 +2921,11 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "advanced/cpp11/object_model/ref_qualified_access.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "advanced.object_model.reference_collapsing",
+      "learned": false,
       "title": "引用折叠的四种组合与应用",
       "standard": "c++11",
       "section": "object_model",
@@ -2837,10 +2948,11 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/reference_collapsing.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.object_model.return_move_eligibility",
+      "learned": false,
       "title": "返回局部对象和引用形参",
       "standard": "c++11",
       "section": "object_model",
@@ -2863,10 +2975,11 @@
         "https://en.cppreference.com/w/cpp/language/copy_elision.html"
       ],
       "path": "advanced/cpp11/object_model/return_move_eligibility.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.object_model.rule_of_five",
+      "learned": false,
       "title": "资源类的五个特殊成员函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2891,10 +3004,11 @@
         "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
       ],
       "path": "advanced/cpp11/object_model/rule_of_five.cpp",
-      "lines": 66
+      "lines": 67
     },
     {
       "id": "advanced.object_model.shared_incomplete_type",
+      "learned": false,
       "title": "共享指针成员与不完整类型",
       "standard": "c++11",
       "section": "object_model",
@@ -2917,10 +3031,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/object_model/shared_incomplete_type.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.object_model.thread_local",
+      "learned": false,
       "title": "thread_local 线程独立状态",
       "standard": "c++11",
       "section": "object_model",
@@ -2942,10 +3057,11 @@
         "https://en.cppreference.com/w/cpp/language/storage_duration.html"
       ],
       "path": "advanced/cpp11/object_model/thread_local.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.object_model.typed_overload_alternatives",
+      "learned": false,
       "title": "通过明确类型和名称选择接口",
       "standard": "c++11",
       "section": "object_model",
@@ -2968,10 +3084,11 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/typed_overload_alternatives.cpp",
-      "lines": 60
+      "lines": 61
     },
     {
       "id": "advanced.object_model.unique_pimpl",
+      "learned": false,
       "title": "在完整实现类型之后定义特殊成员",
       "standard": "c++11",
       "section": "object_model",
@@ -2994,10 +3111,11 @@
         "https://en.cppreference.com/w/cpp/language/pimpl.html"
       ],
       "path": "advanced/cpp11/object_model/unique_pimpl.cpp",
-      "lines": 86
+      "lines": 87
     },
     {
       "id": "advanced.object_model.value_categories",
+      "learned": false,
       "title": "具名右值引用的值类别",
       "standard": "c++11",
       "section": "object_model",
@@ -3020,10 +3138,11 @@
         "https://en.cppreference.com/w/cpp/language/value_category.html"
       ],
       "path": "advanced/cpp11/object_model/value_categories.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.object_model.value_parameter_sink",
+      "learned": false,
       "title": "按值接收并保存可拷贝参数",
       "standard": "c++11",
       "section": "object_model",
@@ -3046,10 +3165,11 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/value_parameter_sink.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.type_system.alias_dependent_types",
+      "learned": false,
       "title": "别名模板与依赖类型名称",
       "standard": "c++11",
       "section": "type_system",
@@ -3073,10 +3193,11 @@
         "https://en.cppreference.com/w/cpp/types/remove_cv.html"
       ],
       "path": "advanced/cpp11/type_system/alias_dependent_types.cpp",
-      "lines": 58
+      "lines": 59
     },
     {
       "id": "advanced.type_system.alignment",
+      "learned": false,
       "title": "alignas 与 alignof",
       "standard": "c++11",
       "section": "type_system",
@@ -3097,10 +3218,11 @@
         "https://en.cppreference.com/w/cpp/language/alignas.html"
       ],
       "path": "advanced/cpp11/type_system/alignment.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.type_system.auto_brace_deduction",
+      "learned": false,
       "title": "auto 的直接列表和复制列表推导",
       "standard": "c++11",
       "section": "type_system",
@@ -3124,10 +3246,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/type_system/auto_brace_deduction.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.type_system.auto_deduction",
+      "learned": false,
       "title": "auto 类型推导",
       "standard": "c++11",
       "section": "type_system",
@@ -3149,10 +3272,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_deduction.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.type_system.auto_native_types",
+      "learned": false,
       "title": "auto 保留容器和闭包的实际类型",
       "standard": "c++11",
       "section": "type_system",
@@ -3175,10 +3299,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_native_types.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.auto_reference_forms",
+      "learned": false,
       "title": "auto 引用形式与退化规则",
       "standard": "c++11",
       "section": "type_system",
@@ -3201,10 +3326,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_reference_forms.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "advanced.type_system.decltype",
+      "learned": false,
       "title": "decltype 与表达式类型",
       "standard": "c++11",
       "section": "type_system",
@@ -3225,10 +3351,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/decltype.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.type_system.decltype_expression_categories",
+      "learned": false,
       "title": "decltype 的成员名称与值类别规则",
       "standard": "c++11",
       "section": "type_system",
@@ -3251,10 +3378,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/decltype_expression_categories.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.type_system.enum_forward_declarations",
+      "learned": false,
       "title": "枚举前置声明与底层类型",
       "standard": "c++11",
       "section": "type_system",
@@ -3277,10 +3405,11 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/enum_forward_declarations.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.type_system.enum_tuple_indices",
+      "learned": false,
       "title": "枚举值命名 tuple 索引",
       "standard": "c++11",
       "section": "type_system",
@@ -3304,10 +3433,11 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/enum_tuple_indices.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.type_system.explicit_numeric_initializer",
+      "learned": false,
       "title": "显式数值初始化控制 auto 结果",
       "standard": "c++11",
       "section": "type_system",
@@ -3329,10 +3459,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/explicit_numeric_initializer.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.type_system.factory_initialization_syntax",
+      "learned": false,
       "title": "工厂模板中的初始化语法",
       "standard": "c++11",
       "section": "type_system",
@@ -3354,10 +3485,11 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/factory_initialization_syntax.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.type_system.initializer_constructor_priority",
+      "learned": false,
       "title": "列表构造函数的优先级与空列表",
       "standard": "c++11",
       "section": "type_system",
@@ -3380,10 +3512,11 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/initializer_constructor_priority.cpp",
-      "lines": 59
+      "lines": 60
     },
     {
       "id": "advanced.type_system.initializer_list",
+      "learned": false,
       "title": "initializer_list 列表参数",
       "standard": "c++11",
       "section": "type_system",
@@ -3405,10 +3538,11 @@
         "https://en.cppreference.com/w/cpp/utility/initializer_list.html"
       ],
       "path": "advanced/cpp11/type_system/initializer_list.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.type_system.list_conversion_constructor",
+      "learned": false,
       "title": "列表重载与拷贝移动构造的选择",
       "standard": "c++11",
       "section": "type_system",
@@ -3430,10 +3564,11 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/list_conversion_constructor.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.type_system.list_initialization",
+      "learned": false,
       "title": "列表初始化",
       "standard": "c++11",
       "section": "type_system",
@@ -3455,10 +3590,11 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/list_initialization.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.type_system.nullptr",
+      "learned": false,
       "title": "nullptr 与空指针重载",
       "standard": "c++11",
       "section": "type_system",
@@ -3480,10 +3616,11 @@
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.type_system.nullptr_template_calls",
+      "learned": false,
       "title": "模板调用中保留 nullptr 的指针语义",
       "standard": "c++11",
       "section": "type_system",
@@ -3506,10 +3643,11 @@
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr_template_calls.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.object_or_function_declaration",
+      "learned": false,
       "title": "空花括号构造与函数声明",
       "standard": "c++11",
       "section": "type_system",
@@ -3531,10 +3669,11 @@
         "https://en.cppreference.com/w/cpp/language/initialization.html"
       ],
       "path": "advanced/cpp11/type_system/object_or_function_declaration.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.type_system.proxy_snapshot",
+      "learned": false,
       "title": "代理对象与显式值快照",
       "standard": "c++11",
       "section": "type_system",
@@ -3557,10 +3696,11 @@
         "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"
       ],
       "path": "advanced/cpp11/type_system/proxy_snapshot.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.type_system.range_for",
+      "learned": false,
       "title": "范围 for 循环",
       "standard": "c++11",
       "section": "type_system",
@@ -3582,10 +3722,11 @@
         "https://en.cppreference.com/w/cpp/language/range-for.html"
       ],
       "path": "advanced/cpp11/type_system/range_for.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.type_system.scoped_enums",
+      "learned": false,
       "title": "枚举类与底层类型",
       "standard": "c++11",
       "section": "type_system",
@@ -3606,10 +3747,11 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/scoped_enums.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.type_system.subscript_return_types",
+      "learned": false,
       "title": "尾置返回类型保留下标结果",
       "standard": "c++11",
       "section": "type_system",
@@ -3631,10 +3773,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/subscript_return_types.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.type_system.trailing_return",
+      "learned": false,
       "title": "尾置返回类型",
       "standard": "c++11",
       "section": "type_system",
@@ -3656,10 +3799,11 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/type_system/trailing_return.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.type_system.type_aliases",
+      "learned": false,
       "title": "using 与别名模板",
       "standard": "c++11",
       "section": "type_system",
@@ -3681,10 +3825,11 @@
         "https://en.cppreference.com/w/cpp/language/type_alias.html"
       ],
       "path": "advanced/cpp11/type_system/type_aliases.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.attributes.deprecated_attribute",
+      "learned": false,
       "title": "deprecated 标记弃用接口",
       "standard": "c++14",
       "section": "attributes",
@@ -3705,10 +3850,11 @@
         "https://en.cppreference.com/w/cpp/language/attributes/deprecated.html"
       ],
       "path": "advanced/cpp14/attributes/deprecated_attribute.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "advanced.constant_evaluation.binary_literals",
+      "learned": true,
       "title": "二进制字面量",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -3729,10 +3875,11 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/binary_literals.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.constant_evaluation.constexpr_member_mutation",
+      "learned": false,
       "title": "constexpr 成员函数修改对象",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -3755,10 +3902,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.constant_evaluation.digit_separators",
+      "learned": false,
       "title": "数字分隔符",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -3780,10 +3928,11 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/digit_separators.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.constant_evaluation.relaxed_constexpr",
+      "learned": false,
       "title": "constexpr 函数中的循环",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -3805,10 +3954,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.lambdas.generic_forwarding_wrapper",
+      "learned": false,
       "title": "泛型 Lambda 转发可调用对象和参数",
       "standard": "c++14",
       "section": "lambdas",
@@ -3832,10 +3982,11 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_forwarding_wrapper.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.lambdas.generic_lambda",
+      "learned": false,
       "title": "泛型 Lambda",
       "standard": "c++14",
       "section": "lambdas",
@@ -3857,10 +4008,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_lambda.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.lambdas.init_capture",
+      "learned": false,
       "title": "Lambda 初始化捕获",
       "standard": "c++14",
       "section": "lambdas",
@@ -3881,10 +4033,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/init_capture.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.lambdas.lambda_bind_predicates",
+      "learned": false,
       "title": "Lambda 短路与 bind 谓词组合",
       "standard": "c++14",
       "section": "lambdas",
@@ -3908,10 +4061,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp14/lambdas/lambda_bind_predicates.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.lambdas.member_init_capture",
+      "learned": false,
       "title": "初始化捕获保存成员值",
       "standard": "c++14",
       "section": "lambdas",
@@ -3933,10 +4087,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/member_init_capture.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.lambdas.move_capture",
+      "learned": false,
       "title": "移动捕获独占资源",
       "standard": "c++14",
       "section": "lambdas",
@@ -3959,10 +4114,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/move_capture.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.chrono_literals",
+      "learned": false,
       "title": "标准时长字面量与单位转换",
       "standard": "c++14",
       "section": "library",
@@ -3985,10 +4141,11 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp14/library/chrono_literals.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.library.factory_exception_safety",
+      "learned": false,
       "title": "智能指针工厂与参数异常安全",
       "standard": "c++14",
       "section": "library",
@@ -4012,10 +4169,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp14/library/factory_exception_safety.cpp",
-      "lines": 70
+      "lines": 71
     },
     {
       "id": "advanced.library.make_unique",
+      "learned": false,
       "title": "make_unique 创建独占对象",
       "standard": "c++14",
       "section": "library",
@@ -4037,10 +4195,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique.html"
       ],
       "path": "advanced/cpp14/library/make_unique.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.library.nonmember_const_iterators",
+      "learned": false,
       "title": "标准非成员只读迭代器接口",
       "standard": "c++14",
       "section": "library",
@@ -4061,10 +4220,11 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp14/library/nonmember_const_iterators.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.library.polymorphic_owners",
+      "learned": false,
       "title": "独占所有权的多态容器",
       "standard": "c++14",
       "section": "library",
@@ -4088,10 +4248,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/polymorphic_owners.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.library.unique_polymorphic_factory",
+      "learned": false,
       "title": "工厂返回带局部删除器的独占指针",
       "standard": "c++14",
       "section": "library",
@@ -4115,10 +4276,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/unique_polymorphic_factory.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "advanced.metaprogramming.integer_sequence",
+      "learned": false,
       "title": "整数序列与索引展开",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4140,10 +4302,11 @@
         "https://en.cppreference.com/w/cpp/utility/integer_sequence.html"
       ],
       "path": "advanced/cpp14/metaprogramming/integer_sequence.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.metaprogramming.trait_aliases",
+      "learned": false,
       "title": "类型萃取的 _t 别名",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4165,10 +4328,11 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp14/metaprogramming/trait_aliases.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.metaprogramming.variable_templates",
+      "learned": false,
       "title": "变量模板",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4190,10 +4354,11 @@
         "https://en.cppreference.com/w/cpp/language/variable_template.html"
       ],
       "path": "advanced/cpp14/metaprogramming/variable_templates.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.type_system.auto_deduction_contexts",
+      "learned": false,
       "title": "返回值和泛型形参中的 auto 推导",
       "standard": "c++14",
       "section": "type_system",
@@ -4217,10 +4382,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/auto_deduction_contexts.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.type_system.decltype_auto",
+      "learned": false,
       "title": "decltype(auto) 保留返回引用",
       "standard": "c++14",
       "section": "type_system",
@@ -4242,10 +4408,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/decltype_auto.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.type_system.forwarded_access",
+      "learned": false,
       "title": "转发容器与返回结果的生命周期",
       "standard": "c++14",
       "section": "type_system",
@@ -4268,10 +4435,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp14/type_system/forwarded_access.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.type_system.return_deduction",
+      "learned": false,
       "title": "函数返回类型推导",
       "standard": "c++14",
       "section": "type_system",
@@ -4293,10 +4461,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/return_deduction.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.attributes.maybe_unused",
+      "learned": false,
       "title": "maybe_unused 标记预留变量",
       "standard": "c++17",
       "section": "attributes",
@@ -4317,10 +4486,11 @@
         "https://en.cppreference.com/w/cpp/language/attributes/maybe_unused.html"
       ],
       "path": "advanced/cpp17/attributes/maybe_unused.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "advanced.attributes.nodiscard",
+      "learned": false,
       "title": "nodiscard 返回值约定",
       "standard": "c++17",
       "section": "attributes",
@@ -4341,10 +4511,11 @@
         "https://en.cppreference.com/w/cpp/language/attributes/nodiscard.html"
       ],
       "path": "advanced/cpp17/attributes/nodiscard.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_generation",
+      "learned": false,
       "title": "编译期生成 array 内容",
       "standard": "c++17",
       "section": "constant_evaluation",
@@ -4367,10 +4538,11 @@
         "https://en.cppreference.com/w/cpp/container/array/operator_at.html"
       ],
       "path": "advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.library.optional",
+      "learned": false,
       "title": "optional 表示可缺失的值",
       "standard": "c++17",
       "section": "library",
@@ -4392,10 +4564,11 @@
         "https://en.cppreference.com/w/cpp/utility/optional.html"
       ],
       "path": "advanced/cpp17/library/optional.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.library.shared_array",
+      "learned": false,
       "title": "C++17 的共享数组所有权",
       "standard": "c++17",
       "section": "library",
@@ -4418,10 +4591,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp17/library/shared_array.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.library.variant",
+      "learned": false,
       "title": "variant 保存多种候选类型",
       "standard": "c++17",
       "section": "library",
@@ -4444,10 +4618,11 @@
         "https://en.cppreference.com/w/cpp/utility/variant.html"
       ],
       "path": "advanced/cpp17/library/variant.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.weak_from_this",
+      "learned": false,
       "title": "weak_from_this 与共享所有权前置条件",
       "standard": "c++17",
       "section": "library",
@@ -4469,10 +4644,11 @@
         "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"
       ],
       "path": "advanced/cpp17/library/weak_from_this.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.metaprogramming.auto_nttp",
+      "learned": false,
       "title": "auto 非类型模板参数",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4494,10 +4670,11 @@
         "https://en.cppreference.com/w/cpp/language/template_parameters.html"
       ],
       "path": "advanced/cpp17/metaprogramming/auto_nttp.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.fold_expression",
+      "learned": false,
       "title": "折叠表达式",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4519,10 +4696,11 @@
         "https://en.cppreference.com/w/cpp/language/fold.html"
       ],
       "path": "advanced/cpp17/metaprogramming/fold_expression.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.metaprogramming.if_constexpr",
+      "learned": false,
       "title": "if constexpr 编译期分支",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4544,10 +4722,11 @@
         "https://en.cppreference.com/w/cpp/language/if.html"
       ],
       "path": "advanced/cpp17/metaprogramming/if_constexpr.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.metaprogramming.logical_traits",
+      "learned": false,
       "title": "逻辑类型萃取与短路实例化",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4569,10 +4748,11 @@
         "https://en.cppreference.com/w/cpp/types/conjunction.html"
       ],
       "path": "advanced/cpp17/metaprogramming/logical_traits.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.trait_variables",
+      "learned": false,
       "title": "标准类型萃取的 _v 常量",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4594,10 +4774,11 @@
         "https://en.cppreference.com/w/cpp/types/is_same.html"
       ],
       "path": "advanced/cpp17/metaprogramming/trait_variables.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.void_t",
+      "learned": false,
       "title": "void_t 检测嵌套类型",
       "standard": "c++17",
       "section": "metaprogramming",
@@ -4619,10 +4800,11 @@
         "https://en.cppreference.com/w/cpp/types/void_t.html"
       ],
       "path": "advanced/cpp17/metaprogramming/void_t.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.object_model.guaranteed_copy_elision",
+      "learned": false,
       "title": "纯右值直接构造结果对象",
       "standard": "c++17",
       "section": "object_model",
@@ -4645,10 +4827,11 @@
         "https://en.cppreference.com/w/cpp/language/copy_elision.html"
       ],
       "path": "advanced/cpp17/object_model/guaranteed_copy_elision.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.object_model.inline_variables",
+      "learned": false,
       "title": "inline 变量与静态成员",
       "standard": "c++17",
       "section": "object_model",
@@ -4670,10 +4853,11 @@
         "https://en.cppreference.com/w/cpp/language/inline.html"
       ],
       "path": "advanced/cpp17/object_model/inline_variables.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.object_model.nested_namespaces",
+      "learned": false,
       "title": "嵌套命名空间简写",
       "standard": "c++17",
       "section": "object_model",
@@ -4694,10 +4878,11 @@
         "https://en.cppreference.com/w/cpp/language/namespace.html"
       ],
       "path": "advanced/cpp17/object_model/nested_namespaces.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.type_system.class_template_deduction",
+      "learned": false,
       "title": "类模板实参推导",
       "standard": "c++17",
       "section": "type_system",
@@ -4719,10 +4904,11 @@
         "https://en.cppreference.com/w/cpp/language/class_template_argument_deduction.html"
       ],
       "path": "advanced/cpp17/type_system/class_template_deduction.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.type_system.structured_bindings",
+      "learned": false,
       "title": "结构化绑定",
       "standard": "c++17",
       "section": "type_system",
@@ -4744,10 +4930,11 @@
         "https://en.cppreference.com/w/cpp/language/structured_binding.html"
       ],
       "path": "advanced/cpp17/type_system/structured_bindings.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.01_values.constants",
+      "learned": true,
       "title": "常量与常量表达式",
       "standard": "c++98",
       "section": "01_values",
@@ -4768,10 +4955,11 @@
         "浮点常量"
       ],
       "path": "basic/01_values/constants.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.01_values.enum_typedef",
+      "learned": true,
       "title": "枚举与类型别名",
       "standard": "c++98",
       "section": "01_values",
@@ -4794,10 +4982,11 @@
         "枚举转整数"
       ],
       "path": "basic/01_values/enum_typedef.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.01_values.fundamental_types",
+      "learned": true,
       "title": "整数浮点字符和布尔值",
       "standard": "c++98",
       "section": "01_values",
@@ -4819,10 +5008,11 @@
         "sizeof(char)"
       ],
       "path": "basic/01_values/fundamental_types.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.01_values.literal_suffixes",
+      "learned": true,
       "title": "字面量后缀与重载选择",
       "standard": "c++98",
       "section": "01_values",
@@ -4846,10 +5036,11 @@
         "https://en.cppreference.com/w/cpp/language/floating_literal.html"
       ],
       "path": "basic/01_values/literal_suffixes.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.01_values.literals",
+      "learned": true,
       "title": "字面量与转义字符",
       "standard": "c++98",
       "section": "01_values",
@@ -4870,10 +5061,11 @@
         "字符串终止符"
       ],
       "path": "basic/01_values/literals.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.01_values.scope",
+      "learned": true,
       "title": "块作用域与遮蔽",
       "standard": "c++98",
       "section": "01_values",
@@ -4894,10 +5086,11 @@
         "离开内层作用域后的名字查找"
       ],
       "path": "basic/01_values/scope.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.01_values.sizeof_operator",
+      "learned": true,
       "title": "sizeof 与未求值操作数",
       "standard": "c++98",
       "section": "01_values",
@@ -4921,10 +5114,11 @@
         "https://en.cppreference.com/w/cpp/language/sizeof.html"
       ],
       "path": "basic/01_values/sizeof_operator.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.01_values.variables",
+      "learned": true,
       "title": "变量初始化与赋值",
       "standard": "c++98",
       "section": "01_values",
@@ -4943,10 +5137,11 @@
         "计算结果保存为独立值"
       ],
       "path": "basic/01_values/variables.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.02_operators.arithmetic",
+      "learned": false,
       "title": "四则运算与余数",
       "standard": "c++98",
       "section": "02_operators",
@@ -4967,10 +5162,11 @@
         "运算优先级与括号"
       ],
       "path": "basic/02_operators/arithmetic.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.02_operators.assignment_increment",
+      "learned": false,
       "title": "复合赋值与自增",
       "standard": "c++98",
       "section": "02_operators",
@@ -4991,10 +5187,11 @@
         "前置自增返回新值"
       ],
       "path": "basic/02_operators/assignment_increment.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.02_operators.binary_fields",
+      "learned": false,
       "title": "位掩码拆分与组合字段",
       "standard": "c++98",
       "section": "02_operators",
@@ -5016,10 +5213,11 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/binary_fields.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.02_operators.bitwise",
+      "learned": false,
       "title": "位运算与标志位",
       "standard": "c++98",
       "section": "02_operators",
@@ -5041,10 +5239,11 @@
         "标志位设置与清除"
       ],
       "path": "basic/02_operators/bitwise.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.02_operators.boolean_conversions",
+      "learned": false,
       "title": "布尔值与算术类型转换",
       "standard": "c++98",
       "section": "02_operators",
@@ -5066,10 +5265,11 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/02_operators/boolean_conversions.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.02_operators.checked_narrowing",
+      "learned": false,
       "title": "整数收窄前的范围检查",
       "standard": "c++98",
       "section": "02_operators",
@@ -5092,10 +5292,11 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/02_operators/checked_narrowing.cpp",
-      "lines": 51
+      "lines": 53
     },
     {
       "id": "basic.02_operators.checked_signed_addition",
+      "learned": false,
       "title": "有符号加法的边界检查",
       "standard": "c++98",
       "section": "02_operators",
@@ -5118,10 +5319,11 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/checked_signed_addition.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "basic.02_operators.comparison",
+      "learned": false,
       "title": "比较与逻辑运算",
       "standard": "c++98",
       "section": "02_operators",
@@ -5142,10 +5344,11 @@
         "逻辑与, 或, 非"
       ],
       "path": "basic/02_operators/comparison.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.02_operators.conditional",
+      "learned": false,
       "title": "条件运算符",
       "standard": "c++98",
       "section": "02_operators",
@@ -5166,10 +5369,11 @@
         "同类型左值分支返回引用"
       ],
       "path": "basic/02_operators/conditional.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.02_operators.conversions",
+      "learned": true,
       "title": "数值转换与 static_cast",
       "standard": "c++98",
       "section": "02_operators",
@@ -5190,10 +5394,11 @@
         "浮点转整数截断"
       ],
       "path": "basic/02_operators/conversions.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.02_operators.short_circuit",
+      "learned": false,
       "title": "逻辑短路求值",
       "standard": "c++98",
       "section": "02_operators",
@@ -5215,10 +5420,11 @@
         "被跳过的副作用"
       ],
       "path": "basic/02_operators/short_circuit.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.02_operators.unsigned_arithmetic",
+      "learned": false,
       "title": "无符号运算与模转换",
       "standard": "c++98",
       "section": "02_operators",
@@ -5241,10 +5447,11 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/unsigned_arithmetic.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.03_control_flow.break_continue",
+      "learned": false,
       "title": "跳过与终止循环",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5266,10 +5473,11 @@
         "筛选后累计"
       ],
       "path": "basic/03_control_flow/break_continue.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.03_control_flow.do_while",
+      "learned": false,
       "title": "do while 至少执行一次",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5289,10 +5497,11 @@
         "条件为假时仍执行一次"
       ],
       "path": "basic/03_control_flow/do_while.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "basic.03_control_flow.for_loop",
+      "learned": false,
       "title": "for 循环累计",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5314,10 +5523,11 @@
         "嵌套循环"
       ],
       "path": "basic/03_control_flow/for_loop.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.03_control_flow.if_else",
+      "learned": false,
       "title": "if 与 else 分支",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5338,10 +5548,11 @@
         "按条件赋值"
       ],
       "path": "basic/03_control_flow/if_else.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.03_control_flow.switch",
+      "learned": false,
       "title": "switch 与 break",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5362,10 +5573,11 @@
         "break 与 default"
       ],
       "path": "basic/03_control_flow/switch.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.03_control_flow.while_loop",
+      "learned": false,
       "title": "while 循环条件",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5387,10 +5599,11 @@
         "终止条件"
       ],
       "path": "basic/03_control_flow/while_loop.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.04_functions.const_reference",
+      "learned": false,
       "title": "常量引用参数",
       "standard": "c++98",
       "section": "04_functions",
@@ -5412,10 +5625,11 @@
         "size() 查询长度"
       ],
       "path": "basic/04_functions/const_reference.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.04_functions.copy_before_filter",
+      "learned": false,
       "title": "形参构造发生在函数体判断之前",
       "standard": "c++98",
       "section": "04_functions",
@@ -5437,10 +5651,11 @@
         "https://en.cppreference.com/w/cpp/language/copy_initialization.html"
       ],
       "path": "basic/04_functions/copy_before_filter.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.04_functions.default_arguments",
+      "learned": false,
       "title": "默认实参",
       "standard": "c++98",
       "section": "04_functions",
@@ -5461,10 +5676,11 @@
         "显式实参覆盖默认值"
       ],
       "path": "basic/04_functions/default_arguments.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "basic.04_functions.function_pointer",
+      "learned": false,
       "title": "函数指针与回调",
       "standard": "c++98",
       "section": "04_functions",
@@ -5487,10 +5703,11 @@
         "回调参数"
       ],
       "path": "basic/04_functions/function_pointer.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.04_functions.overloading",
+      "learned": false,
       "title": "函数重载",
       "standard": "c++98",
       "section": "04_functions",
@@ -5511,10 +5728,11 @@
         "根据 int 或 double 实参选择重载"
       ],
       "path": "basic/04_functions/overloading.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.04_functions.recursion",
+      "learned": false,
       "title": "递归与终止条件",
       "standard": "c++98",
       "section": "04_functions",
@@ -5536,10 +5754,11 @@
         "阶乘的边界输入"
       ],
       "path": "basic/04_functions/recursion.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.04_functions.reference_parameters",
+      "learned": true,
       "title": "引用参数修改实参",
       "standard": "c++98",
       "section": "04_functions",
@@ -5560,10 +5779,11 @@
         "引用作为对象别名"
       ],
       "path": "basic/04_functions/reference_parameters.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.04_functions.value_parameters",
+      "learned": false,
       "title": "按值传参和返回值",
       "standard": "c++98",
       "section": "04_functions",
@@ -5584,10 +5804,11 @@
         "返回计算结果"
       ],
       "path": "basic/04_functions/value_parameters.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.05_arrays.array",
+      "learned": true,
       "title": "数组初始化与遍历",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5610,10 +5831,11 @@
         "下标遍历"
       ],
       "path": "basic/05_arrays/array.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.05_arrays.array_parameter",
+      "learned": false,
       "title": "数组参数与显式长度",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5637,10 +5859,11 @@
         "数组求和"
       ],
       "path": "basic/05_arrays/array_parameter.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.05_arrays.c_string",
+      "learned": false,
       "title": "字符数组与终止符",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5663,10 +5886,11 @@
         "strcmp 比较内容"
       ],
       "path": "basic/05_arrays/c_string.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.05_arrays.multidimensional",
+      "learned": false,
       "title": "二维数组",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5687,10 +5911,11 @@
         "嵌套循环遍历"
       ],
       "path": "basic/05_arrays/multidimensional.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.06_pointers.address_dereference",
+      "learned": false,
       "title": "取地址与解引用",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5711,10 +5936,11 @@
         "零指针初始化"
       ],
       "path": "basic/06_pointers/address_dereference.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.06_pointers.array_pointer",
+      "learned": false,
       "title": "指向数组的指针",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5737,10 +5963,11 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/array_pointer.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.06_pointers.const_pointer_copy",
+      "learned": false,
       "title": "复制指针时的 const 层次",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5762,10 +5989,11 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/06_pointers/const_pointer_copy.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.06_pointers.pointer_arithmetic",
+      "learned": false,
       "title": "数组内指针运算",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5788,10 +6016,11 @@
         "半开区间遍历"
       ],
       "path": "basic/06_pointers/pointer_arithmetic.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.06_pointers.pointer_array",
+      "learned": false,
       "title": "指针数组",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5813,10 +6042,11 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/pointer_array.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.06_pointers.pointer_const",
+      "learned": false,
       "title": "指针与 const",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5838,10 +6068,11 @@
         "两者同时为 const"
       ],
       "path": "basic/06_pointers/pointer_const.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.06_pointers.pointer_reference",
+      "learned": false,
       "title": "指针的引用",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5863,10 +6094,11 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "basic/06_pointers/pointer_reference.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.06_pointers.pointer_to_pointer",
+      "learned": false,
       "title": "二级指针修改指向",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5887,10 +6119,11 @@
         "通过指针参数修改调用方指针"
       ],
       "path": "basic/06_pointers/pointer_to_pointer.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.06_pointers.void_pointer",
+      "learned": false,
       "title": "void 指针恢复原类型",
       "standard": "c++98",
       "section": "06_pointers",
@@ -5912,10 +6145,11 @@
         "经恢复后的指针写入"
       ],
       "path": "basic/06_pointers/void_pointer.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.07_classes.const_member",
+      "learned": false,
       "title": "const 成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -5937,10 +6171,11 @@
         "可变对象调用修改接口"
       ],
       "path": "basic/07_classes/const_member.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.07_classes.constructor",
+      "learned": true,
       "title": "构造函数与初始化列表",
       "standard": "c++98",
       "section": "07_classes",
@@ -5961,10 +6196,11 @@
         "构造实参决定对象状态"
       ],
       "path": "basic/07_classes/constructor.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.07_classes.encapsulation",
+      "learned": false,
       "title": "类的封装与成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -5986,10 +6222,11 @@
         "成员函数读写对象状态"
       ],
       "path": "basic/07_classes/encapsulation.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.07_classes.explicit_conversion",
+      "learned": false,
       "title": "explicit 构造函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6010,10 +6247,11 @@
         "显式创建临时对象"
       ],
       "path": "basic/07_classes/explicit_conversion.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.07_classes.friend",
+      "learned": false,
       "title": "友元函数访问私有成员",
       "standard": "c++98",
       "section": "07_classes",
@@ -6034,10 +6272,11 @@
         "非成员函数访问私有数据"
       ],
       "path": "basic/07_classes/friend.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.07_classes.lazy_expression_value",
+      "learned": false,
       "title": "延迟表达式与值物化",
       "standard": "c++98",
       "section": "07_classes",
@@ -6059,10 +6298,11 @@
         "https://en.cppreference.com/w/cpp/language/cast_operator.html"
       ],
       "path": "basic/07_classes/lazy_expression_value.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "basic.07_classes.operator_overload",
+      "learned": false,
       "title": "运算符重载",
       "standard": "c++98",
       "section": "07_classes",
@@ -6085,10 +6325,11 @@
         "自定义类型的值运算"
       ],
       "path": "basic/07_classes/operator_overload.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.07_classes.out_of_class_members",
+      "learned": false,
       "title": "类外定义成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6110,10 +6351,11 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "basic/07_classes/out_of_class_members.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.07_classes.static_const_definition",
+      "learned": false,
       "title": "静态常量的值使用与引用使用",
       "standard": "c++98",
       "section": "07_classes",
@@ -6135,10 +6377,11 @@
         "https://en.cppreference.com/w/cpp/language/static.html"
       ],
       "path": "basic/07_classes/static_const_definition.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.07_classes.static_member",
+      "learned": false,
       "title": "静态数据与成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6160,10 +6403,11 @@
         "静态成员函数"
       ],
       "path": "basic/07_classes/static_member.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.07_classes.struct",
+      "learned": true,
       "title": "结构体聚合初始化",
       "standard": "c++98",
       "section": "07_classes",
@@ -6184,10 +6428,11 @@
         "通过成员访问表达式修改数据"
       ],
       "path": "basic/07_classes/struct.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.07_classes.this_pointer",
+      "learned": false,
       "title": "this 指针与链式调用",
       "standard": "c++98",
       "section": "07_classes",
@@ -6209,10 +6454,11 @@
         "链式成员调用"
       ],
       "path": "basic/07_classes/this_pointer.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.08_lifetime.copy_assignment",
+      "learned": false,
       "title": "拷贝赋值与自赋值",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6235,10 +6481,11 @@
         "自赋值"
       ],
       "path": "basic/08_lifetime/copy_assignment.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "basic.08_lifetime.copy_constructor",
+      "learned": false,
       "title": "拷贝构造独立对象",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6260,10 +6507,11 @@
         "拷贝后对象独立修改"
       ],
       "path": "basic/08_lifetime/copy_constructor.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.08_lifetime.destructor",
+      "learned": false,
       "title": "作用域结束与析构顺序",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6286,10 +6534,11 @@
         "引用记录析构轨迹"
       ],
       "path": "basic/08_lifetime/destructor.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.08_lifetime.new_array",
+      "learned": false,
       "title": "动态数组与 delete[]",
       "standard": "c++03",
       "section": "08_lifetime",
@@ -6311,10 +6560,11 @@
         "delete[] 释放数组"
       ],
       "path": "basic/08_lifetime/new_array.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.08_lifetime.new_delete",
+      "learned": false,
       "title": "动态对象与释放",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6336,10 +6586,11 @@
         "指针置零"
       ],
       "path": "basic/08_lifetime/new_delete.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.08_lifetime.raii",
+      "learned": false,
       "title": "RAII 与禁止拷贝的资源所有者",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6361,10 +6612,11 @@
         "私有且未定义的拷贝操作限制复制"
       ],
       "path": "basic/08_lifetime/raii.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.08_lifetime.rule_of_three",
+      "learned": false,
       "title": "资源类的深拷贝",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6387,10 +6639,11 @@
         "拷贝后独立修改"
       ],
       "path": "basic/08_lifetime/rule_of_three.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "basic.09_inheritance.abstract_class",
+      "learned": false,
       "title": "纯虚函数与抽象接口",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6412,10 +6665,11 @@
         "通过接口调用"
       ],
       "path": "basic/09_inheritance/abstract_class.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.09_inheritance.base_class",
+      "learned": false,
       "title": "公有继承与基类初始化",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6438,10 +6692,11 @@
         "基类引用绑定派生对象"
       ],
       "path": "basic/09_inheritance/base_class.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.09_inheritance.dynamic_cast",
+      "learned": false,
       "title": "运行时安全向下转换",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6463,10 +6718,11 @@
         "成功指针与失败零指针"
       ],
       "path": "basic/09_inheritance/dynamic_cast.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.09_inheritance.multiple_inheritance",
+      "learned": false,
       "title": "多重继承与基类接口转换",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6489,10 +6745,11 @@
         "https://en.cppreference.com/w/cpp/language/derived_class.html"
       ],
       "path": "basic/09_inheritance/multiple_inheritance.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "basic.09_inheritance.nonvirtual_hiding",
+      "learned": false,
       "title": "非虚成员隐藏与静态类型",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6513,10 +6770,11 @@
         "https://en.cppreference.com/w/cpp/language/derived_class.html"
       ],
       "path": "basic/09_inheritance/nonvirtual_hiding.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.09_inheritance.protected_members",
+      "learned": false,
       "title": "protected 成员与派生类接口",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6538,10 +6796,11 @@
         "https://en.cppreference.com/w/cpp/language/access.html"
       ],
       "path": "basic/09_inheritance/protected_members.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.09_inheritance.slicing",
+      "learned": false,
       "title": "按值复制基类产生切片",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6563,10 +6822,11 @@
         "基类引用保留动态类型"
       ],
       "path": "basic/09_inheritance/slicing.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.09_inheritance.virtual_destructor",
+      "learned": false,
       "title": "通过基类指针析构",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6589,10 +6849,11 @@
         "delete 触发派生类析构"
       ],
       "path": "basic/09_inheritance/virtual_destructor.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.09_inheritance.virtual_function",
+      "learned": false,
       "title": "虚函数动态分派",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6613,10 +6874,11 @@
         "通过基类引用动态分派"
       ],
       "path": "basic/09_inheritance/virtual_function.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.10_templates.class_template",
+      "learned": false,
       "title": "类模板",
       "standard": "c++98",
       "section": "10_templates",
@@ -6638,10 +6900,11 @@
         "const 引用读取保存的值"
       ],
       "path": "basic/10_templates/class_template.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.10_templates.deduction_decay",
+      "learned": false,
       "title": "数组和函数实参的退化推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -6663,10 +6926,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_decay.cpp",
-      "lines": 59
+      "lines": 60
     },
     {
       "id": "basic.10_templates.deduction_qualifiers",
+      "learned": false,
       "title": "引用和指针形参的类型推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -6688,10 +6952,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_qualifiers.cpp",
-      "lines": 63
+      "lines": 64
     },
     {
       "id": "basic.10_templates.deduction_value_cv",
+      "learned": false,
       "title": "按值推导中的限定符层次",
       "standard": "c++98",
       "section": "10_templates",
@@ -6713,10 +6978,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_value_cv.cpp",
-      "lines": 58
+      "lines": 59
     },
     {
       "id": "basic.10_templates.dependent_typename",
+      "learned": false,
       "title": "依赖类型与 typename",
       "standard": "c++98",
       "section": "10_templates",
@@ -6738,10 +7004,11 @@
         "使用容器 value_type"
       ],
       "path": "basic/10_templates/dependent_typename.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.10_templates.function_template",
+      "learned": false,
       "title": "函数模板与参数推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -6763,10 +7030,11 @@
         "显式指定模板实参"
       ],
       "path": "basic/10_templates/function_template.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.10_templates.non_type_parameter",
+      "learned": false,
       "title": "非类型模板参数与数组引用",
       "standard": "c++98",
       "section": "10_templates",
@@ -6789,10 +7057,11 @@
         "从实参数组推导长度"
       ],
       "path": "basic/10_templates/non_type_parameter.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.10_templates.specialization",
+      "learned": false,
       "title": "类模板全特化与偏特化",
       "standard": "c++98",
       "section": "10_templates",
@@ -6815,10 +7084,11 @@
         "用枚举常量区分类别"
       ],
       "path": "basic/10_templates/specialization.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.11_exceptions.rethrow",
+      "learned": false,
       "title": "重抛保留原异常",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -6840,10 +7110,11 @@
         "外层按原类型捕获"
       ],
       "path": "basic/11_exceptions/rethrow.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.11_exceptions.stack_unwinding",
+      "learned": false,
       "title": "异常展开与自动析构",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -6865,10 +7136,11 @@
         "catch 接收异常值"
       ],
       "path": "basic/11_exceptions/stack_unwinding.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.11_exceptions.throw_catch",
+      "learned": false,
       "title": "抛出与捕获异常",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -6892,10 +7164,11 @@
         "what() 读取错误信息"
       ],
       "path": "basic/11_exceptions/throw_catch.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "basic.12_organization.declaration_definition",
+      "learned": false,
       "title": "声明与定义",
       "standard": "c++98",
       "section": "12_organization",
@@ -6918,10 +7191,11 @@
         "https://en.cppreference.com/w/cpp/language/definition.html"
       ],
       "path": "basic/12_organization/declaration_definition.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.12_organization.include_guards",
+      "learned": false,
       "title": "包含保护的条件编译机制",
       "standard": "c++98",
       "section": "12_organization",
@@ -6943,10 +7217,11 @@
         "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
       ],
       "path": "basic/12_organization/include_guards.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.12_organization.inline_function",
+      "learned": false,
       "title": "inline 函数",
       "standard": "c++98",
       "section": "12_organization",
@@ -6967,10 +7242,11 @@
         "内联展开属于编译器决策"
       ],
       "path": "basic/12_organization/inline_function.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "basic.12_organization.namespaces",
+      "learned": false,
       "title": "命名空间与别名",
       "standard": "c++98",
       "section": "12_organization",
@@ -6992,10 +7268,11 @@
         "using 声明"
       ],
       "path": "basic/12_organization/namespaces.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.12_organization.preprocessor",
+      "learned": false,
       "title": "宏与条件编译",
       "standard": "c++98",
       "section": "12_organization",
@@ -7016,10 +7293,11 @@
         "#undef 结束宏定义"
       ],
       "path": "basic/12_organization/preprocessor.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.12_organization.static_local",
+      "learned": false,
       "title": "局部静态变量",
       "standard": "c++98",
       "section": "12_organization",
@@ -7042,10 +7320,11 @@
         "连续调用返回不同编号"
       ],
       "path": "basic/12_organization/static_local.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.13_strings.cstring_operations",
+      "learned": false,
       "title": "C 字符串复制与连接",
       "standard": "c++98",
       "section": "13_strings",
@@ -7069,10 +7348,11 @@
         "缓冲区容量"
       ],
       "path": "basic/13_strings/cstring_operations.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.13_strings.string_operations",
+      "learned": false,
       "title": "string 构造访问与拼接",
       "standard": "c++98",
       "section": "13_strings",
@@ -7095,10 +7375,11 @@
         "重复字符构造"
       ],
       "path": "basic/13_strings/string_operations.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.13_strings.string_search",
+      "learned": false,
       "title": "string 查找与子串",
       "standard": "c++98",
       "section": "13_strings",
@@ -7120,10 +7401,11 @@
         "erase 删除"
       ],
       "path": "basic/13_strings/string_search.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.14_containers.deque",
+      "learned": false,
       "title": "deque 双端插入",
       "standard": "c++98",
       "section": "14_containers",
@@ -7145,10 +7427,11 @@
         "下标随机访问"
       ],
       "path": "basic/14_containers/deque.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.14_containers.list",
+      "learned": false,
       "title": "list 节点转移",
       "standard": "c++98",
       "section": "14_containers",
@@ -7171,10 +7454,11 @@
         "转移后的源容器"
       ],
       "path": "basic/14_containers/list.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.14_containers.map",
+      "learned": false,
       "title": "map 键值映射",
       "standard": "c++98",
       "section": "14_containers",
@@ -7197,10 +7481,11 @@
         "find 查询"
       ],
       "path": "basic/14_containers/map.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.14_containers.multi_containers",
+      "learned": false,
       "title": "允许重复键的关联容器",
       "standard": "c++98",
       "section": "14_containers",
@@ -7224,10 +7509,11 @@
         "equal_range 遍历同键区间"
       ],
       "path": "basic/14_containers/multi_containers.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "basic.14_containers.priority_queue",
+      "learned": false,
       "title": "priority_queue 优先取最大值",
       "standard": "c++98",
       "section": "14_containers",
@@ -7250,10 +7536,11 @@
         "pop 后更新最大值"
       ],
       "path": "basic/14_containers/priority_queue.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.14_containers.queue",
+      "learned": false,
       "title": "queue 先进先出",
       "standard": "c++98",
       "section": "14_containers",
@@ -7275,10 +7562,11 @@
         "size"
       ],
       "path": "basic/14_containers/queue.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.14_containers.set",
+      "learned": false,
       "title": "set 去重与排序",
       "standard": "c++98",
       "section": "14_containers",
@@ -7301,10 +7589,11 @@
         "按键删除"
       ],
       "path": "basic/14_containers/set.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.14_containers.stack",
+      "learned": false,
       "title": "stack 后进先出",
       "standard": "c++98",
       "section": "14_containers",
@@ -7326,10 +7615,11 @@
         "empty 与 size"
       ],
       "path": "basic/14_containers/stack.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.14_containers.vector",
+      "learned": false,
       "title": "vector 动态数组",
       "standard": "c++98",
       "section": "14_containers",
@@ -7351,10 +7641,11 @@
         "insert 与 erase"
       ],
       "path": "basic/14_containers/vector.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.15_algorithms.erase_remove",
+      "learned": false,
       "title": "erase remove 删除元素",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7376,10 +7667,11 @@
         "erase 真正删除尾部"
       ],
       "path": "basic/15_algorithms/erase_remove.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.15_algorithms.find_count",
+      "learned": false,
       "title": "查找与计数",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7401,10 +7693,11 @@
         "count 统计匹配个数"
       ],
       "path": "basic/15_algorithms/find_count.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.15_algorithms.functor_transform",
+      "learned": false,
       "title": "函数对象与 transform",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7426,10 +7719,11 @@
         "transform 逐元素写入目标区间"
       ],
       "path": "basic/15_algorithms/functor_transform.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.15_algorithms.inserter",
+      "learned": false,
       "title": "插入迭代器",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7451,10 +7745,11 @@
         "复制时自动扩展目标容器"
       ],
       "path": "basic/15_algorithms/inserter.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.15_algorithms.iterator_range",
+      "learned": false,
       "title": "迭代器半开区间",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7477,10 +7772,11 @@
         "distance 计算距离"
       ],
       "path": "basic/15_algorithms/iterator_range.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.15_algorithms.numeric_algorithms",
+      "learned": false,
       "title": "累加与部分和",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7502,10 +7798,11 @@
         "inner_product 内积"
       ],
       "path": "basic/15_algorithms/numeric_algorithms.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.15_algorithms.reverse_iterator",
+      "learned": false,
       "title": "反向迭代器",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7527,10 +7824,11 @@
         "随机访问迭代器距离"
       ],
       "path": "basic/15_algorithms/reverse_iterator.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.15_algorithms.sort_search",
+      "learned": false,
       "title": "排序与二分查找",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7553,10 +7851,11 @@
         "重复值区间"
       ],
       "path": "basic/15_algorithms/sort_search.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.15_algorithms.unique",
+      "learned": false,
       "title": "unique 压缩相邻重复值",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7578,10 +7877,11 @@
         "检查保留区间"
       ],
       "path": "basic/15_algorithms/unique.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.16_utilities.bitset",
+      "learned": false,
       "title": "bitset 固定位数的位集合",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7603,10 +7903,11 @@
         "to_ulong"
       ],
       "path": "basic/16_utilities/bitset.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.16_utilities.complex",
+      "learned": false,
       "title": "complex 复数运算",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7628,10 +7929,11 @@
         "复数乘法"
       ],
       "path": "basic/16_utilities/complex.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.16_utilities.math",
+      "learned": false,
       "title": "cmath 与浮点误差容限",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7654,10 +7956,11 @@
         "floor 与 ceil"
       ],
       "path": "basic/16_utilities/math.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.16_utilities.numeric_limits",
+      "learned": true,
       "title": "查询数值类型范围",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7679,10 +7982,11 @@
         "epsilon"
       ],
       "path": "basic/16_utilities/numeric_limits.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.16_utilities.pair",
+      "learned": false,
       "title": "pair 与字典序比较",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7705,10 +8009,11 @@
         "字典序比较"
       ],
       "path": "basic/16_utilities/pair.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.16_utilities.valarray",
+      "learned": false,
       "title": "valarray 逐元素运算",
       "standard": "c++98",
       "section": "16_utilities",
@@ -7730,10 +8035,11 @@
         "sum 求和"
       ],
       "path": "basic/16_utilities/valarray.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.17_streams.formatting",
+      "learned": false,
       "title": "流格式控制",
       "standard": "c++98",
       "section": "17_streams",
@@ -7755,10 +8061,11 @@
         "classic locale 固定格式"
       ],
       "path": "basic/17_streams/formatting.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.17_streams.getline",
+      "learned": false,
       "title": "getline 读取内存中的一行",
       "standard": "c++98",
       "section": "17_streams",
@@ -7781,10 +8088,11 @@
         "EOF 与失败状态"
       ],
       "path": "basic/17_streams/getline.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.17_streams.stream_state",
+      "learned": false,
       "title": "流失败状态与恢复",
       "standard": "c++98",
       "section": "17_streams",
@@ -7806,10 +8114,11 @@
         "连续提取"
       ],
       "path": "basic/17_streams/stream_state.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.17_streams.string_stream",
+      "learned": false,
       "title": "字符串流的格式化与解析",
       "standard": "c++98",
       "section": "17_streams",
@@ -7831,10 +8140,11 @@
         ">> 提取多个值"
       ],
       "path": "basic/17_streams/string_stream.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.const_cast",
+      "learned": false,
       "title": "恢复原本可变对象的可写视图",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7855,10 +8165,11 @@
         "真正 const 对象的写入边界"
       ],
       "path": "basic/18_language_topics/const_cast.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.18_language_topics.member_pointer",
+      "learned": false,
       "title": "成员指针",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7881,10 +8192,11 @@
         ".* 调用成员函数"
       ],
       "path": "basic/18_language_topics/member_pointer.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.18_language_topics.mutable",
+      "learned": false,
       "title": "const 对象中的 mutable 缓存",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7905,10 +8217,11 @@
         "const 对象保留只读接口"
       ],
       "path": "basic/18_language_topics/mutable.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.18_language_topics.rtti",
+      "learned": false,
       "title": "typeid 查询多态对象类型",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7929,10 +8242,11 @@
         "基类引用保留派生类型"
       ],
       "path": "basic/18_language_topics/rtti.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.18_language_topics.typeid_qualifiers",
+      "learned": false,
       "title": "typeid 的引用与限定符规则",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7953,10 +8267,11 @@
         "https://en.cppreference.com/w/cpp/language/typeid.html"
       ],
       "path": "basic/18_language_topics/typeid_qualifiers.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.18_language_topics.union",
+      "learned": false,
       "title": "union 当前活动成员",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -7977,10 +8292,11 @@
         "只读取活动成员"
       ],
       "path": "basic/18_language_topics/union.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.value_initialization",
+      "learned": false,
       "title": "C++03 值初始化",
       "standard": "c++03",
       "section": "18_language_topics",
@@ -8002,10 +8318,11 @@
         "聚合成员的值初始化"
       ],
       "path": "basic/18_language_topics/value_initialization.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.18_language_topics.volatile_access",
+      "learned": false,
       "title": "volatile 限定对象的显式访问",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8027,10 +8344,11 @@
         "https://en.cppreference.com/w/cpp/language/cv.html"
       ],
       "path": "basic/18_language_topics/volatile_access.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.19_library_topics.allocator",
+      "learned": false,
       "title": "allocator 分离分配与构造",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8053,10 +8371,11 @@
         "deallocate 释放存储"
       ],
       "path": "basic/19_library_topics/allocator.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.19_library_topics.character_classification",
+      "learned": false,
       "title": "字符分类与 unsigned char",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8078,10 +8397,11 @@
         "unsigned char 转换确保合法输入范围"
       ],
       "path": "basic/19_library_topics/character_classification.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.19_library_topics.function_adapters",
+      "learned": false,
       "title": "C++98 函数适配器",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8103,10 +8423,11 @@
         "find_if 应用谓词"
       ],
       "path": "basic/19_library_topics/function_adapters.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.19_library_topics.locale",
+      "learned": false,
       "title": "locale facet 字符分类",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8129,10 +8450,11 @@
         "字母大小写转换"
       ],
       "path": "basic/19_library_topics/locale.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.19_library_topics.object_representation",
+      "learned": false,
       "title": "通过字符缓冲区复制对象表示",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8155,10 +8477,11 @@
         "https://en.cppreference.com/w/cpp/string/byte/memcpy.html"
       ],
       "path": "basic/19_library_topics/object_representation.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.19_library_topics.strtol",
+      "learned": false,
       "title": "strtol 转换与结束位置",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8181,10 +8504,11 @@
         "无转换时的返回值"
       ],
       "path": "basic/19_library_topics/strtol.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.19_library_topics.time_format",
+      "learned": false,
       "title": "格式化固定日期",
       "standard": "c++03",
       "section": "19_library_topics",
@@ -8208,7 +8532,7 @@
         "写入长度"
       ],
       "path": "basic/19_library_topics/time_format.cpp",
-      "lines": 44
+      "lines": 45
     }
   ]
 }

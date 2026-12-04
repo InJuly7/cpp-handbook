@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.math",
+  "learned": false,
   "title": "cmath 与浮点误差容限",
   "standard": "c++98",
   "section": "16_utilities",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_pointers",
+  "learned": false,
   "title": "constexpr 指针与引用",
   "standard": "c++11",
   "section": "constant_evaluation",

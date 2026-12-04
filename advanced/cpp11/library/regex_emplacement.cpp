@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.regex_emplacement",
+  "learned": false,
   "title": "置入函数调用 explicit 构造函数",
   "standard": "c++11",
   "section": "library",

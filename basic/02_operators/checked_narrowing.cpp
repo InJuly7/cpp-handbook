@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.checked_narrowing",
+  "learned": false,
   "title": "整数收窄前的范围检查",
   "standard": "c++98",
   "section": "02_operators",
@@ -30,6 +31,7 @@
 
 bool to_small(int input, signed char& output) {
     // 先检查目标类型范围, 通过后才转换并写入 output.
+    // [-128,127]
     if (input < SCHAR_MIN || input > SCHAR_MAX) {
         return false;
     }

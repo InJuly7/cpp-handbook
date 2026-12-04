@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.integral_constant",
+  "learned": false,
   "title": "integral_constant 把值编码为类型",
   "standard": "c++11",
   "section": "metaprogramming",

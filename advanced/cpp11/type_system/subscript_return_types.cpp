@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.subscript_return_types",
+  "learned": false,
   "title": "尾置返回类型保留下标结果",
   "standard": "c++11",
   "section": "type_system",

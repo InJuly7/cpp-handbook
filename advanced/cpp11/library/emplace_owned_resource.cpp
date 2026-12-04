@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.emplace_owned_resource",
+  "learned": false,
   "title": "容器分配前先建立资源所有权",
   "standard": "c++11",
   "section": "library",

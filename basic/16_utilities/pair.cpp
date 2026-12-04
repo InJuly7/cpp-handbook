@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.pair",
+  "learned": false,
   "title": "pair 与字典序比较",
   "standard": "c++98",
   "section": "16_utilities",

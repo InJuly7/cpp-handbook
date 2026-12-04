@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unordered_containers",
+  "learned": false,
   "title": "无序关联容器",
   "standard": "c++11",
   "section": "library",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.implicit_move_generation",
+  "learned": false,
   "title": "隐式移动生成与析构声明",
   "standard": "c++11",
   "section": "object_model",

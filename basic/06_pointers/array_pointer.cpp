@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.array_pointer",
+  "learned": false,
   "title": "指向数组的指针",
   "standard": "c++98",
   "section": "06_pointers",

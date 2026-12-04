@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.checked_signed_addition",
+  "learned": false,
   "title": "有符号加法的边界检查",
   "standard": "c++98",
   "section": "02_operators",

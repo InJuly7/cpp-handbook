@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_deduction_contexts",
+  "learned": false,
   "title": "返回值和泛型形参中的 auto 推导",
   "standard": "c++14",
   "section": "type_system",

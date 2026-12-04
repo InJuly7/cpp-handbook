@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.unique",
+  "learned": false,
   "title": "unique 压缩相邻重复值",
   "standard": "c++98",
   "section": "15_algorithms",

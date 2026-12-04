@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.time_format",
+  "learned": false,
   "title": "格式化固定日期",
   "standard": "c++03",
   "section": "19_library_topics",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.joining_thread",
+  "learned": false,
   "title": "RAII 在线程退出路径上完成 join",
   "standard": "c++11",
   "section": "concurrency",

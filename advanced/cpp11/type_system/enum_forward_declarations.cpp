@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.enum_forward_declarations",
+  "learned": false,
   "title": "枚举前置声明与底层类型",
   "standard": "c++11",
   "section": "type_system",

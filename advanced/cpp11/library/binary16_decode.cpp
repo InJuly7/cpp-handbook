@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.binary16_decode",
+  "learned": false,
   "title": "二进制浮点编码的数学解码",
   "standard": "c++11",
   "section": "library",

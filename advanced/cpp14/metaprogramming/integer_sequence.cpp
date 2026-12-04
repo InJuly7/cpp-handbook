@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.integer_sequence",
+  "learned": false,
   "title": "整数序列与索引展开",
   "standard": "c++14",
   "section": "metaprogramming",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.if_constexpr",
+  "learned": false,
   "title": "if constexpr 编译期分支",
   "standard": "c++17",
   "section": "metaprogramming",

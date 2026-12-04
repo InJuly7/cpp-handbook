@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.static_assert",
+  "learned": false,
   "title": "static_assert 编译期断言",
   "standard": "c++11",
   "section": "constant_evaluation",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.deleted_specializations",
+  "learned": false,
   "title": "删除函数模板的特定实例",
   "standard": "c++11",
   "section": "metaprogramming",

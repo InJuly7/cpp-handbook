@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.lazy_expression_value",
+  "learned": false,
   "title": "延迟表达式与值物化",
   "standard": "c++98",
   "section": "07_classes",

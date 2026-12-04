@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.member_pointer",
+  "learned": false,
   "title": "成员指针",
   "standard": "c++98",
   "section": "18_language_topics",

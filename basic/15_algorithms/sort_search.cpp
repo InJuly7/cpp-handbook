@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.sort_search",
+  "learned": false,
   "title": "排序与二分查找",
   "standard": "c++98",
   "section": "15_algorithms",

@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.nested_namespaces",
+  "learned": false,
   "title": "嵌套命名空间简写",
   "standard": "c++17",
   "section": "object_model",

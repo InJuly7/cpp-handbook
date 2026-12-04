@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "basic.01_values.enum_typedef",
+  "learned": true,
   "title": "枚举与类型别名",
   "standard": "c++98",
   "section": "01_values",

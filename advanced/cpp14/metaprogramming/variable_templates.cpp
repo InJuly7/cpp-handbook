@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.variable_templates",
+  "learned": false,
   "title": "变量模板",
   "standard": "c++14",
   "section": "metaprogramming",

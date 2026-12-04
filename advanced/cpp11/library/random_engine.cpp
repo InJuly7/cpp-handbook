@@ -1,6 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.random_engine",
+  "learned": false,
   "title": "随机引擎与分布",
   "standard": "c++11",
   "section": "library",
