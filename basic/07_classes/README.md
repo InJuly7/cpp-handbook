@@ -8,17 +8,19 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [struct.cpp](struct.cpp): 结构体聚合初始化 | struct 数据成员; 聚合初始化; 通过成员访问表达式修改数据 | [variables.cpp](../01_values/variables.cpp) |
-| [encapsulation.cpp](encapsulation.cpp): 类的封装与成员函数 | class 私有数据; public 接口; 成员函数读写对象状态 | [struct.cpp](struct.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) |
-| [constructor.cpp](constructor.cpp): 构造函数与初始化列表 | 带参数构造函数; 成员初始化列表; 构造实参决定对象状态 | [encapsulation.cpp](encapsulation.cpp) |
-| [const_member.cpp](const_member.cpp): const 成员函数 | const 成员函数; const 对象调用只读接口; 可变对象调用修改接口 | [constructor.cpp](constructor.cpp), [constants.cpp](../01_values/constants.cpp) |
-| [static_member.cpp](static_member.cpp): 静态数据与成员函数 | 所有对象共享静态成员; 类外定义静态数据; 静态成员函数 | [constructor.cpp](constructor.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) |
-| [this_pointer.cpp](this_pointer.cpp): this 指针与链式调用 | this 指向当前对象; 返回 *this 的引用; 链式成员调用 | [constructor.cpp](constructor.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) |
-| [friend.cpp](friend.cpp): 友元函数访问私有成员 | 友元函数声明; 非成员函数访问私有数据 | [encapsulation.cpp](encapsulation.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) |
-| [operator_overload.cpp](operator_overload.cpp): 运算符重载 | 非成员 operator+; operator==; 自定义类型的值运算 | [struct.cpp](struct.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp), [comparison.cpp](../02_operators/comparison.cpp) |
-| [explicit_conversion.cpp](explicit_conversion.cpp): explicit 构造函数 | explicit 单参数构造函数; 直接构造; 显式创建临时对象 | [constructor.cpp](constructor.cpp) |
-| [out_of_class_members.cpp](out_of_class_members.cpp): 类外定义成员函数 | 类内声明构造函数和成员函数; 用作用域限定符定义成员; const 声明与定义保持一致 | [constructor.cpp](constructor.cpp), [const_member.cpp](const_member.cpp) |
-| [lazy_expression_value.cpp](lazy_expression_value.cpp): 延迟表达式与值物化 | 代理表达式保存操作数引用; 构造结果对象时完成求值; 物化结果独立于后续操作数变化 | [explicit_conversion.cpp](explicit_conversion.cpp), [operator_overload.cpp](operator_overload.cpp) |
-| [static_const_definition.cpp](static_const_definition.cpp): 静态常量的值使用与引用使用 | 类内整数常量初始化可供常量表达式使用; 绑定引用时静态数据成员需要定义; 类外定义保持同一初始值 | [static_member.cpp](static_member.cpp), [const_reference.cpp](../04_functions/const_reference.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [struct.cpp](struct.cpp): 结构体聚合初始化 | struct 数据成员; 聚合初始化; 通过成员访问表达式修改数据 | [variables.cpp](../01_values/variables.cpp) | [ ] |
+| [encapsulation.cpp](encapsulation.cpp): 类的封装与成员函数 | class 私有数据; public 接口; 成员函数读写对象状态 | [struct.cpp](struct.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
+| [constructor.cpp](constructor.cpp): 构造函数与初始化列表 | 带参数构造函数; 成员初始化列表; 构造实参决定对象状态 | [encapsulation.cpp](encapsulation.cpp) | [ ] |
+| [const_member.cpp](const_member.cpp): const 成员函数 | const 成员函数; const 对象调用只读接口; 可变对象调用修改接口 | [constructor.cpp](constructor.cpp), [constants.cpp](../01_values/constants.cpp) | [ ] |
+| [static_member.cpp](static_member.cpp): 静态数据与成员函数 | 所有对象共享静态成员; 类外定义静态数据; 静态成员函数 | [constructor.cpp](constructor.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
+| [this_pointer.cpp](this_pointer.cpp): this 指针与链式调用 | this 指向当前对象; 返回 *this 的引用; 链式成员调用 | [constructor.cpp](constructor.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
+| [friend.cpp](friend.cpp): 友元函数访问私有成员 | 友元函数声明; 非成员函数访问私有数据 | [encapsulation.cpp](encapsulation.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
+| [operator_overload.cpp](operator_overload.cpp): 运算符重载 | 非成员 operator+; operator==; 自定义类型的值运算 | [struct.cpp](struct.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [ ] |
+| [explicit_conversion.cpp](explicit_conversion.cpp): explicit 构造函数 | explicit 单参数构造函数; 直接构造; 显式创建临时对象 | [constructor.cpp](constructor.cpp) | [ ] |
+| [out_of_class_members.cpp](out_of_class_members.cpp): 类外定义成员函数 | 类内声明构造函数和成员函数; 用作用域限定符定义成员; const 声明与定义保持一致 | [constructor.cpp](constructor.cpp), [const_member.cpp](const_member.cpp) | [ ] |
+| [lazy_expression_value.cpp](lazy_expression_value.cpp): 延迟表达式与值物化 | 代理表达式保存操作数引用; 构造结果对象时完成求值; 物化结果独立于后续操作数变化 | [explicit_conversion.cpp](explicit_conversion.cpp), [operator_overload.cpp](operator_overload.cpp) | [ ] |
+| [static_const_definition.cpp](static_const_definition.cpp): 静态常量的值使用与引用使用 | 类内整数常量初始化可供常量表达式使用; 绑定引用时静态数据成员需要定义; 类外定义保持同一初始值 | [static_member.cpp](static_member.cpp), [const_reference.cpp](../04_functions/const_reference.cpp) | [ ] |

@@ -8,9 +8,11 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [string_stream.cpp](string_stream.cpp): 字符串流的格式化与解析 | ostringstream 写入; str() 取得字符串; istringstream 解析; &gt;&gt; 提取多个值 | [string_operations.cpp](../13_strings/string_operations.cpp) |
-| [stream_state.cpp](stream_state.cpp): 流失败状态与恢复 | 提取失败与 fail(); clear() 重置状态; 重新读取原输入; 连续提取 | [string_stream.cpp](string_stream.cpp) |
-| [getline.cpp](getline.cpp): getline 读取内存中的一行 | getline 读取整行; 换行符作为分隔; 保留行内空格; EOF 与失败状态 | [string_stream.cpp](string_stream.cpp), [stream_state.cpp](stream_state.cpp) |
-| [formatting.cpp](formatting.cpp): 流格式控制 | hex 与 dec 进制; setfill 与 setw; fixed 与 setprecision; classic locale 固定格式 | [string_stream.cpp](string_stream.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [string_stream.cpp](string_stream.cpp): 字符串流的格式化与解析 | ostringstream 写入; str() 取得字符串; istringstream 解析; &gt;&gt; 提取多个值 | [string_operations.cpp](../13_strings/string_operations.cpp) | [ ] |
+| [stream_state.cpp](stream_state.cpp): 流失败状态与恢复 | 提取失败与 fail(); clear() 重置状态; 重新读取原输入; 连续提取 | [string_stream.cpp](string_stream.cpp) | [ ] |
+| [getline.cpp](getline.cpp): getline 读取内存中的一行 | getline 读取整行; 换行符作为分隔; 保留行内空格; EOF 与失败状态 | [string_stream.cpp](string_stream.cpp), [stream_state.cpp](stream_state.cpp) | [ ] |
+| [formatting.cpp](formatting.cpp): 流格式控制 | hex 与 dec 进制; setfill 与 setw; fixed 与 setprecision; classic locale 固定格式 | [string_stream.cpp](string_stream.cpp) | [ ] |

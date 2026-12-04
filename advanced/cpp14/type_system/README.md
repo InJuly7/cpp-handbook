@@ -6,9 +6,11 @@
 
 [C++14 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [return_deduction.cpp](return_deduction.cpp): 函数返回类型推导 | auto 返回类型由 return 推导;  模板实例分别推导结果;  按值返回去掉引用 | [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [function_template.cpp](../../../basic/10_templates/function_template.cpp) |
-| [decltype_auto.cpp](decltype_auto.cpp): decltype(auto) 保留返回引用 | decltype(auto) 采用 decltype 规则;  带括号的左值返回引用;  auto 按值返回形成对照 | [decltype.cpp](../../cpp11/type_system/decltype.cpp), [return_deduction.cpp](return_deduction.cpp) |
-| [forwarded_access.cpp](forwarded_access.cpp): 转发容器与返回结果的生命周期 | decltype(auto) 保留下标结果类型; std::forward 保留容器值类别; 在临时容器销毁前提取元素值; 给稳定对象的引用保留生命周期 | [decltype_auto.cpp](decltype_auto.cpp), [perfect_forwarding.cpp](../../cpp11/object_model/perfect_forwarding.cpp) |
-| [auto_deduction_contexts.cpp](auto_deduction_contexts.cpp): 返回值和泛型形参中的 auto 推导 | auto 返回值从有类型的 return 表达式推导; 泛型形参也需要可推导的实参类型; 裸花括号在这些上下文中缺少类型; 有类型的列表可用于容器赋值 | [return_deduction.cpp](return_deduction.cpp), [generic_lambda.cpp](../lambdas/generic_lambda.cpp), [auto_brace_deduction.cpp](../../cpp11/type_system/auto_brace_deduction.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [return_deduction.cpp](return_deduction.cpp): 函数返回类型推导 | auto 返回类型由 return 推导;  模板实例分别推导结果;  按值返回去掉引用 | [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [function_template.cpp](../../../basic/10_templates/function_template.cpp) | [ ] |
+| [decltype_auto.cpp](decltype_auto.cpp): decltype(auto) 保留返回引用 | decltype(auto) 采用 decltype 规则;  带括号的左值返回引用;  auto 按值返回形成对照 | [decltype.cpp](../../cpp11/type_system/decltype.cpp), [return_deduction.cpp](return_deduction.cpp) | [ ] |
+| [forwarded_access.cpp](forwarded_access.cpp): 转发容器与返回结果的生命周期 | decltype(auto) 保留下标结果类型; std::forward 保留容器值类别; 在临时容器销毁前提取元素值; 给稳定对象的引用保留生命周期 | [decltype_auto.cpp](decltype_auto.cpp), [perfect_forwarding.cpp](../../cpp11/object_model/perfect_forwarding.cpp) | [ ] |
+| [auto_deduction_contexts.cpp](auto_deduction_contexts.cpp): 返回值和泛型形参中的 auto 推导 | auto 返回值从有类型的 return 表达式推导; 泛型形参也需要可推导的实参类型; 裸花括号在这些上下文中缺少类型; 有类型的列表可用于容器赋值 | [return_deduction.cpp](return_deduction.cpp), [generic_lambda.cpp](../lambdas/generic_lambda.cpp), [auto_brace_deduction.cpp](../../cpp11/type_system/auto_brace_deduction.cpp) | [ ] |

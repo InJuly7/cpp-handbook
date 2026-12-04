@@ -8,11 +8,13 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [namespaces.cpp](namespaces.cpp): 命名空间与别名 | 命名空间定义; 限定名字访问; namespace 别名; using 声明 | [value_parameters.cpp](../04_functions/value_parameters.cpp) |
-| [static_local.cpp](static_local.cpp): 局部静态变量 | 局部静态变量初始化; 状态跨调用保留; 连续调用返回不同编号 | [scope.cpp](../01_values/scope.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) |
-| [preprocessor.cpp](preprocessor.cpp): 宏与条件编译 | 对象式宏; #if 与 #else 选择编译分支; #undef 结束宏定义 | [constants.cpp](../01_values/constants.cpp) |
-| [inline_function.cpp](inline_function.cpp): inline 函数 | inline 函数声明; 正常函数调用; 内联展开属于编译器决策 | [value_parameters.cpp](../04_functions/value_parameters.cpp) |
-| [declaration_definition.cpp](declaration_definition.cpp): 声明与定义 | extern 变量声明; 函数原型先于调用; 在同一翻译单元提供唯一定义; 通过函数更新全局对象 | [variables.cpp](../01_values/variables.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) |
-| [include_guards.cpp](include_guards.cpp): 包含保护的条件编译机制 | ifndef 查询保护宏; define 标记已处理的声明; 重复处理同一保护块时保留一次定义 | [preprocessor.cpp](preprocessor.cpp), [struct.cpp](../07_classes/struct.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [namespaces.cpp](namespaces.cpp): 命名空间与别名 | 命名空间定义; 限定名字访问; namespace 别名; using 声明 | [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
+| [static_local.cpp](static_local.cpp): 局部静态变量 | 局部静态变量初始化; 状态跨调用保留; 连续调用返回不同编号 | [scope.cpp](../01_values/scope.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
+| [preprocessor.cpp](preprocessor.cpp): 宏与条件编译 | 对象式宏; #if 与 #else 选择编译分支; #undef 结束宏定义 | [constants.cpp](../01_values/constants.cpp) | [ ] |
+| [inline_function.cpp](inline_function.cpp): inline 函数 | inline 函数声明; 正常函数调用; 内联展开属于编译器决策 | [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
+| [declaration_definition.cpp](declaration_definition.cpp): 声明与定义 | extern 变量声明; 函数原型先于调用; 在同一翻译单元提供唯一定义; 通过函数更新全局对象 | [variables.cpp](../01_values/variables.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
+| [include_guards.cpp](include_guards.cpp): 包含保护的条件编译机制 | ifndef 查询保护宏; define 标记已处理的声明; 重复处理同一保护块时保留一次定义 | [preprocessor.cpp](preprocessor.cpp), [struct.cpp](../07_classes/struct.cpp) | [ ] |

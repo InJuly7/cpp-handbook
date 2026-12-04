@@ -6,17 +6,19 @@
 
 [C++11 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [variadic_templates.cpp](variadic_templates.cpp): 可变参数模板与参数包大小 | 类型参数包;  sizeof... 查询包大小;  空包与多个类型实例化 | [class_template.cpp](../../../basic/10_templates/class_template.cpp) |
-| [pack_expansion.cpp](pack_expansion.cpp): 参数包展开 | 函数参数包;  在初始化列表中展开表达式;  展开结果构造标准数组 | [variadic_templates.cpp](variadic_templates.cpp), [std_array.cpp](../library/std_array.cpp) |
-| [type_traits.cpp](type_traits.cpp): 标准类型萃取 | 类型条件的 value;  remove_reference 去掉引用;  decay 将数组类型退化为指针 | [type_aliases.cpp](../type_system/type_aliases.cpp), [dependent_typename.cpp](../../../basic/10_templates/dependent_typename.cpp) |
-| [enable_if.cpp](enable_if.cpp): enable_if 与条件重载 | 根据类型条件生成返回类型;  替换失败移除候选;  选择整数或浮点重载 | [type_traits.cpp](type_traits.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) |
-| [declval.cpp](declval.cpp): declval 用于未求值表达式 | 为不可默认构造类型生成表达式;  decltype 查询成员调用结果;  declval 只用于未求值上下文 | [decltype.cpp](../type_system/decltype.cpp), [constructor.cpp](../../../basic/07_classes/constructor.cpp) |
-| [expression_sfinae.cpp](expression_sfinae.cpp): 表达式 SFINAE 检测成员 | decltype 检查成员表达式;  有效表达式保留候选;  省略号重载提供回退 | [declval.cpp](declval.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [integral_constant.cpp](integral_constant.cpp) |
-| [conditional_type.cpp](conditional_type.cpp): conditional 编译期选择类型 | 布尔条件选择两种类型;  通过 type 取得结果;  验证两个选择分支 | [type_aliases.cpp](../type_system/type_aliases.cpp), [type_traits.cpp](type_traits.cpp) |
-| [integral_constant.cpp](integral_constant.cpp): integral_constant 把值编码为类型 | value 暴露编译期常量;  不同常量形成不同类型;  用 true_type 与 false_type 做标签分派 | [type_aliases.cpp](../type_system/type_aliases.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) |
-| [polymorphic_traits.cpp](polymorphic_traits.cpp): 多态类型的标准性质查询 | is_polymorphic 检查虚函数性质; 继承保留多态性质; has_virtual_destructor 检查虚析构接口 | [type_traits.cpp](type_traits.cpp), [virtual_function.cpp](../../../basic/09_inheritance/virtual_function.cpp) |
-| [deduced_type_checks.cpp](deduced_type_checks.cpp): 用静态断言核对推导类型 | decltype 保留形参声明类型; is_same 在编译期核对 cv 和引用; 声明未定义模板可用于诊断观察 | [type_traits.cpp](type_traits.cpp), [decltype.cpp](../type_system/decltype.cpp) |
-| [deleted_specializations.cpp](deleted_specializations.cpp): 删除函数模板的特定实例 | 显式特化可声明为 delete; const 指针具有独立的模板实参; 成员模板在命名空间中声明删除特化 | [deleted_functions.cpp](../object_model/deleted_functions.cpp), [specialization.cpp](../../../basic/10_templates/specialization.cpp) |
-| [integral_tag_dispatch.cpp](integral_tag_dispatch.cpp): 用类型标签分派整数和文本参数 | 移除引用后检查 is_integral; true_type 和 false_type 决定重载; 单个转发入口统一接收参数; 非整数分支保留原始值类别 | [integral_constant.cpp](integral_constant.cpp), [perfect_forwarding.cpp](../object_model/perfect_forwarding.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [variadic_templates.cpp](variadic_templates.cpp): 可变参数模板与参数包大小 | 类型参数包;  sizeof... 查询包大小;  空包与多个类型实例化 | [class_template.cpp](../../../basic/10_templates/class_template.cpp) | [ ] |
+| [pack_expansion.cpp](pack_expansion.cpp): 参数包展开 | 函数参数包;  在初始化列表中展开表达式;  展开结果构造标准数组 | [variadic_templates.cpp](variadic_templates.cpp), [std_array.cpp](../library/std_array.cpp) | [ ] |
+| [type_traits.cpp](type_traits.cpp): 标准类型萃取 | 类型条件的 value;  remove_reference 去掉引用;  decay 将数组类型退化为指针 | [type_aliases.cpp](../type_system/type_aliases.cpp), [dependent_typename.cpp](../../../basic/10_templates/dependent_typename.cpp) | [ ] |
+| [enable_if.cpp](enable_if.cpp): enable_if 与条件重载 | 根据类型条件生成返回类型;  替换失败移除候选;  选择整数或浮点重载 | [type_traits.cpp](type_traits.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) | [ ] |
+| [declval.cpp](declval.cpp): declval 用于未求值表达式 | 为不可默认构造类型生成表达式;  decltype 查询成员调用结果;  declval 只用于未求值上下文 | [decltype.cpp](../type_system/decltype.cpp), [constructor.cpp](../../../basic/07_classes/constructor.cpp) | [ ] |
+| [expression_sfinae.cpp](expression_sfinae.cpp): 表达式 SFINAE 检测成员 | decltype 检查成员表达式;  有效表达式保留候选;  省略号重载提供回退 | [declval.cpp](declval.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [integral_constant.cpp](integral_constant.cpp) | [ ] |
+| [conditional_type.cpp](conditional_type.cpp): conditional 编译期选择类型 | 布尔条件选择两种类型;  通过 type 取得结果;  验证两个选择分支 | [type_aliases.cpp](../type_system/type_aliases.cpp), [type_traits.cpp](type_traits.cpp) | [ ] |
+| [integral_constant.cpp](integral_constant.cpp): integral_constant 把值编码为类型 | value 暴露编译期常量;  不同常量形成不同类型;  用 true_type 与 false_type 做标签分派 | [type_aliases.cpp](../type_system/type_aliases.cpp), [overloading.cpp](../../../basic/04_functions/overloading.cpp) | [ ] |
+| [polymorphic_traits.cpp](polymorphic_traits.cpp): 多态类型的标准性质查询 | is_polymorphic 检查虚函数性质; 继承保留多态性质; has_virtual_destructor 检查虚析构接口 | [type_traits.cpp](type_traits.cpp), [virtual_function.cpp](../../../basic/09_inheritance/virtual_function.cpp) | [ ] |
+| [deduced_type_checks.cpp](deduced_type_checks.cpp): 用静态断言核对推导类型 | decltype 保留形参声明类型; is_same 在编译期核对 cv 和引用; 声明未定义模板可用于诊断观察 | [type_traits.cpp](type_traits.cpp), [decltype.cpp](../type_system/decltype.cpp) | [ ] |
+| [deleted_specializations.cpp](deleted_specializations.cpp): 删除函数模板的特定实例 | 显式特化可声明为 delete; const 指针具有独立的模板实参; 成员模板在命名空间中声明删除特化 | [deleted_functions.cpp](../object_model/deleted_functions.cpp), [specialization.cpp](../../../basic/10_templates/specialization.cpp) | [ ] |
+| [integral_tag_dispatch.cpp](integral_tag_dispatch.cpp): 用类型标签分派整数和文本参数 | 移除引用后检查 is_integral; true_type 和 false_type 决定重载; 单个转发入口统一接收参数; 非整数分支保留原始值类别 | [integral_constant.cpp](integral_constant.cpp), [perfect_forwarding.cpp](../object_model/perfect_forwarding.cpp) | [ ] |
