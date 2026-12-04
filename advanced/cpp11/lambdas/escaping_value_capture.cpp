@@ -39,8 +39,7 @@ int main() {
     assert(saved(9) && !saved(10));
     int divisor = 2;
     std::vector<int> values{4, 6, 8};
-    bool all = std::all_of(values.begin(), values.end(),
-        [&divisor](int value) { return value % divisor == 0; });
+    bool all = std::all_of(values.begin(), values.end(), [&divisor](int value) { return value % divisor == 0; });
     assert(all);
     // 返回 [&divisor] 闭包会让它依赖已经结束的局部变量生命周期.
 }

@@ -32,7 +32,8 @@
 
 class Registry {
     std::vector<std::string> names_;
-public:
+
+   public:
     void add_name(const std::string& text) { names_.push_back(text); }
     // 用不同名字明确区分文本和索引入口, short 可提升为 int 进入索引接口.
     void add_index(int index) { names_.push_back(std::to_string(index)); }
@@ -40,7 +41,8 @@ public:
 };
 class Entry {
     std::string name_;
-public:
+
+   public:
     // 按值接收字符串后移入成员, 接口由确定类型表达所需数据.
     explicit Entry(std::string name) : name_(std::move(name)) {}
     explicit Entry(int index) : name_(std::to_string(index)) {}

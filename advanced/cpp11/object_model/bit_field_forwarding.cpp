@@ -28,9 +28,14 @@
 #include <cassert>
 #include <utility>
 
-struct Flags { unsigned count : 6; };
+struct Flags {
+    unsigned count : 6;
+};
 unsigned consume(unsigned value) { return value; }
-template<class T> unsigned relay(T&& value) { return consume(std::forward<T>(value)); }
+template <class T>
+unsigned relay(T&& value) {
+    return consume(std::forward<T>(value));
+}
 int main() {
     Flags flags{};
     flags.count = 17;

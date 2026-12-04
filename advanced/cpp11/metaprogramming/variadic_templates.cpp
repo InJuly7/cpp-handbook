@@ -26,9 +26,11 @@
 
 #include <cassert>
 
-template<class... Ts>
+template <class... Ts>
 // Ts 是可含零个或多个类型的参数包, sizeof... 取得包中类型个数.
-struct Types { static constexpr unsigned count = sizeof...(Ts); };
+struct Types {
+    static constexpr unsigned count = sizeof...(Ts);
+};
 int main() {
     static_assert(Types<>::count == 0, "empty pack");
     static_assert(Types<int, double, char>::count == 3, "three types");

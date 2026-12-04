@@ -45,7 +45,7 @@ int main() {
     auto function_pointer = twice;
     auto& function = twice;
     static_assert(std::is_same<decltype(pointer), const char*>::value, "array decay");
-    static_assert(std::is_same<decltype(array), const char (&)[4]>::value, "array reference");
+    static_assert(std::is_same<decltype(array), const char(&)[4]>::value, "array reference");
     static_assert(std::is_same<decltype(function_pointer), int (*)(int)>::value, "function decay");
     static_assert(std::is_same<decltype(function), int (&)(int)>::value, "function reference");
     left = 7;

@@ -30,7 +30,9 @@
 
 bool to_small(int input, signed char& output) {
     // 先检查目标类型范围, 通过后才转换并写入 output.
-    if (input < SCHAR_MIN || input > SCHAR_MAX) { return false; }
+    if (input < SCHAR_MIN || input > SCHAR_MAX) {
+        return false;
+    }
     output = static_cast<signed char>(input);
     return true;
 }

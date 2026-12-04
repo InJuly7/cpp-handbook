@@ -28,7 +28,7 @@
 
 namespace geometry {
 int area(int side) { return side * side; }
-}
+}  // namespace geometry
 // 命名空间别名缩短限定名, geo::area 与 geometry::area 指向同一函数.
 namespace geo = geometry;
 

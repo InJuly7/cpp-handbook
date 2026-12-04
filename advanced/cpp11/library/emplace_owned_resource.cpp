@@ -33,18 +33,28 @@
 #include <new>
 #include <utility>
 
-template<class T> struct FailAllocator {
+template <class T>
+struct FailAllocator {
     using value_type = T;
     bool* fail;
     explicit FailAllocator(bool& flag) noexcept : fail(&flag) {}
-    template<class U> FailAllocator(const FailAllocator<U>& other) noexcept : fail(other.fail) {}
+    template <class U>
+    FailAllocator(const FailAllocator<U>& other) noexcept : fail(other.fail) {}
     T* allocate(std::size_t count) {
-        if (*fail) { throw std::bad_alloc(); }
+        if (*fail) {
+            throw std::bad_alloc();
+        }
         return std::allocator<T>{}.allocate(count);
     }
     void deallocate(T* memory, std::size_t count) noexcept { std::allocator<T>{}.deallocate(memory, count); }
-    template<class U> bool operator==(const FailAllocator<U>& other) const noexcept { return fail == other.fail; }
-    template<class U> bool operator!=(const FailAllocator<U>& other) const noexcept { return !(*this == other); }
+    template <class U>
+    bool operator==(const FailAllocator<U>& other) const noexcept {
+        return fail == other.fail;
+    }
+    template <class U>
+    bool operator!=(const FailAllocator<U>& other) const noexcept {
+        return !(*this == other);
+    }
 };
 struct Item {
     int& alive;
@@ -56,14 +66,20 @@ int main() {
     bool fail = false;
     using Pointer = std::shared_ptr<Item>;
     std::list<Pointer, FailAllocator<Pointer>> owners{FailAllocator<Pointer>(fail)};
-    auto cleanup = [&deleted](Item* item) noexcept { ++deleted; delete item; };
+    auto cleanup = [&deleted](Item* item) noexcept {
+        ++deleted;
+        delete item;
+    };
     // 先建立资源拥有者, 再尝试可能分配失败的容器插入.
     Pointer owner(new Item(alive), cleanup);
     fail = true;
     bool caught = false;
     // 节点分配被主动设为失败, 此时尚未移动 owner, 资源继续由它管理.
-    try { owners.emplace_back(std::move(owner)); }
-    catch (const std::bad_alloc&) { caught = true; }
+    try {
+        owners.emplace_back(std::move(owner));
+    } catch (const std::bad_alloc&) {
+        caught = true;
+    }
     assert(caught && owners.empty() && owner && alive == 1 && deleted == 0);
     fail = false;
     owners.emplace_back(std::move(owner));

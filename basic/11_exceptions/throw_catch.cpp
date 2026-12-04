@@ -43,7 +43,7 @@ int main() {
     bool caught = false;
     try {
         divide(8, 0);
-    // 按 const 引用捕获异常, what() 返回其错误说明.
+        // 按 const 引用捕获异常, what() 返回其错误说明.
     } catch (const std::invalid_argument& error) {
         caught = std::string(error.what()) == "zero divisor";
     }

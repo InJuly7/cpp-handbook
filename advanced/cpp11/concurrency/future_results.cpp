@@ -38,7 +38,11 @@ int main() {
     auto failed = std::async([]() -> int { throw std::runtime_error("task failed"); });
     bool caught = false;
     // 任务异常先保存在共享状态中, 调用 get 时再重抛给等待方.
-    try { int ignored = failed.get(); (void)ignored; }
-    catch (const std::runtime_error&) { caught = true; }
+    try {
+        int ignored = failed.get();
+        (void)ignored;
+    } catch (const std::runtime_error&) {
+        caught = true;
+    }
     assert(caught && !failed.valid());
 }

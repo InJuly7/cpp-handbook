@@ -27,14 +27,15 @@
 #include <cassert>
 
 class Shape {
-public:
+   public:
     virtual ~Shape() {}
     // = 0 声明纯虚函数, Shape 成为抽象类; Square 提供具体实现.
     virtual int area() const = 0;
 };
 class Square : public Shape {
     int side_;
-public:
+
+   public:
     explicit Square(int side) : side_(side) {}
     virtual int area() const { return side_ * side_; }
 };

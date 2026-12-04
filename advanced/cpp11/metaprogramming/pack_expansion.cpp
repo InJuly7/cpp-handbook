@@ -27,7 +27,7 @@
 #include <cassert>
 #include <array>
 
-template<class... Ts>
+template <class... Ts>
 std::array<int, sizeof...(Ts)> doubled(Ts... values) {
     // ... 将前面的模式对每个实参展开一次, 空包生成零元素数组.
     return {{(static_cast<int>(values) * 2)...}};

@@ -28,7 +28,8 @@
 
 class Value {
     int data_;
-public:
+
+   public:
     explicit Value(int data) : data_(data) {}
     // 末尾的 const 使这个成员函数也能用于 const 对象.
     int get() const { return data_; }

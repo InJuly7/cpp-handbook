@@ -27,7 +27,7 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T>
+template <class T>
 struct Box {
     T value;
     explicit Box(T initial) : value(initial) {}

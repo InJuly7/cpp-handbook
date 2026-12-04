@@ -37,7 +37,8 @@ struct Writer {
 };
 class Cell : public Reader, public Writer {
     int value_;
-public:
+
+   public:
     Cell() : value_(3) {}
     virtual int read() const { return value_; }
     virtual void write(int value) { value_ = value; }

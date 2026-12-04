@@ -29,7 +29,8 @@
 
 class Value {
     int data_;
-public:
+
+   public:
     explicit Value(int data) : data_(data) {}
     // 拷贝赋值更新已存在的对象, 与创建新对象的拷贝构造分开.
     Value& operator=(const Value& other) {

@@ -36,17 +36,21 @@ int main() {
     std::promise<void> start;
     auto signal = start.get_future();
     int result = 0;
-    std::thread worker([](std::future<void> ready, int& value) {
-        ready.get();
-        value = 7;
-    }, std::move(signal), std::ref(result));
+    std::thread worker(
+        [](std::future<void> ready, int& value) {
+            ready.get();
+            value = 7;
+        },
+        std::move(signal),
+        std::ref(result));
     // 发送一次就绪事件, 无需携带结果值; get 等待它成为就绪状态.
     start.set_value();
     worker.join();
     assert(result == 7);
     bool caught = false;
-    try { start.set_value(); }
-    catch (const std::future_error& error) {
+    try {
+        start.set_value();
+    } catch (const std::future_error& error) {
         caught = error.code() == std::make_error_code(std::future_errc::promise_already_satisfied);
     }
     assert(caught);

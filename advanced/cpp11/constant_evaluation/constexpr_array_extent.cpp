@@ -28,8 +28,10 @@
 #include <array>
 #include <cstddef>
 
-template<class T, std::size_t N>
-constexpr std::size_t extent(T (&)[N]) noexcept { return N; }
+template <class T, std::size_t N>
+constexpr std::size_t extent(T (&)[N]) noexcept {
+    return N;
+}
 int main() {
     int source[] = {2, 4, 6};
     // 只读取数组类型推导出的 N, constexpr 返回值可用作 array 的编译期长度.

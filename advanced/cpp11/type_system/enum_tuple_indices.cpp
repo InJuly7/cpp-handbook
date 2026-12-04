@@ -33,7 +33,7 @@
 
 enum LegacyField { label, count };
 enum class Field { label, count };
-template<class Enum>
+template <class Enum>
 constexpr typename std::underlying_type<Enum>::type index(Enum value) noexcept {
     return static_cast<typename std::underlying_type<Enum>::type>(value);
 }

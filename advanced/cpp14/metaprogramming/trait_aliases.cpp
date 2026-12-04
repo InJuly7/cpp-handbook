@@ -27,8 +27,10 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T>
-std::enable_if_t<std::is_integral<T>::value, T> twice(T value) { return value * 2; }
+template <class T>
+std::enable_if_t<std::is_integral<T>::value, T> twice(T value) {
+    return value * 2;
+}
 int main() {
     // 标准 _t 别名直接命名萃取结果类型, 等价于原形式的 ::type.
     using Value = std::remove_reference_t<int&>;

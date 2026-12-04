@@ -27,7 +27,9 @@
 #include <cassert>
 #include <type_traits>
 
-struct Box { int value; };
+struct Box {
+    int value;
+};
 auto copy(Box& box) { return (box.value); }
 // decltype(auto) 对返回表达式使用 decltype 规则, 这里的括号保留左值引用.
 decltype(auto) access(Box& box) { return (box.value); }

@@ -30,7 +30,9 @@
 #include <type_traits>
 #include <utility>
 
-struct Implicit { std::unique_ptr<int> value{new int(4)}; };
+struct Implicit {
+    std::unique_ptr<int> value{new int(4)};
+};
 struct Suppressed {
     std::unique_ptr<int> value;
     // 即使析构声明为 default, 用户声明析构仍会抑制隐式移动生成.

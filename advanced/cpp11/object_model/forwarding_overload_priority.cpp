@@ -30,7 +30,10 @@
 
 enum Route { indexed, forwarded };
 Route select(int) { return indexed; }
-template<class T> Route select(T&&) { return forwarded; }
+template <class T>
+Route select(T&&) {
+    return forwarded;
+}
 int main() {
     short index = 2;
     int exact = 3;

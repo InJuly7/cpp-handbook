@@ -28,12 +28,13 @@
 #include <cassert>
 
 class Base {
-public:
+   public:
     virtual ~Base() {}
 };
 class Derived : public Base {
     bool& destroyed_;
-public:
+
+   public:
     explicit Derived(bool& destroyed) : destroyed_(destroyed) {}
     virtual ~Derived() { destroyed_ = true; }
 };

@@ -35,6 +35,4 @@ const int selected = 0;
 // 结束这个宏的有效范围.
 #undef HANDBOOK_COUNT
 
-int main() {
-    assert(selected == 7);
-}
+int main() { assert(selected == 7); }

@@ -29,7 +29,8 @@
 
 class OwnedInt {
     int* value_;
-public:
+
+   public:
     explicit OwnedInt(int value) : value_(new int(value)) {}
     ~OwnedInt() { delete value_; }
     // 深拷贝分配新的 int, 让两个 OwnedInt 分别拥有自己的资源.

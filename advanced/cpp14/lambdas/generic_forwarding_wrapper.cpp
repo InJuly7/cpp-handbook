@@ -41,8 +41,7 @@ struct Category {
 int main() {
     auto invoke = [](auto&& function, auto&&... args) -> decltype(auto) {
         // 用 decltype 得到每个具名形参的声明类型, 分别转发函数对象和实参包.
-        return std::forward<decltype(function)>(function)(
-            std::forward<decltype(args)>(args)...);
+        return std::forward<decltype(function)>(function)(std::forward<decltype(args)>(args)...);
     };
     int value = 7;
     Inspect inspect;

@@ -26,12 +26,12 @@
 #include <cassert>
 
 class Base {
-public:
+   public:
     virtual ~Base() {}
     virtual int value() const { return 1; }
 };
 class Derived : public Base {
-public:
+   public:
     virtual int value() const { return 2; }
 };
 

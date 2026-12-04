@@ -30,15 +30,15 @@
 
 class Interval {
     int first_, last_;
-public:
+
+   public:
     constexpr Interval(int first, int last) : first_(first), last_(last) {}
     constexpr int first() const { return first_; }
     constexpr int last() const { return last_; }
     constexpr int width() const { return last_ - first_; }
 };
 constexpr Interval covering(const Interval& a, const Interval& b) {
-    return Interval(a.first() < b.first() ? a.first() : b.first(),
-                    a.last() > b.last() ? a.last() : b.last());
+    return Interval(a.first() < b.first() ? a.first() : b.first(), a.last() > b.last() ? a.last() : b.last());
 }
 int main() {
     constexpr Interval a(2, 5), b(4, 9);

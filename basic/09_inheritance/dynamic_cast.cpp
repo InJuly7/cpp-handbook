@@ -26,8 +26,12 @@
 
 #include <cassert>
 
-struct Base { virtual ~Base() {} };
-struct Derived : Base { int value() const { return 7; } };
+struct Base {
+    virtual ~Base() {}
+};
+struct Derived : Base {
+    int value() const { return 7; }
+};
 
 int main() {
     Derived child;

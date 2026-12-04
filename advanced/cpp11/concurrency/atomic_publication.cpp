@@ -36,7 +36,9 @@ int main() {
         // 默认的顺序一致性 store 发布前面的 payload 写入.
         ready.store(true);
     });
-    while (!ready.load()) { std::this_thread::yield(); }
+    while (!ready.load()) {
+        std::this_thread::yield();
+    }
     // load 读到 true 后建立同步, 此时可安全读取普通变量 payload.
     int observed = payload;
     producer.join();

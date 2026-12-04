@@ -31,7 +31,10 @@
 
 struct Cleanup {
     int* deleted;
-    void operator()(int* value) const noexcept { ++*deleted; delete value; }
+    void operator()(int* value) const noexcept {
+        ++*deleted;
+        delete value;
+    }
 };
 int main() {
     int deleted = 0;

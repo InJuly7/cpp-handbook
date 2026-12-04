@@ -30,7 +30,6 @@
 enum class Color : unsigned int { red = 1, green = 2 };
 int main() {
     Color color = Color::green;
-    static_assert(std::is_same<std::underlying_type<Color>::type, unsigned int>::value,
-                  "underlying type");
+    static_assert(std::is_same<std::underlying_type<Color>::type, unsigned int>::value, "underlying type");
     assert(static_cast<unsigned int>(color) == 2u);
 }

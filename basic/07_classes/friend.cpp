@@ -27,7 +27,8 @@
 
 class Box {
     int value_;
-public:
+
+   public:
     explicit Box(int value) : value_(value) {}
     // friend 授予这个非成员函数访问 Box 私有成员的权限.
     friend int read(const Box& box);

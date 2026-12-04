@@ -27,8 +27,10 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T> struct Display;
-template<class T> void inspect(const T& param) {
+template <class T>
+struct Display;
+template <class T>
+void inspect(const T& param) {
     static_assert(std::is_same<T, const int*>::value, "deduced T");
     // T 是推导出的指针类型, decltype(param) 则额外保留形参声明中的 const 和 &.
     static_assert(std::is_same<decltype(param), const int* const&>::value, "parameter type");

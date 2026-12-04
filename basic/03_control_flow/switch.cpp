@@ -29,15 +29,15 @@ int main() {
     int day = 2;
     int hours = 0;
     switch (day) {
-    // case 1 和 case 2 共用下面的分支; break 结束 switch.
-    case 1:
-    case 2:
-        hours = 8;
-        break;
-    // default 接收前面 case 都未匹配的值.
-    default:
-        hours = 0;
-        break;
+        // case 1 和 case 2 共用下面的分支; break 结束 switch.
+        case 1:
+        case 2:
+            hours = 8;
+            break;
+        // default 接收前面 case 都未匹配的值.
+        default:
+            hours = 0;
+            break;
     }
     assert(hours == 8);
 }

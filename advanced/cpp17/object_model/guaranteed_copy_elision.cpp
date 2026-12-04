@@ -29,7 +29,8 @@
 
 class Token {
     int value_;
-public:
+
+   public:
     explicit Token(int value) : value_(value) {}
     Token(const Token&) = delete;
     Token(Token&&) = delete;

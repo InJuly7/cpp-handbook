@@ -27,12 +27,27 @@
 #include <cassert>
 #include <cstddef>
 
-template<class A, class B> struct Same { enum { value = false }; };
-template<class A> struct Same<A, A> { enum { value = true }; };
+template <class A, class B>
+struct Same {
+    enum { value = false };
+};
+template <class A>
+struct Same<A, A> {
+    enum { value = true };
+};
 // 按值推导时数组和函数退化为指针, 引用形参则保留原类型.
-template<class Expected, class T> bool by_value(T) { return Same<Expected, T>::value; }
-template<class Expected, class T> bool by_reference(T&) { return Same<Expected, T>::value; }
-template<class T, std::size_t N> std::size_t extent(T (&)[N]) { return N; }
+template <class Expected, class T>
+bool by_value(T) {
+    return Same<Expected, T>::value;
+}
+template <class Expected, class T>
+bool by_reference(T&) {
+    return Same<Expected, T>::value;
+}
+template <class T, std::size_t N>
+std::size_t extent(T (&)[N]) {
+    return N;
+}
 int square(int value) { return value * value; }
 int main() {
     const char word[] = "cat";

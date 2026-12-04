@@ -28,7 +28,8 @@
 
 class Counter {
     int value_;
-public:
+
+   public:
     Counter() : value_(0) {}
     Counter& add(int value) {
         this->value_ += value;

@@ -28,7 +28,8 @@
 class Rectangle {
     int width_;
     int height_;
-public:
+
+   public:
     // 冒号后的成员初始化列表直接用构造实参初始化成员.
     Rectangle(int width, int height) : width_(width), height_(height) {}
     int area() const { return width_ * height_; }

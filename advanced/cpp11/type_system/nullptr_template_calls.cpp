@@ -34,9 +34,8 @@
 bool raw_empty(int* value) { return value == nullptr; }
 bool shared_empty(std::shared_ptr<int> value) { return !value; }
 bool unique_empty(std::unique_ptr<int> value) { return !value; }
-template<class Function, class Pointer>
-auto locked(Function function, std::mutex& mutex, Pointer pointer)
-    -> decltype(function(pointer)) {
+template <class Function, class Pointer>
+auto locked(Function function, std::mutex& mutex, Pointer pointer) -> decltype(function(pointer)) {
     std::lock_guard<std::mutex> guard(mutex);
     return function(pointer);
 }

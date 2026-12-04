@@ -41,8 +41,7 @@ int main() {
     groups.insert(std::make_pair(1, 'a'));
     groups.insert(std::make_pair(1, 'b'));
     assert(groups.count(1) == 2);
-    std::pair<std::multimap<int, char>::iterator,
-              std::multimap<int, char>::iterator> range = groups.equal_range(1);
+    std::pair<std::multimap<int, char>::iterator, std::multimap<int, char>::iterator> range = groups.equal_range(1);
     int count = 0;
     for (; range.first != range.second; ++range.first) {
         assert(range.first->first == 1);

@@ -33,8 +33,7 @@ int main() {
     std::list<int> values(3, 2);
     int sum = 0;
     // 迭代器遍历半开区间 [begin(), end()), const_iterator 用于只读访问.
-    for (std::list<int>::const_iterator it = values.begin();
-         it != values.end(); ++it) {
+    for (std::list<int>::const_iterator it = values.begin(); it != values.end(); ++it) {
         sum += *it;
     }
     assert(sum == 6);

@@ -27,7 +27,7 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T, unsigned N>
+template <class T, unsigned N>
 struct Fixed {
     // 实例化时在编译期检查条件, 失败则给出指定的诊断文本.
     static_assert(N > 0, "size must be positive");

@@ -56,8 +56,7 @@ Decoded decode(std::uint_least16_t code) {
     return {kind, negative, negative ? -magnitude : magnitude};
 }
 bool close_to(double actual, double expected) {
-    return std::fabs(actual - expected)
-        <= std::fabs(expected) * std::numeric_limits<double>::epsilon() * 8.0;
+    return std::fabs(actual - expected) <= std::fabs(expected) * std::numeric_limits<double>::epsilon() * 8.0;
 }
 int main() {
     Decoded positive_zero = decode(0x0000u);

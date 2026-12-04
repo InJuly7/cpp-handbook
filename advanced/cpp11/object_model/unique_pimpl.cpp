@@ -34,7 +34,8 @@
 class Ledger {
     struct Impl;
     std::unique_ptr<Impl> impl_;
-public:
+
+   public:
     explicit Ledger(int value);
     ~Ledger();
     Ledger(Ledger&&) noexcept;
@@ -54,8 +55,7 @@ Ledger::Ledger(int value) : impl_(new Impl(value)) {}
 Ledger::~Ledger() = default;
 Ledger::Ledger(Ledger&&) noexcept = default;
 Ledger& Ledger::operator=(Ledger&&) noexcept = default;
-Ledger::Ledger(const Ledger& other)
-    : impl_(other.impl_ ? new Impl(*other.impl_) : nullptr) {}
+Ledger::Ledger(const Ledger& other) : impl_(other.impl_ ? new Impl(*other.impl_) : nullptr) {}
 Ledger& Ledger::operator=(const Ledger& other) {
     Ledger copy(other);
     impl_.swap(copy.impl_);
@@ -63,8 +63,11 @@ Ledger& Ledger::operator=(const Ledger& other) {
 }
 int Ledger::value() const { return impl_ ? impl_->values[0] : 0; }
 void Ledger::set(int value) {
-    if (impl_) { impl_->values[0] = value; }
-    else { impl_.reset(new Impl(value)); }
+    if (impl_) {
+        impl_->values[0] = value;
+    } else {
+        impl_.reset(new Impl(value));
+    }
 }
 int main() {
     Ledger original(3);

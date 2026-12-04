@@ -30,7 +30,8 @@ class Ticket {
     // 静态数据成员由所有 Ticket 对象共享, number_ 则各对象独有.
     static int issued_;
     int number_;
-public:
+
+   public:
     Ticket() : number_(++issued_) {}
     int number() const { return number_; }
     static int issued() { return issued_; }

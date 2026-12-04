@@ -40,7 +40,9 @@ int main() {
     value.store(0);
     // fetch_add 将读取, 加法和写回合成一次原子操作, 并发更新可全部保留.
     auto increment = [&value] {
-        for (int i = 0; i < 1000; ++i) { value.fetch_add(1, std::memory_order_relaxed); }
+        for (int i = 0; i < 1000; ++i) {
+            value.fetch_add(1, std::memory_order_relaxed);
+        }
     };
     std::thread first(increment);
     std::thread second(increment);

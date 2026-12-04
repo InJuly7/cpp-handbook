@@ -26,7 +26,9 @@
 #include <cassert>
 
 // 请求至少满足 double 的对齐要求, 再用 alignof 核对标准保证的下界.
-struct alignas(double) Buffer { char value; };
+struct alignas(double) Buffer {
+    char value;
+};
 int main() {
     static_assert(alignof(Buffer) >= alignof(double), "required alignment");
     Buffer buffer = {'x'};

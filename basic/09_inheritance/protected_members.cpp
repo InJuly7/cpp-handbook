@@ -27,12 +27,12 @@
 #include <cassert>
 
 class Base {
-protected:
+   protected:
     int value_;
     explicit Base(int value) : value_(value) {}
 };
 class Counter : public Base {
-public:
+   public:
     explicit Counter(int value) : Base(value) {}
     // 派生类成员可以直接访问继承的 protected 数据.
     void add(int amount) { value_ += amount; }

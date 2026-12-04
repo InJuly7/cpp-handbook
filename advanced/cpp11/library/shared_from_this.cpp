@@ -32,10 +32,9 @@
 class Task : public std::enable_shared_from_this<Task> {
     int& deleted_;
     explicit Task(int& deleted) : deleted_(deleted) {}
-public:
-    static std::shared_ptr<Task> create(int& deleted) {
-        return std::shared_ptr<Task>(new Task(deleted));
-    }
+
+   public:
+    static std::shared_ptr<Task> create(int& deleted) { return std::shared_ptr<Task>(new Task(deleted)); }
     ~Task() { ++deleted_; }
     // 共享所有权已经由 create 建立, shared_from_this 复用这一组所有权.
     void retain(std::vector<std::shared_ptr<Task>>& tasks) { tasks.push_back(shared_from_this()); }

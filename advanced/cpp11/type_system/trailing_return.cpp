@@ -27,7 +27,7 @@
 #include <cassert>
 #include <type_traits>
 
-template<class A, class B>
+template <class A, class B>
 // 尾置返回类型位于形参之后, 可使用 a, b 查询表达式 a + b 的类型.
 auto add(A a, B b) -> decltype(a + b) {
     return a + b;

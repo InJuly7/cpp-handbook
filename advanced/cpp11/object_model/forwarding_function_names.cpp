@@ -30,10 +30,16 @@
 
 int transform(int value) { return value + 2; }
 int transform(int value, int offset) { return value + offset; }
-template<class T> T double_value(T value) { return value + value; }
+template <class T>
+T double_value(T value) {
+    return value + value;
+}
 using Function = int (*)(int);
 int apply(Function function) { return function(4); }
-template<class T> int relay(T&& function) { return apply(std::forward<T>(function)); }
+template <class T>
+int relay(T&& function) {
+    return apply(std::forward<T>(function));
+}
 int main() {
     int direct = apply(transform);
     // 先给出目标函数指针签名, 从重载集中选出唯一函数, 再参与模板推导.

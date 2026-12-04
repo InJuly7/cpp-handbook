@@ -27,14 +27,20 @@
 
 #include <cassert>
 
-template<class T>
-struct Category { enum { value = 0 }; };
-template<class T>
+template <class T>
+struct Category {
+    enum { value = 0 };
+};
+template <class T>
 // 偏特化匹配各种指针类型, T 继续由所指类型决定.
-struct Category<T*> { enum { value = 1 }; };
-template<>
+struct Category<T*> {
+    enum { value = 1 };
+};
+template <>
 // 全特化只匹配 int; 其他类型落入主模板.
-struct Category<int> { enum { value = 2 }; };
+struct Category<int> {
+    enum { value = 2 };
+};
 
 int main() {
     assert(Category<double>::value == 0);

@@ -27,7 +27,7 @@
 #include <cassert>
 
 class Settings {
-public:
+   public:
     int count = 3;
     bool enabled = true;
     Settings() = default;

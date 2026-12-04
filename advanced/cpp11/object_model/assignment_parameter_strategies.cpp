@@ -31,7 +31,8 @@
 
 class Buffer {
     std::string value_;
-public:
+
+   public:
     explicit Buffer(std::string value) : value_(std::move(value)) {}
     void copy_from(const std::string& value) { value_ = value; }
     // 按值接口先构造形参, 再移动赋值到成员; const 引用接口直接向成员拷贝赋值.

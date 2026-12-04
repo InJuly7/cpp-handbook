@@ -28,9 +28,7 @@
 #include <string>
 
 // const 引用只读访问原字符串, 也能绑定调用时生成的临时字符串.
-unsigned int length(const std::string& text) {
-    return static_cast<unsigned int>(text.size());
-}
+unsigned int length(const std::string& text) { return static_cast<unsigned int>(text.size()); }
 
 int main() {
     std::string text = "cat";

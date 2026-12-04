@@ -33,8 +33,12 @@ int main() {
     // 尚未建立共享所有权时, weak_from_this 给出空弱引用, shared_from_this 则抛出异常.
     assert(local.weak_from_this().expired());
     bool caught = false;
-    try { auto invalid = local.shared_from_this(); (void)invalid; }
-    catch (const std::bad_weak_ptr&) { caught = true; }
+    try {
+        auto invalid = local.shared_from_this();
+        (void)invalid;
+    } catch (const std::bad_weak_ptr&) {
+        caught = true;
+    }
     assert(caught);
     auto owner = std::make_shared<Node>();
     auto weak = owner->weak_from_this();

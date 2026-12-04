@@ -29,11 +29,15 @@
 #include <memory>
 #include <unordered_map>
 
-struct Entry { int id; explicit Entry(int key) : id(key) {} };
+struct Entry {
+    int id;
+    explicit Entry(int key) : id(key) {}
+};
 class Cache {
     std::unordered_map<int, std::weak_ptr<const Entry>> entries_;
     int loads_ = 0;
-public:
+
+   public:
     std::shared_ptr<const Entry> load(int id) {
         // 命中存活的弱缓存项就复用对象; 过期时重新加载并更新这个键的弱引用.
         auto result = entries_[id].lock();

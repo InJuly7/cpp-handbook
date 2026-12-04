@@ -34,11 +34,14 @@
 class Registry {
     std::vector<std::string> names_;
     void insert(int index, std::true_type) { names_.push_back(std::to_string(index)); }
-    template<class T> void insert(T&& text, std::false_type) {
+    template <class T>
+    void insert(T&& text, std::false_type) {
         names_.emplace_back(std::forward<T>(text));
     }
-public:
-    template<class T> void add(T&& value) {
+
+   public:
+    template <class T>
+    void add(T&& value) {
         // 先去掉推导出的引用再分类, 让 short& 也走整数标签分支.
         using Plain = typename std::remove_reference<T>::type;
         // 类型萃取生成标签对象选择重载, 非整数分支继续按原值类别转发.

@@ -29,7 +29,9 @@
 #include <type_traits>
 #include <utility>
 
-struct Item { int value; };
+struct Item {
+    int value;
+};
 int main() {
     Item item{7};
     const Item fixed{9};

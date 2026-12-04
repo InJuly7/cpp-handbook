@@ -36,7 +36,10 @@ int main() {
     int value = std::stoi("123tail", &used);
     assert(value == 123 && used == 3);
     bool caught = false;
-    try { std::stoi("none"); }
-    catch (const std::invalid_argument&) { caught = true; }
+    try {
+        std::stoi("none");
+    } catch (const std::invalid_argument&) {
+        caught = true;
+    }
     assert(caught);
 }
