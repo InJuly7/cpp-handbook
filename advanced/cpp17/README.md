@@ -6,6 +6,7 @@
 
 | 文件夹 | 主题 | 学习内容 |
 | --- | --- | --- |
+| [control_flow/](control_flow/README.md) | 条件与分支 | 通过初始化语句限制分支所需变量的作用域, 使用枚举条件选择执行路径. |
 | [metaprogramming/](metaprogramming/README.md) | 模板与类型计算 | 使用模板参数, 类型条件和编译期分支表达通用计算. |
 | [type_system/](type_system/README.md) | 类型与声明 | 掌握类型推导, 声明与初始化规则, 用断言验证值与类型. |
 | [object_model/](object_model/README.md) | 对象与接口 | 学习构造, 移动, 接口约束与对象状态管理. |

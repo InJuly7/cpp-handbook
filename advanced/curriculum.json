@@ -287,6 +287,16 @@
       ]
     },
     {
+      "id": "control_flow",
+      "title": "条件与分支",
+      "standard": "c++17",
+      "summary": "通过初始化语句限制分支所需变量的作用域, 使用枚举条件选择执行路径.",
+      "track": "core",
+      "demos": [
+        "advanced.control_flow.switch_init"
+      ]
+    },
+    {
       "id": "metaprogramming",
       "title": "模板与类型计算",
       "standard": "c++17",
@@ -332,7 +342,8 @@
       "track": "core",
       "demos": [
         "advanced.attributes.nodiscard",
-        "advanced.attributes.maybe_unused"
+        "advanced.attributes.maybe_unused",
+        "advanced.attributes.fallthrough"
       ]
     },
     {
