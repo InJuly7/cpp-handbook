@@ -8,14 +8,16 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [vector.cpp](vector.cpp): vector 动态数组 | push_back 与 pop_back; size 与下标访问; front 与 back; insert 与 erase | [class_template.cpp](../10_templates/class_template.cpp) |
-| [deque.cpp](deque.cpp): deque 双端插入 | push_front 与 push_back; 两端访问; pop_front; 下标随机访问 | [vector.cpp](vector.cpp) |
-| [list.cpp](list.cpp): list 节点转移 | list 迭代器; 节点间移动; splice 转移节点; 转移后的源容器 | [vector.cpp](vector.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) |
-| [set.cpp](set.cpp): set 去重与排序 | 有序唯一键; insert 返回迭代器与成功标志; find 与 count; 按键删除 | [class_template.cpp](../10_templates/class_template.cpp), [pair.cpp](../16_utilities/pair.cpp) |
-| [map.cpp](map.cpp): map 键值映射 | 键值映射; operator[] 访问与插入; 缺失键的初始值; find 查询 | [class_template.cpp](../10_templates/class_template.cpp), [string_operations.cpp](../13_strings/string_operations.cpp) |
-| [multi_containers.cpp](multi_containers.cpp): 允许重复键的关联容器 | multiset 与 multimap 允许重复键; count 统计; equal_range 遍历同键区间 | [set.cpp](set.cpp), [map.cpp](map.cpp), [pair.cpp](../16_utilities/pair.cpp), [iterator_range.cpp](../15_algorithms/iterator_range.cpp) |
-| [stack.cpp](stack.cpp): stack 后进先出 | 后进先出; push 与 pop; top 访问栈顶; empty 与 size | [vector.cpp](vector.cpp) |
-| [queue.cpp](queue.cpp): queue 先进先出 | 先进先出; push 与 pop; front 与 back; size | [deque.cpp](deque.cpp) |
-| [priority_queue.cpp](priority_queue.cpp): priority_queue 优先取最大值 | 按优先级取出; 默认最大值优先; top 查询; pop 后更新最大值 | [queue.cpp](queue.cpp), [comparison.cpp](../02_operators/comparison.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [vector.cpp](vector.cpp): vector 动态数组 | push_back 与 pop_back; size 与下标访问; front 与 back; insert 与 erase | [class_template.cpp](../10_templates/class_template.cpp) | [ ] |
+| [deque.cpp](deque.cpp): deque 双端插入 | push_front 与 push_back; 两端访问; pop_front; 下标随机访问 | [vector.cpp](vector.cpp) | [ ] |
+| [list.cpp](list.cpp): list 节点转移 | list 迭代器; 节点间移动; splice 转移节点; 转移后的源容器 | [vector.cpp](vector.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) | [ ] |
+| [set.cpp](set.cpp): set 去重与排序 | 有序唯一键; insert 返回迭代器与成功标志; find 与 count; 按键删除 | [class_template.cpp](../10_templates/class_template.cpp), [pair.cpp](../16_utilities/pair.cpp) | [ ] |
+| [map.cpp](map.cpp): map 键值映射 | 键值映射; operator[] 访问与插入; 缺失键的初始值; find 查询 | [class_template.cpp](../10_templates/class_template.cpp), [string_operations.cpp](../13_strings/string_operations.cpp) | [ ] |
+| [multi_containers.cpp](multi_containers.cpp): 允许重复键的关联容器 | multiset 与 multimap 允许重复键; count 统计; equal_range 遍历同键区间 | [set.cpp](set.cpp), [map.cpp](map.cpp), [pair.cpp](../16_utilities/pair.cpp), [iterator_range.cpp](../15_algorithms/iterator_range.cpp) | [ ] |
+| [stack.cpp](stack.cpp): stack 后进先出 | 后进先出; push 与 pop; top 访问栈顶; empty 与 size | [vector.cpp](vector.cpp) | [ ] |
+| [queue.cpp](queue.cpp): queue 先进先出 | 先进先出; push 与 pop; front 与 back; size | [deque.cpp](deque.cpp) | [ ] |
+| [priority_queue.cpp](priority_queue.cpp): priority_queue 优先取最大值 | 按优先级取出; 默认最大值优先; top 查询; pop 后更新最大值 | [queue.cpp](queue.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [ ] |

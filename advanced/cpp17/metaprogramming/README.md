@@ -6,11 +6,13 @@
 
 [C++17 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [if_constexpr.cpp](if_constexpr.cpp): if constexpr 编译期分支 | 根据类型条件选择分支;  未选分支延后实例化;  各类型形成有效接口 | [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp), [string_operations.cpp](../../../basic/13_strings/string_operations.cpp) |
-| [fold_expression.cpp](fold_expression.cpp): 折叠表达式 | 二元折叠展开加法;  初始值处理空包;  逻辑与折叠的空包单位元 | [variadic_templates.cpp](../../cpp11/metaprogramming/variadic_templates.cpp), [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp) |
-| [auto_nttp.cpp](auto_nttp.cpp): auto 非类型模板参数 | 推导非类型参数的类型;  用整数与布尔值实例化;  常量的类型和值都参与模板身份 | [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp) |
-| [void_t.cpp](void_t.cpp): void_t 检测嵌套类型 | void_t 把有效类型映射为 void;  部分特化进行检测;  缺少成员时回退主模板 | [specialization.cpp](../../../basic/10_templates/specialization.cpp), [integral_constant.cpp](../../cpp11/metaprogramming/integral_constant.cpp) |
-| [logical_traits.cpp](logical_traits.cpp): 逻辑类型萃取与短路实例化 | conjunction 组合类型条件;  disjunction 与 negation;  短路避免查询后续未定义类型 | [integral_constant.cpp](../../cpp11/metaprogramming/integral_constant.cpp), [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp) |
-| [trait_variables.cpp](trait_variables.cpp): 标准类型萃取的 _v 常量 | 标准 _v 形式直接取得布尔值;  is_same_v 比较类型;  tuple_size_v 取得元素数量 | [variable_templates.cpp](../../cpp14/metaprogramming/variable_templates.cpp), [std_tuple.cpp](../../cpp11/library/std_tuple.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [if_constexpr.cpp](if_constexpr.cpp): if constexpr 编译期分支 | 根据类型条件选择分支;  未选分支延后实例化;  各类型形成有效接口 | [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp), [string_operations.cpp](../../../basic/13_strings/string_operations.cpp) | [ ] |
+| [fold_expression.cpp](fold_expression.cpp): 折叠表达式 | 二元折叠展开加法;  初始值处理空包;  逻辑与折叠的空包单位元 | [variadic_templates.cpp](../../cpp11/metaprogramming/variadic_templates.cpp), [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp) | [ ] |
+| [auto_nttp.cpp](auto_nttp.cpp): auto 非类型模板参数 | 推导非类型参数的类型;  用整数与布尔值实例化;  常量的类型和值都参与模板身份 | [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp) | [ ] |
+| [void_t.cpp](void_t.cpp): void_t 检测嵌套类型 | void_t 把有效类型映射为 void;  部分特化进行检测;  缺少成员时回退主模板 | [specialization.cpp](../../../basic/10_templates/specialization.cpp), [integral_constant.cpp](../../cpp11/metaprogramming/integral_constant.cpp) | [ ] |
+| [logical_traits.cpp](logical_traits.cpp): 逻辑类型萃取与短路实例化 | conjunction 组合类型条件;  disjunction 与 negation;  短路避免查询后续未定义类型 | [integral_constant.cpp](../../cpp11/metaprogramming/integral_constant.cpp), [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp) | [ ] |
+| [trait_variables.cpp](trait_variables.cpp): 标准类型萃取的 _v 常量 | 标准 _v 形式直接取得布尔值;  is_same_v 比较类型;  tuple_size_v 取得元素数量 | [variable_templates.cpp](../../cpp14/metaprogramming/variable_templates.cpp), [std_tuple.cpp](../../cpp11/library/std_tuple.cpp) | [ ] |

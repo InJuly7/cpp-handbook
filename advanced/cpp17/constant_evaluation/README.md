@@ -6,6 +6,8 @@
 
 [C++17 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [constexpr_array_generation.cpp](constexpr_array_generation.cpp): 编译期生成 array 内容 | 常量求值中构造局部 array; C++17 的可变下标访问参与 constexpr; 循环生成元素; 用静态断言检查表内容 | [std_array.cpp](../../cpp11/library/std_array.cpp), [relaxed_constexpr.cpp](../../cpp14/constant_evaluation/relaxed_constexpr.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [constexpr_array_generation.cpp](constexpr_array_generation.cpp): 编译期生成 array 内容 | 常量求值中构造局部 array; C++17 的可变下标访问参与 constexpr; 循环生成元素; 用静态断言检查表内容 | [std_array.cpp](../../cpp11/library/std_array.cpp), [relaxed_constexpr.cpp](../../cpp14/constant_evaluation/relaxed_constexpr.cpp) | [ ] |

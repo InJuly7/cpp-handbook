@@ -8,11 +8,13 @@
 
 按表中顺序阅读, 先修文件可按链接补学. 每个 CPP 可独立编译运行.
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [if_else.cpp](if_else.cpp): if 与 else 分支 | if 与 else if; else 分支; 按条件赋值 | [comparison.cpp](../02_operators/comparison.cpp) |
-| [switch.cpp](switch.cpp): switch 与 break | 整数条件分派; 多个 case 共用分支; break 与 default | [variables.cpp](../01_values/variables.cpp) |
-| [for_loop.cpp](for_loop.cpp): for 循环累计 | 初始化, 条件与递增; 循环累计; 嵌套循环 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) |
-| [while_loop.cpp](while_loop.cpp): while 循环条件 | 循环前判断条件; 循环状态更新; 终止条件 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) |
-| [do_while.cpp](do_while.cpp): do while 至少执行一次 | 先执行循环体再判断; 条件为假时仍执行一次 | [while_loop.cpp](while_loop.cpp) |
-| [break_continue.cpp](break_continue.cpp): 跳过与终止循环 | break 终止循环; continue 跳过当前轮; 筛选后累计 | [if_else.cpp](if_else.cpp), [for_loop.cpp](for_loop.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [if_else.cpp](if_else.cpp): if 与 else 分支 | if 与 else if; else 分支; 按条件赋值 | [comparison.cpp](../02_operators/comparison.cpp) | [ ] |
+| [switch.cpp](switch.cpp): switch 与 break | 整数条件分派; 多个 case 共用分支; break 与 default | [variables.cpp](../01_values/variables.cpp) | [ ] |
+| [for_loop.cpp](for_loop.cpp): for 循环累计 | 初始化, 条件与递增; 循环累计; 嵌套循环 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
+| [while_loop.cpp](while_loop.cpp): while 循环条件 | 循环前判断条件; 循环状态更新; 终止条件 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
+| [do_while.cpp](do_while.cpp): do while 至少执行一次 | 先执行循环体再判断; 条件为假时仍执行一次 | [while_loop.cpp](while_loop.cpp) | [ ] |
+| [break_continue.cpp](break_continue.cpp): 跳过与终止循环 | break 终止循环; continue 跳过当前轮; 筛选后累计 | [if_else.cpp](if_else.cpp), [for_loop.cpp](for_loop.cpp) | [ ] |

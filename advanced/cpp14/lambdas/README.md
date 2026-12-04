@@ -6,11 +6,13 @@
 
 [C++14 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [generic_lambda.cpp](generic_lambda.cpp): 泛型 Lambda | auto 形参使调用运算符成为模板;  不同类型分别实例化;  返回类型随表达式推导 | [lambda_captures.cpp](../../cpp11/lambdas/lambda_captures.cpp), [return_deduction.cpp](../type_system/return_deduction.cpp) |
-| [init_capture.cpp](init_capture.cpp): Lambda 初始化捕获 | 捕获时声明新名字;  用表达式初始化闭包成员;  mutable 更新捕获状态 | [lambda_captures.cpp](../../cpp11/lambdas/lambda_captures.cpp) |
-| [member_init_capture.cpp](member_init_capture.cpp): 初始化捕获保存成员值 | 捕获初始化表达式读取当前成员; 闭包成员名称具有独立作用域; 闭包返回后独立使用保存的值 | [init_capture.cpp](init_capture.cpp), [this_capture_lifetime.cpp](../../cpp11/lambdas/this_capture_lifetime.cpp) |
-| [move_capture.cpp](move_capture.cpp): 移动捕获独占资源 | 初始化捕获转移 unique_ptr 所有权; 初始化表达式可直接创建资源; 闭包可移动而不可拷贝; 移动闭包后由新闭包使用资源 | [init_capture.cpp](init_capture.cpp), [make_unique.cpp](../library/make_unique.cpp) |
-| [generic_forwarding_wrapper.cpp](generic_forwarding_wrapper.cpp): 泛型 Lambda 转发可调用对象和参数 | decltype(param) 提供转发所需的引用类型; 参数包逐项保留值类别; 可调用对象自身的值类别同样被保留; decltype(auto) 保留调用结果引用 | [generic_lambda.cpp](generic_lambda.cpp), [decltype_auto.cpp](../type_system/decltype_auto.cpp), [reference_collapsing.cpp](../../cpp11/object_model/reference_collapsing.cpp) |
-| [lambda_bind_predicates.cpp](lambda_bind_predicates.cpp): Lambda 短路与 bind 谓词组合 | 透明比较函数适配不同数值类型; 嵌套 bind 将多个结果交给逻辑函数; 函数调用需要先求值两个实参; Lambda 中的逻辑与保留短路行为 | [generic_lambda.cpp](generic_lambda.cpp), [bind_evaluation_time.cpp](../../cpp11/lambdas/bind_evaluation_time.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [generic_lambda.cpp](generic_lambda.cpp): 泛型 Lambda | auto 形参使调用运算符成为模板;  不同类型分别实例化;  返回类型随表达式推导 | [lambda_captures.cpp](../../cpp11/lambdas/lambda_captures.cpp), [return_deduction.cpp](../type_system/return_deduction.cpp) | [ ] |
+| [init_capture.cpp](init_capture.cpp): Lambda 初始化捕获 | 捕获时声明新名字;  用表达式初始化闭包成员;  mutable 更新捕获状态 | [lambda_captures.cpp](../../cpp11/lambdas/lambda_captures.cpp) | [ ] |
+| [member_init_capture.cpp](member_init_capture.cpp): 初始化捕获保存成员值 | 捕获初始化表达式读取当前成员; 闭包成员名称具有独立作用域; 闭包返回后独立使用保存的值 | [init_capture.cpp](init_capture.cpp), [this_capture_lifetime.cpp](../../cpp11/lambdas/this_capture_lifetime.cpp) | [ ] |
+| [move_capture.cpp](move_capture.cpp): 移动捕获独占资源 | 初始化捕获转移 unique_ptr 所有权; 初始化表达式可直接创建资源; 闭包可移动而不可拷贝; 移动闭包后由新闭包使用资源 | [init_capture.cpp](init_capture.cpp), [make_unique.cpp](../library/make_unique.cpp) | [ ] |
+| [generic_forwarding_wrapper.cpp](generic_forwarding_wrapper.cpp): 泛型 Lambda 转发可调用对象和参数 | decltype(param) 提供转发所需的引用类型; 参数包逐项保留值类别; 可调用对象自身的值类别同样被保留; decltype(auto) 保留调用结果引用 | [generic_lambda.cpp](generic_lambda.cpp), [decltype_auto.cpp](../type_system/decltype_auto.cpp), [reference_collapsing.cpp](../../cpp11/object_model/reference_collapsing.cpp) | [ ] |
+| [lambda_bind_predicates.cpp](lambda_bind_predicates.cpp): Lambda 短路与 bind 谓词组合 | 透明比较函数适配不同数值类型; 嵌套 bind 将多个结果交给逻辑函数; 函数调用需要先求值两个实参; Lambda 中的逻辑与保留短路行为 | [generic_lambda.cpp](generic_lambda.cpp), [bind_evaluation_time.cpp](../../cpp11/lambdas/bind_evaluation_time.cpp) | [ ] |

@@ -6,7 +6,9 @@
 
 [C++17 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [class_template_deduction.cpp](class_template_deduction.cpp): 类模板实参推导 | 构造实参参与模板推导;  隐式推导指引;  从已有对象复制时推导类模板实参 | [class_template.cpp](../../../basic/10_templates/class_template.cpp), [decltype.cpp](../../cpp11/type_system/decltype.cpp) |
-| [structured_bindings.cpp](structured_bindings.cpp): 结构化绑定 | 按值拆解 pair;  引用绑定原对象成员;  通过绑定名修改原对象 | [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [class_template_deduction.cpp](class_template_deduction.cpp): 类模板实参推导 | 构造实参参与模板推导;  隐式推导指引;  从已有对象复制时推导类模板实参 | [class_template.cpp](../../../basic/10_templates/class_template.cpp), [decltype.cpp](../../cpp11/type_system/decltype.cpp) | [ ] |
+| [structured_bindings.cpp](structured_bindings.cpp): 结构化绑定 | 按值拆解 pair;  引用绑定原对象成员;  通过绑定名修改原对象 | [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) | [ ] |

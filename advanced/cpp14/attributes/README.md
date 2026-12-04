@@ -6,6 +6,8 @@
 
 [C++14 导览](../README.md)
 
-| Demo | 小知识点 | 先修 .cpp |
-| --- | --- | --- |
-| [deprecated_attribute.cpp](deprecated_attribute.cpp): deprecated 标记弃用接口 | deprecated 声明;  附带迁移消息;  使用替代接口 | [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) |
+学完后将已学习列的 `[ ]` 改为 `[x]`.
+
+| Demo | 小知识点 | 先修 .cpp | 已学习 |
+| --- | --- | --- | --- |
+| [deprecated_attribute.cpp](deprecated_attribute.cpp): deprecated 标记弃用接口 | deprecated 声明;  附带迁移消息;  使用替代接口 | [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [ ] |
