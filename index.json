@@ -5844,6 +5844,34 @@
       "lines": 47
     },
     {
+      "id": "basic.04_functions.reference_return",
+      "learned": false,
+      "title": "函数返回引用",
+      "standard": "c++98",
+      "section": "04_functions",
+      "kind": "language",
+      "tags": [
+        "functions",
+        "reference_return"
+      ],
+      "knowledge_points": [
+        "返回类型 int 与 int& 的区别",
+        "用返回的引用绑定原对象",
+        "按值接收引用返回结果会复制值",
+        "返回左值引用的调用可作为赋值左侧",
+        "被引用对象必须在使用返回引用时仍然存活"
+      ],
+      "prerequisites": [
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html",
+        "https://en.cppreference.com/w/cpp/language/return.html"
+      ],
+      "path": "basic/04_functions/reference_return.cpp",
+      "lines": 59
+    },
+    {
       "id": "basic.04_functions.value_parameters",
       "learned": true,
       "title": "按值传参和返回值",
@@ -6505,7 +6533,8 @@
       ],
       "prerequisites": [
         "basic.07_classes.constructor",
-        "basic.04_functions.reference_parameters"
+        "basic.04_functions.reference_return",
+        "basic.06_pointers.address_dereference"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/this.html"
@@ -6516,7 +6545,7 @@
         "链式成员调用"
       ],
       "path": "basic/07_classes/this_pointer.cpp",
-      "lines": 48
+      "lines": 57
     },
     {
       "id": "basic.08_lifetime.copy_assignment",

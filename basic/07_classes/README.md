@@ -17,7 +17,7 @@
 | [constructor.cpp](constructor.cpp): 构造函数与初始化列表 | 带参数构造函数; 成员初始化列表; 构造实参决定对象状态 | [encapsulation.cpp](encapsulation.cpp) | [x] |
 | [const_member.cpp](const_member.cpp): const 成员函数 | const 成员函数; const 对象调用只读接口; 可变对象调用修改接口 | [constructor.cpp](constructor.cpp), [constants.cpp](../01_values/constants.cpp) | [x] |
 | [static_member.cpp](static_member.cpp): 静态数据与成员函数 | 所有对象共享静态成员; 类外定义静态数据; 静态成员函数 | [constructor.cpp](constructor.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [ ] |
-| [this_pointer.cpp](this_pointer.cpp): this 指针与链式调用 | this 指向当前对象; 返回 *this 的引用; 链式成员调用 | [constructor.cpp](constructor.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
+| [this_pointer.cpp](this_pointer.cpp): this 指针与链式调用 | this 指向当前对象; 返回 *this 的引用; 链式成员调用 | [constructor.cpp](constructor.cpp), [reference_return.cpp](../04_functions/reference_return.cpp), [address_dereference.cpp](../06_pointers/address_dereference.cpp) | [ ] |
 | [friend.cpp](friend.cpp): 友元函数访问私有成员 | 友元函数声明; 非成员函数访问私有数据 | [encapsulation.cpp](encapsulation.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
 | [operator_overload.cpp](operator_overload.cpp): 运算符重载 | 非成员 operator+; operator==; 自定义类型的值运算 | [struct.cpp](struct.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [ ] |
 | [explicit_conversion.cpp](explicit_conversion.cpp): explicit 构造函数 | explicit 单参数构造函数; 直接构造; 显式创建临时对象 | [constructor.cpp](constructor.cpp) | [x] |
