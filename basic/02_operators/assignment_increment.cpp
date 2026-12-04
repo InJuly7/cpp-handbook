@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.assignment_increment",
-  "learned": false,
+  "learned": true,
   "title": "复合赋值与自增",
   "standard": "c++98",
   "section": "02_operators",

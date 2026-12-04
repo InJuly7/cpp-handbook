@@ -13,7 +13,7 @@
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
 | [destructor.cpp](destructor.cpp): 作用域结束与析构顺序 | 自动对象的作用域; 析构函数; 逆构造顺序析构; 引用记录析构轨迹 | [constructor.cpp](../07_classes/constructor.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
-| [copy_constructor.cpp](copy_constructor.cpp): 拷贝构造独立对象 | 拷贝构造函数; const 引用拷贝源; 拷贝后对象独立修改 | [constructor.cpp](../07_classes/constructor.cpp), [const_member.cpp](../07_classes/const_member.cpp) | [ ] |
+| [copy_constructor.cpp](copy_constructor.cpp): 拷贝构造独立对象 | 拷贝构造函数; const 引用拷贝源; 拷贝后对象独立修改 | [constructor.cpp](../07_classes/constructor.cpp), [const_member.cpp](../07_classes/const_member.cpp) | [x] |
 | [copy_assignment.cpp](copy_assignment.cpp): 拷贝赋值与自赋值 | operator=; 返回当前对象引用; 赋值给已有对象; 自赋值 | [constructor.cpp](../07_classes/constructor.cpp), [this_pointer.cpp](../07_classes/this_pointer.cpp) | [ ] |
 | [new_delete.cpp](new_delete.cpp): 动态对象与释放 | new 分配并初始化单个对象; 解引用访问; delete 释放; 指针置零 | [address_dereference.cpp](../06_pointers/address_dereference.cpp) | [ ] |
 | [new_array.cpp](new_array.cpp): 动态数组与 delete[] | new[] 值初始化数组元素; 下标访问; delete[] 释放数组 | [new_delete.cpp](new_delete.cpp), [array.cpp](../05_arrays/array.cpp) | [ ] |

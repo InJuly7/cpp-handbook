@@ -14,5 +14,5 @@
 | --- | --- | --- | --- |
 | [array.cpp](array.cpp): 数组初始化与遍历 | 定长数组; 部分初始化后的补零; sizeof 计算元素个数; 下标遍历 | [constants.cpp](../01_values/constants.cpp), [for_loop.cpp](../03_control_flow/for_loop.cpp) | [x] |
 | [multidimensional.cpp](multidimensional.cpp): 二维数组 | 二维数组初始化; 行列下标; 嵌套循环遍历 | [array.cpp](array.cpp) | [ ] |
-| [c_string.cpp](c_string.cpp): 字符数组与终止符 | 可修改字符数组; 末尾零字符; strlen 与 sizeof; strcmp 比较内容 | [array.cpp](array.cpp), [literals.cpp](../01_values/literals.cpp) | [ ] |
+| [c_string.cpp](c_string.cpp): 字符数组与终止符 | 可修改字符数组; 末尾零字符; strlen 与 sizeof; strcmp 比较内容 | [array.cpp](array.cpp), [literals.cpp](../01_values/literals.cpp) | [x] |
 | [array_parameter.cpp](array_parameter.cpp): 数组参数与显式长度 | 数组实参转换为指针; 显式传入长度; const 指针参数; 数组求和 | [array.cpp](array.cpp), [pointer_const.cpp](../06_pointers/pointer_const.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |

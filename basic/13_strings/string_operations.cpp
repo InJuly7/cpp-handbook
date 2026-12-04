@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.13_strings.string_operations",
-  "learned": false,
+  "learned": true,
   "title": "string 构造访问与拼接",
   "standard": "c++98",
   "section": "13_strings",

@@ -1,12 +1,12 @@
 # 学习进度
 
-已学习 15 / 326, 未学习 311.
+已学习 46 / 326, 未学习 280.
 
 目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
-- basic/ (demo 138, 14/124)
+- basic/ (demo 138, 45/93)
   - 01_values/ (demo 8, 8/0)
     - [constants.cpp](basic/01_values/constants.cpp) ✅ 12-03 17:33
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ✅ 12-04 11:40
@@ -16,42 +16,42 @@
     - [scope.cpp](basic/01_values/scope.cpp) ✅ 12-04 11:40
     - [sizeof_operator.cpp](basic/01_values/sizeof_operator.cpp) ✅ 12-04 11:40
     - [variables.cpp](basic/01_values/variables.cpp) ✅ 12-04 11:40
-  - 02_operators/ (demo 12, 1/11)
-    - [arithmetic.cpp](basic/02_operators/arithmetic.cpp) ⬜
-    - [assignment_increment.cpp](basic/02_operators/assignment_increment.cpp) ⬜
-    - [binary_fields.cpp](basic/02_operators/binary_fields.cpp) ⬜
-    - [bitwise.cpp](basic/02_operators/bitwise.cpp) ⬜
-    - [boolean_conversions.cpp](basic/02_operators/boolean_conversions.cpp) ⬜
-    - [checked_narrowing.cpp](basic/02_operators/checked_narrowing.cpp) ⬜
-    - [checked_signed_addition.cpp](basic/02_operators/checked_signed_addition.cpp) ⬜
-    - [comparison.cpp](basic/02_operators/comparison.cpp) ⬜
-    - [conditional.cpp](basic/02_operators/conditional.cpp) ⬜
+  - 02_operators/ (demo 12, 12/0)
+    - [arithmetic.cpp](basic/02_operators/arithmetic.cpp) ✅ 12-04 14:42
+    - [assignment_increment.cpp](basic/02_operators/assignment_increment.cpp) ✅ 12-04 14:42
+    - [binary_fields.cpp](basic/02_operators/binary_fields.cpp) ✅ 12-04 14:42
+    - [bitwise.cpp](basic/02_operators/bitwise.cpp) ✅ 12-04 14:42
+    - [boolean_conversions.cpp](basic/02_operators/boolean_conversions.cpp) ✅ 12-04 14:42
+    - [checked_narrowing.cpp](basic/02_operators/checked_narrowing.cpp) ✅ 12-04 14:42
+    - [checked_signed_addition.cpp](basic/02_operators/checked_signed_addition.cpp) ✅ 12-04 14:42
+    - [comparison.cpp](basic/02_operators/comparison.cpp) ✅ 12-04 14:42
+    - [conditional.cpp](basic/02_operators/conditional.cpp) ✅ 12-04 14:42
     - [conversions.cpp](basic/02_operators/conversions.cpp) ✅ 12-04 11:40
-    - [short_circuit.cpp](basic/02_operators/short_circuit.cpp) ⬜
-    - [unsigned_arithmetic.cpp](basic/02_operators/unsigned_arithmetic.cpp) ⬜
-  - 03_control_flow/ (demo 6, 0/6)
-    - [break_continue.cpp](basic/03_control_flow/break_continue.cpp) ⬜
-    - [do_while.cpp](basic/03_control_flow/do_while.cpp) ⬜
-    - [for_loop.cpp](basic/03_control_flow/for_loop.cpp) ⬜
-    - [if_else.cpp](basic/03_control_flow/if_else.cpp) ⬜
-    - [switch.cpp](basic/03_control_flow/switch.cpp) ⬜
-    - [while_loop.cpp](basic/03_control_flow/while_loop.cpp) ⬜
-  - 04_functions/ (demo 8, 1/7)
-    - [const_reference.cpp](basic/04_functions/const_reference.cpp) ⬜
-    - [copy_before_filter.cpp](basic/04_functions/copy_before_filter.cpp) ⬜
-    - [default_arguments.cpp](basic/04_functions/default_arguments.cpp) ⬜
-    - [function_pointer.cpp](basic/04_functions/function_pointer.cpp) ⬜
-    - [overloading.cpp](basic/04_functions/overloading.cpp) ⬜
-    - [recursion.cpp](basic/04_functions/recursion.cpp) ⬜
+    - [short_circuit.cpp](basic/02_operators/short_circuit.cpp) ✅ 12-04 14:42
+    - [unsigned_arithmetic.cpp](basic/02_operators/unsigned_arithmetic.cpp) ✅ 12-04 14:42
+  - 03_control_flow/ (demo 6, 6/0)
+    - [break_continue.cpp](basic/03_control_flow/break_continue.cpp) ✅ 12-04 18:00
+    - [do_while.cpp](basic/03_control_flow/do_while.cpp) ✅ 12-04 18:00
+    - [for_loop.cpp](basic/03_control_flow/for_loop.cpp) ✅ 12-04 18:00
+    - [if_else.cpp](basic/03_control_flow/if_else.cpp) ✅ 12-04 14:45
+    - [switch.cpp](basic/03_control_flow/switch.cpp) ✅ 12-04 18:00
+    - [while_loop.cpp](basic/03_control_flow/while_loop.cpp) ✅ 12-04 18:00
+  - 04_functions/ (demo 8, 8/0)
+    - [const_reference.cpp](basic/04_functions/const_reference.cpp) ✅ 12-04 18:00
+    - [copy_before_filter.cpp](basic/04_functions/copy_before_filter.cpp) ✅ 12-04 18:04
+    - [default_arguments.cpp](basic/04_functions/default_arguments.cpp) ✅ 12-04 18:00
+    - [function_pointer.cpp](basic/04_functions/function_pointer.cpp) ✅ 12-04 18:00
+    - [overloading.cpp](basic/04_functions/overloading.cpp) ✅ 12-04 18:00
+    - [recursion.cpp](basic/04_functions/recursion.cpp) ✅ 12-04 18:00
     - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ✅ 12-04 11:40
-    - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ⬜
-  - 05_arrays/ (demo 4, 1/3)
+    - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ✅ 12-04 18:00
+  - 05_arrays/ (demo 4, 2/2)
     - [array.cpp](basic/05_arrays/array.cpp) ✅ 12-04 11:40
     - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ⬜
-    - [c_string.cpp](basic/05_arrays/c_string.cpp) ⬜
+    - [c_string.cpp](basic/05_arrays/c_string.cpp) ✅ 12-04 14:42
     - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ⬜
-  - 06_pointers/ (demo 9, 0/9)
-    - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ⬜
+  - 06_pointers/ (demo 9, 1/8)
+    - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ✅ 12-04 18:00
     - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ⬜
     - [const_pointer_copy.cpp](basic/06_pointers/const_pointer_copy.cpp) ⬜
     - [pointer_arithmetic.cpp](basic/06_pointers/pointer_arithmetic.cpp) ⬜
@@ -60,11 +60,11 @@
     - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ⬜
     - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ⬜
     - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ⬜
-  - 07_classes/ (demo 12, 2/10)
-    - [const_member.cpp](basic/07_classes/const_member.cpp) ⬜
+  - 07_classes/ (demo 12, 5/7)
+    - [const_member.cpp](basic/07_classes/const_member.cpp) ✅ 12-04 18:00
     - [constructor.cpp](basic/07_classes/constructor.cpp) ✅ 12-04 11:40
-    - [encapsulation.cpp](basic/07_classes/encapsulation.cpp) ⬜
-    - [explicit_conversion.cpp](basic/07_classes/explicit_conversion.cpp) ⬜
+    - [encapsulation.cpp](basic/07_classes/encapsulation.cpp) ✅ 12-04 18:00
+    - [explicit_conversion.cpp](basic/07_classes/explicit_conversion.cpp) ✅ 12-04 18:00
     - [friend.cpp](basic/07_classes/friend.cpp) ⬜
     - [lazy_expression_value.cpp](basic/07_classes/lazy_expression_value.cpp) ⬜
     - [operator_overload.cpp](basic/07_classes/operator_overload.cpp) ⬜
@@ -73,9 +73,9 @@
     - [static_member.cpp](basic/07_classes/static_member.cpp) ⬜
     - [struct.cpp](basic/07_classes/struct.cpp) ✅ 12-04 11:40
     - [this_pointer.cpp](basic/07_classes/this_pointer.cpp) ⬜
-  - 08_lifetime/ (demo 7, 0/7)
+  - 08_lifetime/ (demo 7, 1/6)
     - [copy_assignment.cpp](basic/08_lifetime/copy_assignment.cpp) ⬜
-    - [copy_constructor.cpp](basic/08_lifetime/copy_constructor.cpp) ⬜
+    - [copy_constructor.cpp](basic/08_lifetime/copy_constructor.cpp) ✅ 12-04 18:00
     - [destructor.cpp](basic/08_lifetime/destructor.cpp) ⬜
     - [new_array.cpp](basic/08_lifetime/new_array.cpp) ⬜
     - [new_delete.cpp](basic/08_lifetime/new_delete.cpp) ⬜
@@ -111,9 +111,9 @@
     - [namespaces.cpp](basic/12_organization/namespaces.cpp) ⬜
     - [preprocessor.cpp](basic/12_organization/preprocessor.cpp) ⬜
     - [static_local.cpp](basic/12_organization/static_local.cpp) ⬜
-  - 13_strings/ (demo 3, 0/3)
+  - 13_strings/ (demo 3, 1/2)
     - [cstring_operations.cpp](basic/13_strings/cstring_operations.cpp) ⬜
-    - [string_operations.cpp](basic/13_strings/string_operations.cpp) ⬜
+    - [string_operations.cpp](basic/13_strings/string_operations.cpp) ✅ 12-04 18:00
     - [string_search.cpp](basic/13_strings/string_search.cpp) ⬜
   - 14_containers/ (demo 9, 0/9)
     - [deque.cpp](basic/14_containers/deque.cpp) ⬜

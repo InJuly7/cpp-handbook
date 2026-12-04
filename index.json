@@ -5198,7 +5198,7 @@
     },
     {
       "id": "basic.02_operators.arithmetic",
-      "learned": false,
+      "learned": true,
       "title": "四则运算与余数",
       "standard": "c++98",
       "section": "02_operators",
@@ -5223,7 +5223,7 @@
     },
     {
       "id": "basic.02_operators.assignment_increment",
-      "learned": false,
+      "learned": true,
       "title": "复合赋值与自增",
       "standard": "c++98",
       "section": "02_operators",
@@ -5248,7 +5248,7 @@
     },
     {
       "id": "basic.02_operators.binary_fields",
-      "learned": false,
+      "learned": true,
       "title": "位掩码拆分与组合字段",
       "standard": "c++98",
       "section": "02_operators",
@@ -5274,7 +5274,7 @@
     },
     {
       "id": "basic.02_operators.bitwise",
-      "learned": false,
+      "learned": true,
       "title": "位运算与标志位",
       "standard": "c++98",
       "section": "02_operators",
@@ -5300,7 +5300,7 @@
     },
     {
       "id": "basic.02_operators.boolean_conversions",
-      "learned": false,
+      "learned": true,
       "title": "布尔值与算术类型转换",
       "standard": "c++98",
       "section": "02_operators",
@@ -5326,7 +5326,7 @@
     },
     {
       "id": "basic.02_operators.checked_narrowing",
-      "learned": false,
+      "learned": true,
       "title": "整数收窄前的范围检查",
       "standard": "c++98",
       "section": "02_operators",
@@ -5353,7 +5353,7 @@
     },
     {
       "id": "basic.02_operators.checked_signed_addition",
-      "learned": false,
+      "learned": true,
       "title": "有符号加法的边界检查",
       "standard": "c++98",
       "section": "02_operators",
@@ -5380,7 +5380,7 @@
     },
     {
       "id": "basic.02_operators.comparison",
-      "learned": false,
+      "learned": true,
       "title": "比较与逻辑运算",
       "standard": "c++98",
       "section": "02_operators",
@@ -5405,7 +5405,7 @@
     },
     {
       "id": "basic.02_operators.conditional",
-      "learned": false,
+      "learned": true,
       "title": "条件运算符",
       "standard": "c++98",
       "section": "02_operators",
@@ -5455,7 +5455,7 @@
     },
     {
       "id": "basic.02_operators.short_circuit",
-      "learned": false,
+      "learned": true,
       "title": "逻辑短路求值",
       "standard": "c++98",
       "section": "02_operators",
@@ -5481,7 +5481,7 @@
     },
     {
       "id": "basic.02_operators.unsigned_arithmetic",
-      "learned": false,
+      "learned": true,
       "title": "无符号运算与模转换",
       "standard": "c++98",
       "section": "02_operators",
@@ -5508,7 +5508,7 @@
     },
     {
       "id": "basic.03_control_flow.break_continue",
-      "learned": false,
+      "learned": true,
       "title": "跳过与终止循环",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5534,7 +5534,7 @@
     },
     {
       "id": "basic.03_control_flow.do_while",
-      "learned": false,
+      "learned": true,
       "title": "do while 至少执行一次",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5558,7 +5558,7 @@
     },
     {
       "id": "basic.03_control_flow.for_loop",
-      "learned": false,
+      "learned": true,
       "title": "for 循环累计",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5584,7 +5584,7 @@
     },
     {
       "id": "basic.03_control_flow.if_else",
-      "learned": false,
+      "learned": true,
       "title": "if 与 else 分支",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5609,7 +5609,7 @@
     },
     {
       "id": "basic.03_control_flow.switch",
-      "learned": false,
+      "learned": true,
       "title": "switch 条件类型与分支作用域",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5639,7 +5639,7 @@
     },
     {
       "id": "basic.03_control_flow.while_loop",
-      "learned": false,
+      "learned": true,
       "title": "while 循环条件",
       "standard": "c++98",
       "section": "03_control_flow",
@@ -5665,7 +5665,7 @@
     },
     {
       "id": "basic.04_functions.const_reference",
-      "learned": false,
+      "learned": true,
       "title": "常量引用参数",
       "standard": "c++98",
       "section": "04_functions",
@@ -5691,7 +5691,7 @@
     },
     {
       "id": "basic.04_functions.copy_before_filter",
-      "learned": false,
+      "learned": true,
       "title": "形参构造发生在函数体判断之前",
       "standard": "c++98",
       "section": "04_functions",
@@ -5713,11 +5713,11 @@
         "https://en.cppreference.com/w/cpp/language/copy_initialization.html"
       ],
       "path": "basic/04_functions/copy_before_filter.cpp",
-      "lines": 47
+      "lines": 52
     },
     {
       "id": "basic.04_functions.default_arguments",
-      "learned": false,
+      "learned": true,
       "title": "默认实参",
       "standard": "c++98",
       "section": "04_functions",
@@ -5742,7 +5742,7 @@
     },
     {
       "id": "basic.04_functions.function_pointer",
-      "learned": false,
+      "learned": true,
       "title": "函数指针与回调",
       "standard": "c++98",
       "section": "04_functions",
@@ -5769,7 +5769,7 @@
     },
     {
       "id": "basic.04_functions.overloading",
-      "learned": false,
+      "learned": true,
       "title": "函数重载",
       "standard": "c++98",
       "section": "04_functions",
@@ -5794,7 +5794,7 @@
     },
     {
       "id": "basic.04_functions.recursion",
-      "learned": false,
+      "learned": true,
       "title": "递归与终止条件",
       "standard": "c++98",
       "section": "04_functions",
@@ -5845,7 +5845,7 @@
     },
     {
       "id": "basic.04_functions.value_parameters",
-      "learned": false,
+      "learned": true,
       "title": "按值传参和返回值",
       "standard": "c++98",
       "section": "04_functions",
@@ -5925,7 +5925,7 @@
     },
     {
       "id": "basic.05_arrays.c_string",
-      "learned": false,
+      "learned": true,
       "title": "字符数组与终止符",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5977,7 +5977,7 @@
     },
     {
       "id": "basic.06_pointers.address_dereference",
-      "learned": false,
+      "learned": true,
       "title": "取地址与解引用",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6211,7 +6211,7 @@
     },
     {
       "id": "basic.07_classes.const_member",
-      "learned": false,
+      "learned": true,
       "title": "const 成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6262,7 +6262,7 @@
     },
     {
       "id": "basic.07_classes.encapsulation",
-      "learned": false,
+      "learned": true,
       "title": "类的封装与成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6288,7 +6288,7 @@
     },
     {
       "id": "basic.07_classes.explicit_conversion",
-      "learned": false,
+      "learned": true,
       "title": "explicit 构造函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6547,7 +6547,7 @@
     },
     {
       "id": "basic.08_lifetime.copy_constructor",
-      "learned": false,
+      "learned": true,
       "title": "拷贝构造独立对象",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -7414,7 +7414,7 @@
     },
     {
       "id": "basic.13_strings.string_operations",
-      "learned": false,
+      "learned": true,
       "title": "string 构造访问与拼接",
       "standard": "c++98",
       "section": "13_strings",

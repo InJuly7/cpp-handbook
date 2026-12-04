@@ -12,6 +12,6 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [string_operations.cpp](string_operations.cpp): string 构造访问与拼接 | std::string 构造; 字符串拼接; size 与 empty; 下标读写; 重复字符构造 | [c_string.cpp](../05_arrays/c_string.cpp) | [ ] |
+| [string_operations.cpp](string_operations.cpp): string 构造访问与拼接 | std::string 构造; 字符串拼接; size 与 empty; 下标读写; 重复字符构造 | [c_string.cpp](../05_arrays/c_string.cpp) | [x] |
 | [string_search.cpp](string_search.cpp): string 查找与子串 | find 与 npos; substr 截取; replace 替换; erase 删除 | [string_operations.cpp](string_operations.cpp) | [ ] |
 | [cstring_operations.cpp](cstring_operations.cpp): C 字符串复制与连接 | strcat 拼接; strcpy 复制; strcmp 比较; strchr 定位; 缓冲区容量 | [c_string.cpp](../05_arrays/c_string.cpp), [pointer_arithmetic.cpp](../06_pointers/pointer_arithmetic.cpp) | [ ] |

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.02_operators.conditional",
-  "learned": false,
+  "learned": true,
   "title": "条件运算符",
   "standard": "c++98",
   "section": "02_operators",

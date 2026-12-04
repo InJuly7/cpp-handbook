@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.03_control_flow.switch",
-  "learned": false,
+  "learned": true,
   "title": "switch 条件类型与分支作用域",
   "standard": "c++98",
   "section": "03_control_flow",
