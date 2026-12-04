@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.array_parameter",
-  "learned": false,
+  "learned": true,
   "title": "数组参数与显式长度",
   "standard": "c++98",
   "section": "05_arrays",
@@ -40,6 +40,7 @@ int sum(const int* values, std::size_t count) {
 }
 
 int main() {
+    // 定义 int 数组 values, 用 {1, 3, 5} 对它进行聚合初始化, 元素个数由初值推导为 3.
     int values[] = {1, 3, 5};
     int result = sum(values, 3);
     assert(result == 9);

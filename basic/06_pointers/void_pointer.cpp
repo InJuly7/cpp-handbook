@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.void_pointer",
-  "learned": false,
+  "learned": true,
   "title": "void 指针恢复原类型",
   "standard": "c++98",
   "section": "06_pointers",

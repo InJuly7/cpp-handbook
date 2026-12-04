@@ -5171,7 +5171,7 @@
         "https://en.cppreference.com/w/cpp/language/sizeof.html"
       ],
       "path": "basic/01_values/sizeof_operator.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "basic.01_values.variables",
@@ -5925,7 +5925,7 @@
     },
     {
       "id": "basic.05_arrays.array_parameter",
-      "learned": false,
+      "learned": true,
       "title": "数组参数与显式长度",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5949,7 +5949,7 @@
         "数组求和"
       ],
       "path": "basic/05_arrays/array_parameter.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.05_arrays.c_string",
@@ -6030,7 +6030,7 @@
     },
     {
       "id": "basic.06_pointers.array_pointer",
-      "learned": false,
+      "learned": true,
       "title": "指向数组的指针",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6057,7 +6057,7 @@
     },
     {
       "id": "basic.06_pointers.const_pointer_copy",
-      "learned": false,
+      "learned": true,
       "title": "复制指针时的 const 层次",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6083,7 +6083,7 @@
     },
     {
       "id": "basic.06_pointers.pointer_arithmetic",
-      "learned": false,
+      "learned": true,
       "title": "数组内指针运算",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6106,11 +6106,11 @@
         "半开区间遍历"
       ],
       "path": "basic/06_pointers/pointer_arithmetic.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.06_pointers.pointer_array",
-      "learned": false,
+      "learned": true,
       "title": "指针数组",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6136,7 +6136,7 @@
     },
     {
       "id": "basic.06_pointers.pointer_const",
-      "learned": false,
+      "learned": true,
       "title": "指针与 const",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6162,7 +6162,7 @@
     },
     {
       "id": "basic.06_pointers.pointer_reference",
-      "learned": false,
+      "learned": true,
       "title": "指针的引用",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6188,7 +6188,7 @@
     },
     {
       "id": "basic.06_pointers.pointer_to_pointer",
-      "learned": false,
+      "learned": true,
       "title": "二级指针修改指向",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6213,7 +6213,7 @@
     },
     {
       "id": "basic.06_pointers.void_pointer",
-      "learned": false,
+      "learned": true,
       "title": "void 指针恢复原类型",
       "standard": "c++98",
       "section": "06_pointers",
@@ -6471,7 +6471,7 @@
     },
     {
       "id": "basic.07_classes.static_member",
-      "learned": false,
+      "learned": true,
       "title": "静态数据与成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6493,7 +6493,7 @@
         "静态成员函数"
       ],
       "path": "basic/07_classes/static_member.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "basic.07_classes.struct",
