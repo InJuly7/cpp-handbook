@@ -21,12 +21,17 @@ variable_2 = 5;       // 给已有对象 variable_2 赋值为 5.
 
 ```cpp
 // 这里的例子均为函数内的普通局部 int 变量.
-// 默认初始化不等于"给一个默认值", 也不叫"默认值初始化".
-int variable_1;        // 默认初始化; 对这个 int 不执行初始化, 不会自动得到 0.
-variable_1 = 3;        // 先赋值, 此后可以读取 variable_1.
+// 定义 int 类型的变量 variable_1, 对它进行默认初始化.
+// 对这种局部 int, 默认初始化不执行实际的初始化操作, 不会自动得到 0.
+int variable_1;
+// int variable_2 = variable_1; // 错误用法: 读取尚未初始化的 int, 不能假定读到什么值.
 
-int variable_2{};      // 空列表使这个 int 进行值初始化, 得到 0. C++11 起.
-int variable_3 = int(); // int() 值初始化得到 0, 再用于初始化 variable_3. C++03 起.
+// 先赋值, 再读取; 不要读取尚未初始化的值.
+variable_1 = 3;              // 赋值不需要读取 variable_1 的旧值.
+int variable_2 = variable_1; // 读取已赋值的 variable_1, 用确定的值 3 初始化 variable_2.
+
+int variable_3{};       // 空列表使这个 int 进行值初始化, 得到 0. C++11 起.
+int variable_4 = int(); // int() 值初始化得到 0, 再用于初始化 variable_4. C++03 起.
 
 // 上述局部 int 的结论不能直接套用到静态存储期对象, 后者另有零初始化规则.
 ```
