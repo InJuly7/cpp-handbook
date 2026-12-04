@@ -26,6 +26,7 @@
 
 #include <cassert>
 
+// 定义对象式宏 HANDBOOK_COUNT, 替换列表为 3.
 #define HANDBOOK_COUNT 3
 // 预处理阶段根据宏值选择保留的代码分支.
 #if HANDBOOK_COUNT > 2

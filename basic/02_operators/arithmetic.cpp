@@ -29,6 +29,7 @@
 int main() {
     int a = 7;
     int b = 2;
+    // a + b, a - b, a * b 分别是加法, 减法和乘法表达式.
     assert(a + b == 9);
     assert(a - b == 5);
     assert(a * b == 14);

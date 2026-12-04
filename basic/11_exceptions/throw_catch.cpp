@@ -33,6 +33,7 @@
 
 int divide(int a, int b) {
     if (b == 0) {
+        // 用 throw 表达式抛出以 "zero divisor" 构造的 std::invalid_argument 异常对象.
         // throw 抛出异常并离开当前执行路径, 匹配的 catch 负责处理.
         throw std::invalid_argument("zero divisor");
     }
@@ -42,6 +43,7 @@ int divide(int a, int b) {
 int main() {
     assert(divide(8, 2) == 4);
     bool caught = false;
+    // try 块包含受异常处理器保护的调用, catch 声明 const invalid_argument 左值引用 error.
     try {
         divide(8, 0);
         // 按 const 引用捕获异常, what() 返回其错误说明.

@@ -27,6 +27,7 @@
 
 #include <cassert>
 
+// 用 #ifndef 查询保护宏, 用 #define 标记已处理的声明, 用 #endif 结束保护块.
 #ifndef HANDBOOK_RECORD_DEFINED
 #define HANDBOOK_RECORD_DEFINED
 struct Record {

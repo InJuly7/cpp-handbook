@@ -31,6 +31,7 @@
 
 int main() {
     unsigned int original = 37;
+    // 定义 unsigned char 数组 bytes, 元素个数由 sizeof(original) 指定.
     unsigned char bytes[sizeof(original)];
     // 用 unsigned char 缓冲区保存对象表示, 再按相同字节数复制回同类型对象.
     std::memcpy(bytes, &original, sizeof(original));

@@ -30,10 +30,12 @@
 #include <list>
 
 int main() {
+    // 定义元素类型为 int 的 list 双向链表 first.
     std::list<int> first;
     first.push_back(1);
     first.push_back(3);
     std::list<int> second(1, 2);
+    // 定义 list<int>::iterator 类型的迭代器 position, 用 first.begin() 初始化它.
     std::list<int>::iterator position = first.begin();
     ++position;
     // 把 second 的节点转移到 position 之前, 元素留在原节点中.

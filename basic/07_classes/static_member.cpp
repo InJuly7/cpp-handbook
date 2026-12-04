@@ -28,6 +28,7 @@
 #include <cassert>
 
 class Ticket {
+    // 声明 int 类型的静态数据成员 issued_.
     // 静态数据成员由所有 Ticket 对象共享, number_ 则各对象独有.
     static int issued_;
     int number_;
@@ -35,6 +36,7 @@ class Ticket {
    public:
     Ticket() : number_(++issued_) {}
     int number() const { return number_; }
+    // 定义无形参且返回 int 的静态成员函数 issued.
     static int issued() { return issued_; }
 };
 // 在类外定义并初始化这份共享数据.

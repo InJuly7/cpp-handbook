@@ -31,6 +31,7 @@
 #include <utility>
 
 int main() {
+    // 定义键类型为 int 的 set 有序唯一键集合 values.
     std::set<int> values;
     values.insert(3);
     values.insert(1);

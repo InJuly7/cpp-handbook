@@ -30,6 +30,7 @@
 
 int main() {
     int values[] = {1, 3, 3, 5};
+    // 调用 std::find, 在半开区间 [values, values + 4) 中查找值 3, 用返回值初始化 found.
     // find 返回首个匹配位置, 全部未匹配时返回传入的尾后位置.
     int* found = std::find(values, values + 4, 3);
     assert(found == values + 1);

@@ -28,6 +28,7 @@
 #include <cassert>
 
 int main() {
+    // 用 new[] 创建含 3 个 int 元素的动态数组, 用所得指针初始化 values.
     // new[] 后的 () 将各 int 元素值初始化为 0; 释放时配对使用 delete[].
     int* values = new int[3]();
     assert(values[0] == 0 && values[2] == 0);

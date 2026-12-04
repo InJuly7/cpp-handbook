@@ -35,6 +35,7 @@ class OwnedInt {
 
    public:
     explicit OwnedInt(int value) : value_(new int(value)) {}
+    // 在 OwnedInt 的析构函数中对 value_ 使用 delete 表达式.
     // 构造取得资源, 析构自动释放, 把资源生存期绑定到对象生存期.
     ~OwnedInt() { delete value_; }
     int get() const { return *value_; }

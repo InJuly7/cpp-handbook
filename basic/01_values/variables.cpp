@@ -25,11 +25,13 @@
 #include <cassert>
 
 int main() {
-    // 用 = 复制初始化, 用圆括号直接初始化.
+    // 定义 int 变量 count, 用 3 复制初始化它.
     int count = 3;
+    // 定义 int 变量 price, 用 7 直接初始化它.
     int price(7);
     int total = count * price;
     assert(total == 21);
+    // 将 4 赋给已有变量 count.
     count = 4;
     // total 保存计算时的值.
     assert(total == 21);

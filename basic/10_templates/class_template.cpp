@@ -28,6 +28,7 @@
 #include <cassert>
 #include <string>
 
+// 定义类模板 Box, T 是类型模板形参.
 // T 作为成员和接口的类型参数, 在实例化 Box 时确定.
 template <class T>
 class Box {

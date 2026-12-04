@@ -38,6 +38,7 @@ int main() {
     Derived child;
     Base parent;
     Base* base = &child;
+    // 用 dynamic_cast<Derived*>(base) 将基类指针向下转换为 Derived 指针, 初始化 success.
     // 对多态对象做运行时类型检查, 成功得到派生指针, 失败得到空指针.
     Derived* success = dynamic_cast<Derived*>(base);
     Base* other = &parent;

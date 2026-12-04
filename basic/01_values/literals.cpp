@@ -27,6 +27,7 @@
 #include <cassert>
 
 int main() {
+    // 分别用十进制, 十六进制, 八进制整数字面量初始化 decimal, hex 和 octal.
     // 0x 前缀表示十六进制, 0 前缀表示八进制.
     int decimal = 16;
     int hex = 0x10;

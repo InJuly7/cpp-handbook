@@ -31,6 +31,7 @@
 struct Multiply {
     int factor;
     explicit Multiply(int value) : factor(value) {}
+    // 定义 const 函数调用运算符 operator(), 形参和返回类型都是 int.
     // operator() 让对象可像函数一样调用, factor 保存这次变换的倍率.
     int operator()(int value) const { return value * factor; }
 };

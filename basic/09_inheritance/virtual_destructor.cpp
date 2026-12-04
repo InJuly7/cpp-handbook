@@ -30,6 +30,7 @@
 
 class Base {
    public:
+    // 定义 Base 的虚析构函数 ~Base.
     virtual ~Base() {}
 };
 class Derived : public Base {

@@ -29,6 +29,7 @@
 
 class Base {
    protected:
+    // 声明 protected int 数据成员 value_, 也称受保护成员.
     int value_;
     explicit Base(int value) : value_(value) {}
 };

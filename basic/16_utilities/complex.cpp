@@ -29,6 +29,7 @@
 #include <complex>
 
 int main() {
+    // 定义 complex<double> 复数对象 a, 用 1.0 和 2.0 直接初始化它.
     // 两个构造参数依次为实部和虚部, 此处表示 1 + 2i.
     std::complex<double> a(1.0, 2.0);
     std::complex<double> b(3.0, 0.0);

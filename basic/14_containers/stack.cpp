@@ -29,6 +29,7 @@
 #include <stack>
 
 int main() {
+    // 定义元素类型为 int 的 stack 栈适配器 values.
     std::stack<int> values;
     values.push(1);
     values.push(2);

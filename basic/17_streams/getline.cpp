@@ -34,6 +34,7 @@ int main() {
     // getline 保留行内空格, 消耗分隔换行符而将它排除在结果之外.
     std::istringstream input("first line\nsecond line\n");
     std::string line;
+    // 调用 std::getline, 从输入字符串流 input 读取一行, 保存到字符串 line.
     std::getline(input, line);
     assert(line == "first line");
     std::getline(input, line);

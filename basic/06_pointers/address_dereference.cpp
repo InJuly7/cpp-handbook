@@ -28,6 +28,7 @@
 
 int main() {
     int value = 3;
+    // 定义指向 int 的指针 pointer, 用 value 的地址初始化它.
     // &value 取得地址, *pointer 访问该地址指向的对象.
     int* pointer = &value;
     assert(*pointer == 3);

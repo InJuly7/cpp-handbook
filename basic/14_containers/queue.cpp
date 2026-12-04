@@ -29,6 +29,7 @@
 #include <queue>
 
 int main() {
+    // 定义元素类型为 int 的 queue 队列适配器 values.
     std::queue<int> values;
     values.push(1);
     values.push(2);

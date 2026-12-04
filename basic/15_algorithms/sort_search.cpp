@@ -31,6 +31,7 @@
 
 int main() {
     int values[] = {5, 1, 3, 3};
+    // 调用 std::sort, 对半开区间 [values, values + 4) 排序.
     std::sort(values, values + 4);
     assert(values[0] == 1 && values[3] == 5);
     assert(std::binary_search(values, values + 4, 3));

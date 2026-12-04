@@ -29,6 +29,7 @@
 int main() {
     int a = 3;
     int b = 5;
+    // 用条件表达式 a < b ? a : b 初始化 smaller; ?: 称条件运算符.
     // 条件成立选择 a, 否则选择 b; 这里把选中的值复制给 smaller.
     int smaller = a < b ? a : b;
     assert(smaller == 3);

@@ -34,6 +34,7 @@ int main() {
     int value = 0;
     input >> value;
     assert(input.fail());
+    // 调用 input.clear(), 清除流状态标志.
     // clear 重置错误标志后才能继续提取, 原来的 word 仍留在输入序列中.
     input.clear();
     std::string skipped;

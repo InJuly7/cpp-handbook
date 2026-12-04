@@ -28,7 +28,9 @@
 
 int main() {
     int count = 3;
+    // 将 count 的 int 值隐式转换为 double, 初始化 promoted.
     double promoted = count;
+    // 用 static_cast<double>(count) 将 count 显式转换为 double.
     // 先把一个操作数转成 double, 再执行浮点除法.
     double ratio = static_cast<double>(count) / 2;
     // 范围内的浮点数转整数时舍去小数部分.

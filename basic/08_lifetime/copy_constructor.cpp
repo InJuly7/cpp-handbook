@@ -32,6 +32,7 @@ class Value {
 
    public:
     explicit Value(int data) : data_(data) {}
+    // 定义 Value 的拷贝构造函数, 拷贝源 other 是 const Value 左值引用.
     // 拷贝构造从已有对象创建新对象, 各自保存独立的 data_.
     Value(const Value& other) : data_(other.data_) {}
     int get() const { return data_; }

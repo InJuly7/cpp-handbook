@@ -30,6 +30,7 @@
 
 int main() {
     int values[] = {1, 2, 3};
+    // 调用 std::accumulate, 区间为 [values, values + 3), 初值为 0, 用返回值初始化 sum.
     // accumulate 从初值 0 开始累计; partial_sum 依次保存每个前缀的和.
     int sum = std::accumulate(values, values + 3, 0);
     int partial[3] = {0, 0, 0};

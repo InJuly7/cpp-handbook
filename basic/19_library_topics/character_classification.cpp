@@ -30,6 +30,7 @@
 
 int main() {
     const unsigned char digit = static_cast<unsigned char>('7');
+    // 调用 std::isdigit 对 digit 作数字字符分类, 将返回值与 0 比较.
     assert(std::isdigit(digit) != 0);
     const unsigned char letter = static_cast<unsigned char>('A');
     assert(std::isalpha(letter) != 0);

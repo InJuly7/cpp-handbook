@@ -30,6 +30,7 @@
 #include <queue>
 
 int main() {
+    // 定义元素类型为 int 的 priority_queue 优先队列适配器 values.
     std::priority_queue<int> values;
     values.push(2);
     values.push(7);

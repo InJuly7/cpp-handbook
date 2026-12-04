@@ -33,6 +33,7 @@ struct Pair {
 };
 
 int main() {
+    // 对 int 进行值初始化, 用所得值复制初始化 number; 再用 Pair() 值初始化表达式初始化 pair.
     // 空括号值初始化使标量为零; 这里的聚合成员也分别得到零值.
     int number = int();
     Pair pair = Pair();

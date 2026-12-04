@@ -27,7 +27,7 @@
 #include <cassert>
 
 // 同名函数可按形参类型重载; 调用时根据实参类型选择.
-// 函数重载: 函数名相同, 形参类型或数量不同.
+// 定义 twice 的两个重载, 形参类型分别为 int 和 double; 重载也可按形参数量区分.
 int twice(int value) { return value * 2; }
 double twice(double value) { return value * 2.0; }
 
