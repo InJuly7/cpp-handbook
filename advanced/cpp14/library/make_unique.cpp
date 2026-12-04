@@ -29,6 +29,7 @@
 
 int main() {
     auto value = std::make_unique<int>(7);
+    // 数组形式接收元素数量, 各 int 元素值初始化为 0.
     auto values = std::make_unique<int[]>(3);
     assert(*value == 7);
     assert(values[0] == 0 && values[2] == 0);

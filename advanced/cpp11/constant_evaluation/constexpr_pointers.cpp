@@ -29,8 +29,10 @@
 #include <type_traits>
 
 int changing = 3;
+// constexpr 固定指针本身的值, 所指 int 仍可修改; 静态对象地址可作初值.
 constexpr int* writable = &changing;
 constexpr int fixed = 7;
+// 所指对象是否只读由 const int 决定, 与指针本身的 constexpr 分开.
 constexpr const int* view = &fixed;
 constexpr const int& alias = fixed;
 int main() {

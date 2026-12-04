@@ -28,10 +28,12 @@
 
 class OwnedInt {
     int* value_;
+    // 将拷贝操作声明为私有且保持未定义, 让 OwnedInt 独占资源.
     OwnedInt(const OwnedInt&);
     OwnedInt& operator=(const OwnedInt&);
 public:
     explicit OwnedInt(int value) : value_(new int(value)) {}
+    // 构造取得资源, 析构自动释放, 把资源生存期绑定到对象生存期.
     ~OwnedInt() { delete value_; }
     int get() const { return *value_; }
 };

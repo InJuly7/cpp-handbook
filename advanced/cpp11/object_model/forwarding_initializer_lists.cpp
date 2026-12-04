@@ -34,8 +34,10 @@
 int total(const std::vector<int>& values) { return std::accumulate(values.begin(), values.end(), 0); }
 template<class T> int relay(T&& values) { return total(std::forward<T>(values)); }
 int main() {
+    // 普通接口已有 vector 目标类型, 花括号可据此构造参数所需的临时对象.
     int direct = total({2, 4, 6});
     auto list = {2, 4, 6};
+    // 转发入口需要有类型的表达式才能推导 T, list 已具有 initializer_list 类型.
     int typed_list = relay(list);
     int typed_container = relay(std::vector<int>{2, 4, 6});
     assert(direct == 12 && typed_list == 12 && typed_container == 12);

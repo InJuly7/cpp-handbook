@@ -32,6 +32,7 @@ class OwnedInt {
 public:
     explicit OwnedInt(int value) : value_(new int(value)) {}
     ~OwnedInt() { delete value_; }
+    // 深拷贝分配新的 int, 让两个 OwnedInt 分别拥有自己的资源.
     OwnedInt(const OwnedInt& other) : value_(new int(*other.value_)) {}
     OwnedInt& operator=(const OwnedInt& other) {
         // 单个 int 的赋值也适用于自赋值.

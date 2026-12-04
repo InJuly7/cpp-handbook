@@ -33,7 +33,9 @@ struct Box {
     explicit Box(T initial) : value(initial) {}
 };
 int main() {
+    // 从构造函数参数推导出 T 为 int, 可省去显式的 Box<int>.
     Box number(3);
+    // 由已有 Box<int> 复制时, 类模板实参仍推导为 int.
     Box copy = number;
     static_assert(std::is_same<decltype(number), Box<int>>::value, "constructor deduction");
     static_assert(std::is_same<decltype(copy), Box<int>>::value, "copy deduction");

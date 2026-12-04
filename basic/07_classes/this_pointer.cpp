@@ -32,6 +32,7 @@ public:
     Counter() : value_(0) {}
     Counter& add(int value) {
         this->value_ += value;
+        // this 指向当前对象; 返回 *this 的引用, 下一次 add 继续作用于同一对象.
         return *this;
     }
     int value() const { return value_; }

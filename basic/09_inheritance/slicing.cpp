@@ -36,7 +36,9 @@ struct Derived : Base {
 
 int main() {
     Derived child;
+    // 按值构造 Base 只复制基类部分, 得到独立的 Base 对象.
     Base copy = child;
+    // 基类引用继续指向原 Derived 对象, 保留其动态类型.
     const Base& reference = child;
     assert(copy.value() == 1);
     assert(reference.value() == 2);

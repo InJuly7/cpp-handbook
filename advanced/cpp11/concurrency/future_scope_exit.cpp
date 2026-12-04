@@ -33,11 +33,13 @@ int main() {
         auto result = std::async(std::launch::async, [&completed] { completed = 7; }).share();
         { auto copy = result; }
     }
+    // 此处最后一个 async 共享状态句柄已经释放, 工作线程完成后才继续.
     assert(completed == 7);
     int deferred_calls = 0;
     {
         auto skipped = std::async(std::launch::deferred, [&deferred_calls] { ++deferred_calls; });
     }
+    // deferred 状态在尚未启动时被销毁, 任务体保持未执行.
     assert(deferred_calls == 0);
     std::promise<int> producer;
     { auto abandoned = producer.get_future(); }

@@ -28,6 +28,7 @@
 #include <cassert>
 #include <cstddef>
 
+// 数组引用保留数组类型, T 推导元素类型, N 推导元素个数.
 template<class T, std::size_t N>
 std::size_t count_of(const T (&)[N]) { return N; }
 

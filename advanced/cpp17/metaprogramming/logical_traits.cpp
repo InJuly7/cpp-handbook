@@ -31,6 +31,7 @@ struct Incomplete;
 int main() {
     using All = std::conjunction<std::is_integral<int>, std::is_signed<int>>;
     using Any = std::disjunction<std::false_type, std::true_type>;
+    // 前项为 false 时短路, 无需查询后续 Incomplete::value.
     using Guard = std::conjunction<std::false_type, Incomplete>;
     static_assert(All::value, "all predicates");
     static_assert(Any::value, "any predicate");

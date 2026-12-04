@@ -30,6 +30,7 @@
 
 int main() {
     std::pair<int, std::string> item{3, "cat"};
+    // 按值拆解先保存 pair 副本; 加 & 后绑定原 pair 的成员, 修改会写回原对象.
     auto [count, name] = item;
     auto& [stored_count, stored_name] = item;
     stored_count = 7;

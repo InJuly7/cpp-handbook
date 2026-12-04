@@ -27,6 +27,7 @@
 #include <cassert>
 
 int main() {
+    // new[] 后的 () 将各 int 元素值初始化为 0; 释放时配对使用 delete[].
     int* values = new int[3]();
     assert(values[0] == 0 && values[2] == 0);
     values[1] = 8;

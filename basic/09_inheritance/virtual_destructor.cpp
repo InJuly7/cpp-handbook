@@ -41,6 +41,7 @@ public:
 int main() {
     bool destroyed = false;
     Base* object = new Derived(destroyed);
+    // 基类析构为 virtual, 通过 Base* 删除时也会先调用 Derived 的析构.
     delete object;
     assert(destroyed);
 }

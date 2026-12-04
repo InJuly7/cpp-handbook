@@ -30,12 +30,14 @@
 struct Multiply {
     int factor;
     explicit Multiply(int value) : factor(value) {}
+    // operator() 让对象可像函数一样调用, factor 保存这次变换的倍率.
     int operator()(int value) const { return value * factor; }
 };
 
 int main() {
     int values[] = {1, 2, 3};
     int result[3] = {0, 0, 0};
+    // transform 对每个输入元素调用函数对象, 依次写入目标区间.
     std::transform(values, values + 3, result, Multiply(3));
     assert(result[0] == 3 && result[2] == 9);
 }

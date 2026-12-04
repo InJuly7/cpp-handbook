@@ -31,12 +31,14 @@ struct Fields {
     unsigned long exponent;
     unsigned long fraction;
 };
+// 按约定的 16 位编码拆字段: 符号 1 位, 指数 5 位, 小数 10 位.
 Fields split(unsigned long word) {
     Fields result = {(word >> 15) & 1ul,
                      (word >> 10) & 0x1ful,
                      word & 0x3fful};
     return result;
 }
+// 每个字段先截取所需位数, 再移到对应位置组合编码.
 unsigned long combine(const Fields& fields) {
     return ((fields.sign & 1ul) << 15)
          | ((fields.exponent & 0x1ful) << 10)

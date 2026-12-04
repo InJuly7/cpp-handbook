@@ -38,6 +38,7 @@ template<class T> struct Group {
     // List<T> 仍依赖 T, 但已知它命名的是类型.
 };
 template<class T>
+// 先去引用再去 const, 因为引用类型自身没有可供 remove_const 去除的顶层 const.
 using Plain = typename std::remove_const<typename std::remove_reference<T>::type>::type;
 using Transform = int (*)(int);
 int triple(int value) { return value * 3; }

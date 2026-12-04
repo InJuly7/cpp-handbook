@@ -31,6 +31,7 @@
 #include <utility>
 
 template<class F, class... Args>
+// 包装器固定 async 策略, 返回类型对应带该策略的实际 std::async 调用.
 auto launch(F&& function, Args&&... args)
     -> decltype(std::async(std::launch::async, std::forward<F>(function), std::forward<Args>(args)...)) {
     return std::async(std::launch::async, std::forward<F>(function), std::forward<Args>(args)...);
@@ -38,6 +39,7 @@ auto launch(F&& function, Args&&... args)
 int increment(int& value) { return ++value; }
 int main() {
     int value = 7;
+    // std::ref 请求引用语义, 让异步调用修改这个已有 value.
     auto result = launch(increment, std::ref(value));
     int returned = result.get();
     assert(value == 8 && returned == 8);

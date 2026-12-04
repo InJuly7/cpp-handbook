@@ -26,6 +26,7 @@
 #include <cassert>
 
 int main() {
+    // 属性表示这个声明可能暂未使用, 供编译器抑制相应诊断.
     [[maybe_unused]] int reserved = 7;
     int active = 3;
     assert(active == 3);

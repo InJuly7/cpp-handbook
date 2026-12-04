@@ -28,10 +28,12 @@
 
 int main() {
     int value = 3;
+    // 按值捕获保存创建闭包时的快照, 按引用捕获访问外部原对象.
     auto snapshot = [value]() { return value; };
     auto update = [&value](int amount) { value += amount; };
     update(2);
     assert(value == 5 && snapshot() == 3);
+    // mutable 允许修改闭包中的副本, 该副本随同一个闭包的多次调用保留.
     auto counter = [value]() mutable { return ++value; };
     int first = counter();
     int second = counter();

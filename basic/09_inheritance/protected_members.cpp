@@ -34,6 +34,7 @@ protected:
 class Counter : public Base {
 public:
     explicit Counter(int value) : Base(value) {}
+    // 派生类成员可以直接访问继承的 protected 数据.
     void add(int amount) { value_ += amount; }
     int value() const { return value_; }
 };

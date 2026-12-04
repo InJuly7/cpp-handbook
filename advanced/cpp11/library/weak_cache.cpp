@@ -35,6 +35,7 @@ class Cache {
     int loads_ = 0;
 public:
     std::shared_ptr<const Entry> load(int id) {
+        // 命中存活的弱缓存项就复用对象; 过期时重新加载并更新这个键的弱引用.
         auto result = entries_[id].lock();
         if (!result) {
             result = std::make_shared<const Entry>(id);

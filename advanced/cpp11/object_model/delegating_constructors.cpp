@@ -29,6 +29,7 @@ class Counter {
     int value_;
 public:
     explicit Counter(int value) : value_(value) {}
+    // 委托给同类的带参构造, 目标构造先完成对象初始化.
     Counter() : Counter(3) {}
     int value() const { return value_; }
 };

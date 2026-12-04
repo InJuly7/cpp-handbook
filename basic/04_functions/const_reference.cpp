@@ -27,6 +27,7 @@
 #include <cassert>
 #include <string>
 
+// const 引用只读访问原字符串, 也能绑定调用时生成的临时字符串.
 unsigned int length(const std::string& text) {
     return static_cast<unsigned int>(text.size());
 }
@@ -35,6 +36,7 @@ int main() {
     std::string text = "cat";
     unsigned int count = length(text);
     assert(count == 3 && text == "cat");
+    // 字符串字面量先转换成临时 string, 在这次调用期间保持有效.
     count = length("hello");
     assert(count == 5);
 }

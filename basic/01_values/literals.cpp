@@ -26,9 +26,11 @@
 #include <cassert>
 
 int main() {
+    // 0x 前缀表示十六进制, 0 前缀表示八进制.
     int decimal = 16;
     int hex = 0x10;
     int octal = 020;
+    // \n 占一个字符, 字符串末尾自动附加 \0.
     const char text[] = "a\nb";
     assert(decimal == hex && hex == octal);
     assert(text[1] == '\n');

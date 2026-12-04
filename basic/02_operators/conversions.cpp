@@ -28,7 +28,9 @@
 int main() {
     int count = 3;
     double promoted = count;
+    // 先把一个操作数转成 double, 再执行浮点除法.
     double ratio = static_cast<double>(count) / 2;
+    // 范围内的浮点数转整数时舍去小数部分.
     int truncated = static_cast<int>(3.75);
     assert(promoted == 3.0);
     assert(ratio == 1.5);

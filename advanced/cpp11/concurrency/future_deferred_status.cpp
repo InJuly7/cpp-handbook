@@ -29,6 +29,7 @@
 #include <future>
 
 template<class T> T finish(std::future<T>& result) {
+    // 单独处理 deferred, 用 get 启动任务, 其余状态则先 wait 到完成.
     if (result.wait_for(std::chrono::seconds(0)) == std::future_status::deferred) {
         return result.get();
     }

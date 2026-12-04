@@ -39,9 +39,11 @@ struct Item {
 };
 int main() {
     std::list<Item> sequence;
+    // 直接在容器节点中用 7 构造 Item, 无需复制或移动已有 Item.
     sequence.emplace_back(7);
     assert(sequence.front().value == 7);
     std::map<int, Item> values;
+    // piecewise_construct 配合两个参数 tuple, 分别直接构造键和值.
     auto inserted = values.emplace(std::piecewise_construct,
         std::forward_as_tuple(3), std::forward_as_tuple(9));
     auto duplicate = values.emplace(std::piecewise_construct,

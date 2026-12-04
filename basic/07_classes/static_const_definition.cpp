@@ -28,10 +28,12 @@
 
 struct ValueOnly { static const int limit = 3; };
 struct Referenced { static const int limit = 5; };
+// 绑定引用需要成员的存储定义; 类内已给初值, 类外提供定义.
 const int Referenced::limit;
 int read_value(int value) { return value; }
 int read_reference(const int& value) { return value; }
 int main() {
+    // 这里按值读取整型常量, 仅有类内初始化即可.
     int value = read_value(ValueOnly::limit);
     int referenced = read_reference(Referenced::limit);
     assert(value == 3 && referenced == 5);

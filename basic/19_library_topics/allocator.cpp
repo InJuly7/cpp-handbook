@@ -30,9 +30,11 @@
 
 int main() {
     std::allocator<int> allocator;
+    // allocate 仅取得原始存储, construct 随后在其中构造对象.
     int* storage = allocator.allocate(1);
     allocator.construct(storage, 7);
     assert(*storage == 7);
+    // 先结束对象生存期, 再用 deallocate 释放对应存储.
     allocator.destroy(storage);
     allocator.deallocate(storage, 1);
 }

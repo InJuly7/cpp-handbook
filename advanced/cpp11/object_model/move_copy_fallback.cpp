@@ -41,8 +41,10 @@ struct Deleted {
 };
 struct Holder { Deleted member; };
 int main() {
+    // 此萃取查询能否从右值构造, 即使用的是 const 引用拷贝构造也会为 true.
     static_assert(std::is_move_constructible<CopyOnly>::value, "rvalue can be copied");
     static_assert(!std::is_move_constructible<Deleted>::value, "deleted candidate selected");
+    // 因成员导致隐式删除的默认移动构造被忽略, Holder 仍可回退到拷贝.
     static_assert(std::is_move_constructible<Holder>::value, "deleted defaulted move is ignored");
     CopyOnly original;
     CopyOnly copied(std::move(original));

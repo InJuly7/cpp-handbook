@@ -32,8 +32,10 @@ int combine(int time, int offset) { return time + offset; }
 int main() {
     using std::placeholders::_1;
     int clock = 10;
+    // 普通绑定实参在创建 bind 时求值, 此处保存 13.
     auto early = std::bind(combine, clock + 3, _1);
     auto late = [&clock](int offset) { return combine(clock + 3, offset); };
+    // 嵌套 bind 在外层调用时求值, 与 Lambda 函数体一样读取那时的 clock.
     auto nested = std::bind(combine,
         std::bind(std::plus<int>{}, std::ref(clock), 3), _1);
     clock = 20;

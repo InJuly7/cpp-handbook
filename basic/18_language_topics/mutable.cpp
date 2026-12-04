@@ -27,6 +27,7 @@
 
 class Square {
     int side_;
+    // mutable 允许 const 成员函数更新该成员, 用于记录辅助状态.
     mutable int calls_;
 public:
     explicit Square(int side) : side_(side), calls_(0) {}

@@ -30,6 +30,7 @@
 int select(std::true_type) { return 1; }
 int select(std::false_type) { return 2; }
 int main() {
+    // 把常量编码进类型, value 可读出数值, 不同常量可用于区分重载.
     using Count = std::integral_constant<int, 3>;
     static_assert(Count::value == 3, "encoded constant");
     static_assert(!std::is_same<Count, std::integral_constant<int, 4>>::value, "distinct types");

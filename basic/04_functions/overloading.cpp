@@ -25,6 +25,7 @@
 
 #include <cassert>
 
+// 同名函数可按形参类型重载; 调用时根据实参类型选择.
 int twice(int value) { return value * 2; }
 double twice(double value) { return value * 2.0; }
 

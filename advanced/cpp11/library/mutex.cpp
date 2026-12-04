@@ -30,9 +30,11 @@ int main() {
     std::mutex mutex;
     int value = 0;
     {
+        // lock_guard 构造时加锁, 离开作用域时自动解锁.
         std::lock_guard<std::mutex> lock(mutex);
         value = 3;
     }
+    // unique_lock 额外提供所有权查询和提前 unlock 的接口.
     std::unique_lock<std::mutex> lock(mutex);
     assert(lock.owns_lock() && value == 3);
     lock.unlock();

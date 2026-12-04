@@ -24,6 +24,7 @@
 #include <cassert>
 
 int main() {
+    // 用 = 复制初始化, 用圆括号直接初始化.
     int count = 3;
     int price(7);
     int total = count * price;

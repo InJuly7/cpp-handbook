@@ -33,11 +33,13 @@
 int main() {
     std::promise<std::unique_ptr<int>> producer;
     auto once = producer.get_future();
+    // share 转交共享状态给可复制句柄, 原 future 随即失效.
     auto shared = once.share();
     auto copy = shared;
     assert(!once.valid());
     producer.set_value(std::unique_ptr<int>(new int(9)));
     static_assert(std::is_same<decltype(shared.get()), const std::unique_ptr<int>&>::value, "shared result reference");
+    // shared_future::get 返回共享结果的 const 引用, 多个句柄可重复读取同一结果.
     const auto& first = shared.get();
     const auto& second = copy.get();
     assert(*first == 9 && *second == 9 && first.get() == second.get());

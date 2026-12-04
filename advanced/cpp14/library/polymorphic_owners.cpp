@@ -41,6 +41,7 @@ public:
     int value() const override { return value_; }
 };
 int main() {
+    // 容器通过基类独占指针持有派生对象, 同时保留多态调用和自动清理.
     std::vector<std::unique_ptr<Source>> objects;
     objects.push_back(std::make_unique<Constant>(3));
     objects.push_back(std::make_unique<Constant>(7));

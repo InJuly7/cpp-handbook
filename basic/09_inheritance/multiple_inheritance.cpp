@@ -48,10 +48,12 @@ int main() {
     Writer* writer = &cell;
     writer->write(7);
     assert(reader->read() == 7);
+    // 从同一 Cell 的 Reader 接口横向转换到 Writer 接口.
     Writer* sideways = dynamic_cast<Writer*>(reader);
     assert(sideways != 0);
     sideways->write(9);
     assert(reader->read() == 9);
+    // 这里已知 writer 来自 cell, 因而可以静态向下转换回 Cell*.
     Cell* complete = static_cast<Cell*>(writer);
     complete->write(11);
     assert(reader->read() == 11);

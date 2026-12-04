@@ -40,6 +40,7 @@ public:
     explicit Square(int value) : input_(value) {}
     int value() const {
         std::lock_guard<std::mutex> lock(mutex_);
+        // 同一把锁保护 ready_ 和 cached_ 的整体状态, 把首次计算限制为一次.
         if (!ready_) {
             cached_ = input_ * input_;
             ++computations_;

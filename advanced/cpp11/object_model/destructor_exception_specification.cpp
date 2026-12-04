@@ -30,6 +30,7 @@
 
 struct Plain { ~Plain() {} };
 struct Potential { ~Potential() noexcept(false) {} };
+// 成员或基类具有可能抛出的析构接口时, 隐式析构的异常说明随之改变.
 struct Member { Potential value; };
 struct Derived : Potential {};
 int main() {

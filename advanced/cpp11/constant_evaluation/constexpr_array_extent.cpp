@@ -32,6 +32,7 @@ template<class T, std::size_t N>
 constexpr std::size_t extent(T (&)[N]) noexcept { return N; }
 int main() {
     int source[] = {2, 4, 6};
+    // 只读取数组类型推导出的 N, constexpr 返回值可用作 array 的编译期长度.
     std::array<int, extent(source)> target{};
     static_assert(extent(source) == 3, "array extent");
     static_assert(noexcept(extent(source)), "query is nonthrowing");

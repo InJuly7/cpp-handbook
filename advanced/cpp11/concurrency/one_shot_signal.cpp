@@ -40,6 +40,7 @@ int main() {
         ready.get();
         value = 7;
     }, std::move(signal), std::ref(result));
+    // 发送一次就绪事件, 无需携带结果值; get 等待它成为就绪状态.
     start.set_value();
     worker.join();
     assert(result == 7);
@@ -50,6 +51,7 @@ int main() {
     }
     assert(caught);
     std::promise<void> early;
+    // 先发信号再取得 future 也可行, 就绪状态保存在共享状态中.
     early.set_value();
     auto already_ready = early.get_future();
     already_ready.get();

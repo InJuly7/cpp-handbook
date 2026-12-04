@@ -29,11 +29,13 @@
 
 int main() {
     std::ostringstream output;
+    // ostringstream 把格式化结果写入字符串, str() 取出结果.
     output << "count=" << 3;
     assert(output.str() == "count=3");
     std::istringstream input("12 3.5");
     int count = 0;
     double price = 0.0;
+    // istringstream 从已有字符串解析, 连续 >> 按目标变量类型提取值.
     input >> count >> price;
     assert(!input.fail() && count == 12 && price == 3.5);
 }

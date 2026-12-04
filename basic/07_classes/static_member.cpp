@@ -27,6 +27,7 @@
 #include <cassert>
 
 class Ticket {
+    // 静态数据成员由所有 Ticket 对象共享, number_ 则各对象独有.
     static int issued_;
     int number_;
 public:
@@ -34,6 +35,7 @@ public:
     int number() const { return number_; }
     static int issued() { return issued_; }
 };
+// 在类外定义并初始化这份共享数据.
 int Ticket::issued_ = 0;
 
 int main() {

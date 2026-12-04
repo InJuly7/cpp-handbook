@@ -29,6 +29,7 @@
 int main() {
     int value = 16;
     int steps = 0;
+    // 每次进入循环体前检查条件; 更新 value 让条件最终变为 false.
     while (value > 1) {
         value /= 2;
         ++steps;

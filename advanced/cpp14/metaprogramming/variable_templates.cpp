@@ -28,6 +28,7 @@
 #include <type_traits>
 
 template<class T>
+// 变量模板按 T 生成对应布尔常量, 调用方可直接读取而省去 ::value.
 constexpr bool is_pointer_v = std::is_pointer<T>::value;
 int main() {
     static_assert(is_pointer_v<int*>, "pointer");

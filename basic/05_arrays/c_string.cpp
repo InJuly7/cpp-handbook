@@ -30,9 +30,11 @@
 
 int main() {
     char text[] = "cat";
+    // 数组大小包含末尾 \0, strlen 只统计它之前的字符.
     assert(sizeof(text) == 4);
     assert(std::strlen(text) == 3);
     assert(text[3] == '\0');
     text[0] = 'b';
+    // strcmp 按字符内容比较, 返回 0 表示内容相等.
     assert(std::strcmp(text, "bat") == 0);
 }

@@ -33,6 +33,7 @@ struct Concrete : Interface {};
 int main() {
     static_assert(!std::is_polymorphic<Plain>::value, "ordinary class");
     static_assert(std::is_polymorphic<Interface>::value, "virtual interface");
+    // 继承的虚函数也赋予多态性质, 虚析构性质可由另一项萃取单独查询.
     static_assert(std::is_polymorphic<Concrete>::value, "inherited virtual interface");
     static_assert(std::has_virtual_destructor<Concrete>::value, "virtual destructor");
 }

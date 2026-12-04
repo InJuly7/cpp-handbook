@@ -32,6 +32,7 @@ int main() {
     std::pair<int, char> first = std::make_pair(1, 'b');
     std::pair<int, char> second = std::make_pair(2, 'a');
     assert(first.first == 1 && first.second == 'b');
+    // pair 按字典序比较: first 成员相同时, 才比较 second 成员.
     assert(first < second);
     second.first = 1;
     assert(second < first);

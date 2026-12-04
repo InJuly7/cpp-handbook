@@ -31,10 +31,12 @@ struct Point {
     int x;
     int y;
 };
+// operator+ 定义两个 Point 相加的含义, 返回逐成员相加的新值.
 Point operator+(const Point& a, const Point& b) {
     Point sum = {a.x + b.x, a.y + b.y};
     return sum;
 }
+// operator== 定义 Point 的相等条件: 两个坐标分别相等.
 bool operator==(const Point& a, const Point& b) {
     return a.x == b.x && a.y == b.y;
 }

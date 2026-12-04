@@ -34,9 +34,11 @@ struct Value {
 
 int main() {
     Value value = {3};
+    // 成员指针标识类中的成员, 使用时通过 .* 与具体对象结合.
     int Value::*member = &Value::data;
     int (Value::*method)() const = &Value::doubled;
     value.*member = 5;
     assert(value.data == 5);
+    // 成员函数指针先与对象结合, 再用 () 调用.
     assert((value.*method)() == 10);
 }

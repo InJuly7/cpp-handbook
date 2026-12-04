@@ -32,6 +32,7 @@
 int main() {
     int data[] = {2, 4, 6};
     std::vector<int> values;
+    // back_inserter 把输出赋值转换为 push_back, 复制过程中自动追加元素.
     std::copy(data, data + 3, std::back_inserter(values));
     assert(values.size() == 3 && values[2] == 6);
 }

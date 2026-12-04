@@ -29,6 +29,7 @@ int main() {
     int score = 80;
     assert(score == 80);
     assert(score != 60);
+    // && 要求两边都成立, || 要求至少一边成立, ! 取反.
     assert(score > 60 && score < 90);
     assert(score >= 80 && score <= 80);
     assert(score < 60 || score == 80);

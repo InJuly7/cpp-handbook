@@ -27,6 +27,7 @@
 #include <cassert>
 
 unsigned int factorial(unsigned int n) {
+    // 递归先处理终止条件, 否则继续计算规模更小的 factorial(n - 1).
     if (n < 2) {
         return 1;
     }

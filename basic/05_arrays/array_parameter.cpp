@@ -29,6 +29,7 @@
 #include <cassert>
 #include <cstddef>
 
+// 数组传到这里成为首元素指针, 长度通过独立参数 count 提供.
 int sum(const int* values, std::size_t count) {
     int result = 0;
     for (std::size_t i = 0; i < count; ++i) {

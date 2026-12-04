@@ -32,6 +32,7 @@
 
 int main() {
     auto owner = std::make_unique<int>(7);
+    // 初始化捕获移动接管资源; unique_ptr 成员让闭包可移动而不可拷贝.
     auto read = [owner = std::move(owner)] { return *owner; };
     static_assert(!std::is_copy_constructible<decltype(read)>::value, "unique capture");
     static_assert(std::is_move_constructible<decltype(read)>::value, "movable closure");

@@ -28,6 +28,7 @@
 #include <type_traits>
 
 template<class T>
+// C++14 可直接从 return 表达式推导 auto 返回类型, 每个模板实例分别推导.
 auto twice(T value) { return value + value; }
 int main() {
     static_assert(std::is_same<decltype(twice(3)), int>::value, "integer result");

@@ -29,11 +29,13 @@
 
 int main() {
     std::string text("one,two,three");
+    // find 返回首个匹配位置, 找不到时返回 string::npos.
     std::string::size_type comma = text.find(',');
     assert(comma == 3);
     std::string first = text.substr(0, comma);
     assert(first == "one");
     assert(text.find("four") == std::string::npos);
+    // replace 的前两个参数指定起点和替换长度; erase(1) 删除下标 1 起的后缀.
     text.replace(0, comma, "1");
     assert(text == "1,two,three");
     text.erase(1);

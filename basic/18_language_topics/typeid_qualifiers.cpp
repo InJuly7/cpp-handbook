@@ -30,6 +30,7 @@ int main() {
     int value = 3;
     const int& alias = value;
     const int* pointer = &value;
+    // typeid 的类型身份忽略引用及顶层 const/volatile, 仍保留指针所指类型的限定.
     assert(typeid(alias) == typeid(int));
     assert(typeid(const volatile int&) == typeid(int));
     assert(typeid(pointer) == typeid(const int*));

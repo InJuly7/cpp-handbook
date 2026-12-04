@@ -35,6 +35,8 @@ int main() {
     Derived object;
     const Base& view = object;
     assert(object.value() == 5);
+    // 非虚函数按表达式的静态类型选择, view 的类型为 const Base&.
     assert(view.value() == 2);
+    // 限定 Base:: 可在派生对象上显式选择被隐藏的基类函数.
     assert(object.Base::value() == 2);
 }

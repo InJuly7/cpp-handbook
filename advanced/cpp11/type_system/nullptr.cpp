@@ -35,5 +35,6 @@ int main() {
     static_assert(std::is_same<decltype(nullptr), std::nullptr_t>::value, "null type");
     assert(pointer == nullptr);
     assert(select(0) == 1);
+    // nullptr 具有专门的 nullptr_t 类型, 这里转换为指针并选择指针重载.
     assert(select(nullptr) == 2);
 }

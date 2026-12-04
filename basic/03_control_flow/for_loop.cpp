@@ -28,11 +28,13 @@
 
 int main() {
     int sum = 0;
+    // 初始化一次; 每轮先检查 i <= 5, 执行循环体后再 ++i.
     for (int i = 1; i <= 5; ++i) {
         sum += i;
     }
     assert(sum == 15);
     int pairs = 0;
+    // 每轮外层循环都完整执行内层循环, 共 2 * 3 次.
     for (int row = 0; row < 2; ++row) {
         for (int col = 0; col < 3; ++col) {
             ++pairs;

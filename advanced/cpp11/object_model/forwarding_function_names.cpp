@@ -36,9 +36,11 @@ int apply(Function function) { return function(4); }
 template<class T> int relay(T&& function) { return apply(std::forward<T>(function)); }
 int main() {
     int direct = apply(transform);
+    // 先给出目标函数指针签名, 从重载集中选出唯一函数, 再参与模板推导.
     Function selected = transform;
     int forwarded = relay(selected);
     int cast = relay(static_cast<Function>(transform));
+    // 函数模板先确定实例, 或通过 static_cast 的目标签名推导实例.
     int instantiated = relay(double_value<int>);
     int deduced_instance = relay(static_cast<Function>(double_value));
     assert(direct == 6 && forwarded == 6 && cast == 6);

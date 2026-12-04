@@ -41,6 +41,7 @@ int main() {
     decltype(auto) alias = element(names, 0);
     static_assert(std::is_same<decltype(alias), std::string&>::value, "preserved reference");
     alias = "ash";
+    // 访问器返回元素引用, 此处用 auto 及时复制成独立 string, 在临时容器析构前完成.
     auto owned = element(std::vector<std::string>{"fir"}, 0);
     assert(names[0] == "ash" && owned == "fir");
     // auto& dangling = element(std::vector<std::string>{"fir"}, 0); 临时容器随语句结束销毁.

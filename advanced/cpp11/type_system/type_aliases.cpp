@@ -30,6 +30,7 @@
 
 using Count = unsigned int;
 template<class T>
+// 别名模板把 T 传给 vector; Sequence<int> 仍是 vector<int> 本身.
 using Sequence = std::vector<T>;
 int main() {
     Sequence<int> values(3, 7);

@@ -32,12 +32,14 @@
 int main() {
     std::list<int> values(3, 2);
     int sum = 0;
+    // 迭代器遍历半开区间 [begin(), end()), const_iterator 用于只读访问.
     for (std::list<int>::const_iterator it = values.begin();
          it != values.end(); ++it) {
         sum += *it;
     }
     assert(sum == 6);
     std::list<int>::iterator it = values.begin();
+    // advance 移动迭代器, distance 计算区间跨过的元素个数.
     std::advance(it, 2);
     assert(*it == 2 && std::distance(values.begin(), it) == 2);
 }

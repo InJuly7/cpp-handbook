@@ -32,6 +32,7 @@ int main() {
     assert(std::numeric_limits<unsigned int>::min() == 0);
     assert(std::numeric_limits<int>::max() >= 32767);
     assert(std::numeric_limits<double>::min() > 0.0);
+    // epsilon 是 1 与下一个可表示浮点数的差值.
     assert(std::numeric_limits<double>::epsilon() > 0.0);
     // 浮点 min() 是最小正规正数.
 }

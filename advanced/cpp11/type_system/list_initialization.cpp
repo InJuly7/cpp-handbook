@@ -28,6 +28,7 @@
 
 struct Point { int x; int y; };
 int main() {
+    // 空花括号把 int 值初始化为 0, 非空花括号给出初值.
     int zero{};
     int count{3};
     Point point{2, 4};

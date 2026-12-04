@@ -28,6 +28,7 @@
 #include <cassert>
 
 constexpr unsigned int digit_sum(unsigned int value) {
+    // 用单个条件表达式递归, 满足 C++11 constexpr 函数体的要求.
     return value < 10u ? value : value % 10u + digit_sum(value / 10u);
 }
 int main() {

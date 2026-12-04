@@ -31,10 +31,12 @@
 int main() {
     int data[] = {1, 2, 2, 3};
     std::vector<int> values(data, data + 4);
+    // remove 将保留元素移到前部并返回逻辑尾部, 容器大小保持原值.
     std::vector<int>::iterator logical_end =
         std::remove(values.begin(), values.end(), 2);
     assert(values.size() == 4);
     assert(logical_end - values.begin() == 2);
+    // erase 再删除逻辑尾部之后的区间, 真正缩小容器.
     values.erase(logical_end, values.end());
     assert(values.size() == 2 && values[0] == 1 && values[1] == 3);
 }

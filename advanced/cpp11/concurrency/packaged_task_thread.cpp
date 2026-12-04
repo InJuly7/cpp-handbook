@@ -31,9 +31,11 @@
 #include <utility>
 
 int main() {
+    // packaged_task 把函数结果或异常写入共享状态, future 从另一端读取.
     std::packaged_task<int(int)> task([](int value) { return value * value; });
     auto result = task.get_future();
     std::thread worker(std::move(task), 6);
+    // 先处理线程句柄, 再调用可能重抛任务异常的 get.
     worker.join();
     int value = result.get();
     assert(value == 36 && !worker.joinable());

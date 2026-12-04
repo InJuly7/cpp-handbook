@@ -27,7 +27,9 @@
 
 #include <cassert>
 
+// 这里只声明名字和类型, 后面的 int total = 3 提供对象定义.
 extern int total;
+// 函数声明让前面的 main 可以调用后面才定义的函数.
 int add_to_total(int amount);
 int main() {
     assert(total == 3);

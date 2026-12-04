@@ -33,6 +33,7 @@
 
 int main() {
     std::unique_ptr<int> owner(new int(6));
+    // bind 移动保存 owner; 调用时将内部保存的对象以左值交给目标函数.
     auto read = std::bind([](const std::unique_ptr<int>& value) { return *value; }, std::move(owner));
     std::vector<int> values{2, 4};
     auto grow = std::bind([](std::vector<int>& data) {
@@ -40,6 +41,7 @@ int main() {
         return data.size();
     }, std::move(values));
     values = {9};
+    // grow 修改 bind 内部保存的 vector, 状态随同一个 bind 对象持续保留.
     auto first_size = grow();
     auto second_size = grow();
     assert(!owner && read() == 6);

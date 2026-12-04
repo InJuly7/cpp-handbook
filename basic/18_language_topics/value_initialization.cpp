@@ -32,6 +32,7 @@ struct Pair {
 };
 
 int main() {
+    // 空括号值初始化使标量为零; 这里的聚合成员也分别得到零值.
     int number = int();
     Pair pair = Pair();
     assert(number == 0);

@@ -27,6 +27,7 @@
 #include <cassert>
 #include <thread>
 
+// 每个线程各有一份 counter, 子线程从自己的初值 0 开始.
 thread_local int counter = 0;
 int main() {
     counter = 7;

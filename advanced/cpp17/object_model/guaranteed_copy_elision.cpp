@@ -35,6 +35,7 @@ public:
     Token(Token&&) = delete;
     int value() const { return value_; }
 };
+// 返回同类型纯右值时直接构造最终结果对象, C++17 保证此路径无需拷贝或移动.
 Token make_token() { return Token(7); }
 int main() {
     Token token = make_token();

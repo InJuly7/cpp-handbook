@@ -32,6 +32,7 @@
 #include <utility>
 
 int main() {
+    // multi 容器保留重复键; equal_range 给出同一键的完整半开区间.
     std::multiset<int> numbers;
     numbers.insert(2);
     numbers.insert(2);

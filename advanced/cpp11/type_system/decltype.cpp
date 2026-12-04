@@ -29,6 +29,7 @@
 int main() {
     int value = 3;
     decltype(value) copy = value;
+    // 未加括号的名字取声明类型; (value) 作为左值表达式使 decltype 产生 int&.
     decltype((value)) alias = value;
     static_assert(std::is_same<decltype(copy), int>::value, "declared type");
     static_assert(std::is_same<decltype(alias), int&>::value, "lvalue expression");

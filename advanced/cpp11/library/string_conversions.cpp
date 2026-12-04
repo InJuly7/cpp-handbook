@@ -32,6 +32,7 @@ int main() {
     std::string text = std::to_string(42);
     assert(text == "42");
     std::size_t used = 0;
+    // stoi 解析合法数字前缀, 通过 used 报告已消费的字符数.
     int value = std::stoi("123tail", &used);
     assert(value == 123 && used == 3);
     bool caught = false;

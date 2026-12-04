@@ -26,6 +26,7 @@
 #include <cassert>
 #include <type_traits>
 
+// enum class 将枚举名限定在 Color 中, 冒号后显式指定底层类型.
 enum class Color : unsigned int { red = 1, green = 2 };
 int main() {
     Color color = Color::green;

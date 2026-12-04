@@ -30,9 +30,11 @@ int main() {
     int sum = 0;
     for (int i = 0; i < 10; ++i) {
         if (i == 6) {
+            // break 结束当前循环.
             break;
         }
         if (i % 2 == 0) {
+            // continue 跳过本轮剩余语句, 接着执行循环的 ++i.
             continue;
         }
         sum += i;

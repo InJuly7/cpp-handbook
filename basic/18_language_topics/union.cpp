@@ -34,6 +34,7 @@ int main() {
     Value value;
     value.number = 7;
     assert(value.number == 7);
+    // union 成员共享存储, 写入 fraction 后它成为当前活动成员.
     value.fraction = 0.5;
     assert(value.fraction == 0.5);
     // 只读取当前活动成员.

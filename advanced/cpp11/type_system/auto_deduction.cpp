@@ -29,6 +29,7 @@
 
 int main() {
     const int source = 7;
+    // auto 按初始化表达式推导值类型, auto& 则保留所绑定对象的 const.
     auto copy = source;
     auto& alias = source;
     static_assert(std::is_same<decltype(copy), int>::value, "value type");

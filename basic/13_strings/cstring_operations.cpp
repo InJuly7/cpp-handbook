@@ -31,11 +31,13 @@
 
 int main() {
     char buffer[16] = "cat";
+    // strcat 在末尾追加, strcpy 从开头复制; 两者都要求目标容量充足.
     std::strcat(buffer, "s");
     assert(std::strcmp(buffer, "cats") == 0);
     char copy[16];
     std::strcpy(copy, buffer);
     assert(std::strlen(copy) == 4);
+    // strchr 返回首个匹配字符的地址.
     assert(std::strchr(copy, 't') == copy + 2);
     // 目标数组为终止符和全部字符预留空间.
 }

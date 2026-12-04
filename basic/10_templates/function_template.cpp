@@ -26,11 +26,14 @@
 
 #include <cassert>
 
+// T 是类型参数, 两个形参使用同一个 T.
 template<class T>
 T larger(T a, T b) { return a < b ? b : a; }
 
 int main() {
     assert(larger(2, 5) == 5);
+    // 两个 double 实参使编译器推导 T 为 double.
     assert(larger(1.5, 0.5) == 1.5);
+    // 显式指定 T 为 double, 允许 int 实参先转换为 double.
     assert(larger<double>(2, 3.5) == 3.5);
 }

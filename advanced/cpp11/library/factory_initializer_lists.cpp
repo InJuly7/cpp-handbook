@@ -30,8 +30,10 @@
 #include <vector>
 
 int main() {
+    // 普通实参以圆括号构造 vector, 因此表示 3 个值为 8 的元素.
     auto repeated = std::make_shared<std::vector<int>>(3, 8);
     auto items = {3, 8};
+    // 先给花括号序列一个 initializer_list 类型, 工厂即可推导并转发它.
     auto elements = std::make_shared<std::vector<int>>(items);
     auto allocated = std::allocate_shared<std::vector<int>>(std::allocator<std::vector<int>>{}, items);
     assert(repeated->size() == 3 && repeated->at(2) == 8);

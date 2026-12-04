@@ -30,11 +30,13 @@
 #include <string>
 
 int main() {
+    // variant 每次保存一个候选类型, 默认构造这里的首个 monostate 作为初始状态.
     std::variant<std::monostate, int, std::string> value;
     assert(std::holds_alternative<std::monostate>(value));
     value = 3;
     assert(std::get<int>(value) == 3);
     value = std::string("cat");
+    // get_if 在当前类型匹配时返回指针, 类型不匹配时返回 nullptr.
     const std::string* text = std::get_if<std::string>(&value);
     assert(text != nullptr && *text == "cat");
     assert(std::get_if<int>(&value) == nullptr);

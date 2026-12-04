@@ -39,7 +39,9 @@ class Registry {
     }
 public:
     template<class T> void add(T&& value) {
+        // 先去掉推导出的引用再分类, 让 short& 也走整数标签分支.
         using Plain = typename std::remove_reference<T>::type;
+        // 类型萃取生成标签对象选择重载, 非整数分支继续按原值类别转发.
         insert(std::forward<T>(value), std::is_integral<Plain>{});
     }
     const std::vector<std::string>& names() const { return names_; }

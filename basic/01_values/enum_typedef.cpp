@@ -27,7 +27,9 @@
 
 #include <cassert>
 
+// 后续枚举值依次加 1: green 为 2, blue 为 3.
 enum Color { red = 1, green, blue };
+// Count 是 unsigned int 的别名, 仍然是同一种类型.
 typedef unsigned int Count;
 
 int main() {

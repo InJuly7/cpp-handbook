@@ -27,8 +27,10 @@
 #include <cassert>
 
 template<class... T>
+// 二元折叠以 0 开头, 空参数包也得到 0.
 constexpr int sum(T... values) { return (0 + ... + values); }
 template<class... T>
+// && 的一元折叠具有空包单位元 true.
 constexpr bool all(T... values) { return (values && ...); }
 int main() {
     static_assert(sum() == 0, "empty sum");

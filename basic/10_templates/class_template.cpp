@@ -27,6 +27,7 @@
 #include <cassert>
 #include <string>
 
+// T 作为成员和接口的类型参数, 在实例化 Box 时确定.
 template<class T>
 class Box {
     T value_;
@@ -36,6 +37,7 @@ public:
 };
 
 int main() {
+    // Box<int> 和 Box<std::string> 是同一模板生成的两种不同类型.
     Box<int> number(7);
     Box<std::string> text("cat");
     assert(number.get() == 7 && text.get() == "cat");

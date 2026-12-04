@@ -30,6 +30,7 @@
 int main() {
     int values[] = {2, 4, 6};
     int* begin = values;
+    // 指针加 3 跨过 3 个元素, 得到尾后位置; [begin, end) 包含整个数组.
     int* end = values + 3;
     assert(end - begin == 3);
     assert(*(begin + 1) == 4);

@@ -32,6 +32,7 @@ class Guard {
     int& trace_;
 public:
     Guard(int id, int& trace) : id_(id), trace_(trace) {}
+    // 离开作用域时调用析构函数; 后构造的 second 先析构, 轨迹为 21.
     ~Guard() { trace_ = trace_ * 10 + id_; }
 };
 

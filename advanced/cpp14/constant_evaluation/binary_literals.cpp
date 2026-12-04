@@ -26,6 +26,7 @@
 #include <cassert>
 
 int main() {
+    // 0b 前缀让字面量按二进制书写, 每个数字直接对应一位.
     constexpr unsigned readable = 0b0001u;
     constexpr unsigned writable = 0b0010u;
     constexpr unsigned flags = 0b0011u;

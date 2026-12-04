@@ -38,6 +38,7 @@ int main() {
     auto count = values.size();
     static_assert(std::is_same<decltype(count), std::vector<int>::size_type>::value, "size type");
     std::unordered_map<std::string, int> scores{{"red", 2}};
+    // auto& 保留容器元素真实的 pair<const string, int>& 类型, 直接修改映射值.
     for (auto& entry : scores) {
         static_assert(std::is_same<decltype(entry), std::pair<const std::string, int>&>::value, "native element");
         entry.second += 3;

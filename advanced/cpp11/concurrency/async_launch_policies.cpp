@@ -38,9 +38,11 @@ int main() {
         ++local_count;
         return std::this_thread::get_id() == caller;
     });
+    // 计时等待只能观察到 deferred 状态, 真正执行由后面的 get 触发.
     auto status = deferred.wait_for(std::chrono::seconds(0));
     assert(status == std::future_status::deferred && local_count == 5);
     bool same_thread = deferred.get();
+    // async 策略使用其他线程, 因而 local_count 取该线程独立的初始值.
     auto asynchronous = std::async(std::launch::async, [caller] {
         ++local_count;
         return std::this_thread::get_id() != caller && local_count == 1;

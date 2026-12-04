@@ -30,6 +30,7 @@
 int main() {
     int data[] = {1, 2, 3};
     std::valarray<int> values(data, 3);
+    // valarray 的标量乘法作用于每个元素, sum() 再汇总所有元素.
     std::valarray<int> doubled = values * 2;
     assert(doubled[0] == 2 && doubled[2] == 6);
     assert(doubled.sum() == 12);

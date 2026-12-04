@@ -42,6 +42,7 @@ public:
 };
 void run(bool interrupt, std::atomic<int>& completed) {
     std::promise<void> signal;
+    // 每个任务保存 shared_future 副本, 一次 set_value 同时放行所有等待方.
     auto ready = signal.get_future().share();
     std::vector<std::future<void>> tasks;
     tasks.reserve(2);

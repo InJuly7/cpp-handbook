@@ -31,8 +31,10 @@
 
 int main() {
     std::unique_ptr<int> owner(new int(3));
+    // 移动转交独占所有权, 原 unique_ptr 变为空.
     std::unique_ptr<int> next(std::move(owner));
     assert(!owner && *next == 3);
+    // reset 先接管新指针并释放原资源; release 交出指针但保留资源供调用者接管.
     next.reset(new int(7));
     assert(*next == 7);
     int* raw = next.release();

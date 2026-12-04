@@ -29,10 +29,13 @@
 int main() {
     const unsigned int readable = 1u << 0;
     const unsigned int writable = 1u << 1;
+    // | 合并标志, & 检查标志; 每个标志占一个不同的位.
     unsigned int flags = readable | writable;
     assert((flags & readable) != 0);
+    // ~ 取反后再按位与, 只清除 writable 位.
     flags &= ~writable;
     assert(flags == readable);
+    // ^ 翻转指定的位; 右移一位在此相当于除以 2.
     flags ^= readable;
     assert(flags == 0);
     assert((8u >> 1) == 4u);

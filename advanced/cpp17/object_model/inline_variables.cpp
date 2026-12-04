@@ -27,6 +27,7 @@
 #include <cassert>
 
 inline constexpr int step = 2;
+// inline static 数据成员可在类内直接定义并初始化.
 struct Counter { inline static int total = 0; };
 int main() {
     Counter first;

@@ -39,6 +39,7 @@ int main() {
     try {
         Guard guard(released);
         throw 7;
+    // 到达 catch 前会展开栈并析构 guard, 所以 released 已变为 true.
     } catch (int code) {
         caught = code == 7;
     }

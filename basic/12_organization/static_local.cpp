@@ -28,6 +28,7 @@
 #include <cassert>
 
 int next_number() {
+    // 局部静态对象只初始化一次, 离开函数后仍保存状态供下次调用.
     static int number = 0;
     return ++number;
 }

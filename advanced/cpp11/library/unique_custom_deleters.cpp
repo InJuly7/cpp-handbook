@@ -39,6 +39,7 @@ int main() {
     int deleted = 0;
     bool caught = false;
     try {
+        // 删除器类型写进 unique_ptr 类型中, 其状态随拥有者保存并用于析构清理.
         std::unique_ptr<int, CountDelete> owner(new int(7), CountDelete{&deleted});
         assert(*owner == 7);
         throw std::runtime_error("stop");

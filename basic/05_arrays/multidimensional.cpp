@@ -26,6 +26,7 @@
 #include <cassert>
 
 int main() {
+    // grid 含 2 行, 每行 3 个 int; 两层下标依次选择行和列.
     int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
     int sum = 0;
     for (int row = 0; row < 2; ++row) {
