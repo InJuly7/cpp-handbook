@@ -1,6 +1,6 @@
 # 对象生命周期与资源管理
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 构造, 析构, new, delete, RAII
 

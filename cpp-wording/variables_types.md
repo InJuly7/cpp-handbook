@@ -1,6 +1,6 @@
 # 变量命名与基本类型
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 变量名, 类型, 对象, 值
 

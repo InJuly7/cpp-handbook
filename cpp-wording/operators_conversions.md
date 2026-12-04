@@ -1,6 +1,6 @@
 # 运算符与类型转换
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 算术, 比较, 逻辑, 条件运算
 

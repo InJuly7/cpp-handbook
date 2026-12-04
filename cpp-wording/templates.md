@@ -1,6 +1,6 @@
 # 模板与模板实参
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 函数模板, 类型形参, 推导, 实例化
 

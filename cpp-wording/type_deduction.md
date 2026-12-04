@@ -1,6 +1,6 @@
 # 类型推导, 枚举与类型查询
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## auto, decltype, decltype(auto)
 

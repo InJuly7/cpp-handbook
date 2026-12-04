@@ -1,6 +1,6 @@
 # 移动语义与完美转发
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## std::move, std::forward, 转发引用, 引用折叠
 

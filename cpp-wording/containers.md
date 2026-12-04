@@ -1,6 +1,6 @@
 # 容器与元素操作
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 序列容器, 关联容器, 容器适配器
 
