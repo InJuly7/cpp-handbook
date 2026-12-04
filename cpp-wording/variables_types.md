@@ -22,14 +22,13 @@ int variable_2 = variable_1 + 1;
 int variable_1 = 3;
 // short: 短整型, short 类型; short 与 short int 是同一类型.
 short variable_2 = 2;
-// long: 长整型, long 类型; 不保证比 int 占用更多字节.
+// 定义 long 类型的变量 variable_3, 用长整型字面量 100L 初始化它.
 long variable_3 = 100L;
 // long long: 长长整型, long long 类型. C++11 起.
 long long variable_4 = 1000LL;
 // unsigned int: 无符号整型, unsigned int 类型.
 unsigned int variable_5 = 3u;
 // signed char: 有符号字符类型; unsigned char: 无符号字符类型.
-// char, signed char, unsigned char 是三个不同类型.
 signed char variable_6 = 3;
 unsigned char variable_7 = 3u;
 
@@ -38,7 +37,6 @@ float variable_8 = 0.5f;
 // double: 浮点类型, 双精度浮点类型, double 类型.
 double variable_9 = 0.5;
 // long double: 扩展精度浮点类型, long double 类型.
-// 不保证比 double 精度更高; 这些名称也不保证固定字节数.
 long double variable_10 = 0.5L;
 
 // char: 字符类型, char 类型.
@@ -50,7 +48,7 @@ bool variable_12 = true;
 ## 字面量, 后缀, 转义字符
 
 ```cpp
-// 十进制, 十六进制, 八进制整数字面量, 都表示整数 16.
+// 用十进制, 十六进制, 八进制整数字面量分别初始化三个 int 变量.
 int variable_1 = 16;
 int variable_2 = 0x10;
 int variable_3 = 020;

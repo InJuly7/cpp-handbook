@@ -5,34 +5,35 @@
 ## 标准属性: deprecated, maybe_unused, nodiscard
 
 ```cpp
-// deprecated 标记不推荐继续使用的接口, 可附迁移提示. C++14 起.
+// 声明函数 function_1, 添加 deprecated 属性, 消息为 "use current".
 [[deprecated("use current")]] int function_1();
-// maybe_unused 表示可能有意不使用该实体. C++17 起.
+// 定义 int 变量 variable, 添加 maybe_unused 属性.
 [[maybe_unused]] int variable = 0;
-// nodiscard 提醒调用者处理返回值. C++17 起.
+// 定义函数 function_2, 添加 nodiscard 属性.
 [[nodiscard]] int function_2() { return 0; }
 ```
 
 ## union, 位域, 成员指针, 对象表示
 
 ```cpp
-// 联合体成员共享存储; 这里只读取当前活动成员.
+// 定义联合体 Type_1, 声明 int 成员 member_1 和 double 成员 member_2.
 union Type_1 { int member_1; double member_2; };
 Type_1 object_1;
 object_1.member_1 = 3;
-// 位域指定字段位数, 不据此断言平台存储布局.
+// 定义结构体 Type_2, 声明宽度为 1 位的 unsigned int 位域 member_3.
 struct Type_2 { unsigned int member_3 : 1; };
 struct Type_3 { int member_4; int member_5; };
-// 数据成员指针指明 Type_3 中的哪个 int 成员, 不指向某个具体对象.
+// 定义指向 Type_3 的 int 数据成员的成员指针 pointer_1, 用 &Type_3::member_4 初始化它.
 int Type_3::* pointer_1 = &Type_3::member_4;
 Type_3 object_2 = {1, 2};
-// .* 将成员指针应用到对象; 指针形式使用 ->*.
+// 用 .* 将成员指针 pointer_1 应用于 object_2, 将 3 赋给所指定的成员.
 object_2.*pointer_1 = 3;
-// 以 unsigned char 缓冲区保存可平凡复制对象的对象表示.
+// 定义 unsigned char 数组 array; 调用 memcpy, 将 object_2 的对象表示复制到 array.
 unsigned char array[sizeof(object_2)];
 std::memcpy(array, &object_2, sizeof(object_2));
-// const_cast 移除访问路径上的 const; 只有原对象可变时才可通过结果修改.
+// 定义指向 const int 的 pointer_2; 用 const_cast 转换为 int* 以初始化 pointer_3.
 const int* pointer_2 = &object_2.member_4;
 int* pointer_3 = const_cast<int*>(pointer_2);
+// 解引用 pointer_3, 将 5 赋给所指对象.
 *pointer_3 = 5;
 ```

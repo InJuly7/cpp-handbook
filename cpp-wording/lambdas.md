@@ -5,18 +5,18 @@
 ## 捕获列表, 值捕获, 引用捕获, mutable
 
 ```cpp
-// 定义外部变量 variable, 用于对照值捕获和引用捕获.
+// 定义 int 变量 variable, 用 3 初始化它.
 int variable = 3;
-// Lambda 表达式创建闭包对象; [] 是捕获列表. C++11 起.
-// 按值捕获 variable, 闭包保存独立副本; mutable 允许修改该副本.
+// 用 Lambda 表达式初始化闭包对象 object_1; [variable] 是捕获列表.
+// 按值捕获 variable, 用 mutable 修饰 Lambda, 函数体返回 ++variable.
 auto object_1 = [variable]() mutable { return ++variable; };
-// 按引用捕获 variable, 修改的是外部对象; 调用时须保证外部对象仍存活.
+// 用按引用捕获 variable 的 Lambda 表达式初始化 object_2.
 auto object_2 = [&variable] { ++variable; };
-// 空捕获列表: 不捕获局部变量; 静态存储期对象可以通过名字访问.
+// 用空捕获列表的 Lambda 表达式初始化 object_3, 函数体返回 3.
 auto object_3 = [] { return 3; };
-// 泛型 Lambda 的 auto 形参由调用实参推导. C++14 起.
+// 用泛型 Lambda 初始化 object_4, 形参 parameter 用 auto 声明.
 auto object_4 = [](auto parameter) { return parameter + parameter; };
-// 初始化捕获: 用表达式初始化闭包中保存的状态. C++14 起.
+// 用带初始化捕获的 Lambda 初始化 object_5, 以 make_unique<int>(3) 初始化捕获名 capture.
 auto object_5 = [capture = std::make_unique<int>(3)] { return *capture; };
 ```
 
@@ -25,14 +25,14 @@ auto object_5 = [capture = std::make_unique<int>(3)] { return *capture; };
 ```cpp
 // 定义函数对象类型 Type, 为对象提供调用接口.
 struct Type {
-    // 重载函数调用运算符, 使类对象可以像函数一样调用, 称函数对象或仿函数.
+    // 定义 const 函数调用运算符 operator(), 形参和返回类型均为 int.
     int operator()(int parameter) const { return parameter * 2; }
 };
 // std::function 包装可调用对象; 模板实参 int(int) 描述调用签名. C++11 起.
 std::function<int(int)> object_1 = Type();
-// bind 绑定实参, _1 表示将来调用时的第一个实参. C++11 起.
+// 调用 std::bind, 将 3 和占位符 _1 绑定到 std::plus<int> 函数对象.
 auto object_2 = std::bind(std::plus<int>(), 3, std::placeholders::_1);
 int variable = 1;
-// std::ref 创建引用包装器, 使 bind 保存引用语义, 而非普通值副本.
+// 调用 std::bind, 用 std::ref(variable) 引用包装器作为绑定实参.
 auto object_3 = std::bind([](int& parameter) { ++parameter; }, std::ref(variable));
 ```

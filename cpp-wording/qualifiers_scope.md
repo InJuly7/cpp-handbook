@@ -5,13 +5,12 @@
 ## const 与 volatile
 
 ```cpp
-// variable_1 是 const int 对象, 常称整型常量; 初始化后不能修改.
+// 定义 const int 对象 variable_1, 用 3 初始化它.
 const int variable_1 = 3;
-// variable_2 是 volatile 限定的 int 对象; 通过 volatile 左值访问它.
-// volatile 不提供线程同步, 不能代替原子操作或锁.
+// 定义 volatile int 对象 variable_2, 用 0 初始化它.
 volatile int variable_2 = 0;
 variable_2 = 1;
-// 读取 variable_2 的值, 保存为独立的普通 int 值.
+// 用 volatile int 对象 variable_2 的值初始化 int 变量 variable_3.
 int variable_3 = variable_2;
 ```
 
@@ -21,24 +20,23 @@ int variable_3 = variable_2;
 // 定义外层块中的局部变量 variable.
 int variable = 1;
 {
-    // 内层同名变量遮蔽外层 variable; 这里使用名字 variable 会找到内层变量.
+    // 在内层块中定义同名 int 变量 variable, 遮蔽外层名字 variable.
     int variable = 2;
     variable = 3;
 }
-// 已离开内层作用域, 此处访问外层 variable.
+// 将 4 赋给外层变量 variable.
 variable = 4;
 ```
 
 ## static 与 thread_local
 
 ```cpp
-// 定义函数 function, 每次调用产生下一个编号.
+// 定义无形参且返回 int 的函数 function.
 int function() {
-    // 局部静态变量: 名字有块作用域, 对象有静态存储期.
-    // 状态跨函数调用保留; 不是每次调用都重新初始化.
+    // 定义局部静态 int 变量 variable_1, 用 0 初始化它.
     static int variable_1 = 0;
     return ++variable_1;
 }
-// 线程局部变量, 每个线程各自拥有一份对象. C++11 起.
+// 定义 thread_local int 变量 variable_2, 用 0 初始化它.
 thread_local int variable_2 = 0;
 ```

@@ -5,23 +5,23 @@
 ## if, else if, else, switch
 
 ```cpp
-// 定义分数 variable_1, 根据它的值选择分支.
+// 定义 int 变量 variable_1, 用 75 初始化它.
 int variable_1 = 75;
 int variable_2 = 0;
-// 条件为 true 时执行对应分支; else if 继续判断其他条件.
+// if 判断 variable_1 是否大于等于 90; else if 判断是否大于等于 60.
 if (variable_1 >= 90) {
     variable_2 = 3;
 } else if (variable_1 >= 60) {
     variable_2 = 2;
 } else {
-    // 前面的条件都不满足时执行 else 分支.
+    // else 子句: 将 1 赋给 variable_2.
     variable_2 = 1;
 }
-// 根据 variable_2 的值选择 case; break 退出 switch.
+// 用 variable_2 作为 switch 条件, 写出 case 3, case 2 和 default 标签.
 switch (variable_2) {
     case 3: variable_1 = 100; break;
     case 2: variable_1 = 60; break;
-    // 没有匹配的 case 时执行 default 分支.
+    // default 标签后的语句: 将 0 赋给 variable_1, 再执行 break.
     default: variable_1 = 0; break;
 }
 ```
@@ -29,33 +29,34 @@ switch (variable_2) {
 ## for, while, do while, break, continue
 
 ```cpp
-// 定义累加变量 variable_1, 用于保存循环中的累计结果.
+// 定义 int 变量 variable_1, 用 0 初始化它.
 int variable_1 = 0;
-// variable_2 是循环变量: 先初始化, 每轮判断条件, 循环体执行后再递增.
+// for 语句: 初始化 variable_2 为 0, 条件是 variable_2 < 5, 迭代表达式是 ++variable_2.
 for (int variable_2 = 0; variable_2 < 5; ++variable_2) {
-    // 跳过本轮剩余循环体, 接着执行 for 的递增表达式.
+    // 当 variable_2 等于 1 时, 执行 continue 语句, 继续下一轮循环.
     if (variable_2 == 1) { continue; }
-    // 退出最近一层循环.
+    // 当 variable_2 等于 4 时, 执行 break 语句, 跳出循环.
     if (variable_2 == 4) { break; }
     // 累加当前 variable_2 的值.
     variable_1 += variable_2;
 }
-// while 先判断条件, 条件为 true 时执行循环体.
+// while 循环的条件是 variable_1 < 10, 循环体对 variable_1 作前置自增.
 while (variable_1 < 10) { ++variable_1; }
-// do while 先执行循环体再判断条件, 至少执行一次.
+// do-while 循环体对 variable_1 作前置自减, 条件是 variable_1 > 5.
 do { --variable_1; } while (variable_1 > 5);
 ```
 
-## 范围 for: 按值, 按引用, 只读遍历
+## 范围 for: 值声明, 引用声明, const 引用声明
 
 ```cpp
-// 列表初始化 vector 对象 container, 保存三个 int 元素.
+// 定义 vector<int> 对象 container, 用 {1, 2, 3} 直接列表初始化它.
 std::vector<int> container{1, 2, 3};
-// 按值遍历: variable_1 是当前 int 元素的副本. C++11 起.
+// 范围 for 语句, 用 auto 声明值变量 variable_1 遍历 container.
 for (auto variable_1 : container) { variable_1 += 1; }
-// 按引用遍历: variable_1 绑定到当前元素, 修改它会修改容器元素.
+// 范围 for 语句, 用 auto& 声明左值引用 variable_1, 绑定到当前元素.
 for (auto& variable_1 : container) { variable_1 += 1; }
-// 按 const 引用遍历: 直接读取元素, 不通过 variable_1 修改它.
+// 定义 int 变量 variable_2, 用 0 初始化它.
 int variable_2 = 0;
+// 范围 for 语句, 用 const auto& 声明左值引用 variable_1, 绑定到当前元素.
 for (const auto& variable_1 : container) { variable_2 += variable_1; }
 ```

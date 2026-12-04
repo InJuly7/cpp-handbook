@@ -5,39 +5,40 @@
 ## 迭代器, 尾后位置, 查找与排序
 
 ```cpp
-// 列表初始化 vector, 用迭代器指定算法操作的区间.
+// 定义 vector<int> 对象 container, 用 {3, 1, 2} 直接列表初始化它.
 std::vector<int> container{3, 1, 2};
-// begin 指向首元素, end 表示尾后位置; [begin, end) 是半开区间.
-// sort 对整个区间升序排序.
+// 以 container.begin() 和 container.end() 作为表示半开区间的两个实参.
+// 调用 std::sort 对这个区间进行排序.
 std::sort(container.begin(), container.end());
-// find 返回首个匹配元素的迭代器; 未找到时返回 end.
+// 调用 std::find 查找值 2, 用返回值初始化迭代器 iterator_1.
 auto iterator_1 = std::find(container.begin(), container.end(), 2);
-// cbegin 取得只读迭代器, 不能通过它修改元素. C++11 起.
+// 调用 container.cbegin(), 初始化 const_iterator 类型的迭代器 iterator_2.
 auto iterator_2 = container.cbegin();
-// 反向迭代器从最后一个元素开始遍历.
+// 调用 container.rbegin(), 初始化反向迭代器 iterator_3.
 auto iterator_3 = container.rbegin();
-// lower_bound 查找第一个不小于给定值的位置, 这里使用已排序区间.
+// 对指定区间调用 std::lower_bound 查找值 2 的下界, 用返回值初始化 iterator_4.
 auto iterator_4 = std::lower_bound(container.begin(), container.end(), 2);
 ```
 
-## 逻辑删除, 物理删除, 输出迭代器与谓词
+## remove, erase, unique, 输出迭代器与谓词
 
 ```cpp
-// 定义含有重复值的序列, 用于对照逻辑尾部与容器大小.
+// 定义 vector<int> 对象 container_1, 用 {1, 2, 1, 3} 直接列表初始化它.
 std::vector<int> container_1{1, 2, 1, 3};
-// remove 将保留元素移到前部, 返回新的逻辑尾部, 不改变容器大小.
+// 对指定区间调用 std::remove 移除值 1, 用返回的逻辑尾迭代器初始化 iterator.
 auto iterator = std::remove(container_1.begin(), container_1.end(), 1);
-// erase 删除逻辑尾部之后的元素, 真正缩小容器.
+// 调用 container_1.erase, 删除半开区间 [iterator, container_1.end()) 中的元素.
 container_1.erase(iterator, container_1.end());
-// unique 压缩相邻重复元素, 不会自动消除所有非相邻重复值.
+// 对指定区间调用 std::unique 去除相邻重复值, 将返回的逻辑尾迭代器赋给 iterator.
 iterator = std::unique(container_1.begin(), container_1.end());
 container_1.erase(iterator, container_1.end());
 std::vector<int> container_2;
-// back_inserter 是插入迭代器, 将算法的写入转换为尾部插入.
+// 调用 std::copy, 将源区间复制到由 std::back_inserter(container_2) 指定的插入位置.
 std::copy(container_1.begin(), container_1.end(), std::back_inserter(container_2));
-// 谓词返回可作布尔条件的结果, 用于筛选元素.
+// 用判断 parameter 是否为偶数的 Lambda 谓词初始化 object.
 auto object = [](int parameter) { return parameter % 2 == 0; };
-// count_if 统计满足谓词的元素数; accumulate 按初值累加.
+// 调用 count_if, 传入区间和谓词 object, 用返回值初始化 variable_1.
 auto variable_1 = std::count_if(container_1.begin(), container_1.end(), object);
+// 调用 accumulate, 传入区间和初值 0, 用返回值初始化 variable_2.
 int variable_2 = std::accumulate(container_1.begin(), container_1.end(), 0);
 ```

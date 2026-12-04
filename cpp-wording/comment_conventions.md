@@ -1,18 +1,46 @@
-# 注释句式与用词约定
+# 代码读法与注释句式
 
 [返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
 
+## 声明, 定义, 初始化与赋值
+
 ```cpp
-// 介绍身份: 名称 是 具体类型 的对象 / 左值引用 / 指针.
+// 声明 int 类型的变量 variable_1.
+extern int variable_1;
+// 定义 int 类型的变量 variable_2, 对它进行默认初始化.
+int variable_2;
+// 定义 int 类型的变量 variable_3, 用 3 对它进行复制初始化.
+int variable_3 = 3;
+// 将 5 赋给 variable_3.
+variable_3 = 5;
+```
+
+## 类型, 绑定与指向
+
+```cpp
+// 定义 int 类型的变量 variable, 用 3 初始化它.
 int variable = 3;
-// 描述关系: 引用名 绑定到 对象名; 指针名 指向 对象名.
+// 定义 int 左值引用 reference_1, 绑定到 variable.
 int& reference_1 = variable;
-// 描述效果: 通过 名称 执行 操作, 会修改 具体对象.
-reference_1 = 5;
-// 描述限制: 不能通过 名称 修改 所绑定 / 所指向的对象.
+// 定义 const int 左值引用 reference_2, 绑定到 variable.
 const int& reference_2 = variable;
-// 同一概念可使用多种准确说法; 需要消除歧义时写完整类型和对象名.
-// 函数定义处说明通用关系, 调用处说明具体实参, 同名时写清"形参"和"调用方".
-// 先修知识直接使用; 注释只解释当前重点, 不逐行翻译代码.
-// 中文文字配合半角标点; 初始化与赋值, 绑定与指向分别表述.
+// 定义指向 int 的指针 pointer, 用 variable 的地址初始化它.
+int* pointer = &variable;
+// 解引用 pointer, 将 7 赋给所指对象.
+*pointer = 7;
+```
+
+## 函数定义与调用
+
+```cpp
+// 定义函数 function, 形参 parameter 是 int 左值引用, 返回类型为 void.
+void function(int& parameter) {
+    // 将 7 赋给 parameter 所绑定的对象.
+    parameter = 7;
+}
+int main() {
+    int variable = 3;
+    // 调用 function, 传入实参 variable; 形参 parameter 绑定到 variable.
+    function(variable);
+}
 ```

@@ -5,60 +5,60 @@
 ## 构造, 析构, new, delete, RAII
 
 ```cpp
-// 定义资源所有者 Type, 将资源释放绑定到对象析构.
+// 定义采用 RAII 方式管理动态 int 对象的结构体 Type.
 struct Type {
     int* member;
-    // 构造时分配并初始化资源, 对象开始管理这份资源.
+    // 定义默认构造函数, 用 new int(3) 初始化指针数据成员 member.
     Type() : member(new int(3)) {}
-    // 析构时释放资源; 这种将资源管理绑定到对象生命周期的方式称 RAII.
+    // 定义析构函数, 对 member 使用 delete 表达式.
     ~Type() { delete member; }
-    // 禁止拷贝资源所有者, 避免两个对象重复释放同一资源. C++11 起.
+    // 将拷贝构造函数和拷贝赋值运算符定义为删除的函数.
     Type(const Type&) = delete;
     Type& operator=(const Type&) = delete;
 };
-// 离开作用域时自动对象析构, 不需要手动调用析构函数.
+// 定义函数 function, 在函数体中默认初始化局部 Type 对象 object.
 void function() { Type object; }
 ```
 
 ## 动态数组与存储释放
 
 ```cpp
-// new[] 分配动态数组, 此处值初始化各元素为 0.
+// 用 new[] 创建含 3 个 int 元素的动态数组, 对元素进行值初始化, 用所得指针初始化 pointer.
 int* pointer = new int[3]();
 // 通过下标修改动态数组中的元素.
 pointer[0] = 7;
-// delete[] 销毁数组元素并释放存储; 与 new[] 配对.
+// 对 pointer 使用数组 delete 表达式, 销毁动态数组并释放存储.
 delete[] pointer;
-// 指针置空; 释放存储不会自动把所有指向该存储的指针置空.
+// 将空指针字面量 nullptr 赋给 pointer.
 pointer = nullptr;
 ```
 
 ## 拷贝构造, 拷贝赋值, 移动构造
 
 ```cpp
-// 定义原字符串对象 object_1, 后面分别进行构造和赋值.
+// 定义 std::string 对象 object_1, 用 "cat" 复制初始化它.
 std::string object_1 = "cat";
-// 用已有对象拷贝构造新对象 object_2, 两个字符串对象可独立修改.
+// 用 object_1 拷贝构造 std::string 对象 object_2.
 std::string object_2(object_1);
 std::string object_3;
 // 拷贝赋值: 将值赋给已经存在的对象 object_3.
 object_3 = object_1;
-// 移动构造: 用右值表达式初始化新对象, 所选构造函数完成移动. C++11 起.
+// 用 std::move(object_1) 移动构造 std::string 对象 object_4.
 std::string object_4(std::move(object_1));
-// 移后字符串仍有效, 具体内容不作假定; 此处重新赋值后继续使用.
+// 将字符串字面量 "new" 赋给 object_1.
 object_1 = "new";
 ```
 
 ## 分配存储, 构造对象, 销毁对象
 
 ```cpp
-// C++98 的 allocator 接口: 分配存储与构造对象是不同操作.
+// 定义 std::allocator<int> 对象 object; 本段使用其 C++98 接口.
 std::allocator<int> object;
-// 分配可容纳一个 int 的原始存储, 此时还未构造 int 对象.
+// 调用 allocate(1) 分配存储, 用返回值初始化 int 指针 pointer.
 int* pointer = object.allocate(1);
 // 在已分配的存储中构造对象.
 object.construct(pointer, 3);
-// 销毁对象, 再释放存储; 不把 destroy 与 deallocate 混称为同一步.
+// 调用 destroy 销毁所指对象, 再调用 deallocate 释放存储.
 object.destroy(pointer);
 object.deallocate(pointer, 1);
 ```

@@ -45,7 +45,7 @@ struct Type {
     int member;
     int function() const { return member; }
 };
-// 类类型对象用 object; 普通变量也是对象, 此处按叙述重点选择名称.
+// 类类型对象统一命名为 object.
 Type object = {3};
 // 容器用 container, 迭代器用 iterator.
 std::vector<int> container{1, 2, 3};
@@ -77,7 +77,7 @@ auto object = [capture = 3] { return capture; };
 
 ```cpp
 // 形参 parameter 是 int 类型的左值引用, 调用时绑定到实参对象.
-// 通过 parameter 赋值会修改调用方的对象.
+// 函数体将 7 赋给 parameter 所绑定的对象.
 void function(int& parameter) { parameter = 7; }
 
 int main() {

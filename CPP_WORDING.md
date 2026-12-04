@@ -1,4 +1,6 @@
-# C++ 常用说法与注释叙述规范
+# C++ 代码读法与常用术语
+
+这里回答"给出一段 C++ 代码, 应当怎样准确地读出来". 各主题以代码和对应读法配对, 按声明, 类型, 初始化, 绑定, 调用和表达式等语法组织.
 
 [通用名称约定](cpp-wording/naming.md): `function`, `parameter`, `variable`; 同类名称有多个时从 `_1` 开始编号.
 
@@ -42,4 +44,4 @@
 - [智能指针与所有权](cpp-wording/smart_pointers.md)
 - [线程, 同步与异步结果](cpp-wording/concurrency.md)
 - [属性, 成员指针与其他语言专题](cpp-wording/attributes_language.md)
-- [注释句式与用词约定](cpp-wording/comment_conventions.md)
+- [代码读法与注释句式](cpp-wording/comment_conventions.md)

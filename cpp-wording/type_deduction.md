@@ -5,22 +5,23 @@
 ## auto, decltype, decltype(auto)
 
 ```cpp
-// 定义 const int 对象 variable_1, 用于对照不同类型推导规则.
+// 定义 const int 对象 variable_1, 用 3 初始化它.
 const int variable_1 = 3;
 // auto 按初始化表达式推导类型; 此处按值推导得到 int. C++11 起.
 auto variable_2 = variable_1;
 // auto& 保留引用关系, 此处得到 const int&.
 auto& reference_1 = variable_1;
-// 未加括号的名字使用声明类型, 此处得到 const int.
+// 用 decltype(variable_1) 声明 const int 变量 variable_3.
 decltype(variable_1) variable_3 = 3;
-// 带括号的左值表达式得到左值引用类型, 此处是 const int&.
+// 用 decltype((variable_1)) 声明 const int 左值引用 reference_2, 绑定到 variable_1.
 decltype((variable_1)) reference_2 = variable_1;
 // decltype(auto) 按 decltype 规则推导, 此处仍为 const int&. C++14 起.
 decltype(auto) reference_3 = (variable_1);
-// auto 不保证得到独立值: vector<bool> 下标可能返回代理对象.
+// 定义 vector<bool> 对象 container, 用 {true} 直接列表初始化它.
 std::vector<bool> container{true};
+// 用 auto 推导变量 variable_5 的类型, 用 container[0] 初始化它.
 auto variable_5 = container[0];
-// 显式提取 bool 值, 与后续容器修改独立.
+// 将 container[0] 显式转换为 bool, 用结果初始化 variable_4.
 bool variable_4 = static_cast<bool>(container[0]);
 ```
 
