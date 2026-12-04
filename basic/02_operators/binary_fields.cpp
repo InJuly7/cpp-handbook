@@ -38,8 +38,10 @@ Fields split(unsigned long word) {
     return result;
 }
 // 每个字段先截取所需位数, 再移到对应位置组合编码.
+// 形参 fields 是 const Fields 类型的左值引用, 只读访问所绑定的对象.
 unsigned long combine(const Fields& fields) { return ((fields.sign & 1ul) << 15) | ((fields.exponent & 0x1ful) << 10) | (fields.fraction & 0x3fful); }
 int main() {
+    // 0b1011 1100 0000 0000
     const unsigned long word = 0xbc00ul;
     Fields fields = split(word);
     assert(fields.sign == 1 && fields.exponent == 15 && fields.fraction == 0);

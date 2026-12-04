@@ -33,11 +33,14 @@ struct Point {
     int y;
 };
 // operator+ 定义两个 Point 相加的含义, 返回逐成员相加的新值.
+// 形参 a, b 都是 const Point 类型的左值引用, 绑定到参与相加的实参对象.
+// Point 由 struct 定义, 也是类类型; 不能通过这些引用修改所绑定的对象.
 Point operator+(const Point& a, const Point& b) {
     Point sum = {a.x + b.x, a.y + b.y};
     return sum;
 }
 // operator== 定义 Point 的相等条件: 两个坐标分别相等.
+// 形参 a, b 同样通过引用绑定到参与比较的 Point 对象.
 bool operator==(const Point& a, const Point& b) { return a.x == b.x && a.y == b.y; }
 
 int main() {

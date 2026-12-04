@@ -27,13 +27,18 @@
 
 #include <cassert>
 
-// int*& 绑定调用方的指针变量, 给 slot 赋值会改变调用方的指向.
+// 形参 slot 是指向 int 的指针的左值引用, 调用时绑定到实参指针对象.
+// 形参 target 是 int 类型的左值引用, 调用时绑定到实参 int 对象.
+// 给 slot 赋值会修改调用方的指针, 使它指向 target 所绑定的对象.
 void point_at(int*& slot, int& target) { slot = &target; }
 int main() {
     int first = 3;
     int second = 5;
+    // pointer 本身也是对象: 它是一个指向 int 的指针, 初始指向 first.
     int* pointer = &first;
+    // slot 绑定到指针对象 pointer, target 绑定到 int 对象 second.
     point_at(pointer, second);
+    // pointer 已改为指向 second; 解引用后赋值修改的是 second.
     *pointer = 7;
     assert(first == 3 && second == 7);
 }

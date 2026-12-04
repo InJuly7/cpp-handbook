@@ -29,6 +29,7 @@
 #include <cassert>
 #include <climits>
 
+// add_checked 返回 bool; left, right 是 int 值形参, result 是 int 左值引用形参.
 bool add_checked(int left, int right, int& result) {
     // 用边界减去 right 来预判溢出, 检查本身保持在 int 范围内.
     if (right > 0 && left > INT_MAX - right) {

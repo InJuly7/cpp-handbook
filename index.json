@@ -5270,7 +5270,7 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/binary_fields.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "basic.02_operators.bitwise",
@@ -5376,7 +5376,7 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/checked_signed_addition.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "basic.02_operators.comparison",
@@ -5687,7 +5687,7 @@
         "size() 查询长度"
       ],
       "path": "basic/04_functions/const_reference.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.04_functions.copy_before_filter",
@@ -5765,7 +5765,7 @@
         "回调参数"
       ],
       "path": "basic/04_functions/function_pointer.cpp",
-      "lines": 40
+      "lines": 48
     },
     {
       "id": "basic.04_functions.overloading",
@@ -5790,7 +5790,7 @@
         "根据 int 或 double 实参选择重载"
       ],
       "path": "basic/04_functions/overloading.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.04_functions.recursion",
@@ -5841,7 +5841,7 @@
         "引用作为对象别名"
       ],
       "path": "basic/04_functions/reference_parameters.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.04_functions.value_parameters",
@@ -5866,7 +5866,7 @@
         "返回计算结果"
       ],
       "path": "basic/04_functions/value_parameters.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.05_arrays.array",
@@ -6156,7 +6156,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "basic/06_pointers/pointer_reference.cpp",
-      "lines": 39
+      "lines": 44
     },
     {
       "id": "basic.06_pointers.pointer_to_pointer",
@@ -6309,7 +6309,7 @@
         "显式创建临时对象"
       ],
       "path": "basic/07_classes/explicit_conversion.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.07_classes.friend",
@@ -6334,7 +6334,7 @@
         "非成员函数访问私有数据"
       ],
       "path": "basic/07_classes/friend.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.07_classes.lazy_expression_value",
@@ -6387,7 +6387,7 @@
         "自定义类型的值运算"
       ],
       "path": "basic/07_classes/operator_overload.cpp",
-      "lines": 48
+      "lines": 51
     },
     {
       "id": "basic.07_classes.out_of_class_members",

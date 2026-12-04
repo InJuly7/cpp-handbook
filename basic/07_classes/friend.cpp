@@ -34,9 +34,11 @@ class Box {
     // friend 授予这个非成员函数访问 Box 私有成员的权限.
     friend int read(const Box& box);
 };
+// 形参 box 是 const Box 类型的左值引用, 绑定到实参类对象.
 int read(const Box& box) { return box.value_; }
 
 int main() {
     Box box(8);
+    // 形参 box 绑定到这里的 Box 对象 box, 不复制对象.
     assert(read(box) == 8);
 }

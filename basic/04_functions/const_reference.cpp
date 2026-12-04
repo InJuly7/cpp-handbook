@@ -28,14 +28,16 @@
 #include <cassert>
 #include <string>
 
-// const 引用只读访问原字符串, 也能绑定调用时生成的临时字符串.
+// 形参 text 是 const std::string 类型的左值引用, 不能通过它修改所绑定的对象.
 unsigned int length(const std::string& text) { return static_cast<unsigned int>(text.size()); }
 
 int main() {
     std::string text = "cat";
+    // 形参 text 绑定到实参类对象 text, 不复制字符串对象.
     unsigned int count = length(text);
     assert(count == 3 && text == "cat");
-    // 字符串字面量先转换成临时 string, 在这次调用期间保持有效.
+    // 字符串字面量先转换成临时 std::string 对象, 形参 text 绑定到该对象.
+    // 临时对象在这次调用期间保持有效.
     count = length("hello");
     assert(count == 5);
 }
