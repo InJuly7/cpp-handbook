@@ -31,6 +31,7 @@
 using Left = int&;
 using Right = int&&;
 template<class T> using Ref = T&&;
+// T 为 int& 时 T&& 折叠为 int&, T 为 int 时保留 int&&, 据此还原类别.
 template<class T> T&& forward_named(typename std::remove_reference<T>::type& value) noexcept {
     return static_cast<T&&>(value);
 }

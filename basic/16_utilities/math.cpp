@@ -30,7 +30,9 @@
 
 int main() {
     double root = std::sqrt(2.0);
+    // 浮点计算可能有舍入误差, 用差值的绝对值与容限比较.
     assert(std::fabs(root * root - 2.0) < 1e-12);
+    // floor 向负无穷方向取整, ceil 向正无穷方向取整.
     assert(std::floor(2.75) == 2.0);
     assert(std::ceil(2.25) == 3.0);
     assert(std::fabs(-3.0) == 3.0);

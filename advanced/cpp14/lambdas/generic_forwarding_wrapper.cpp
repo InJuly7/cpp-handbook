@@ -40,6 +40,7 @@ struct Category {
 };
 int main() {
     auto invoke = [](auto&& function, auto&&... args) -> decltype(auto) {
+        // 用 decltype 得到每个具名形参的声明类型, 分别转发函数对象和实参包.
         return std::forward<decltype(function)>(function)(
             std::forward<decltype(args)>(args)...);
     };
@@ -50,6 +51,7 @@ int main() {
     assert(invoke(category) == 3 && invoke(Category{}) == 4);
     auto reference = [](int& item) -> int& { return item; };
     static_assert(std::is_same<decltype(invoke(reference, value)), int&>::value, "return reference");
+    // 包装器的 decltype(auto) 保留 int& 返回结果, 因而可继续修改原 value.
     invoke(reference, value) = 9;
     assert(value == 9);
 }

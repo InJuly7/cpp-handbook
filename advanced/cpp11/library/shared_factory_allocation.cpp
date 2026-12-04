@@ -50,9 +50,11 @@ int Item::alive = 0;
 int main() {
     { std::shared_ptr<Item> direct(new Item); }
     assert(Item::allocations == 1 && Item::deallocations == 1 && Item::alive == 0);
+    // make_shared 使用自身分配路径, 因而此处类专属 operator new 的计数保持原值.
     auto owner = std::make_shared<Item>();
     std::weak_ptr<Item> weak = owner;
     assert(Item::allocations == 1 && Item::alive == 1);
+    // 弱引用保留时, 最后一个强拥有者释放仍会先析构 Item 对象.
     owner.reset();
     assert(Item::alive == 0 && weak.expired());
     weak.reset();

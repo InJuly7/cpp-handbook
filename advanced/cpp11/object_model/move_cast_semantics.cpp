@@ -41,6 +41,7 @@ struct Item {
 };
 int main() {
     Item original(7);
+    // 转换本身只改变表达式类别, 原对象值仍为 7; 后续构造才实际移动.
     auto&& cast = as_rvalue(original);
     static_assert(std::is_same<decltype(cast), Item&&>::value, "rvalue reference");
     assert(original.value == 7 && original.route == 0);
@@ -48,6 +49,7 @@ int main() {
     assert(moved.value == 7 && moved.route == 2 && original.value == 0);
     const Item fixed(9);
     static_assert(std::is_same<decltype(std::move(fixed)), const Item&&>::value, "const preserved");
+    // move 保留 const, const Item&& 无法绑定 Item&&, 因而选择 const Item& 拷贝构造.
     Item copied(std::move(fixed));
     assert(copied.value == 9 && copied.route == 1 && fixed.value == 9);
 }

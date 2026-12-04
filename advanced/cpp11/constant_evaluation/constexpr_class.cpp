@@ -37,6 +37,7 @@ public:
     constexpr int area() const { return width_ * height_; }
 };
 int main() {
+    // constexpr 构造及成员查询可连续参与常量求值, area() 的结果可作模板实参.
     constexpr Rectangle shape(2, 4);
     static_assert(shape.area() == 8, "constant member result");
     std::array<int, shape.area()> cells = {{}};

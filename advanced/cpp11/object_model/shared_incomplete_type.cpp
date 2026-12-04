@@ -44,6 +44,7 @@ int SharedState::value() const { return impl_ ? impl_->value : 0; }
 void SharedState::set(int value) { impl_->value = value; }
 int main() {
     SharedState first(3);
+    // 默认拷贝共享同一个实现对象, 因此 copy.set 也会改变 first 观察到的状态.
     SharedState copy(first);
     copy.set(7);
     assert(first.value() == 7);

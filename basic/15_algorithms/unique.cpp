@@ -29,6 +29,7 @@
 
 int main() {
     int values[] = {1, 1, 2, 2, 3};
+    // unique 压缩相邻重复项, 返回保留区间的尾后位置; 这里只检查该区间.
     int* end = std::unique(values, values + 5);
     assert(end - values == 3);
     assert(values[0] == 1 && values[1] == 2 && values[2] == 3);

@@ -33,10 +33,12 @@
 int calls = 0;
 int probe() { ++calls; return 3; }
 int main() {
+    // sizeof 查询表达式的类型大小, 这里的 probe() 保持未调用.
     std::size_t bytes = sizeof(probe());
     assert(calls == 0);
     assert(bytes == sizeof(int));
     int values[3] = {1, 2, 3};
     assert(sizeof(values) / sizeof(values[0]) == 3);
+    // 一个字节含多少位由 CHAR_BIT 给出, 与 sizeof 的字节数分开看.
     assert(sizeof(char) == 1 && CHAR_BIT >= 8);
 }

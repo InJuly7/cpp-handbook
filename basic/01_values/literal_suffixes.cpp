@@ -35,9 +35,11 @@ int kind(float) { return 4; }
 int kind(double) { return 5; }
 int kind(long double) { return 6; }
 int main() {
+    // 这里的小整数无后缀为 int; L 和 u 分别指定 long 和 unsigned int.
     assert(kind(7) == 1);
     assert(kind(7L) == 2);
     assert(kind(7u) == 3);
+    // 浮点字面量默认是 double; f 指定 float, L 指定 long double.
     assert(kind(0.5f) == 4);
     assert(kind(0.5) == 5);
     assert(kind(0.5L) == 6);

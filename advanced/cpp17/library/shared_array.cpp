@@ -36,6 +36,7 @@ struct Item {
 };
 int Item::alive = 0;
 int main() {
+    // shared_ptr 的数组特化支持下标和数组销毁, 拷贝后共享同一组元素.
     std::shared_ptr<Item[]> owner(new Item[2]);
     owner[1].value = 9;
     auto copy = owner;

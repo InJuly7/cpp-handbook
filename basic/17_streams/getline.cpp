@@ -30,6 +30,7 @@
 #include <string>
 
 int main() {
+    // getline 保留行内空格, 消耗分隔换行符而将它排除在结果之外.
     std::istringstream input("first line\nsecond line\n");
     std::string line;
     std::getline(input, line);
@@ -37,5 +38,6 @@ int main() {
     std::getline(input, line);
     assert(line == "second line");
     std::getline(input, line);
+    // 第三次读取时已无字符, 同时设置 eofbit 和 failbit.
     assert(input.eof() && input.fail());
 }

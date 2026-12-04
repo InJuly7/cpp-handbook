@@ -29,10 +29,12 @@
 
 int main() {
     std::mt19937 first(7);
+    // 相同引擎类型和种子形成相同初态, 后续相同调用产生相同序列.
     std::mt19937 second(7);
     auto first_value = first();
     auto second_value = second();
     assert(first_value == second_value);
+    // 整数分布包含两端边界, 此处范围为 [2, 5].
     std::uniform_int_distribution<int> distribution(2, 5);
     for (int i = 0; i < 20; ++i) {
         int value = distribution(first);

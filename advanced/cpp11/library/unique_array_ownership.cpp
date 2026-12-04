@@ -38,6 +38,7 @@ struct Item {
 int Item::alive = 0;
 int main() {
     {
+        // 数组特化提供下标访问, 并在释放时使用 delete[] 析构全部元素.
         std::unique_ptr<Item[]> items(new Item[3]);
         items[1].value = 7;
         auto moved = std::move(items);

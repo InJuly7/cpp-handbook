@@ -39,9 +39,11 @@ int main() {
     auto first = [&first_calls](int value) { ++first_calls; return value >= 0; };
     auto second = [&second_calls](int value) { ++second_calls; return value <= 6; };
     auto bound = std::bind(std::logical_and<>{}, std::bind(first, _1), std::bind(second, _1));
+    // 调用 logical_and 函数前两个实参都要先求值, 因而两个谓词都会执行.
     bool bound_result = bound(-1);
     assert(!bound_result && first_calls == 1 && second_calls == 1);
     first_calls = second_calls = 0;
+    // Lambda 函数体直接使用内建 &&, 左边为 false 时短路跳过右边.
     auto direct = [&first, &second](int value) { return first(value) && second(value); };
     bool direct_result = direct(-1);
     assert(!direct_result && first_calls == 1 && second_calls == 0);

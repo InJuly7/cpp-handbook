@@ -32,10 +32,12 @@
 int main() {
     auto answer = std::async([] { return 6 * 7; });
     assert(answer.valid());
+    // get 取得结果并释放此 future 的共享状态, 之后 valid() 为 false.
     int value = answer.get();
     assert(value == 42 && !answer.valid());
     auto failed = std::async([]() -> int { throw std::runtime_error("task failed"); });
     bool caught = false;
+    // 任务异常先保存在共享状态中, 调用 get 时再重抛给等待方.
     try { int ignored = failed.get(); (void)ignored; }
     catch (const std::runtime_error&) { caught = true; }
     assert(caught && !failed.valid());

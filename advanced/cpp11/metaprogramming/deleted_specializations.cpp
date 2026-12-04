@@ -29,6 +29,7 @@
 #include <utility>
 
 template<class T> bool readable(T* pointer) { return pointer != nullptr; }
+// 分别删除特定模板实参的特化, const void 与 void 对应两个独立特化.
 template<> bool readable<void>(void*) = delete;
 template<> bool readable<const void>(const void*) = delete;
 template<> bool readable<char>(char*) = delete;
@@ -36,6 +37,7 @@ template<> bool readable<const char>(const char*) = delete;
 struct Reader {
     template<class T> bool accepts(T* pointer) const { return pointer != nullptr; }
 };
+// 成员函数模板的显式特化也在命名空间作用域声明.
 template<> bool Reader::accepts<void>(void*) const = delete;
 template<class T> auto allowed(int)
     -> decltype(readable(std::declval<T*>()), std::true_type{});

@@ -36,6 +36,7 @@ struct Square : Shape {
     explicit Square(int value) : side(value) {}
     int measure() const override { return side * side; }
 };
+// auto 返回类型保留局部 Lambda 删除器的具体类型, 调用者用 auto 接收即可.
 template<class... Args> auto make_shape(int& deleted, Args&&... args) {
     auto cleanup = [&deleted](Shape* shape) noexcept { ++deleted; delete shape; };
     std::unique_ptr<Shape, decltype(cleanup)> result(nullptr, cleanup);

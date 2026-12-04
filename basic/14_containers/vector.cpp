@@ -29,12 +29,14 @@
 
 int main() {
     std::vector<int> values;
+    // push_back 在尾部追加, pop_back 移除尾部元素.
     values.push_back(2);
     values.push_back(4);
     values.push_back(6);
     assert(values.size() == 3 && values[1] == 4);
     values.pop_back();
     assert(values.back() == 4);
+    // insert 在指定位置之前插入, erase 移除指定位置的元素.
     values.insert(values.begin(), 1);
     assert(values.front() == 1 && values.size() == 3);
     values.erase(values.begin());

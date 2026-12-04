@@ -29,8 +29,10 @@
 #include <cstddef>
 
 int main() {
+    // 只给出前两个初值, 剩余元素自动补零; 下标从 0 开始.
     int values[4] = {2, 4};
     assert(values[2] == 0 && values[3] == 0);
+    // 数组总字节数除以单个元素字节数, 得到元素个数.
     const std::size_t count = sizeof(values) / sizeof(values[0]);
     int sum = 0;
     for (std::size_t i = 0; i < count; ++i) {

@@ -30,10 +30,12 @@
 
 int main() {
     std::string text("cat");
+    // += 把字符序列追加到末尾, string 自动管理长度和存储.
     text += "s";
     assert(text.size() == 4 && text[0] == 'c');
     text[0] = 'b';
     assert(text == "bats");
+    // 数量加字符的构造形式, 生成连续 3 个 x.
     std::string repeated(3, 'x');
     assert(repeated == "xxx");
     assert(!text.empty());

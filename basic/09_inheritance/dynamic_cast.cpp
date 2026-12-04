@@ -33,6 +33,7 @@ int main() {
     Derived child;
     Base parent;
     Base* base = &child;
+    // 对多态对象做运行时类型检查, 成功得到派生指针, 失败得到空指针.
     Derived* success = dynamic_cast<Derived*>(base);
     Base* other = &parent;
     Derived* failure = dynamic_cast<Derived*>(other);

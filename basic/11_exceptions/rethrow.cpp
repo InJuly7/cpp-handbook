@@ -33,6 +33,7 @@ void forward_error() {
     try {
         throw std::runtime_error("failed");
     } catch (const std::exception&) {
+        // 空操作数的 throw 重抛当前异常, 保留原来的 runtime_error 类型.
         throw;
     }
 }

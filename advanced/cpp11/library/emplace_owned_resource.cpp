@@ -57,9 +57,11 @@ int main() {
     using Pointer = std::shared_ptr<Item>;
     std::list<Pointer, FailAllocator<Pointer>> owners{FailAllocator<Pointer>(fail)};
     auto cleanup = [&deleted](Item* item) noexcept { ++deleted; delete item; };
+    // 先建立资源拥有者, 再尝试可能分配失败的容器插入.
     Pointer owner(new Item(alive), cleanup);
     fail = true;
     bool caught = false;
+    // 节点分配被主动设为失败, 此时尚未移动 owner, 资源继续由它管理.
     try { owners.emplace_back(std::move(owner)); }
     catch (const std::bad_alloc&) { caught = true; }
     assert(caught && owners.empty() && owner && alive == 1 && deleted == 0);

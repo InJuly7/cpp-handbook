@@ -33,6 +33,7 @@
 class Names {
     std::vector<std::string> values_;
 public:
+    // 左值先复制成独立形参, 函数最后一次使用形参时把它移动进容器.
     void add(std::string value) { values_.push_back(std::move(value)); }
     const std::vector<std::string>& values() const { return values_; }
 };

@@ -36,7 +36,9 @@ int main() {
     value.store(first_read + 1);
     value.store(second_read + 1);
     assert(value.load() == 1);
+    // 前面两个独立的 load/store 丢失了一次更新, 虽然各操作本身都是原子的.
     value.store(0);
+    // fetch_add 将读取, 加法和写回合成一次原子操作, 并发更新可全部保留.
     auto increment = [&value] {
         for (int i = 0; i < 1000; ++i) { value.fetch_add(1, std::memory_order_relaxed); }
     };

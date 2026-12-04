@@ -39,6 +39,7 @@ template<class T> int count(T values) { return static_cast<int>(values.size()); 
 int main() {
     // 采用 N3922 缺陷修正后的规则, 当前编译器也将其应用于 C++11.
     auto scalar{8};
+    // 这里直接列表的 auto 推导为 int, 带 = 的复制列表推导为 initializer_list<int>.
     auto list = {8};
     static_assert(std::is_same<decltype(scalar), int>::value, "direct list");
     static_assert(std::is_same<decltype(list), std::initializer_list<int>>::value, "copy list");

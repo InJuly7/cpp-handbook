@@ -36,6 +36,7 @@ struct Cleanup {
 int main() {
     int deleted = 0;
     std::unique_ptr<int, Cleanup> exclusive(new int(6), Cleanup{&deleted});
+    // 从 unique_ptr 移动接管指针和删除器, 后续由最后一个共享拥有者触发清理.
     std::shared_ptr<int> shared(std::move(exclusive));
     auto other = shared;
     assert(!exclusive && shared.use_count() == 2 && *other == 6);

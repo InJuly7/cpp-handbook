@@ -29,9 +29,11 @@
 namespace geometry {
 int area(int side) { return side * side; }
 }
+// 命名空间别名缩短限定名, geo::area 与 geometry::area 指向同一函数.
 namespace geo = geometry;
 
 int main() {
+    // using 声明把这个函数名引入当前作用域.
     using geometry::area;
     assert(area(3) == 9);
     assert(geo::area(4) == 16);

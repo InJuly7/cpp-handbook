@@ -29,6 +29,7 @@
 #include <chrono>
 
 int main() {
+    // 引入标准时长后缀, 不同单位相加时自动选择可共同表示的时长类型.
     using namespace std::chrono_literals;
     constexpr auto delay = 1h + 30s + 250ms;
     constexpr auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(delay);

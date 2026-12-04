@@ -28,6 +28,7 @@
 
 int main() {
     int values[] = {1, 2, 3};
+    // 按值遍历修改副本; int& 遍历修改元素, const int& 遍历只读访问.
     for (int value : values) { value += 1; assert(value >= 2); }
     assert(values[0] == 1);
     for (int& value : values) { value *= 2; }

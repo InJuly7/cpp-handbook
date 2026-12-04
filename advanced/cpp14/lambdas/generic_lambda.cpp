@@ -28,6 +28,7 @@
 #include <string>
 
 int main() {
+    // Lambda 的 auto 形参使 operator() 成为模板, 每种实参类型分别实例化.
     auto twice = [](const auto& value) { return value + value; };
     assert(twice(3) == 6);
     assert(twice(0.5) == 1.0);

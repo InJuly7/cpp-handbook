@@ -35,6 +35,7 @@ template<class T> int const_rvalue(const T&& value) { return value; }
 template<class T> std::size_t vector_rvalue(std::vector<T>&& values) { return values.size(); }
 template<class T> struct Sink {
     T value{};
+    // T 已由 Sink<int> 确定, 这里是普通 int&&; set 的 U 则在调用时重新推导.
     void push(T&& item) { value = std::move(item); }
     template<class U> void set(U&& item) { value = std::forward<U>(item); }
 };

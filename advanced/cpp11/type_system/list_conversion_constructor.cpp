@@ -40,6 +40,7 @@ struct Token {
 int main() {
     Token source;
     Token copy(source);
+    // 先转为数值再放入花括号, 使该调用明确选择 initializer_list 构造函数.
     Token list_copy{static_cast<float>(source)};
     Token move(std::move(source));
     Token list_move{static_cast<float>(std::move(source))};

@@ -32,6 +32,7 @@ int main() {
     std::shared_ptr<int> first = std::make_shared<int>(3);
     assert(first.use_count() == 1);
     {
+        // 拷贝后共享同一个对象; 最后一个强拥有者释放时才销毁该对象.
         std::shared_ptr<int> second = first;
         assert(first.use_count() == 2 && second.use_count() == 2);
         *second = 7;

@@ -32,6 +32,7 @@
 bool permitted(int value) { return value > 0; }
 bool permitted(char) = delete;
 bool permitted(bool) = delete;
+// 删除重载仍参与选择; float 提升为 double 比转成 int 更合适, 因而也被拒绝.
 bool permitted(double) = delete;
 template<class T> auto callable(int)
     -> decltype(permitted(std::declval<T>()), std::true_type{});

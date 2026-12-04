@@ -26,6 +26,7 @@
 #include <cassert>
 
 int main() {
+    // const 对象初始化后保持值不变; 这里的 count 也可作为数组长度.
     const int count = 3;
     int values[count] = {2, 4, 6};
     assert(values[count - 1] == 6);

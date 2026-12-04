@@ -31,12 +31,14 @@
 class Read {
     std::unique_ptr<int> value_;
 public:
+    // 把独占资源移动进成员, 函数对象自己拥有调用期间所需的数据.
     explicit Read(std::unique_ptr<int>&& value) : value_(std::move(value)) {}
     int operator()() const { return *value_; }
 };
 int main() {
     std::unique_ptr<int> owner(new int(5));
     Read read(std::move(owner));
+    // 隐式移动构造继续转移成员的所有权, 调用改用新的 moved 对象.
     Read moved(std::move(read));
     assert(!owner && moved() == 5);
 }

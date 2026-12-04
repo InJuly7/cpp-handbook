@@ -26,11 +26,13 @@
 #include <cassert>
 
 #define HANDBOOK_COUNT 3
+// 预处理阶段根据宏值选择保留的代码分支.
 #if HANDBOOK_COUNT > 2
 const int selected = 7;
 #else
 const int selected = 0;
 #endif
+// 结束这个宏的有效范围.
 #undef HANDBOOK_COUNT
 
 int main() {

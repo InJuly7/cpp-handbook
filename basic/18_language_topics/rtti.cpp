@@ -32,6 +32,7 @@ struct Derived : Base {};
 int main() {
     Derived child;
     const Base& base = child;
+    // 对多态对象的引用使用 typeid, 查询到实际对象的动态类型.
     assert(typeid(base) == typeid(Derived));
     assert(typeid(base) != typeid(Base));
 }

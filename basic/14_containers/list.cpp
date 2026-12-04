@@ -35,6 +35,7 @@ int main() {
     std::list<int> second(1, 2);
     std::list<int>::iterator position = first.begin();
     ++position;
+    // 把 second 的节点转移到 position 之前, 元素留在原节点中.
     first.splice(position, second);
     assert(second.empty() && first.size() == 3);
     position = first.begin();

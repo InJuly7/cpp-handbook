@@ -29,6 +29,7 @@
 #include <vector>
 
 int main() {
+    // 先用显式转换选择想要的类型, 再让 auto 从转换结果推导变量类型.
     auto tolerance = static_cast<float>(0.125);
     static_assert(std::is_same<decltype(tolerance), float>::value, "chosen precision");
     std::vector<int> values{10, 20, 30, 40};

@@ -33,8 +33,10 @@ int main() {
     std::atomic<int> source{4};
     static_assert(!std::is_copy_constructible<std::atomic<int>>::value, "noncopyable object");
     static_assert(!std::is_move_constructible<std::atomic<int>>::value, "nonmovable object");
+    // load 得到普通 int 快照, 与原 atomic 对象分别保存状态.
     auto snapshot = source.load();
     static_assert(std::is_same<decltype(snapshot), int>::value, "plain value");
+    // 用普通值构造独立 atomic, 后续修改 source 保留 target 的原值.
     std::atomic<int> target(snapshot);
     source.store(9);
     assert(snapshot == 4 && target.load() == 4);

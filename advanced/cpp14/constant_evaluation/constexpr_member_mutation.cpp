@@ -31,6 +31,7 @@ class Accumulator {
     int total_;
 public:
     constexpr Accumulator(int initial) : total_(initial) {}
+    // constexpr 成员可以是非 const; 常量求值中可修改本次求值创建的局部对象.
     constexpr void add(int value) { total_ += value; }
     constexpr int value() const { return total_; }
 };

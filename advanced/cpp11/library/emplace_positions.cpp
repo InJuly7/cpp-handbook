@@ -33,6 +33,7 @@
 
 int main() {
     std::vector<std::string> values;
+    // 将数量和字符作为构造实参转发, 直接构造尾部 string.
     values.emplace_back(3, 'x');
     auto first = values.emplace(values.begin(), 2, 'y');
     assert(*first == "yy" && values[1] == "xxx");
@@ -41,6 +42,7 @@ int main() {
     ends.emplace_back("back");
     assert(ends.front() == "front" && ends.back() == "back");
     std::forward_list<std::string> chain;
+    // 单向链表在指定位置之后置入; before_begin() 用来定位首元素之前.
     auto item = chain.emplace_after(chain.before_begin(), 4, 'a');
     assert(*item == "aaaa" && chain.front() == "aaaa");
 }

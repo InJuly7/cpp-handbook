@@ -32,7 +32,9 @@ struct Candidate {
     Candidate(int size, int& counter) : length(size), copies(&counter) {}
     Candidate(const Candidate& other) : length(other.length), copies(other.copies) { ++*copies; }
 };
+// 按值形参在进入函数体前完成拷贝, 即使随后过滤掉候选对象.
 bool by_value(Candidate value) { return value.length <= 4; }
+// const 引用直接检查原对象, 过滤阶段只读访问.
 bool by_reference(const Candidate& value) { return value.length <= 4; }
 int main() {
     int copies = 0;

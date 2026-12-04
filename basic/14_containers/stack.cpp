@@ -31,6 +31,7 @@ int main() {
     std::stack<int> values;
     values.push(1);
     values.push(2);
+    // stack 后进先出, top() 访问最后压入的元素, pop() 将它移除.
     assert(values.top() == 2);
     values.pop();
     assert(values.top() == 1 && values.size() == 1);

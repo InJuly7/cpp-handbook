@@ -29,6 +29,7 @@
 
 int main() {
     std::mt19937 engine(19);
+    // 实数均匀分布的契约区间为 [a, b), 右端点排除在外.
     std::uniform_real_distribution<double> distribution(-1.0, 1.0);
     assert(distribution.a() == -1.0 && distribution.b() == 1.0);
     for (int i = 0; i < 32; ++i) {

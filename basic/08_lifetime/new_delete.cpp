@@ -27,11 +27,13 @@
 #include <cassert>
 
 int main() {
+    // new 分配并初始化对象; 对应的 delete 结束对象生存期并释放存储.
     int* value = new int(7);
     assert(*value == 7);
     *value = 9;
     assert(*value == 9);
     delete value;
+    // delete 后把这个指针置零, 后续仅检查空指针状态.
     value = 0;
     assert(value == 0);
 }

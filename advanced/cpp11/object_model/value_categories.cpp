@@ -35,6 +35,7 @@ int main() {
     int&& named = 7;
     static_assert(std::is_same<decltype(named), int&&>::value, "declared reference type");
     static_assert(std::is_same<decltype((named)), int&>::value, "named expression is an lvalue");
+    // 引用声明为 int&&, 但有名字的 named 表达式是左值; std::move 才产生将亡值.
     assert(category(named) == 1);
     assert(category(std::move(named)) == 2);
     assert(category(3) == 2);

@@ -36,7 +36,9 @@ struct Sum {
 Sum operator+(const Value& a, const Value& b) { return Sum(a, b); }
 int main() {
     Value left(2), right(5);
+    // 这里只保存操作数引用; 转成 Value 时才读取当时的值并求和.
     Sum pending = left + right;
+    // 物化为 Value 得到独立快照; pending 仍会观察后续的操作数变化.
     Value snapshot = static_cast<Value>(pending);
     left.number = 10;
     Value later = static_cast<Value>(pending);

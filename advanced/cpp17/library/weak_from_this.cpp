@@ -30,6 +30,7 @@
 struct Node : std::enable_shared_from_this<Node> {};
 int main() {
     Node local;
+    // 尚未建立共享所有权时, weak_from_this 给出空弱引用, shared_from_this 则抛出异常.
     assert(local.weak_from_this().expired());
     bool caught = false;
     try { auto invalid = local.shared_from_this(); (void)invalid; }

@@ -34,6 +34,7 @@ int main() {
     int first_deleted = 0, second_deleted = 0;
     auto first_cleanup = [&first_deleted](int* p) noexcept { ++first_deleted; delete p; };
     auto second_cleanup = [&second_deleted](int* p) noexcept { ++second_deleted; delete p; };
+    // shared_ptr 的模板类型只含元素类型, 删除器保存在共享状态中.
     std::shared_ptr<int> first(new int(3), first_cleanup);
     std::shared_ptr<int> second(new int(5), second_cleanup);
     static_assert(!std::is_same<decltype(first_cleanup), decltype(second_cleanup)>::value, "different closure types");
@@ -44,6 +45,7 @@ int main() {
     first.reset();
     second.reset();
     assert(first_deleted == 0 && second_deleted == 0);
+    // 各共享状态在最后一个拥有者释放时调用自己的删除器.
     owners.clear();
     assert(first_deleted == 1 && second_deleted == 1);
 }

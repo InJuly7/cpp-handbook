@@ -29,6 +29,7 @@
 #include <limits>
 
 int main() {
+    // leastN 类型保证至少 N 位, 实际可表示范围仍用 numeric_limits 查询.
     using Unsigned = std::uint_least16_t;
     using Signed = std::int_least32_t;
     static_assert(std::numeric_limits<Unsigned>::digits >= 16, "minimum value bits");

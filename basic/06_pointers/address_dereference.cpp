@@ -27,10 +27,12 @@
 
 int main() {
     int value = 3;
+    // &value 取得地址, *pointer 访问该地址指向的对象.
     int* pointer = &value;
     assert(*pointer == 3);
     *pointer = 8;
     assert(value == 8);
+    // 这里的整数常量 0 用来初始化空指针.
     int* empty = 0;
     assert(empty == 0);
 }

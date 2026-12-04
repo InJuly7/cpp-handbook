@@ -30,6 +30,7 @@
 int main() {
     std::deque<int> values;
     values.push_back(2);
+    // deque 支持两端插入和删除, 同时支持用下标随机访问.
     values.push_front(1);
     values.push_back(3);
     assert(values.front() == 1 && values.back() == 3);

@@ -32,6 +32,7 @@ int main() {
     values.push(1);
     values.push(2);
     assert(values.front() == 1 && values.back() == 2);
+    // queue 按先进先出顺序, pop 移除最早入队的元素.
     values.pop();
     assert(values.front() == 2 && values.size() == 1);
 }

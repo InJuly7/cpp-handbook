@@ -31,6 +31,7 @@
 int main() {
     unsigned int original = 37;
     unsigned char bytes[sizeof(original)];
+    // 用 unsigned char 缓冲区保存对象表示, 再按相同字节数复制回同类型对象.
     std::memcpy(bytes, &original, sizeof(original));
     unsigned int restored = 0;
     std::memcpy(&restored, bytes, sizeof(restored));

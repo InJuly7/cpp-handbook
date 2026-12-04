@@ -35,6 +35,7 @@ std::array<int, sizeof...(I)> values(const Tuple& tuple, std::index_sequence<I..
 }
 int main() {
     auto tuple = std::make_tuple(2, 4, 6);
+    // 生成 0, 1, 2 索引包, 再按索引展开每次 get<I> 调用.
     auto result = values(tuple, std::make_index_sequence<3>{});
     assert(result[0] == 2 && result[2] == 6);
 }

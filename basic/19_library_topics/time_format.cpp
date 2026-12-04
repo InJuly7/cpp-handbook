@@ -32,10 +32,12 @@
 
 int main() {
     std::tm date = std::tm();
+    // tm_year 从 1900 起计年, tm_mon 从 0 起计月, 这里表示 2024-01-02.
     date.tm_year = 124;
     date.tm_mon = 0;
     date.tm_mday = 2;
     char text[32] = {0};
+    // strftime 按格式写入日期文本, 返回长度排除末尾零字符.
     std::size_t length = std::strftime(text, sizeof(text), "%Y-%m-%d", &date);
     assert(length == 10);
     assert(std::string(text) == "2024-01-02");

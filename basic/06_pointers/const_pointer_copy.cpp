@@ -30,6 +30,7 @@ int main() {
     int first = 3;
     int second = 5;
     const int* const fixed = &first;
+    // 复制指针去掉了指针本身的 const, 保留了所指 int 的 const.
     const int* view = fixed;
     view = &second;
     assert(*fixed == 3 && *view == 5);

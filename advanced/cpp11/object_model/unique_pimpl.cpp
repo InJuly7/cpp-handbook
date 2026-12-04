@@ -50,6 +50,7 @@ struct Ledger::Impl {
     explicit Impl(int value) : values(1, value) {}
 };
 Ledger::Ledger(int value) : impl_(new Impl(value)) {}
+// 在 Impl 完整后定义析构和移动操作, 让 unique_ptr 的删除路径见到完整类型.
 Ledger::~Ledger() = default;
 Ledger::Ledger(Ledger&&) noexcept = default;
 Ledger& Ledger::operator=(Ledger&&) noexcept = default;

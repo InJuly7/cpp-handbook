@@ -33,6 +33,7 @@ public:
     void add(int amount);
     int value() const;
 };
+// 类外定义使用 类名::成员名, const 限定与类内声明一致.
 Meter::Meter(int value) : value_(value) {}
 void Meter::add(int amount) { value_ += amount; }
 int Meter::value() const { return value_; }

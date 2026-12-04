@@ -33,10 +33,12 @@ public:
     explicit Threshold(int value) : limit_(value) {}
     void set(int value) { limit_ = value; }
     std::function<bool(int)> live() const {
+        // 捕获 this 保存指针, 调用时读取原对象的成员, 依赖原对象仍存活.
         return [this](int value) { return value >= limit_; };
     }
     std::function<bool(int)> snapshot() const {
         int copy = limit_;
+        // 先把成员复制到局部值再捕获, 返回闭包就拥有独立快照.
         return [copy](int value) { return value >= copy; };
     }
 };

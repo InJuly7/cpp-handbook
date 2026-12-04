@@ -29,10 +29,12 @@
 
 int main() {
     int values[] = {1, 2, 3};
+    // accumulate 从初值 0 开始累计; partial_sum 依次保存每个前缀的和.
     int sum = std::accumulate(values, values + 3, 0);
     int partial[3] = {0, 0, 0};
     std::partial_sum(values, values + 3, partial);
     assert(sum == 6);
     assert(partial[0] == 1 && partial[1] == 3 && partial[2] == 6);
+    // 逐项相乘再累计: 1*1 + 2*2 + 3*3 = 14.
     assert(std::inner_product(values, values + 3, values, 0) == 14);
 }

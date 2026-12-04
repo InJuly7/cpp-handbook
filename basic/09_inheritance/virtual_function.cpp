@@ -38,5 +38,6 @@ public:
 int main() {
     Derived object;
     const Base& base = object;
+    // 通过基类引用调用虚函数, 实际选择 Derived 对应的实现.
     assert(base.value() == 2);
 }

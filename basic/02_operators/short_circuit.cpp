@@ -28,9 +28,11 @@
 
 int main() {
     int divisor = 0;
+    // && 左边为 false 时跳过右边, 因而这里跳过了除法.
     bool safe = divisor != 0 && 8 / divisor == 2;
     assert(!safe);
     int calls = 0;
+    // || 左边为 true 时跳过右边; 左边为 false 才执行右边.
     bool result = true || (++calls > 0);
     assert(result && calls == 0);
     result = false || (++calls > 0);

@@ -29,6 +29,7 @@
 class Shape {
 public:
     virtual ~Shape() {}
+    // = 0 声明纯虚函数, Shape 成为抽象类; Square 提供具体实现.
     virtual int area() const = 0;
 };
 class Square : public Shape {

@@ -30,6 +30,7 @@
 int main() {
     static_assert(std::is_integral<int>::value, "integer");
     static_assert(!std::is_integral<double>::value, "floating point");
+    // 类型变换通过 ::type 给出结果; remove_reference 去引用, decay 还执行退化.
     using Value = std::remove_reference<int&>::type;
     using Pointer = std::decay<int[3]>::type;
     static_assert(std::is_same<Value, int>::value, "remove reference");

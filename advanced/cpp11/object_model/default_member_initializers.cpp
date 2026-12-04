@@ -31,6 +31,7 @@ public:
     int count = 3;
     bool enabled = true;
     Settings() = default;
+    // 初始化列表中的 count 覆盖成员默认初值, enabled 继续采用声明处初值.
     explicit Settings(int value) : count(value) {}
 };
 int main() {

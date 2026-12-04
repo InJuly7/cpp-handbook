@@ -33,6 +33,7 @@ int main() {
     std::sort(values, values + 4);
     assert(values[0] == 1 && values[3] == 5);
     assert(std::binary_search(values, values + 4, 3));
+    // 有序区间中, lower_bound 找首个 >= 3 的位置, upper_bound 找首个 > 3 的位置.
     int* first = std::lower_bound(values, values + 4, 3);
     int* last = std::upper_bound(values, values + 4, 3);
     assert(last - first == 2);

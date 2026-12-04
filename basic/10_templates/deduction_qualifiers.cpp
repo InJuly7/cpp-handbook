@@ -42,10 +42,13 @@ int main() {
     const int fixed = value;
     const int& alias = fixed;
     assert(reference_is<int>(value));
+    // T& 将实参的 const 推导进 T; 引用变量 alias 按所引用对象参与推导.
     assert(reference_is<const int>(fixed));
     assert(reference_is<const int>(alias));
     assert(const_reference_is<int>(value));
+    // const T& 的 const 已写在形参模式里, 这里的 T 只推导为 int.
     assert(const_reference_is<int>(fixed));
     assert(pointee_is<int>(&value));
+    // T* 的 T 对应所指对象类型, 因而保留这里的 const.
     assert(pointee_is<const int>(&fixed));
 }

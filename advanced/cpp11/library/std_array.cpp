@@ -28,6 +28,7 @@
 #include <array>
 
 int main() {
+    // array 把元素类型和固定数量写进类型, 并提供 size, at, fill 等容器接口.
     std::array<int, 3> values = {{1, 2, 3}};
     assert(values.size() == 3 && values.at(1) == 2);
     values.fill(7);

@@ -28,11 +28,13 @@
 #include <type_traits>
 
 template<class T>
+// 这里 T 参与推导, T&& 是转发引用; 左值使 T 推导为左值引用.
 bool receives_lvalue(T&&) { return std::is_lvalue_reference<T>::value; }
 int main() {
     int value = 3;
     bool from_lvalue = receives_lvalue(value);
     bool from_rvalue = receives_lvalue(3);
+    // 引用折叠中只要出现 &, 最终结果就是左值引用.
     using Lvalue = int&;
     static_assert(std::is_same<Lvalue&&, int&>::value, "reference collapsing");
     assert(from_lvalue && !from_rvalue);

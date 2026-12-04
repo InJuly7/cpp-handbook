@@ -30,6 +30,7 @@
 
 int main() {
     const std::locale locale = std::locale::classic();
+    // 从指定 locale 取得字符分类 facet, 分类和大小写转换都使用其规则.
     const std::ctype<char>& facet = std::use_facet<std::ctype<char> >(locale);
     assert(facet.is(std::ctype_base::alpha, 'A'));
     assert(facet.tolower('A') == 'a');

@@ -42,6 +42,7 @@ auto locked(Function function, std::mutex& mutex, Pointer pointer)
 }
 int main() {
     std::mutex mutex;
+    // 模板推导保留 nullptr_t, 进入包装器后仍可转换为目标接口所需的空指针.
     auto empty = nullptr;
     static_assert(std::is_same<decltype(empty), std::nullptr_t>::value, "nullptr type");
     bool raw = locked(raw_empty, mutex, empty);

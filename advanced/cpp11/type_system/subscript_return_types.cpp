@@ -30,6 +30,7 @@
 #include <vector>
 
 template<class Container>
+// 直接采用下标表达式的结果类型, 因而同时保留普通引用, const 引用或代理.
 auto element(Container& values, std::size_t index) -> decltype(values[index]) {
     return values[index];
 }

@@ -34,6 +34,7 @@ namespace sample {
     const int* begin(const Range& range) { return range.values; }
 }
 namespace access {
+    // 引入标准重载, 再用非限定 begin(container) 让 ADL 补充容器命名空间的重载.
     using std::begin;
     template<class C> auto readonly_begin(const C& container) -> decltype(begin(container)) {
         return begin(container);

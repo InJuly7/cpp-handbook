@@ -34,6 +34,7 @@ struct Base {
     virtual int take() && { return 2; }
 };
 struct Derived : Base {
+    // 重写要求 const 和引用限定匹配; & 与 && 分别限定对象的左值和右值调用.
     int read() const & override { return 3; }
     int take() && override { return 4; }
     // int read() & override; 与基类的 const 限定不匹配.

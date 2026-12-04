@@ -27,6 +27,7 @@
 
 int main() {
     int initial = 3;
+    // 初始化捕获声明闭包自己的 count, 用创建时 initial * 2 的值初始化.
     auto counter = [count = initial * 2]() mutable { return ++count; };
     initial = 9;
     int first = counter();

@@ -29,6 +29,7 @@
 int main() {
     int first = 3;
     int second = 5;
+    // links 是含两个指针的数组; links[1] 取指针, *links[1] 访问 second.
     int* links[2] = {&first, &second};
     *links[1] = 7;
     assert(*links[0] == 3);

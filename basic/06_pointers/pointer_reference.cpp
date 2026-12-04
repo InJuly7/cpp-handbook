@@ -26,6 +26,7 @@
 
 #include <cassert>
 
+// int*& 绑定调用方的指针变量, 给 slot 赋值会改变调用方的指向.
 void point_at(int*& slot, int& target) { slot = &target; }
 int main() {
     int first = 3;

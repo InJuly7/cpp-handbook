@@ -41,5 +41,6 @@ int main() {
     auto entry = std::make_tuple(std::string("green"), 9);
     static_assert(index(Field::count) == 1, "constant index");
     assert(std::get<label>(entry) == "green");
+    // 把限域枚举显式转换为底层整数, constexpr 结果可用作 get 的索引模板实参.
     assert(std::get<index(Field::count)>(entry) == 9);
 }

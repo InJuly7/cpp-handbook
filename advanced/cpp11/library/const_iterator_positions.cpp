@@ -34,6 +34,7 @@ int main() {
     std::vector<int> values{2, 6, 8};
     auto position = std::find(values.cbegin(), values.cend(), 6);
     static_assert(std::is_same<decltype(position), std::vector<int>::const_iterator>::value, "read only position");
+    // 插入接口可用 const_iterator 表达位置, 只读的是迭代器访问权限而非整个容器.
     auto inserted = values.insert(position, 4);
     assert(*inserted == 4 && values.size() == 4 && values[2] == 6);
     // insert 之后使用新返回的迭代器, 旧位置可能已失效.

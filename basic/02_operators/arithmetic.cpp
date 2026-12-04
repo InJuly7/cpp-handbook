@@ -31,8 +31,10 @@ int main() {
     assert(a + b == 9);
     assert(a - b == 5);
     assert(a * b == 14);
+    // 两个整数相除得到整数商, % 得到余数.
     assert(a / b == 3);
     assert(a % b == 1);
+    // 浮点数相除保留小数部分; 括号可改变先乘除后加减的顺序.
     assert(7.0 / 2.0 == 3.5);
     assert(2 + 3 * 4 == 14);
     assert((2 + 3) * 4 == 20);

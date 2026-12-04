@@ -29,6 +29,7 @@
 
 int main() {
     int rows[2][3] = {{1, 2, 3}, {4, 5, 6}};
+    // row 指向一整行 int[3]; *row 得到该行, ++row 跨到下一行.
     int (*row)[3] = rows;
     assert((*row)[1] == 2);
     assert(sizeof(*row) / sizeof((*row)[0]) == 3);

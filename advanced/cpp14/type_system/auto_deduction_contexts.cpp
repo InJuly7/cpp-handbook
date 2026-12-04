@@ -34,6 +34,7 @@ auto make_values() { return std::vector<int>{2, 4}; }
 int main() {
     auto values = make_values();
     auto reset = [&values](const auto& replacement) { values = replacement; };
+    // 先建立有类型的列表对象, 泛型形参即可据此推导, 再调用容器的列表赋值.
     auto list = {3, 5, 7};
     reset(list);
     assert(values.size() == 3 && values[2] == 7);

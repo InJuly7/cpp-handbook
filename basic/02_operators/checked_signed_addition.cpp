@@ -29,8 +29,10 @@
 #include <climits>
 
 bool add_checked(int left, int right, int& result) {
+    // 用边界减去 right 来预判溢出, 检查本身保持在 int 范围内.
     if (right > 0 && left > INT_MAX - right) { return false; }
     if (right < 0 && left < INT_MIN - right) { return false; }
+    // 只有检查通过才计算并保存; 拒绝时 result 保留原值.
     result = left + right;
     return true;
 }

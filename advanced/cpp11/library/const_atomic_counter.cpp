@@ -33,6 +33,7 @@ class Observed {
     mutable std::atomic<unsigned> calls_{0};
 public:
     int read() const noexcept {
+        // 计数只用于独立统计, relaxed 提供原子更新; 主线程在 join 后核对总数.
         calls_.fetch_add(1, std::memory_order_relaxed);
         return 7;
     }

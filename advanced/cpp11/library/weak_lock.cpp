@@ -37,6 +37,7 @@ int main() {
     auto owner = std::make_shared<Item>(alive);
     std::weak_ptr<Item> weak = owner;
     assert(owner.use_count() == 1 && !weak.expired());
+    // lock 一次完成存活检查和强引用获取, 成功后 retained 延长对象生存期.
     auto retained = weak.lock();
     owner.reset();
     assert(retained && alive == 1);
@@ -45,6 +46,7 @@ int main() {
     auto absent = weak.lock();
     assert(!absent);
     bool caught = false;
+    // 过期时 lock 返回空指针, 直接由 weak 构造 shared_ptr 则抛出 bad_weak_ptr.
     try { std::shared_ptr<Item> required(weak); }
     catch (const std::bad_weak_ptr&) { caught = true; }
     assert(caught);

@@ -28,6 +28,7 @@
 
 constexpr int square(int value) { return value * value; }
 int main() {
+    // constexpr 变量要求常量表达式初值, 同一个 constexpr 函数也可接收运行期实参.
     constexpr int area = square(3);
     static_assert(area == 9, "compile-time result");
     int input = 4;

@@ -35,6 +35,7 @@ int main() {
     assert(std::get<0>(item) == 3 && std::get<1>(item) == "cat");
     int count = 0;
     std::string name;
+    // tie 创建引用组成的 tuple, 赋值时分别写入已有变量.
     std::tie(count, name) = item;
     assert(count == 3 && name == "cat");
 }

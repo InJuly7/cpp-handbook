@@ -35,6 +35,7 @@ class Batch {
 public:
     std::vector<int>& data() & { return values_; }
     const std::vector<int>& data() const & { return values_; }
+    // 右值访问器返回拥有资源的值, 临时 Batch 析构后结果仍可继续使用.
     std::vector<int> data() && { return std::move(values_); }
 };
 int main() {
@@ -43,6 +44,7 @@ int main() {
     static_assert(std::is_same<decltype(batch.data()), std::vector<int>&>::value, "lvalue accessor");
     static_assert(std::is_same<decltype(fixed.data()), const std::vector<int>&>::value, "const accessor");
     static_assert(std::is_same<decltype(Batch{}.data()), std::vector<int>>::value, "owned result");
+    // 左值访问器虽返回引用, 这里 auto 按值接收, 得到独立副本.
     auto snapshot = batch.data();
     batch.data()[0] = 9;
     auto owned = Batch{}.data();

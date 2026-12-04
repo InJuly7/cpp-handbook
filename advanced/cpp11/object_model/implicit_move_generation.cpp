@@ -33,12 +33,14 @@
 struct Implicit { std::unique_ptr<int> value{new int(4)}; };
 struct Suppressed {
     std::unique_ptr<int> value;
+    // 即使析构声明为 default, 用户声明析构仍会抑制隐式移动生成.
     ~Suppressed() = default;
 };
 struct Restored {
     std::unique_ptr<int> value{new int(8)};
     Restored() = default;
     ~Restored() = default;
+    // 显式 default 重新请求移动构造和移动赋值, 让 unique_ptr 成员转移所有权.
     Restored(Restored&&) = default;
     Restored& operator=(Restored&&) = default;
 };

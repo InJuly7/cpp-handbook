@@ -32,8 +32,10 @@ int main() {
     value -= 4;
     value /= 2;
     assert(value == 3);
+    // 后置 ++ 先产生旧值, 再递增变量.
     int before = value++;
     assert(before == 3 && value == 4);
+    // 前置 ++ 先递增变量, 表达式使用新值.
     int after = ++value;
     assert(after == 5 && value == 5);
     // 每个表达式只修改 value 一次.

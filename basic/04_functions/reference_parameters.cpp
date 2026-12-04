@@ -25,6 +25,7 @@
 
 #include <cassert>
 
+// 引用形参直接绑定实参对象, 对 a, b 赋值会修改调用者的数据.
 void swap_values(int& a, int& b) {
     int saved = a;
     a = b;
@@ -36,6 +37,7 @@ int main() {
     int b = 5;
     swap_values(a, b);
     assert(a == 5 && b == 2);
+    // 引用是已有对象的别名, 通过 alias 赋值就是修改 a.
     int& alias = a;
     alias = 9;
     assert(a == 9);

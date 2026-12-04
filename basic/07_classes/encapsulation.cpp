@@ -27,6 +27,7 @@
 #include <cassert>
 
 class Counter {
+    // class 中默认访问权限为 private, 通过 public 接口维护内部状态.
     int value_;
 public:
     Counter() : value_(0) {}

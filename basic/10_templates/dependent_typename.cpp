@@ -28,6 +28,7 @@
 #include <vector>
 
 template<class Container>
+// Container::value_type 依赖模板参数, 用 typename 明确它是类型名.
 typename Container::value_type first(const Container& values) {
     return values.front();
 }

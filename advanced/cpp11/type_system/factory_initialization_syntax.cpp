@@ -32,6 +32,7 @@ template<class T, class... Args> T with_parentheses(Args&&... args) {
     return T(std::forward<Args>(args)...);
 }
 template<class T, class... Args> T with_braces(Args&&... args) {
+    // 同一组实参改用花括号, vector 会优先解释成元素列表而非数量和值.
     return T{std::forward<Args>(args)...};
 }
 int main() {

@@ -33,6 +33,7 @@ int main() {
     values.push(2);
     values.push(7);
     values.push(3);
+    // 默认比较规则让最大值位于 top(), pop 后下一个最大值成为顶部.
     assert(values.top() == 7);
     values.pop();
     assert(values.top() == 3);

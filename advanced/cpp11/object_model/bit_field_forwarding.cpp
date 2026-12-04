@@ -34,7 +34,9 @@ template<class T> unsigned relay(T&& value) { return consume(std::forward<T>(val
 int main() {
     Flags flags{};
     flags.count = 17;
+    // const 引用通过临时值绑定位域, snapshot 保存的是当时的副本.
     const unsigned& snapshot = flags.count;
+    // 先取得普通整数对象, 转发引用就能正常绑定这个对象.
     auto copy = static_cast<unsigned>(flags.count);
     unsigned result = relay(copy);
     flags.count = 9;

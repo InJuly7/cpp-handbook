@@ -44,8 +44,10 @@ struct TextChoice {
 };
 int main() {
     Choice ordinary(4, true);
+    // 花括号优先选择 initializer_list 构造, true 转为其中的 int 元素.
     Choice list{4, true};
     Choice empty{};
+    // 空花括号直接构造 Choice 时用默认构造; 圆括号内的空列表则传给列表构造.
     Choice explicit_empty({});
     Choice nested{{}};
     TextChoice fallback{4, true};

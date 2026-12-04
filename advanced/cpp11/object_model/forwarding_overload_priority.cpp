@@ -35,7 +35,9 @@ int main() {
     short index = 2;
     int exact = 3;
     std::string label = "tree";
+    // short 左值可精确匹配转发模板; 普通 int 重载还需要整数提升.
     assert(select(index) == forwarded);
+    // int 的两种候选匹配同样好时, 普通函数优于函数模板.
     assert(select(exact) == indexed);
     assert(select(3) == indexed);
     assert(select(label) == forwarded);

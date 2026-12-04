@@ -36,11 +36,12 @@ int main() {
     std::array<std::unique_ptr<int>, 2> source;
     source[0].reset(new int(3));
     source[1].reset(new int(7));
+    // array 的元素直接存于对象内, 移动时分别移动各个 unique_ptr 元素.
     auto moved = std::move(source);
     assert(!source[0] && !source[1] && *moved[0] == 3 && *moved[1] == 7);
     std::vector<std::unique_ptr<int>> dynamic;
     dynamic.emplace_back(new int(9));
+    // 这里 vector 的移动构造接管动态存储, 与 array 的逐元素移动分开看.
     auto owned = std::move(dynamic);
     assert(owned.size() == 1 && *owned[0] == 9);
-    // 短字符串优化的阈值与移动耗时取决于实现.
 }

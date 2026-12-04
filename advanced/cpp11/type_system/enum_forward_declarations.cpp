@@ -28,6 +28,7 @@
 #include <cassert>
 #include <type_traits>
 
+// 限域枚举默认底层类型为 int, 普通枚举前置声明则需要明确底层类型.
 enum class Mode;
 enum State : unsigned int;
 struct Record { Mode mode; State state; };

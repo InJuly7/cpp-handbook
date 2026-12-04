@@ -37,9 +37,11 @@ int main() {
     const int& alias = fixed;
     volatile int observed = 8;
     const int* const pointer = &fixed;
+    // 按值推导忽略顶层 const/volatile, 副本可独立修改.
     assert(value_is<int>(fixed));
     assert(value_is<int>(alias));
     assert(value_is<int>(observed));
+    // 指针自身的 const 被忽略, 所指对象的 const 仍是类型的一部分.
     assert(value_is<const int*>(pointer));
     int changed = increment_copy(fixed);
     assert(changed == 9 && fixed == 8);

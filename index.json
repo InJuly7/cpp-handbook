@@ -25,7 +25,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/async_launch_policies.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "advanced.concurrency.atomic_publication",
@@ -50,7 +50,7 @@
         "https://en.cppreference.com/w/cpp/atomic/memory_order.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_publication.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.concurrency.atomic_read_modify_write",
@@ -75,7 +75,7 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_read_modify_write.cpp",
-      "lines": 48
+      "lines": 50
     },
     {
       "id": "advanced.concurrency.atomic_value_snapshot",
@@ -101,7 +101,7 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_value_snapshot.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.concurrency.broadcast_release_guard",
@@ -127,7 +127,7 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/broadcast_release_guard.cpp",
-      "lines": 69
+      "lines": 70
     },
     {
       "id": "advanced.concurrency.condition_variable_predicate",
@@ -153,7 +153,7 @@
         "https://en.cppreference.com/w/cpp/thread/condition_variable.html"
       ],
       "path": "advanced/cpp11/concurrency/condition_variable_predicate.cpp",
-      "lines": 58
+      "lines": 60
     },
     {
       "id": "advanced.concurrency.forced_async",
@@ -179,7 +179,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/forced_async.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "advanced.concurrency.future_deferred_status",
@@ -204,7 +204,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_deferred_status.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.concurrency.future_results",
@@ -230,7 +230,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_results.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "advanced.concurrency.future_scope_exit",
@@ -255,7 +255,7 @@
         "https://en.cppreference.com/w/cpp/thread/future/~future.html"
       ],
       "path": "advanced/cpp11/concurrency/future_scope_exit.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "advanced.concurrency.joining_thread",
@@ -281,7 +281,7 @@
         "https://en.cppreference.com/w/cpp/thread/thread.html"
       ],
       "path": "advanced/cpp11/concurrency/joining_thread.cpp",
-      "lines": 64
+      "lines": 66
     },
     {
       "id": "advanced.concurrency.one_shot_signal",
@@ -307,7 +307,7 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/one_shot_signal.cpp",
-      "lines": 57
+      "lines": 59
     },
     {
       "id": "advanced.concurrency.packaged_task_thread",
@@ -333,7 +333,7 @@
         "https://en.cppreference.com/w/cpp/thread/packaged_task.html"
       ],
       "path": "advanced/cpp11/concurrency/packaged_task_thread.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "advanced.concurrency.shared_future_results",
@@ -359,7 +359,7 @@
         "https://en.cppreference.com/w/cpp/thread/shared_future.html"
       ],
       "path": "advanced/cpp11/concurrency/shared_future_results.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "advanced.concurrency.thread_joinable_states",
@@ -385,7 +385,7 @@
         "https://en.cppreference.com/w/cpp/thread/promise/set_value_at_thread_exit.html"
       ],
       "path": "advanced/cpp11/concurrency/thread_joinable_states.cpp",
-      "lines": 53
+      "lines": 56
     },
     {
       "id": "advanced.constant_evaluation.const_and_constexpr",
@@ -410,7 +410,7 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/const_and_constexpr.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_extent",
@@ -435,7 +435,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.constant_evaluation.constexpr_class",
@@ -462,7 +462,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_class.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.constant_evaluation.constexpr_composition",
@@ -488,7 +488,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_composition.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.constant_evaluation.constexpr_function",
@@ -513,7 +513,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_function.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.constant_evaluation.constexpr_pointers",
@@ -539,7 +539,7 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_pointers.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.constant_evaluation.constexpr_recursion",
@@ -565,7 +565,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_recursion.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.constant_evaluation.static_assert",
@@ -590,7 +590,7 @@
         "https://en.cppreference.com/w/cpp/language/static_assert.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/static_assert.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.constant_evaluation.user_literals",
@@ -614,7 +614,7 @@
         "https://en.cppreference.com/w/cpp/language/user_literal.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/user_literals.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "advanced.lambdas.bind_evaluation_time",
@@ -640,7 +640,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_evaluation_time.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.bind_generic_callable",
@@ -665,7 +665,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_generic_callable.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.lambdas.bind_move_storage",
@@ -691,7 +691,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_move_storage.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "advanced.lambdas.bind_reference_storage",
@@ -717,7 +717,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_reference_storage.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.lambdas.closure_types",
@@ -742,7 +742,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/closure_types.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.lambdas.escaping_value_capture",
@@ -767,7 +767,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/escaping_value_capture.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.lambda_captures",
@@ -792,7 +792,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/lambda_captures.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "advanced.lambdas.lambda_results",
@@ -819,7 +819,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/lambda_results.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.lambdas.move_owned_functor",
@@ -844,7 +844,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional.html"
       ],
       "path": "advanced/cpp11/lambdas/move_owned_functor.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "advanced.lambdas.static_storage_access",
@@ -894,7 +894,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/this_capture_lifetime.cpp",
-      "lines": 53
+      "lines": 55
     },
     {
       "id": "advanced.library.adl_readonly_begin",
@@ -919,7 +919,7 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp11/library/adl_readonly_begin.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.library.array_element_moves",
@@ -946,7 +946,7 @@
         "https://en.cppreference.com/w/cpp/container/array.html"
       ],
       "path": "advanced/cpp11/library/array_element_moves.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.library.binary16_decode",
@@ -974,7 +974,7 @@
         "https://en.cppreference.com/w/cpp/numeric/math/ldexp"
       ],
       "path": "advanced/cpp11/library/binary16_decode.cpp",
-      "lines": 86
+      "lines": 88
     },
     {
       "id": "advanced.library.const_atomic_counter",
@@ -1000,7 +1000,7 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"
       ],
       "path": "advanced/cpp11/library/const_atomic_counter.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.library.const_iterator_positions",
@@ -1026,7 +1026,7 @@
         "https://en.cppreference.com/w/cpp/container/vector/insert.html"
       ],
       "path": "advanced/cpp11/library/const_iterator_positions.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.const_member_cache",
@@ -1052,7 +1052,7 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/const_member_cache.cpp",
-      "lines": 65
+      "lines": 66
     },
     {
       "id": "advanced.library.duration",
@@ -1077,7 +1077,7 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp11/library/duration.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.library.emplace_immovable",
@@ -1103,7 +1103,7 @@
         "https://en.cppreference.com/w/cpp/container/map/emplace.html"
       ],
       "path": "advanced/cpp11/library/emplace_immovable.cpp",
-      "lines": 51
+      "lines": 53
     },
     {
       "id": "advanced.library.emplace_owned_resource",
@@ -1130,7 +1130,7 @@
         "https://en.cppreference.com/w/cpp/named_req/Allocator.html"
       ],
       "path": "advanced/cpp11/library/emplace_owned_resource.cpp",
-      "lines": 71
+      "lines": 73
     },
     {
       "id": "advanced.library.emplace_positions",
@@ -1156,7 +1156,7 @@
         "https://en.cppreference.com/w/cpp/container/vector/emplace_back.html"
       ],
       "path": "advanced/cpp11/library/emplace_positions.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "advanced.library.factory_initializer_lists",
@@ -1181,7 +1181,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/factory_initializer_lists.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.library.integer_types",
@@ -1206,7 +1206,7 @@
         "https://en.cppreference.com/w/cpp/types/integer.html"
       ],
       "path": "advanced/cpp11/library/integer_types.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.library.mutex",
@@ -1230,7 +1230,7 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/mutex.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "advanced.library.random_engine",
@@ -1255,7 +1255,7 @@
         "https://en.cppreference.com/w/cpp/numeric/random.html"
       ],
       "path": "advanced/cpp11/library/random_engine.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.library.regex_emplacement",
@@ -1281,7 +1281,7 @@
         "https://en.cppreference.com/w/cpp/regex/basic_regex/basic_regex.html"
       ],
       "path": "advanced/cpp11/library/regex_emplacement.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.library.shared_custom_deleters",
@@ -1307,7 +1307,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/shared_custom_deleters.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "advanced.library.shared_factory_allocation",
@@ -1333,7 +1333,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/shared_factory_allocation.cpp",
-      "lines": 60
+      "lines": 62
     },
     {
       "id": "advanced.library.shared_from_this",
@@ -1359,7 +1359,7 @@
         "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"
       ],
       "path": "advanced/cpp11/library/shared_from_this.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.library.shared_ptr",
@@ -1385,7 +1385,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/shared_ptr.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.library.std_array",
@@ -1410,7 +1410,7 @@
         "https://en.cppreference.com/w/cpp/container/array.html"
       ],
       "path": "advanced/cpp11/library/std_array.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.library.std_function",
@@ -1436,7 +1436,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/function.html"
       ],
       "path": "advanced/cpp11/library/std_function.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.library.std_tuple",
@@ -1462,7 +1462,7 @@
         "https://en.cppreference.com/w/cpp/utility/tuple.html"
       ],
       "path": "advanced/cpp11/library/std_tuple.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.library.string_conversions",
@@ -1487,7 +1487,7 @@
         "https://en.cppreference.com/w/cpp/string/basic_string/stol.html"
       ],
       "path": "advanced/cpp11/library/string_conversions.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.library.uniform_real_distribution",
@@ -1512,7 +1512,7 @@
         "https://en.cppreference.com/w/cpp/numeric/random/uniform_real_distribution.html"
       ],
       "path": "advanced/cpp11/library/uniform_real_distribution.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.library.unique_array_ownership",
@@ -1538,7 +1538,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_array_ownership.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.library.unique_custom_deleters",
@@ -1564,7 +1564,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_custom_deleters.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.library.unique_ptr",
@@ -1590,7 +1590,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_ptr.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.library.unique_to_shared",
@@ -1616,7 +1616,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_to_shared.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.library.unordered_containers",
@@ -1667,7 +1667,7 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_backlinks.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.library.weak_cache",
@@ -1693,7 +1693,7 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_cache.cpp",
-      "lines": 60
+      "lines": 61
     },
     {
       "id": "advanced.library.weak_lock",
@@ -1718,7 +1718,7 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_lock.cpp",
-      "lines": 52
+      "lines": 54
     },
     {
       "id": "advanced.library.weak_observers",
@@ -1743,7 +1743,7 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_observers.cpp",
-      "lines": 58
+      "lines": 59
     },
     {
       "id": "advanced.metaprogramming.conditional_type",
@@ -1768,7 +1768,7 @@
         "https://en.cppreference.com/w/cpp/types/conditional.html"
       ],
       "path": "advanced/cpp11/metaprogramming/conditional_type.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.declval",
@@ -1793,7 +1793,7 @@
         "https://en.cppreference.com/w/cpp/utility/declval.html"
       ],
       "path": "advanced/cpp11/metaprogramming/declval.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.deduced_type_checks",
@@ -1818,7 +1818,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deduced_type_checks.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.deleted_specializations",
@@ -1843,7 +1843,7 @@
         "https://en.cppreference.com/w/cpp/language/template_specialization.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deleted_specializations.cpp",
-      "lines": 52
+      "lines": 54
     },
     {
       "id": "advanced.metaprogramming.enable_if",
@@ -1868,7 +1868,7 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp11/metaprogramming/enable_if.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.expression_sfinae",
@@ -1894,7 +1894,7 @@
         "https://en.cppreference.com/w/cpp/language/sfinae.html"
       ],
       "path": "advanced/cpp11/metaprogramming/expression_sfinae.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.integral_constant",
@@ -1919,7 +1919,7 @@
         "https://en.cppreference.com/w/cpp/types/integral_constant.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_constant.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.metaprogramming.integral_tag_dispatch",
@@ -1945,7 +1945,7 @@
         "https://en.cppreference.com/w/cpp/types/is_integral.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp",
-      "lines": 57
+      "lines": 59
     },
     {
       "id": "advanced.metaprogramming.pack_expansion",
@@ -1970,7 +1970,7 @@
         "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
       ],
       "path": "advanced/cpp11/metaprogramming/pack_expansion.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.metaprogramming.polymorphic_traits",
@@ -1995,7 +1995,7 @@
         "https://en.cppreference.com/w/cpp/types/is_polymorphic.html"
       ],
       "path": "advanced/cpp11/metaprogramming/polymorphic_traits.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.metaprogramming.type_traits",
@@ -2020,7 +2020,7 @@
         "https://en.cppreference.com/w/cpp/types/is_same.html"
       ],
       "path": "advanced/cpp11/metaprogramming/type_traits.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.variadic_templates",
@@ -2045,7 +2045,7 @@
         "https://en.cppreference.com/w/cpp/language/parameter_pack.html"
       ],
       "path": "advanced/cpp11/metaprogramming/variadic_templates.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "advanced.object_model.assignment_parameter_strategies",
@@ -2071,7 +2071,7 @@
         "https://en.cppreference.com/w/cpp/string/basic_string/operator%3D.html"
       ],
       "path": "advanced/cpp11/object_model/assignment_parameter_strategies.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.object_model.bit_field_forwarding",
@@ -2097,7 +2097,7 @@
         "https://en.cppreference.com/w/cpp/language/bit_field.html"
       ],
       "path": "advanced/cpp11/object_model/bit_field_forwarding.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.object_model.conditional_swap_noexcept",
@@ -2123,7 +2123,7 @@
         "https://en.cppreference.com/w/cpp/algorithm/swap.html"
       ],
       "path": "advanced/cpp11/object_model/conditional_swap_noexcept.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "advanced.object_model.constrained_forwarding_constructor",
@@ -2150,7 +2150,7 @@
         "https://en.cppreference.com/w/cpp/types/is_constructible.html"
       ],
       "path": "advanced/cpp11/object_model/constrained_forwarding_constructor.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "advanced.object_model.default_member_initializers",
@@ -2175,7 +2175,7 @@
         "https://en.cppreference.com/w/cpp/language/data_members.html"
       ],
       "path": "advanced/cpp11/object_model/default_member_initializers.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.defaulted_functions",
@@ -2201,7 +2201,7 @@
         "https://en.cppreference.com/w/cpp/language/default_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/defaulted_functions.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.object_model.delegating_constructors",
@@ -2225,7 +2225,7 @@
         "https://en.cppreference.com/w/cpp/language/initializer_list.html"
       ],
       "path": "advanced/cpp11/object_model/delegating_constructors.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.object_model.deleted_functions",
@@ -2249,7 +2249,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/deleted_functions.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.deleted_overloads",
@@ -2275,7 +2275,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/deleted_overloads.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.object_model.destructor_exception_specification",
@@ -2301,7 +2301,7 @@
         "https://en.cppreference.com/w/cpp/language/destructor.html"
       ],
       "path": "advanced/cpp11/object_model/destructor_exception_specification.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.object_model.explicit_conversion",
@@ -2325,7 +2325,7 @@
         "https://en.cppreference.com/w/cpp/language/explicit.html"
       ],
       "path": "advanced/cpp11/object_model/explicit_conversion.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.forwarding_constructor_priority",
@@ -2351,7 +2351,7 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_constructor_priority.cpp",
-      "lines": 55
+      "lines": 57
     },
     {
       "id": "advanced.object_model.forwarding_function_names",
@@ -2377,7 +2377,7 @@
         "https://en.cppreference.com/w/cpp/language/overloaded_address.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_function_names.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "advanced.object_model.forwarding_initializer_lists",
@@ -2403,7 +2403,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_initializer_lists.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.object_model.forwarding_overload_priority",
@@ -2429,7 +2429,7 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_overload_priority.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "advanced.object_model.forwarding_reference_boundaries",
@@ -2455,7 +2455,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_reference_boundaries.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.object_model.forwarding_references",
@@ -2480,7 +2480,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_references.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "advanced.object_model.forwarding_setter",
@@ -2506,7 +2506,7 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_setter.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.object_model.implicit_move_generation",
@@ -2532,7 +2532,7 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/implicit_move_generation.cpp",
-      "lines": 61
+      "lines": 63
     },
     {
       "id": "advanced.object_model.inherited_constructors",
@@ -2556,7 +2556,7 @@
         "https://en.cppreference.com/w/cpp/language/using_declaration.html"
       ],
       "path": "advanced/cpp11/object_model/inherited_constructors.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.object_model.member_templates_special_members",
@@ -2582,7 +2582,7 @@
         "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/member_templates_special_members.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "advanced.object_model.move_cast_semantics",
@@ -2608,7 +2608,7 @@
         "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/object_model/move_cast_semantics.cpp",
-      "lines": 53
+      "lines": 55
     },
     {
       "id": "advanced.object_model.move_copy_fallback",
@@ -2634,7 +2634,7 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/move_copy_fallback.cpp",
-      "lines": 53
+      "lines": 55
     },
     {
       "id": "advanced.object_model.move_if_noexcept_selection",
@@ -2660,7 +2660,7 @@
         "https://en.cppreference.com/w/cpp/utility/move_if_noexcept.html"
       ],
       "path": "advanced/cpp11/object_model/move_if_noexcept_selection.cpp",
-      "lines": 59
+      "lines": 61
     },
     {
       "id": "advanced.object_model.move_semantics",
@@ -2685,7 +2685,7 @@
         "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/object_model/move_semantics.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.object_model.noexcept",
@@ -2709,7 +2709,7 @@
         "https://en.cppreference.com/w/cpp/language/noexcept_spec.html"
       ],
       "path": "advanced/cpp11/object_model/noexcept.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.object_model.override_final",
@@ -2734,7 +2734,7 @@
         "https://en.cppreference.com/w/cpp/language/virtual.html"
       ],
       "path": "advanced/cpp11/object_model/override_final.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.object_model.override_qualifiers",
@@ -2760,7 +2760,7 @@
         "https://en.cppreference.com/w/cpp/language/override.html"
       ],
       "path": "advanced/cpp11/object_model/override_qualifiers.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.object_model.perfect_forwarding",
@@ -2785,7 +2785,7 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp11/object_model/perfect_forwarding.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.object_model.ref_qualified_access",
@@ -2811,7 +2811,7 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "advanced/cpp11/object_model/ref_qualified_access.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "advanced.object_model.reference_collapsing",
@@ -2837,7 +2837,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/reference_collapsing.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.object_model.return_move_eligibility",
@@ -2863,7 +2863,7 @@
         "https://en.cppreference.com/w/cpp/language/copy_elision.html"
       ],
       "path": "advanced/cpp11/object_model/return_move_eligibility.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "advanced.object_model.rule_of_five",
@@ -2891,7 +2891,7 @@
         "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
       ],
       "path": "advanced/cpp11/object_model/rule_of_five.cpp",
-      "lines": 65
+      "lines": 66
     },
     {
       "id": "advanced.object_model.shared_incomplete_type",
@@ -2917,7 +2917,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/object_model/shared_incomplete_type.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.object_model.thread_local",
@@ -2942,7 +2942,7 @@
         "https://en.cppreference.com/w/cpp/language/storage_duration.html"
       ],
       "path": "advanced/cpp11/object_model/thread_local.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.typed_overload_alternatives",
@@ -2968,7 +2968,7 @@
         "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
       ],
       "path": "advanced/cpp11/object_model/typed_overload_alternatives.cpp",
-      "lines": 56
+      "lines": 58
     },
     {
       "id": "advanced.object_model.unique_pimpl",
@@ -2994,7 +2994,7 @@
         "https://en.cppreference.com/w/cpp/language/pimpl.html"
       ],
       "path": "advanced/cpp11/object_model/unique_pimpl.cpp",
-      "lines": 82
+      "lines": 83
     },
     {
       "id": "advanced.object_model.value_categories",
@@ -3020,7 +3020,7 @@
         "https://en.cppreference.com/w/cpp/language/value_category.html"
       ],
       "path": "advanced/cpp11/object_model/value_categories.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.object_model.value_parameter_sink",
@@ -3046,7 +3046,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/value_parameter_sink.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.type_system.alias_dependent_types",
@@ -3073,7 +3073,7 @@
         "https://en.cppreference.com/w/cpp/types/remove_cv.html"
       ],
       "path": "advanced/cpp11/type_system/alias_dependent_types.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.alignment",
@@ -3097,7 +3097,7 @@
         "https://en.cppreference.com/w/cpp/language/alignas.html"
       ],
       "path": "advanced/cpp11/type_system/alignment.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "advanced.type_system.auto_brace_deduction",
@@ -3124,7 +3124,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/type_system/auto_brace_deduction.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.type_system.auto_deduction",
@@ -3149,7 +3149,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_deduction.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.type_system.auto_native_types",
@@ -3175,7 +3175,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_native_types.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "advanced.type_system.auto_reference_forms",
@@ -3201,7 +3201,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_reference_forms.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.decltype",
@@ -3225,7 +3225,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/decltype.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.decltype_expression_categories",
@@ -3251,7 +3251,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/decltype_expression_categories.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "advanced.type_system.enum_forward_declarations",
@@ -3277,7 +3277,7 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/enum_forward_declarations.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.type_system.enum_tuple_indices",
@@ -3304,7 +3304,7 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/enum_tuple_indices.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.type_system.explicit_numeric_initializer",
@@ -3329,7 +3329,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/explicit_numeric_initializer.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.type_system.factory_initialization_syntax",
@@ -3354,7 +3354,7 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/factory_initialization_syntax.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.type_system.initializer_constructor_priority",
@@ -3380,7 +3380,7 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/initializer_constructor_priority.cpp",
-      "lines": 57
+      "lines": 59
     },
     {
       "id": "advanced.type_system.initializer_list",
@@ -3405,7 +3405,7 @@
         "https://en.cppreference.com/w/cpp/utility/initializer_list.html"
       ],
       "path": "advanced/cpp11/type_system/initializer_list.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.type_system.list_conversion_constructor",
@@ -3430,7 +3430,7 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/list_conversion_constructor.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.type_system.list_initialization",
@@ -3455,7 +3455,7 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/list_initialization.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.nullptr",
@@ -3480,7 +3480,7 @@
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.type_system.nullptr_template_calls",
@@ -3506,7 +3506,7 @@
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr_template_calls.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.object_or_function_declaration",
@@ -3531,7 +3531,7 @@
         "https://en.cppreference.com/w/cpp/language/initialization.html"
       ],
       "path": "advanced/cpp11/type_system/object_or_function_declaration.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.proxy_snapshot",
@@ -3557,7 +3557,7 @@
         "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"
       ],
       "path": "advanced/cpp11/type_system/proxy_snapshot.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "advanced.type_system.range_for",
@@ -3582,7 +3582,7 @@
         "https://en.cppreference.com/w/cpp/language/range-for.html"
       ],
       "path": "advanced/cpp11/type_system/range_for.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.scoped_enums",
@@ -3606,7 +3606,7 @@
         "https://en.cppreference.com/w/cpp/language/enum.html"
       ],
       "path": "advanced/cpp11/type_system/scoped_enums.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.type_system.subscript_return_types",
@@ -3631,7 +3631,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/subscript_return_types.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.type_system.trailing_return",
@@ -3656,7 +3656,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/type_system/trailing_return.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.type_aliases",
@@ -3681,7 +3681,7 @@
         "https://en.cppreference.com/w/cpp/language/type_alias.html"
       ],
       "path": "advanced/cpp11/type_system/type_aliases.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.attributes.deprecated_attribute",
@@ -3729,7 +3729,7 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/binary_literals.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.constant_evaluation.constexpr_member_mutation",
@@ -3755,7 +3755,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.constant_evaluation.digit_separators",
@@ -3780,7 +3780,7 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/digit_separators.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "advanced.constant_evaluation.relaxed_constexpr",
@@ -3805,7 +3805,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.lambdas.generic_forwarding_wrapper",
@@ -3832,7 +3832,7 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_forwarding_wrapper.cpp",
-      "lines": 55
+      "lines": 57
     },
     {
       "id": "advanced.lambdas.generic_lambda",
@@ -3857,7 +3857,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_lambda.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.lambdas.init_capture",
@@ -3881,7 +3881,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/init_capture.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "advanced.lambdas.lambda_bind_predicates",
@@ -3908,7 +3908,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp14/lambdas/lambda_bind_predicates.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "advanced.lambdas.member_init_capture",
@@ -3933,7 +3933,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/member_init_capture.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.lambdas.move_capture",
@@ -3959,7 +3959,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/move_capture.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.library.chrono_literals",
@@ -3985,7 +3985,7 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp14/library/chrono_literals.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.library.factory_exception_safety",
@@ -4012,7 +4012,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp14/library/factory_exception_safety.cpp",
-      "lines": 57
+      "lines": 59
     },
     {
       "id": "advanced.library.make_unique",
@@ -4037,7 +4037,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique.html"
       ],
       "path": "advanced/cpp14/library/make_unique.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.library.nonmember_const_iterators",
@@ -4061,7 +4061,7 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp14/library/nonmember_const_iterators.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.library.polymorphic_owners",
@@ -4088,7 +4088,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/polymorphic_owners.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.library.unique_polymorphic_factory",
@@ -4115,7 +4115,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/unique_polymorphic_factory.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "advanced.metaprogramming.integer_sequence",
@@ -4140,7 +4140,7 @@
         "https://en.cppreference.com/w/cpp/utility/integer_sequence.html"
       ],
       "path": "advanced/cpp14/metaprogramming/integer_sequence.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.metaprogramming.trait_aliases",
@@ -4165,7 +4165,7 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp14/metaprogramming/trait_aliases.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.metaprogramming.variable_templates",
@@ -4190,7 +4190,7 @@
         "https://en.cppreference.com/w/cpp/language/variable_template.html"
       ],
       "path": "advanced/cpp14/metaprogramming/variable_templates.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.type_system.auto_deduction_contexts",
@@ -4217,7 +4217,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/auto_deduction_contexts.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.type_system.decltype_auto",
@@ -4242,7 +4242,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/decltype_auto.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.type_system.forwarded_access",
@@ -4268,7 +4268,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp14/type_system/forwarded_access.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.type_system.return_deduction",
@@ -4293,7 +4293,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/return_deduction.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.attributes.maybe_unused",
@@ -4317,7 +4317,7 @@
         "https://en.cppreference.com/w/cpp/language/attributes/maybe_unused.html"
       ],
       "path": "advanced/cpp17/attributes/maybe_unused.cpp",
-      "lines": 32
+      "lines": 33
     },
     {
       "id": "advanced.attributes.nodiscard",
@@ -4367,7 +4367,7 @@
         "https://en.cppreference.com/w/cpp/container/array/operator_at.html"
       ],
       "path": "advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.library.optional",
@@ -4392,7 +4392,7 @@
         "https://en.cppreference.com/w/cpp/utility/optional.html"
       ],
       "path": "advanced/cpp17/library/optional.cpp",
-      "lines": 37
+      "lines": 39
     },
     {
       "id": "advanced.library.shared_array",
@@ -4418,7 +4418,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp17/library/shared_array.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.library.variant",
@@ -4444,7 +4444,7 @@
         "https://en.cppreference.com/w/cpp/utility/variant.html"
       ],
       "path": "advanced/cpp17/library/variant.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.library.weak_from_this",
@@ -4469,7 +4469,7 @@
         "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"
       ],
       "path": "advanced/cpp17/library/weak_from_this.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.metaprogramming.auto_nttp",
@@ -4494,7 +4494,7 @@
         "https://en.cppreference.com/w/cpp/language/template_parameters.html"
       ],
       "path": "advanced/cpp17/metaprogramming/auto_nttp.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.metaprogramming.fold_expression",
@@ -4519,7 +4519,7 @@
         "https://en.cppreference.com/w/cpp/language/fold.html"
       ],
       "path": "advanced/cpp17/metaprogramming/fold_expression.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "advanced.metaprogramming.if_constexpr",
@@ -4544,7 +4544,7 @@
         "https://en.cppreference.com/w/cpp/language/if.html"
       ],
       "path": "advanced/cpp17/metaprogramming/if_constexpr.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.metaprogramming.logical_traits",
@@ -4569,7 +4569,7 @@
         "https://en.cppreference.com/w/cpp/types/conjunction.html"
       ],
       "path": "advanced/cpp17/metaprogramming/logical_traits.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "advanced.metaprogramming.trait_variables",
@@ -4594,7 +4594,7 @@
         "https://en.cppreference.com/w/cpp/types/is_same.html"
       ],
       "path": "advanced/cpp17/metaprogramming/trait_variables.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.metaprogramming.void_t",
@@ -4619,7 +4619,7 @@
         "https://en.cppreference.com/w/cpp/types/void_t.html"
       ],
       "path": "advanced/cpp17/metaprogramming/void_t.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "advanced.object_model.guaranteed_copy_elision",
@@ -4645,7 +4645,7 @@
         "https://en.cppreference.com/w/cpp/language/copy_elision.html"
       ],
       "path": "advanced/cpp17/object_model/guaranteed_copy_elision.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "advanced.object_model.inline_variables",
@@ -4670,7 +4670,7 @@
         "https://en.cppreference.com/w/cpp/language/inline.html"
       ],
       "path": "advanced/cpp17/object_model/inline_variables.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.object_model.nested_namespaces",
@@ -4694,7 +4694,7 @@
         "https://en.cppreference.com/w/cpp/language/namespace.html"
       ],
       "path": "advanced/cpp17/object_model/nested_namespaces.cpp",
-      "lines": 32
+      "lines": 33
     },
     {
       "id": "advanced.type_system.class_template_deduction",
@@ -4719,7 +4719,7 @@
         "https://en.cppreference.com/w/cpp/language/class_template_argument_deduction.html"
       ],
       "path": "advanced/cpp17/type_system/class_template_deduction.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.type_system.structured_bindings",
@@ -4744,7 +4744,7 @@
         "https://en.cppreference.com/w/cpp/language/structured_binding.html"
       ],
       "path": "advanced/cpp17/type_system/structured_bindings.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.01_values.constants",
@@ -4768,7 +4768,7 @@
         "浮点常量"
       ],
       "path": "basic/01_values/constants.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "basic.01_values.enum_typedef",
@@ -4794,7 +4794,7 @@
         "枚举转整数"
       ],
       "path": "basic/01_values/enum_typedef.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.01_values.fundamental_types",
@@ -4819,7 +4819,7 @@
         "sizeof(char)"
       ],
       "path": "basic/01_values/fundamental_types.cpp",
-      "lines": 39
+      "lines": 42
     },
     {
       "id": "basic.01_values.literal_suffixes",
@@ -4846,7 +4846,7 @@
         "https://en.cppreference.com/w/cpp/language/floating_literal.html"
       ],
       "path": "basic/01_values/literal_suffixes.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "basic.01_values.literals",
@@ -4870,7 +4870,7 @@
         "字符串终止符"
       ],
       "path": "basic/01_values/literals.cpp",
-      "lines": 36
+      "lines": 38
     },
     {
       "id": "basic.01_values.scope",
@@ -4894,7 +4894,7 @@
         "离开内层作用域后的名字查找"
       ],
       "path": "basic/01_values/scope.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.01_values.sizeof_operator",
@@ -4921,7 +4921,7 @@
         "https://en.cppreference.com/w/cpp/language/sizeof.html"
       ],
       "path": "basic/01_values/sizeof_operator.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.01_values.variables",
@@ -4943,7 +4943,7 @@
         "计算结果保存为独立值"
       ],
       "path": "basic/01_values/variables.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.02_operators.arithmetic",
@@ -4967,7 +4967,7 @@
         "运算优先级与括号"
       ],
       "path": "basic/02_operators/arithmetic.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.02_operators.assignment_increment",
@@ -4991,7 +4991,7 @@
         "前置自增返回新值"
       ],
       "path": "basic/02_operators/assignment_increment.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.02_operators.binary_fields",
@@ -5016,7 +5016,7 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/binary_fields.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "basic.02_operators.bitwise",
@@ -5041,7 +5041,7 @@
         "标志位设置与清除"
       ],
       "path": "basic/02_operators/bitwise.cpp",
-      "lines": 39
+      "lines": 42
     },
     {
       "id": "basic.02_operators.boolean_conversions",
@@ -5066,7 +5066,7 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/02_operators/boolean_conversions.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.02_operators.checked_narrowing",
@@ -5092,7 +5092,7 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/02_operators/checked_narrowing.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.02_operators.checked_signed_addition",
@@ -5118,7 +5118,7 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/checked_signed_addition.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "basic.02_operators.comparison",
@@ -5142,7 +5142,7 @@
         "逻辑与, 或, 非"
       ],
       "path": "basic/02_operators/comparison.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.02_operators.conditional",
@@ -5166,7 +5166,7 @@
         "同类型左值分支返回引用"
       ],
       "path": "basic/02_operators/conditional.cpp",
-      "lines": 36
+      "lines": 38
     },
     {
       "id": "basic.02_operators.conversions",
@@ -5190,7 +5190,7 @@
         "浮点转整数截断"
       ],
       "path": "basic/02_operators/conversions.cpp",
-      "lines": 36
+      "lines": 38
     },
     {
       "id": "basic.02_operators.short_circuit",
@@ -5215,7 +5215,7 @@
         "被跳过的副作用"
       ],
       "path": "basic/02_operators/short_circuit.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.02_operators.unsigned_arithmetic",
@@ -5241,7 +5241,7 @@
         "https://en.cppreference.com/w/cpp/language/operator_arithmetic.html"
       ],
       "path": "basic/02_operators/unsigned_arithmetic.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.03_control_flow.break_continue",
@@ -5266,7 +5266,7 @@
         "筛选后累计"
       ],
       "path": "basic/03_control_flow/break_continue.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.03_control_flow.do_while",
@@ -5289,7 +5289,7 @@
         "条件为假时仍执行一次"
       ],
       "path": "basic/03_control_flow/do_while.cpp",
-      "lines": 33
+      "lines": 34
     },
     {
       "id": "basic.03_control_flow.for_loop",
@@ -5314,7 +5314,7 @@
         "嵌套循环"
       ],
       "path": "basic/03_control_flow/for_loop.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.03_control_flow.if_else",
@@ -5338,7 +5338,7 @@
         "按条件赋值"
       ],
       "path": "basic/03_control_flow/if_else.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.03_control_flow.switch",
@@ -5362,7 +5362,7 @@
         "break 与 default"
       ],
       "path": "basic/03_control_flow/switch.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.03_control_flow.while_loop",
@@ -5387,7 +5387,7 @@
         "终止条件"
       ],
       "path": "basic/03_control_flow/while_loop.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.04_functions.const_reference",
@@ -5412,7 +5412,7 @@
         "size() 查询长度"
       ],
       "path": "basic/04_functions/const_reference.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.04_functions.copy_before_filter",
@@ -5437,7 +5437,7 @@
         "https://en.cppreference.com/w/cpp/language/copy_initialization.html"
       ],
       "path": "basic/04_functions/copy_before_filter.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "basic.04_functions.default_arguments",
@@ -5461,7 +5461,7 @@
         "显式实参覆盖默认值"
       ],
       "path": "basic/04_functions/default_arguments.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.04_functions.function_pointer",
@@ -5487,7 +5487,7 @@
         "回调参数"
       ],
       "path": "basic/04_functions/function_pointer.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.04_functions.overloading",
@@ -5511,7 +5511,7 @@
         "根据 int 或 double 实参选择重载"
       ],
       "path": "basic/04_functions/overloading.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "basic.04_functions.recursion",
@@ -5536,7 +5536,7 @@
         "阶乘的边界输入"
       ],
       "path": "basic/04_functions/recursion.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.04_functions.reference_parameters",
@@ -5560,7 +5560,7 @@
         "引用作为对象别名"
       ],
       "path": "basic/04_functions/reference_parameters.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.04_functions.value_parameters",
@@ -5584,7 +5584,7 @@
         "返回计算结果"
       ],
       "path": "basic/04_functions/value_parameters.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.05_arrays.array",
@@ -5610,7 +5610,7 @@
         "下标遍历"
       ],
       "path": "basic/05_arrays/array.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.05_arrays.array_parameter",
@@ -5637,7 +5637,7 @@
         "数组求和"
       ],
       "path": "basic/05_arrays/array_parameter.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.05_arrays.c_string",
@@ -5663,7 +5663,7 @@
         "strcmp 比较内容"
       ],
       "path": "basic/05_arrays/c_string.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.05_arrays.multidimensional",
@@ -5687,7 +5687,7 @@
         "嵌套循环遍历"
       ],
       "path": "basic/05_arrays/multidimensional.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.06_pointers.address_dereference",
@@ -5711,7 +5711,7 @@
         "零指针初始化"
       ],
       "path": "basic/06_pointers/address_dereference.cpp",
-      "lines": 36
+      "lines": 38
     },
     {
       "id": "basic.06_pointers.array_pointer",
@@ -5737,7 +5737,7 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/array_pointer.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.06_pointers.const_pointer_copy",
@@ -5762,7 +5762,7 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/06_pointers/const_pointer_copy.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.06_pointers.pointer_arithmetic",
@@ -5788,7 +5788,7 @@
         "半开区间遍历"
       ],
       "path": "basic/06_pointers/pointer_arithmetic.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.06_pointers.pointer_array",
@@ -5813,7 +5813,7 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/pointer_array.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.06_pointers.pointer_const",
@@ -5838,7 +5838,7 @@
         "两者同时为 const"
       ],
       "path": "basic/06_pointers/pointer_const.cpp",
-      "lines": 40
+      "lines": 43
     },
     {
       "id": "basic.06_pointers.pointer_reference",
@@ -5863,7 +5863,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "basic/06_pointers/pointer_reference.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.06_pointers.pointer_to_pointer",
@@ -5887,7 +5887,7 @@
         "通过指针参数修改调用方指针"
       ],
       "path": "basic/06_pointers/pointer_to_pointer.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.06_pointers.void_pointer",
@@ -5912,7 +5912,7 @@
         "经恢复后的指针写入"
       ],
       "path": "basic/06_pointers/void_pointer.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.07_classes.const_member",
@@ -5937,7 +5937,7 @@
         "可变对象调用修改接口"
       ],
       "path": "basic/07_classes/const_member.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.07_classes.constructor",
@@ -5961,7 +5961,7 @@
         "构造实参决定对象状态"
       ],
       "path": "basic/07_classes/constructor.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.07_classes.encapsulation",
@@ -5986,7 +5986,7 @@
         "成员函数读写对象状态"
       ],
       "path": "basic/07_classes/encapsulation.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.07_classes.explicit_conversion",
@@ -6010,7 +6010,7 @@
         "显式创建临时对象"
       ],
       "path": "basic/07_classes/explicit_conversion.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.07_classes.friend",
@@ -6034,7 +6034,7 @@
         "非成员函数访问私有数据"
       ],
       "path": "basic/07_classes/friend.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.07_classes.lazy_expression_value",
@@ -6059,7 +6059,7 @@
         "https://en.cppreference.com/w/cpp/language/cast_operator.html"
       ],
       "path": "basic/07_classes/lazy_expression_value.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.07_classes.operator_overload",
@@ -6085,7 +6085,7 @@
         "自定义类型的值运算"
       ],
       "path": "basic/07_classes/operator_overload.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "basic.07_classes.out_of_class_members",
@@ -6110,7 +6110,7 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "basic/07_classes/out_of_class_members.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.07_classes.static_const_definition",
@@ -6135,7 +6135,7 @@
         "https://en.cppreference.com/w/cpp/language/static.html"
       ],
       "path": "basic/07_classes/static_const_definition.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.07_classes.static_member",
@@ -6160,7 +6160,7 @@
         "静态成员函数"
       ],
       "path": "basic/07_classes/static_member.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "basic.07_classes.struct",
@@ -6184,7 +6184,7 @@
         "通过成员访问表达式修改数据"
       ],
       "path": "basic/07_classes/struct.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.07_classes.this_pointer",
@@ -6209,7 +6209,7 @@
         "链式成员调用"
       ],
       "path": "basic/07_classes/this_pointer.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.08_lifetime.copy_assignment",
@@ -6235,7 +6235,7 @@
         "自赋值"
       ],
       "path": "basic/08_lifetime/copy_assignment.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.08_lifetime.copy_constructor",
@@ -6260,7 +6260,7 @@
         "拷贝后对象独立修改"
       ],
       "path": "basic/08_lifetime/copy_constructor.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.08_lifetime.destructor",
@@ -6286,7 +6286,7 @@
         "引用记录析构轨迹"
       ],
       "path": "basic/08_lifetime/destructor.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.08_lifetime.new_array",
@@ -6311,7 +6311,7 @@
         "delete[] 释放数组"
       ],
       "path": "basic/08_lifetime/new_array.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.08_lifetime.new_delete",
@@ -6336,7 +6336,7 @@
         "指针置零"
       ],
       "path": "basic/08_lifetime/new_delete.cpp",
-      "lines": 37
+      "lines": 39
     },
     {
       "id": "basic.08_lifetime.raii",
@@ -6361,7 +6361,7 @@
         "私有且未定义的拷贝操作限制复制"
       ],
       "path": "basic/08_lifetime/raii.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.08_lifetime.rule_of_three",
@@ -6387,7 +6387,7 @@
         "拷贝后独立修改"
       ],
       "path": "basic/08_lifetime/rule_of_three.cpp",
-      "lines": 53
+      "lines": 54
     },
     {
       "id": "basic.09_inheritance.abstract_class",
@@ -6412,7 +6412,7 @@
         "通过接口调用"
       ],
       "path": "basic/09_inheritance/abstract_class.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.09_inheritance.base_class",
@@ -6438,7 +6438,7 @@
         "基类引用绑定派生对象"
       ],
       "path": "basic/09_inheritance/base_class.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "basic.09_inheritance.dynamic_cast",
@@ -6463,7 +6463,7 @@
         "成功指针与失败零指针"
       ],
       "path": "basic/09_inheritance/dynamic_cast.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.09_inheritance.multiple_inheritance",
@@ -6489,7 +6489,7 @@
         "https://en.cppreference.com/w/cpp/language/derived_class.html"
       ],
       "path": "basic/09_inheritance/multiple_inheritance.cpp",
-      "lines": 58
+      "lines": 60
     },
     {
       "id": "basic.09_inheritance.nonvirtual_hiding",
@@ -6513,7 +6513,7 @@
         "https://en.cppreference.com/w/cpp/language/derived_class.html"
       ],
       "path": "basic/09_inheritance/nonvirtual_hiding.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.09_inheritance.protected_members",
@@ -6538,7 +6538,7 @@
         "https://en.cppreference.com/w/cpp/language/access.html"
       ],
       "path": "basic/09_inheritance/protected_members.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.09_inheritance.slicing",
@@ -6563,7 +6563,7 @@
         "基类引用保留动态类型"
       ],
       "path": "basic/09_inheritance/slicing.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.09_inheritance.virtual_destructor",
@@ -6589,7 +6589,7 @@
         "delete 触发派生类析构"
       ],
       "path": "basic/09_inheritance/virtual_destructor.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.09_inheritance.virtual_function",
@@ -6613,7 +6613,7 @@
         "通过基类引用动态分派"
       ],
       "path": "basic/09_inheritance/virtual_function.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.10_templates.class_template",
@@ -6638,7 +6638,7 @@
         "const 引用读取保存的值"
       ],
       "path": "basic/10_templates/class_template.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.10_templates.deduction_decay",
@@ -6663,7 +6663,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_decay.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.10_templates.deduction_qualifiers",
@@ -6688,7 +6688,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_qualifiers.cpp",
-      "lines": 51
+      "lines": 54
     },
     {
       "id": "basic.10_templates.deduction_value_cv",
@@ -6713,7 +6713,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_value_cv.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "basic.10_templates.dependent_typename",
@@ -6738,7 +6738,7 @@
         "使用容器 value_type"
       ],
       "path": "basic/10_templates/dependent_typename.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.10_templates.function_template",
@@ -6763,7 +6763,7 @@
         "显式指定模板实参"
       ],
       "path": "basic/10_templates/function_template.cpp",
-      "lines": 36
+      "lines": 39
     },
     {
       "id": "basic.10_templates.non_type_parameter",
@@ -6789,7 +6789,7 @@
         "从实参数组推导长度"
       ],
       "path": "basic/10_templates/non_type_parameter.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.10_templates.specialization",
@@ -6815,7 +6815,7 @@
         "用枚举常量区分类别"
       ],
       "path": "basic/10_templates/specialization.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.11_exceptions.rethrow",
@@ -6840,7 +6840,7 @@
         "外层按原类型捕获"
       ],
       "path": "basic/11_exceptions/rethrow.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.11_exceptions.stack_unwinding",
@@ -6865,7 +6865,7 @@
         "catch 接收异常值"
       ],
       "path": "basic/11_exceptions/stack_unwinding.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.11_exceptions.throw_catch",
@@ -6892,7 +6892,7 @@
         "what() 读取错误信息"
       ],
       "path": "basic/11_exceptions/throw_catch.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "basic.12_organization.declaration_definition",
@@ -6918,7 +6918,7 @@
         "https://en.cppreference.com/w/cpp/language/definition.html"
       ],
       "path": "basic/12_organization/declaration_definition.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.12_organization.include_guards",
@@ -6992,7 +6992,7 @@
         "using 声明"
       ],
       "path": "basic/12_organization/namespaces.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.12_organization.preprocessor",
@@ -7016,7 +7016,7 @@
         "#undef 结束宏定义"
       ],
       "path": "basic/12_organization/preprocessor.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.12_organization.static_local",
@@ -7042,7 +7042,7 @@
         "连续调用返回不同编号"
       ],
       "path": "basic/12_organization/static_local.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.13_strings.cstring_operations",
@@ -7069,7 +7069,7 @@
         "缓冲区容量"
       ],
       "path": "basic/13_strings/cstring_operations.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.13_strings.string_operations",
@@ -7095,7 +7095,7 @@
         "重复字符构造"
       ],
       "path": "basic/13_strings/string_operations.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.13_strings.string_search",
@@ -7120,7 +7120,7 @@
         "erase 删除"
       ],
       "path": "basic/13_strings/string_search.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.14_containers.deque",
@@ -7145,7 +7145,7 @@
         "下标随机访问"
       ],
       "path": "basic/14_containers/deque.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.14_containers.list",
@@ -7171,7 +7171,7 @@
         "转移后的源容器"
       ],
       "path": "basic/14_containers/list.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.14_containers.map",
@@ -7197,7 +7197,7 @@
         "find 查询"
       ],
       "path": "basic/14_containers/map.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.14_containers.multi_containers",
@@ -7224,7 +7224,7 @@
         "equal_range 遍历同键区间"
       ],
       "path": "basic/14_containers/multi_containers.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "basic.14_containers.priority_queue",
@@ -7250,7 +7250,7 @@
         "pop 后更新最大值"
       ],
       "path": "basic/14_containers/priority_queue.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.14_containers.queue",
@@ -7275,7 +7275,7 @@
         "size"
       ],
       "path": "basic/14_containers/queue.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.14_containers.set",
@@ -7301,7 +7301,7 @@
         "按键删除"
       ],
       "path": "basic/14_containers/set.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.14_containers.stack",
@@ -7326,7 +7326,7 @@
         "empty 与 size"
       ],
       "path": "basic/14_containers/stack.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.14_containers.vector",
@@ -7351,7 +7351,7 @@
         "insert 与 erase"
       ],
       "path": "basic/14_containers/vector.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.15_algorithms.erase_remove",
@@ -7376,7 +7376,7 @@
         "erase 真正删除尾部"
       ],
       "path": "basic/15_algorithms/erase_remove.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.15_algorithms.find_count",
@@ -7401,7 +7401,7 @@
         "count 统计匹配个数"
       ],
       "path": "basic/15_algorithms/find_count.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.15_algorithms.functor_transform",
@@ -7426,7 +7426,7 @@
         "transform 逐元素写入目标区间"
       ],
       "path": "basic/15_algorithms/functor_transform.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.15_algorithms.inserter",
@@ -7451,7 +7451,7 @@
         "复制时自动扩展目标容器"
       ],
       "path": "basic/15_algorithms/inserter.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.15_algorithms.iterator_range",
@@ -7477,7 +7477,7 @@
         "distance 计算距离"
       ],
       "path": "basic/15_algorithms/iterator_range.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.15_algorithms.numeric_algorithms",
@@ -7502,7 +7502,7 @@
         "inner_product 内积"
       ],
       "path": "basic/15_algorithms/numeric_algorithms.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.15_algorithms.reverse_iterator",
@@ -7527,7 +7527,7 @@
         "随机访问迭代器距离"
       ],
       "path": "basic/15_algorithms/reverse_iterator.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.15_algorithms.sort_search",
@@ -7553,7 +7553,7 @@
         "重复值区间"
       ],
       "path": "basic/15_algorithms/sort_search.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.15_algorithms.unique",
@@ -7578,7 +7578,7 @@
         "检查保留区间"
       ],
       "path": "basic/15_algorithms/unique.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.16_utilities.bitset",
@@ -7603,7 +7603,7 @@
         "to_ulong"
       ],
       "path": "basic/16_utilities/bitset.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "basic.16_utilities.complex",
@@ -7628,7 +7628,7 @@
         "复数乘法"
       ],
       "path": "basic/16_utilities/complex.cpp",
-      "lines": 37
+      "lines": 39
     },
     {
       "id": "basic.16_utilities.math",
@@ -7654,7 +7654,7 @@
         "floor 与 ceil"
       ],
       "path": "basic/16_utilities/math.cpp",
-      "lines": 37
+      "lines": 39
     },
     {
       "id": "basic.16_utilities.numeric_limits",
@@ -7679,7 +7679,7 @@
         "epsilon"
       ],
       "path": "basic/16_utilities/numeric_limits.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.16_utilities.pair",
@@ -7705,7 +7705,7 @@
         "字典序比较"
       ],
       "path": "basic/16_utilities/pair.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.16_utilities.valarray",
@@ -7730,7 +7730,7 @@
         "sum 求和"
       ],
       "path": "basic/16_utilities/valarray.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.17_streams.formatting",
@@ -7755,7 +7755,7 @@
         "classic locale 固定格式"
       ],
       "path": "basic/17_streams/formatting.cpp",
-      "lines": 39
+      "lines": 42
     },
     {
       "id": "basic.17_streams.getline",
@@ -7781,7 +7781,7 @@
         "EOF 与失败状态"
       ],
       "path": "basic/17_streams/getline.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.17_streams.stream_state",
@@ -7806,7 +7806,7 @@
         "连续提取"
       ],
       "path": "basic/17_streams/stream_state.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.17_streams.string_stream",
@@ -7831,7 +7831,7 @@
         ">> 提取多个值"
       ],
       "path": "basic/17_streams/string_stream.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.18_language_topics.const_cast",
@@ -7855,7 +7855,7 @@
         "真正 const 对象的写入边界"
       ],
       "path": "basic/18_language_topics/const_cast.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.18_language_topics.member_pointer",
@@ -7881,7 +7881,7 @@
         ".* 调用成员函数"
       ],
       "path": "basic/18_language_topics/member_pointer.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.18_language_topics.mutable",
@@ -7905,7 +7905,7 @@
         "const 对象保留只读接口"
       ],
       "path": "basic/18_language_topics/mutable.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.rtti",
@@ -7929,7 +7929,7 @@
         "基类引用保留派生类型"
       ],
       "path": "basic/18_language_topics/rtti.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.18_language_topics.typeid_qualifiers",
@@ -7953,7 +7953,7 @@
         "https://en.cppreference.com/w/cpp/language/typeid.html"
       ],
       "path": "basic/18_language_topics/typeid_qualifiers.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.18_language_topics.union",
@@ -7977,7 +7977,7 @@
         "只读取活动成员"
       ],
       "path": "basic/18_language_topics/union.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.18_language_topics.value_initialization",
@@ -8002,7 +8002,7 @@
         "聚合成员的值初始化"
       ],
       "path": "basic/18_language_topics/value_initialization.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.18_language_topics.volatile_access",
@@ -8027,7 +8027,7 @@
         "https://en.cppreference.com/w/cpp/language/cv.html"
       ],
       "path": "basic/18_language_topics/volatile_access.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.19_library_topics.allocator",
@@ -8053,7 +8053,7 @@
         "deallocate 释放存储"
       ],
       "path": "basic/19_library_topics/allocator.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.19_library_topics.character_classification",
@@ -8103,7 +8103,7 @@
         "find_if 应用谓词"
       ],
       "path": "basic/19_library_topics/function_adapters.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.19_library_topics.locale",
@@ -8129,7 +8129,7 @@
         "字母大小写转换"
       ],
       "path": "basic/19_library_topics/locale.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.19_library_topics.object_representation",
@@ -8155,7 +8155,7 @@
         "https://en.cppreference.com/w/cpp/string/byte/memcpy.html"
       ],
       "path": "basic/19_library_topics/object_representation.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.19_library_topics.strtol",
@@ -8181,7 +8181,7 @@
         "无转换时的返回值"
       ],
       "path": "basic/19_library_topics/strtol.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.19_library_topics.time_format",
@@ -8208,7 +8208,7 @@
         "写入长度"
       ],
       "path": "basic/19_library_topics/time_format.cpp",
-      "lines": 42
+      "lines": 44
     }
   ]
 }

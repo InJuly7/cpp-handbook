@@ -25,6 +25,7 @@
 
 #include <cassert>
 
+// app::text 简写两层嵌套命名空间, 再次使用同名定义就是重新打开它.
 namespace app::text { int width() { return 3; } }
 namespace app::text { int height() { return 2; } }
 int main() {

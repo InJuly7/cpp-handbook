@@ -27,9 +27,11 @@
 #include <cassert>
 
 int main() {
+    // 数值为零转成 false, 其余数值转成 true, 包括负数和非零小数.
     bool zero = static_cast<bool>(0);
     bool negative = static_cast<bool>(-3);
     bool fraction = static_cast<bool>(0.5);
+    // bool 转成整数时, true 为 1, false 为 0.
     int one = true;
     int none = false;
     assert(!zero && negative && fraction);

@@ -33,10 +33,12 @@ int main() {
     const char text[] = "123rest";
     char* end = 0;
     errno = 0;
+    // 基数 10 指定十进制; end 接收首个未转换字符的位置.
     long value = std::strtol(text, &end, 10);
     assert(errno == 0 && value == 123);
     assert(end == text + 3 && *end == 'r');
     const char invalid[] = "none";
     value = std::strtol(invalid, &end, 10);
+    // 无数字可转换时 end 等于起点, 可与成功转换得到的 0 区分.
     assert(value == 0 && end == invalid);
 }

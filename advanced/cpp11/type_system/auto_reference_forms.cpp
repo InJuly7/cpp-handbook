@@ -32,6 +32,7 @@ int twice(int value) { return value * 2; }
 int main() {
     int value = 4;
     const int fixed = 5;
+    // auto&& 依实参类别折叠引用; 值形式 auto 会让数组和函数退化, auto& 则保留它们.
     auto&& left = value;
     auto&& constant = fixed;
     auto&& temporary = 6;

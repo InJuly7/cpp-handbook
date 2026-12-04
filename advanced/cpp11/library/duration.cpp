@@ -31,6 +31,7 @@ int main() {
     using namespace std::chrono;
     seconds whole(2);
     milliseconds fraction(1500);
+    // duration_cast 按单位换算计数; 转为整数秒时会截去不足一秒的部分.
     milliseconds total = duration_cast<milliseconds>(whole) + fraction;
     assert(total.count() == 3500);
     seconds truncated = duration_cast<seconds>(total);

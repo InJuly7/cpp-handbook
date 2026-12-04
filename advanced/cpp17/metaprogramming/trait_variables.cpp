@@ -29,6 +29,7 @@
 #include <tuple>
 
 int main() {
+    // 标准 _v 变量模板直接给出 ::value 的值, 与返回类型的 _t 别名分开使用.
     static_assert(std::is_integral_v<int>, "integer trait");
     static_assert(std::is_same_v<int, int>, "same type");
     static_assert(!std::is_same_v<int, double>, "different type");

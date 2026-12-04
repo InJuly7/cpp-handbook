@@ -28,6 +28,7 @@
 int main() {
     int score = 75;
     int grade = 0;
+    // 依次判断分支条件, 只执行第一个成立的分支; else 处理剩余情况.
     if (score >= 90) {
         grade = 3;
     } else if (score >= 60) {

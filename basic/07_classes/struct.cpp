@@ -31,7 +31,9 @@ struct Point {
 };
 
 int main() {
+    // 聚合初始化按成员声明顺序给 x, y 赋初值.
     Point p = {2, 3};
+    // 通过 对象.成员 访问和修改当前对象的数据.
     p.x += 4;
     assert(p.x == 6 && p.y == 3);
     Point origin = {0, 0};

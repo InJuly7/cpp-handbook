@@ -27,13 +27,16 @@
 #include <cassert>
 
 int main() {
+    // int 表示整数, unsigned int 表示非负整数; double 表示浮点数.
     int whole = 7;
     unsigned int natural = 9u;
     double fraction = 0.5;
+    // char 保存字符, bool 保存 true 或 false.
     char letter = 'A';
     bool ready = true;
     assert(whole == 7 && natural == 9u);
     assert(fraction * 2.0 == 1.0);
     assert(letter == 'A' && ready);
+    // sizeof 的单位是字节; char 的大小由标准规定为 1.
     assert(sizeof(char) == 1);
 }

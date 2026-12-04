@@ -27,6 +27,7 @@
 #include <cassert>
 
 int main() {
+    // 数字间的单引号只增强可读性, 保持字面量的数值与类型规则.
     constexpr int thousand = 1'000;
     constexpr int hex = 0x1'000;
     static_assert(thousand == 1000, "decimal separator");

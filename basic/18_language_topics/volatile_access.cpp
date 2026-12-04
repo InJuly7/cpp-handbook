@@ -28,6 +28,7 @@
 
 int main() {
     volatile int observed = 3;
+    // 每次经 volatile 左值读取都访问该对象, 复制出的普通 int 保留当次读值.
     int first = observed;
     observed = 7;
     int second = observed;

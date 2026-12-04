@@ -34,6 +34,7 @@ int main() {
     counts["cat"] = 2;
     counts["cat"] += 1;
     assert(counts.find("cat")->second == 3);
+    // find 查询缺失键时返回 end(), 容器内容保持原样.
     assert(counts.find("dog") == counts.end());
     assert(counts.size() == 1);
     int initial = counts["dog"];

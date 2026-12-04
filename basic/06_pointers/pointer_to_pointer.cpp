@@ -26,6 +26,7 @@
 #include <cassert>
 
 void point_to(int** output, int* target) {
+    // output 指向调用方的指针变量, 解引用一次即可修改那个指针.
     *output = target;
 }
 

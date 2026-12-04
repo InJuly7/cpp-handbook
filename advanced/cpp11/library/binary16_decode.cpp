@@ -47,7 +47,9 @@ Decoded decode(std::uint_least16_t code) {
         // 特殊值通过 kind 表示, value 仅在 zero 和 finite 状态下使用.
         return {fraction == 0 ? Kind::infinity : Kind::nan, negative, 0.0};
     }
+    // 正规数补上隐含的高位 1, 次正规数直接使用 fraction.
     const unsigned int significand = exponent == 0 ? fraction : 1024u + fraction;
+    // 小数域已按整数保存, 指数再减去 10 位缩放量; ldexp 计算 significand * 2^power.
     const int power = exponent == 0 ? -24 : static_cast<int>(exponent) - 25;
     const double magnitude = std::ldexp(static_cast<double>(significand), power);
     const Kind kind = exponent == 0 && fraction == 0 ? Kind::zero : Kind::finite;

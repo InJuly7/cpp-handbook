@@ -43,12 +43,14 @@ struct Derived : Base {
 int main() {
     Base original(0);
     const Base fixed(0);
+    // 非 const 左值精确匹配 T&&, 比需要添加 const 的拷贝构造更合适.
     Base unexpected(original);
     Base copy(fixed);
     Base move(std::move(original));
     assert(unexpected.route == Base::forwarded);
     assert(copy.route == Base::copied && move.route == Base::moved);
     Derived source;
+    // 基类初始化接收 Derived 时, 转发模板精确匹配, 优于派生到基类的转换.
     Derived derived_copy(source);
     Derived derived_move(std::move(source));
     assert(derived_copy.route == Base::forwarded && derived_move.route == Base::forwarded);

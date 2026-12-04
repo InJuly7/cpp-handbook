@@ -30,6 +30,7 @@ class Scale {
     int factor_;
 public:
     explicit Scale(int factor) : factor_(factor) {}
+    // 初始化表达式读取原成员 factor_, 新闭包成员 factor 独立保存这个值.
     auto snapshot() const { return [factor = factor_](int value) { return value * factor; }; }
 };
 auto saved_scale() {

@@ -32,6 +32,7 @@
 int main() {
     int array[] = {2, 4, 6};
     std::vector<int> values{2, 4, 6};
+    // 非成员 cbegin/cend 同时适配数组和容器, 统一提供只读迭代器.
     auto first = std::cbegin(array);
     static_assert(std::is_same<decltype(first), const int*>::value, "const array access");
     bool same = std::equal(std::cbegin(array), std::cend(array), std::cbegin(values));

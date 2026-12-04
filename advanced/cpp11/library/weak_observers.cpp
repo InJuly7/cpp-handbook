@@ -37,6 +37,7 @@ public:
     void publish(int value) {
         auto position = observers_.begin();
         while (position != observers_.end()) {
+            // 每次通知只在调用期间持有强引用, 过期条目在此轮从订阅表移除.
             auto observer = position->lock();
             if (observer) { observer->receive(value); ++position; }
             else { position = observers_.erase(position); }

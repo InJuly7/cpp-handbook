@@ -33,8 +33,10 @@ int main() {
     std::set<int> values;
     values.insert(3);
     values.insert(1);
+    // 重复键保留原元素, insert 返回已有位置和 false.
     std::pair<std::set<int>::iterator, bool> result = values.insert(3);
     assert(!result.second && values.size() == 2);
+    // set 按键排序, begin() 指向最小的键.
     assert(*values.begin() == 1);
     assert(values.find(3) != values.end());
     std::set<int>::size_type erased = values.erase(3);
