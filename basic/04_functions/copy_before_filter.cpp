@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.copy_before_filter",
-  "learned": false,
+  "learned": true,
   "title": "形参构造发生在函数体判断之前",
   "standard": "c++98",
   "section": "04_functions",

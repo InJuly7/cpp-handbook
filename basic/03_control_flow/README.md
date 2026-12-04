@@ -13,7 +13,7 @@
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
 | [if_else.cpp](if_else.cpp): if 与 else 分支 | if 与 else if; else 分支; 按条件赋值 | [comparison.cpp](../02_operators/comparison.cpp) | [x] |
-| [switch.cpp](switch.cpp): switch 与 break | 整数条件分派; 多个 case 共用分支; break 与 default | [variables.cpp](../01_values/variables.cpp) | [x] |
+| [switch.cpp](switch.cpp): switch 条件类型与分支作用域 | 整数, 字符与枚举条件; 多个 case 共用分支; break, default 与无匹配分支; 条件中的变量声明; case 常量与分支块作用域 | [variables.cpp](../01_values/variables.cpp), [enum_typedef.cpp](../01_values/enum_typedef.cpp), [scope.cpp](../01_values/scope.cpp), [constants.cpp](../01_values/constants.cpp) | [x] |
 | [for_loop.cpp](for_loop.cpp): for 循环累计 | 初始化, 条件与递增; 循环累计; 嵌套循环 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [x] |
 | [while_loop.cpp](while_loop.cpp): while 循环条件 | 循环前判断条件; 循环状态更新; 终止条件 | [comparison.cpp](../02_operators/comparison.cpp), [assignment_increment.cpp](../02_operators/assignment_increment.cpp) | [x] |
 | [do_while.cpp](do_while.cpp): do while 至少执行一次 | 先执行循环体再判断; 条件为假时仍执行一次 | [while_loop.cpp](while_loop.cpp) | [x] |

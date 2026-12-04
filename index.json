@@ -4464,6 +4464,33 @@
       "lines": 40
     },
     {
+      "id": "advanced.attributes.fallthrough",
+      "learned": false,
+      "title": "fallthrough 标记有意贯穿",
+      "standard": "c++17",
+      "section": "attributes",
+      "kind": "language",
+      "tags": [
+        "attributes",
+        "switch",
+        "fallthrough"
+      ],
+      "knowledge_points": [
+        "带分号的 fallthrough 空语句",
+        "贯穿执行后续 case 而不重新匹配",
+        "break 结束贯穿路径"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.switch",
+        "basic.04_functions.value_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/attributes/fallthrough.html"
+      ],
+      "path": "advanced/cpp17/attributes/fallthrough.cpp",
+      "lines": 57
+    },
+    {
       "id": "advanced.attributes.maybe_unused",
       "learned": false,
       "title": "maybe_unused 标记预留变量",
@@ -4539,6 +4566,36 @@
       ],
       "path": "advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp",
       "lines": 47
+    },
+    {
+      "id": "advanced.control_flow.switch_init",
+      "learned": false,
+      "title": "switch 初始化语句与枚举类条件",
+      "standard": "c++17",
+      "section": "control_flow",
+      "kind": "language",
+      "tags": [
+        "control_flow",
+        "switch",
+        "init_statement"
+      ],
+      "knowledge_points": [
+        "初始化语句与条件由分号分隔",
+        "auto 推导初始化变量类型",
+        "enum class 无需转 int 即可分派",
+        "初始化变量的 switch 作用域"
+      ],
+      "prerequisites": [
+        "basic.03_control_flow.switch",
+        "advanced.type_system.auto_deduction",
+        "advanced.type_system.scoped_enums",
+        "basic.05_arrays.c_string"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/switch.html"
+      ],
+      "path": "advanced/cpp17/control_flow/switch_init.cpp",
+      "lines": 67
     },
     {
       "id": "advanced.library.optional",
@@ -5553,7 +5610,7 @@
     {
       "id": "basic.03_control_flow.switch",
       "learned": true,
-      "title": "switch 与 break",
+      "title": "switch 条件类型与分支作用域",
       "standard": "c++98",
       "section": "03_control_flow",
       "kind": "language",
@@ -5562,18 +5619,23 @@
         "switch"
       ],
       "prerequisites": [
-        "basic.01_values.variables"
+        "basic.01_values.variables",
+        "basic.01_values.enum_typedef",
+        "basic.01_values.scope",
+        "basic.01_values.constants"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/switch.html"
       ],
       "knowledge_points": [
-        "整数条件分派",
+        "整数, 字符与枚举条件",
         "多个 case 共用分支",
-        "break 与 default"
+        "break, default 与无匹配分支",
+        "条件中的变量声明",
+        "case 常量与分支块作用域"
       ],
       "path": "basic/03_control_flow/switch.cpp",
-      "lines": 44
+      "lines": 111
     },
     {
       "id": "basic.03_control_flow.while_loop",
@@ -5629,7 +5691,7 @@
     },
     {
       "id": "basic.04_functions.copy_before_filter",
-      "learned": false,
+      "learned": true,
       "title": "形参构造发生在函数体判断之前",
       "standard": "c++98",
       "section": "04_functions",
