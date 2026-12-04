@@ -1,6 +1,6 @@
 # 引用与绑定
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 左值引用, 别名与赋值
 

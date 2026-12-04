@@ -1,6 +1,6 @@
 # 属性, 成员指针与其他语言专题
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 标准属性: deprecated, maybe_unused, nodiscard
 

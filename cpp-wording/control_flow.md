@@ -1,6 +1,6 @@
 # 条件分支与循环
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## if, else if, else, switch
 

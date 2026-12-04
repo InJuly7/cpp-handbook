@@ -1,6 +1,6 @@
 # 编译期求值与异常说明
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## constexpr, static_assert, noexcept
 

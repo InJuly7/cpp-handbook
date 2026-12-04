@@ -1,6 +1,6 @@
 # 字符串与输入输出流
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## std::string: 构造, 拼接, 查找, 截取
 

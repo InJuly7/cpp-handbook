@@ -1,6 +1,6 @@
 # 异常与错误处理
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## try, throw, catch 与重抛
 

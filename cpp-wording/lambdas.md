@@ -1,6 +1,6 @@
 # Lambda, 函数对象与调用包装
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 捕获列表, 值捕获, 引用捕获, mutable
 

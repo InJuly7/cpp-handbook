@@ -1,6 +1,6 @@
 # 代码读法与注释句式
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## 声明, 定义, 初始化与赋值
 

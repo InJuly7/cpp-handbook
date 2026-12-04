@@ -1,6 +1,6 @@
 # 线程, 同步与异步结果
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## thread, join, mutex, 作用域锁
 

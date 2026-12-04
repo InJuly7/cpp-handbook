@@ -1,6 +1,6 @@
 # 工具类型与标准库补充
 
-[返回总目录](../CPP_WORDING.md) · [通用名称约定](naming.md)
+[返回总目录](../CPP_WORDING.md) | [通用名称约定](naming.md)
 
 ## pair, tuple, optional, variant
 
