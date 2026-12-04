@@ -106,21 +106,30 @@ class LearningTests(unittest.TestCase):
         self.assertIn('value.cpp) ✅ 12-03 09:05', self.table())
         self.assertNotIn('待复习', self.table())
 
-    def test_index_and_check_preserve_manual_marks(self):
+    def test_index_and_check_preserve_marks_and_leave_progress_unchanged(self):
         self.refresh()
         self.mark()
+        before = self.table()
+        cache = learning.directory(self.root) / 'progress.json'
+        cached = cache.read_bytes()
         with redirect_stdout(StringIO()):
             handbook.index_or_check('index', self.root)
             handbook.index_or_check('check', self.root)
         self.assertIn('| [x] |', (self.path.parent / 'README.md').read_text())
+        self.assertEqual(before, self.table())
+        self.assertEqual(cached, cache.read_bytes())
+        self.refresh()
         self.assertIn('value.cpp) ✅', self.table())
 
-    def test_check_accepts_manual_mark_without_index_first(self):
+    def test_check_accepts_manual_mark_and_leaves_progress_creation_to_sync(self):
         with redirect_stdout(StringIO()):
             handbook.index_or_check('index', self.root)
         self.mark()
         with redirect_stdout(StringIO()):
             handbook.index_or_check('check', self.root)
+        self.assertFalse((self.root / 'LEARNING.md').exists())
+        self.assertFalse((learning.directory(self.root) / 'progress.json').exists())
+        self.refresh()
         self.assertIn('value.cpp) ✅', self.table())
 
     def test_batch_marks_sync_basic_and_advanced_folder_totals(self):

@@ -29,7 +29,7 @@ def read_records(root):
         view = root / 'LEARNING.md'
         records = {}
         if view.exists():
-            pattern = r'^\s*- \[[^\]]+\]\(([^)]+)\) [✅🔄] (\d{2}-\d{2} \d{2}:\d{2})$'
+            pattern = r'^\s*- \[[^\]]+\]\(([^)]+)\) ✅ (\d{2}-\d{2} \d{2}:\d{2})$'
             for match in re.finditer(pattern, view.read_text(encoding='utf-8'), re.M):
                 parts = Path(match[1]).parts
                 if len(parts) in (3, 4) and parts[0] in ('basic', 'advanced'):

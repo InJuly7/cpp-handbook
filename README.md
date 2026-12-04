@@ -2,7 +2,7 @@
 
 从[基础目录](basic/README.md)开始. 每个 CPP 是一个独立示例, 用代码, 少量注释和断言学习.
 
-学完一个或多个 demo 后, 在对应主题文件夹的 `README.md` 中, 将 "已学习" 列的 `[ ]` 改为 `[x]`. Codex 每次回复前会扫描勾选并刷新[学习清单](LEARNING.md), 你也可以执行 `python3 tools/learning.py progress` 同步.
+学完一个或多个 demo 后, 在对应主题文件夹的 `README.md` 中, 将 "已学习" 列的 `[ ]` 改为 `[x]`. Codex 提交 PR 前会扫描一次勾选并刷新[学习清单](LEARNING.md), 你也可以执行 `python3 tools/learning.py progress` 同步.
 
 学习清单按目录缩进到 demo.cpp, 每级目录显示 demo 总数和已学习/未学习数量. 首次同步勾选时记录本机时间, 格式为 `MM-DD HH:MM`. `index` 和 `check` 保留手动勾选. 格式化, 注释整理和普通内容更新保留学习状态; 用户让 Codex 给 demo 添加 C++ 代码后, Codex 使用 `python3 tools/learning.py reset <id或路径> ...` 将对应 demo 设为未学习. 时间缓存在本地 `codex-output/learning/progress.json`, 由 Git 忽略.
 

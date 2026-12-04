@@ -7,7 +7,7 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
 
 分析文档, 报告, 临时脚本和测试输出放在根目录 `codex-output/` 的任务子目录, 仅在本地保留. 运行工具时显式指定输出目录. 现有项目文件原位修改, 正式源码和配置按项目结构存放; 用户指定路径优先.
 
-学习记录: 用户在主题 `README.md` 的 "已学习" 列把 `[ ]` 改为 `[x]`. 每次回复前执行 `python3 tools/learning.py progress`, 扫描勾选并刷新 `LEARNING.md` 的树形清单, 每级目录显示 demo 总数和已学习/未学习数量. 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...` 更新对应状态为未学习. 格式化, 注释整理和普通同步保留勾选. 学习时间使用本机时区 `MM-DD HH:MM`, 以稳定 id 缓存在本地 `codex-output/learning/progress.json`.
+学习记录: 用户在主题 `README.md` 的 "已学习" 列把 `[ ]` 改为 `[x]`. 提交 PR 前执行一次 `python3 tools/learning.py progress`, 扫描勾选并刷新 `LEARNING.md` 的树形清单, 每级目录显示 demo 总数和已学习/未学习数量. 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...` 更新对应状态为未学习. 格式化, 注释整理和普通同步保留勾选. 学习时间使用本机时区 `MM-DD HH:MM`, 以稳定 id 缓存在本地 `codex-output/learning/progress.json`.
 
 1. 读取仓库 `AGENTS.md`, `curriculum.json` 和相关 demo. 按本次学习问题选一个明确主题, 查阅具体 cppreference 页面确认引入版本.
 

@@ -14,7 +14,7 @@
 # 学习记录
 
 - 用户在主题文件夹 `README.md` 的 "已学习" 列手动把 `[ ]` 改为 `[x]`, 支持一次勾选多个 demo.
-- 每次回复前执行 `python3 tools/learning.py progress`, 扫描 README 勾选并刷新根目录 `LEARNING.md`. `index` 和 `check` 保留勾选并同步进度.
+- 提交 PR 前执行一次 `python3 tools/learning.py progress`, 扫描 README 勾选并刷新根目录 `LEARNING.md`. `index` 和 `check` 保留 README 勾选.
 - `LEARNING.md` 按文件夹层级缩进到 demo.cpp, 每级目录显示 demo 总数及已学习/未学习数量. demo 使用两种状态图标, 学习时间保存为本机时区的 `MM-DD HH:MM`.
 - 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...`, 将对应 demo 更新为未学习. 格式化, 注释整理, 用户自行修改和普通同步保留 README 中的状态.
 - README 勾选是学习状态来源, 稳定 id 关联本地时间缓存 `codex-output/learning/progress.json`. 新 demo 的初始状态为未学习.
