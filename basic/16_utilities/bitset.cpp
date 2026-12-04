@@ -29,6 +29,7 @@
 #include <bitset>
 
 int main() {
+    // 定义 bitset<8> 位集合对象 bits, 用 5ul 直接初始化它.
     // bitset<8> 保存 8 个位, 下标 0 对应最低位; 5 的第 0, 2 位为 1.
     std::bitset<8> bits(5ul);
     assert(bits.test(0) && bits.test(2));

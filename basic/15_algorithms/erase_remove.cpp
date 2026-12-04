@@ -32,6 +32,7 @@
 int main() {
     int data[] = {1, 2, 2, 3};
     std::vector<int> values(data, data + 4);
+    // 调用 std::remove, 移除指定区间中的值 2, 用返回的迭代器初始化 logical_end.
     // remove 将保留元素移到前部并返回逻辑尾部, 容器大小保持原值.
     std::vector<int>::iterator logical_end = std::remove(values.begin(), values.end(), 2);
     assert(values.size() == 4);

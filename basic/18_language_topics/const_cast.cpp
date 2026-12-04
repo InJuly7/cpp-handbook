@@ -29,6 +29,7 @@
 int main() {
     int value = 3;
     const int* view = &value;
+    // 用 const_cast<int*>(view) 将 view 转换为 int 指针, 初始化 writable.
     // 原对象 value 可变, 这里移除的只是只读指针视图上的 const.
     int* writable = const_cast<int*>(view);
     *writable = 5;

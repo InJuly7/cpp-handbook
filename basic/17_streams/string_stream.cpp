@@ -29,10 +29,12 @@
 #include <sstream>
 
 int main() {
+    // 定义输出字符串流对象 output, 对它进行默认初始化.
     std::ostringstream output;
     // ostringstream 把格式化结果写入字符串, str() 取出结果.
     output << "count=" << 3;
     assert(output.str() == "count=3");
+    // 定义输入字符串流对象 input, 用 "12 3.5" 直接初始化它.
     std::istringstream input("12 3.5");
     int count = 0;
     double price = 0.0;

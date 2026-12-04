@@ -36,6 +36,7 @@ int kind(float) { return 4; }
 int kind(double) { return 5; }
 int kind(long double) { return 6; }
 int main() {
+    // 7, 7L, 7u 分别读作无后缀, 带 L 后缀和带 u 后缀的整数字面量.
     // 这里的小整数无后缀为 int; L 和 u 分别指定 long 和 unsigned int.
     assert(kind(7) == 1);
     assert(kind(7L) == 2);

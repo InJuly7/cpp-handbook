@@ -28,8 +28,10 @@
 #include <cassert>
 
 int main() {
+    // 将无符号整数字面量 1u 左移 0 位, 用结果初始化 readable 位掩码.
     const unsigned int readable = 1u << 0;
     const unsigned int writable = 1u << 1;
+    // 将 readable 与 writable 作按位或运算, 用结果初始化 flags.
     // | 合并标志, & 检查标志; 每个标志占一个不同的位.
     unsigned int flags = readable | writable;
     assert((flags & readable) != 0);

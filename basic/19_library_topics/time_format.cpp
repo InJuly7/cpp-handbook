@@ -32,6 +32,7 @@
 #include <string>
 
 int main() {
+    // 定义 std::tm 日期时间对象 date, 用 std::tm() 值初始化表达式初始化它.
     std::tm date = std::tm();
     // tm_year 从 1900 起计年, tm_mon 从 0 起计月, 这里表示 2024-01-02.
     date.tm_year = 124;

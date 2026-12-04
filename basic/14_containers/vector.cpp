@@ -29,6 +29,7 @@
 #include <vector>
 
 int main() {
+    // 定义元素类型为 int 的 vector 动态数组 values, 对它进行默认初始化.
     std::vector<int> values;
     // push_back 在尾部追加, pop_back 移除尾部元素.
     values.push_back(2);

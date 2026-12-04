@@ -28,6 +28,7 @@
 
 // 形参 a 按值接收 value 的副本, 修改 a 保留原实参的值.
 // 形参 b 按值接收实参表达式 4 的值.
+// 定义函数 add, 两个 int 值形参分别为 a 和 b, 返回类型为 int.
 int add(int a, int b) {
     a += b;
     return a;

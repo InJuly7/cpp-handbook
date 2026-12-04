@@ -30,6 +30,7 @@
 class Shape {
    public:
     virtual ~Shape() {}
+    // 声明 const 纯虚成员函数 area, 返回类型为 int, 纯说明符为 = 0.
     // = 0 声明纯虚函数, Shape 成为抽象类; Square 提供具体实现.
     virtual int area() const = 0;
 };

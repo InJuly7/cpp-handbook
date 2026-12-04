@@ -30,6 +30,7 @@
 
 int main() {
     int data[] = {1, 2, 3};
+    // 定义 valarray<int> 数值数组 values, 用 data 指向的前 3 个元素初始化它.
     std::valarray<int> values(data, 3);
     // valarray 的标量乘法作用于每个元素, sum() 再汇总所有元素.
     std::valarray<int> doubled = values * 2;

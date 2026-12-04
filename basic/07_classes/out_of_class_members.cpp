@@ -35,6 +35,7 @@ class Meter {
     void add(int amount);
     int value() const;
 };
+// 用限定名 Meter::Meter 在类外定义构造函数, 随后定义 add 和 value 成员函数.
 // 类外定义使用 类名::成员名, const 限定与类内声明一致.
 Meter::Meter(int value) : value_(value) {}
 void Meter::add(int amount) { value_ += amount; }

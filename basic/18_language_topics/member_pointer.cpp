@@ -35,8 +35,10 @@ struct Value {
 
 int main() {
     Value value = {3};
+    // 定义指向 Value 的 int 数据成员的成员指针 member, 用 &Value::data 初始化它.
     // 成员指针标识类中的成员, 使用时通过 .* 与具体对象结合.
     int Value::* member = &Value::data;
+    // 定义成员函数指针 method, 指向 Value 中无形参且返回 int 的 const 成员函数.
     int (Value::*method)() const = &Value::doubled;
     value.*member = 5;
     assert(value.data == 5);

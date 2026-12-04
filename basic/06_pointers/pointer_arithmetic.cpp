@@ -30,6 +30,7 @@
 
 int main() {
     int values[] = {2, 4, 6};
+    // 用数组表达式 values 初始化 begin, 数组在这里转换为指向首元素的指针.
     int* begin = values;
     // 指针加 3 跨过 3 个元素, 得到尾后位置; [begin, end) 包含整个数组.
     int* end = values + 3;

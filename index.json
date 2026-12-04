@@ -5012,7 +5012,7 @@
         "浮点常量"
       ],
       "path": "basic/01_values/constants.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "basic.01_values.enum_typedef",
@@ -5039,7 +5039,7 @@
         "枚举转整数"
       ],
       "path": "basic/01_values/enum_typedef.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.01_values.fundamental_types",
@@ -5065,7 +5065,7 @@
         "sizeof(char)"
       ],
       "path": "basic/01_values/fundamental_types.cpp",
-      "lines": 43
+      "lines": 46
     },
     {
       "id": "basic.01_values.literal_suffixes",
@@ -5093,7 +5093,7 @@
         "https://en.cppreference.com/w/cpp/language/floating_literal.html"
       ],
       "path": "basic/01_values/literal_suffixes.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.01_values.literals",
@@ -5118,7 +5118,7 @@
         "字符串终止符"
       ],
       "path": "basic/01_values/literals.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.01_values.scope",
@@ -5143,7 +5143,7 @@
         "离开内层作用域后的名字查找"
       ],
       "path": "basic/01_values/scope.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.01_values.sizeof_operator",
@@ -5171,7 +5171,7 @@
         "https://en.cppreference.com/w/cpp/language/sizeof.html"
       ],
       "path": "basic/01_values/sizeof_operator.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.01_values.variables",
@@ -5194,7 +5194,7 @@
         "计算结果保存为独立值"
       ],
       "path": "basic/01_values/variables.cpp",
-      "lines": 38
+      "lines": 40
     },
     {
       "id": "basic.02_operators.arithmetic",
@@ -5219,7 +5219,7 @@
         "运算优先级与括号"
       ],
       "path": "basic/02_operators/arithmetic.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.02_operators.assignment_increment",
@@ -5244,7 +5244,7 @@
         "前置自增返回新值"
       ],
       "path": "basic/02_operators/assignment_increment.cpp",
-      "lines": 43
+      "lines": 46
     },
     {
       "id": "basic.02_operators.binary_fields",
@@ -5296,7 +5296,7 @@
         "标志位设置与清除"
       ],
       "path": "basic/02_operators/bitwise.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.02_operators.boolean_conversions",
@@ -5401,7 +5401,7 @@
         "逻辑与, 或, 非"
       ],
       "path": "basic/02_operators/comparison.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.02_operators.conditional",
@@ -5426,7 +5426,7 @@
         "同类型左值分支返回引用"
       ],
       "path": "basic/02_operators/conditional.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.02_operators.conversions",
@@ -5451,7 +5451,7 @@
         "浮点转整数截断"
       ],
       "path": "basic/02_operators/conversions.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "basic.02_operators.short_circuit",
@@ -5477,7 +5477,7 @@
         "被跳过的副作用"
       ],
       "path": "basic/02_operators/short_circuit.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.02_operators.unsigned_arithmetic",
@@ -5554,7 +5554,7 @@
         "条件为假时仍执行一次"
       ],
       "path": "basic/03_control_flow/do_while.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.03_control_flow.for_loop",
@@ -5580,7 +5580,7 @@
         "嵌套循环"
       ],
       "path": "basic/03_control_flow/for_loop.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.03_control_flow.if_else",
@@ -5605,7 +5605,7 @@
         "按条件赋值"
       ],
       "path": "basic/03_control_flow/if_else.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.03_control_flow.switch",
@@ -5635,7 +5635,7 @@
         "case 常量与分支块作用域"
       ],
       "path": "basic/03_control_flow/switch.cpp",
-      "lines": 111
+      "lines": 113
     },
     {
       "id": "basic.03_control_flow.while_loop",
@@ -5661,7 +5661,7 @@
         "终止条件"
       ],
       "path": "basic/03_control_flow/while_loop.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.04_functions.const_reference",
@@ -5738,7 +5738,7 @@
         "显式实参覆盖默认值"
       ],
       "path": "basic/04_functions/default_arguments.cpp",
-      "lines": 35
+      "lines": 36
     },
     {
       "id": "basic.04_functions.function_pointer",
@@ -5765,7 +5765,7 @@
         "回调参数"
       ],
       "path": "basic/04_functions/function_pointer.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.04_functions.overloading",
@@ -5816,7 +5816,7 @@
         "阶乘的边界输入"
       ],
       "path": "basic/04_functions/recursion.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.04_functions.reference_parameters",
@@ -5866,7 +5866,7 @@
         "返回计算结果"
       ],
       "path": "basic/04_functions/value_parameters.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.05_arrays.array",
@@ -5893,7 +5893,7 @@
         "下标遍历"
       ],
       "path": "basic/05_arrays/array.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.05_arrays.array_parameter",
@@ -5948,11 +5948,11 @@
         "strcmp 比较内容"
       ],
       "path": "basic/05_arrays/c_string.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.05_arrays.multidimensional",
-      "learned": false,
+      "learned": true,
       "title": "二维数组",
       "standard": "c++98",
       "section": "05_arrays",
@@ -5973,7 +5973,7 @@
         "嵌套循环遍历"
       ],
       "path": "basic/05_arrays/multidimensional.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.06_pointers.address_dereference",
@@ -5998,7 +5998,7 @@
         "零指针初始化"
       ],
       "path": "basic/06_pointers/address_dereference.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.06_pointers.array_pointer",
@@ -6025,7 +6025,7 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/array_pointer.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.06_pointers.const_pointer_copy",
@@ -6078,7 +6078,7 @@
         "半开区间遍历"
       ],
       "path": "basic/06_pointers/pointer_arithmetic.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.06_pointers.pointer_array",
@@ -6104,7 +6104,7 @@
         "https://en.cppreference.com/w/cpp/language/array.html"
       ],
       "path": "basic/06_pointers/pointer_array.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.06_pointers.pointer_const",
@@ -6130,7 +6130,7 @@
         "两者同时为 const"
       ],
       "path": "basic/06_pointers/pointer_const.cpp",
-      "lines": 44
+      "lines": 47
     },
     {
       "id": "basic.06_pointers.pointer_reference",
@@ -6181,7 +6181,7 @@
         "通过指针参数修改调用方指针"
       ],
       "path": "basic/06_pointers/pointer_to_pointer.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.06_pointers.void_pointer",
@@ -6207,7 +6207,7 @@
         "经恢复后的指针写入"
       ],
       "path": "basic/06_pointers/void_pointer.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.07_classes.const_member",
@@ -6233,7 +6233,7 @@
         "可变对象调用修改接口"
       ],
       "path": "basic/07_classes/const_member.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.07_classes.constructor",
@@ -6258,7 +6258,7 @@
         "构造实参决定对象状态"
       ],
       "path": "basic/07_classes/constructor.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.07_classes.encapsulation",
@@ -6284,7 +6284,7 @@
         "成员函数读写对象状态"
       ],
       "path": "basic/07_classes/encapsulation.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.07_classes.explicit_conversion",
@@ -6309,7 +6309,7 @@
         "显式创建临时对象"
       ],
       "path": "basic/07_classes/explicit_conversion.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.07_classes.friend",
@@ -6334,7 +6334,7 @@
         "非成员函数访问私有数据"
       ],
       "path": "basic/07_classes/friend.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.07_classes.lazy_expression_value",
@@ -6360,7 +6360,7 @@
         "https://en.cppreference.com/w/cpp/language/cast_operator.html"
       ],
       "path": "basic/07_classes/lazy_expression_value.cpp",
-      "lines": 51
+      "lines": 52
     },
     {
       "id": "basic.07_classes.operator_overload",
@@ -6387,7 +6387,7 @@
         "自定义类型的值运算"
       ],
       "path": "basic/07_classes/operator_overload.cpp",
-      "lines": 51
+      "lines": 53
     },
     {
       "id": "basic.07_classes.out_of_class_members",
@@ -6413,7 +6413,7 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "basic/07_classes/out_of_class_members.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.07_classes.static_const_definition",
@@ -6465,7 +6465,7 @@
         "静态成员函数"
       ],
       "path": "basic/07_classes/static_member.cpp",
-      "lines": 48
+      "lines": 50
     },
     {
       "id": "basic.07_classes.struct",
@@ -6490,7 +6490,7 @@
         "通过成员访问表达式修改数据"
       ],
       "path": "basic/07_classes/struct.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.07_classes.this_pointer",
@@ -6516,7 +6516,7 @@
         "链式成员调用"
       ],
       "path": "basic/07_classes/this_pointer.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.08_lifetime.copy_assignment",
@@ -6543,7 +6543,7 @@
         "自赋值"
       ],
       "path": "basic/08_lifetime/copy_assignment.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "basic.08_lifetime.copy_constructor",
@@ -6569,7 +6569,7 @@
         "拷贝后对象独立修改"
       ],
       "path": "basic/08_lifetime/copy_constructor.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.08_lifetime.destructor",
@@ -6596,7 +6596,7 @@
         "引用记录析构轨迹"
       ],
       "path": "basic/08_lifetime/destructor.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.08_lifetime.new_array",
@@ -6622,7 +6622,7 @@
         "delete[] 释放数组"
       ],
       "path": "basic/08_lifetime/new_array.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.08_lifetime.new_delete",
@@ -6648,7 +6648,7 @@
         "指针置零"
       ],
       "path": "basic/08_lifetime/new_delete.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.08_lifetime.raii",
@@ -6674,7 +6674,7 @@
         "私有且未定义的拷贝操作限制复制"
       ],
       "path": "basic/08_lifetime/raii.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.08_lifetime.rule_of_three",
@@ -6727,7 +6727,7 @@
         "通过接口调用"
       ],
       "path": "basic/09_inheritance/abstract_class.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.09_inheritance.base_class",
@@ -6754,7 +6754,7 @@
         "基类引用绑定派生对象"
       ],
       "path": "basic/09_inheritance/base_class.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "basic.09_inheritance.dynamic_cast",
@@ -6780,7 +6780,7 @@
         "成功指针与失败零指针"
       ],
       "path": "basic/09_inheritance/dynamic_cast.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.09_inheritance.multiple_inheritance",
@@ -6807,7 +6807,7 @@
         "https://en.cppreference.com/w/cpp/language/derived_class.html"
       ],
       "path": "basic/09_inheritance/multiple_inheritance.cpp",
-      "lines": 62
+      "lines": 63
     },
     {
       "id": "basic.09_inheritance.nonvirtual_hiding",
@@ -6858,7 +6858,7 @@
         "https://en.cppreference.com/w/cpp/language/access.html"
       ],
       "path": "basic/09_inheritance/protected_members.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.09_inheritance.slicing",
@@ -6884,7 +6884,7 @@
         "基类引用保留动态类型"
       ],
       "path": "basic/09_inheritance/slicing.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "basic.09_inheritance.virtual_destructor",
@@ -6911,7 +6911,7 @@
         "delete 触发派生类析构"
       ],
       "path": "basic/09_inheritance/virtual_destructor.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.09_inheritance.virtual_function",
@@ -6936,7 +6936,7 @@
         "通过基类引用动态分派"
       ],
       "path": "basic/09_inheritance/virtual_function.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "basic.10_templates.class_template",
@@ -6962,7 +6962,7 @@
         "const 引用读取保存的值"
       ],
       "path": "basic/10_templates/class_template.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.10_templates.deduction_decay",
@@ -7066,7 +7066,7 @@
         "使用容器 value_type"
       ],
       "path": "basic/10_templates/dependent_typename.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.10_templates.function_template",
@@ -7092,7 +7092,7 @@
         "显式指定模板实参"
       ],
       "path": "basic/10_templates/function_template.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.10_templates.non_type_parameter",
@@ -7119,7 +7119,7 @@
         "从实参数组推导长度"
       ],
       "path": "basic/10_templates/non_type_parameter.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "basic.10_templates.specialization",
@@ -7146,7 +7146,7 @@
         "用枚举常量区分类别"
       ],
       "path": "basic/10_templates/specialization.cpp",
-      "lines": 50
+      "lines": 53
     },
     {
       "id": "basic.11_exceptions.rethrow",
@@ -7226,7 +7226,7 @@
         "what() 读取错误信息"
       ],
       "path": "basic/11_exceptions/throw_catch.cpp",
-      "lines": 52
+      "lines": 54
     },
     {
       "id": "basic.12_organization.declaration_definition",
@@ -7253,7 +7253,7 @@
         "https://en.cppreference.com/w/cpp/language/definition.html"
       ],
       "path": "basic/12_organization/declaration_definition.cpp",
-      "lines": 44
+      "lines": 46
     },
     {
       "id": "basic.12_organization.include_guards",
@@ -7279,7 +7279,7 @@
         "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
       ],
       "path": "basic/12_organization/include_guards.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "basic.12_organization.inline_function",
@@ -7304,7 +7304,7 @@
         "内联展开属于编译器决策"
       ],
       "path": "basic/12_organization/inline_function.cpp",
-      "lines": 34
+      "lines": 35
     },
     {
       "id": "basic.12_organization.namespaces",
@@ -7330,7 +7330,7 @@
         "using 声明"
       ],
       "path": "basic/12_organization/namespaces.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "basic.12_organization.preprocessor",
@@ -7355,7 +7355,7 @@
         "#undef 结束宏定义"
       ],
       "path": "basic/12_organization/preprocessor.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.12_organization.static_local",
@@ -7382,7 +7382,7 @@
         "连续调用返回不同编号"
       ],
       "path": "basic/12_organization/static_local.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.13_strings.cstring_operations",
@@ -7410,7 +7410,7 @@
         "缓冲区容量"
       ],
       "path": "basic/13_strings/cstring_operations.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.13_strings.string_operations",
@@ -7437,7 +7437,7 @@
         "重复字符构造"
       ],
       "path": "basic/13_strings/string_operations.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.13_strings.string_search",
@@ -7463,7 +7463,7 @@
         "erase 删除"
       ],
       "path": "basic/13_strings/string_search.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.14_containers.deque",
@@ -7489,7 +7489,7 @@
         "下标随机访问"
       ],
       "path": "basic/14_containers/deque.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.14_containers.list",
@@ -7516,7 +7516,7 @@
         "转移后的源容器"
       ],
       "path": "basic/14_containers/list.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.14_containers.map",
@@ -7543,7 +7543,7 @@
         "find 查询"
       ],
       "path": "basic/14_containers/map.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.14_containers.multi_containers",
@@ -7571,7 +7571,7 @@
         "equal_range 遍历同键区间"
       ],
       "path": "basic/14_containers/multi_containers.cpp",
-      "lines": 52
+      "lines": 54
     },
     {
       "id": "basic.14_containers.priority_queue",
@@ -7598,7 +7598,7 @@
         "pop 后更新最大值"
       ],
       "path": "basic/14_containers/priority_queue.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.14_containers.queue",
@@ -7624,7 +7624,7 @@
         "size"
       ],
       "path": "basic/14_containers/queue.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.14_containers.set",
@@ -7651,7 +7651,7 @@
         "按键删除"
       ],
       "path": "basic/14_containers/set.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.14_containers.stack",
@@ -7677,7 +7677,7 @@
         "empty 与 size"
       ],
       "path": "basic/14_containers/stack.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.14_containers.vector",
@@ -7703,7 +7703,7 @@
         "insert 与 erase"
       ],
       "path": "basic/14_containers/vector.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.15_algorithms.erase_remove",
@@ -7729,7 +7729,7 @@
         "erase 真正删除尾部"
       ],
       "path": "basic/15_algorithms/erase_remove.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.15_algorithms.find_count",
@@ -7755,7 +7755,7 @@
         "count 统计匹配个数"
       ],
       "path": "basic/15_algorithms/find_count.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.15_algorithms.functor_transform",
@@ -7781,7 +7781,7 @@
         "transform 逐元素写入目标区间"
       ],
       "path": "basic/15_algorithms/functor_transform.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.15_algorithms.inserter",
@@ -7807,7 +7807,7 @@
         "复制时自动扩展目标容器"
       ],
       "path": "basic/15_algorithms/inserter.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.15_algorithms.iterator_range",
@@ -7834,7 +7834,7 @@
         "distance 计算距离"
       ],
       "path": "basic/15_algorithms/iterator_range.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.15_algorithms.numeric_algorithms",
@@ -7860,7 +7860,7 @@
         "inner_product 内积"
       ],
       "path": "basic/15_algorithms/numeric_algorithms.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.15_algorithms.reverse_iterator",
@@ -7886,7 +7886,7 @@
         "随机访问迭代器距离"
       ],
       "path": "basic/15_algorithms/reverse_iterator.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.15_algorithms.sort_search",
@@ -7913,7 +7913,7 @@
         "重复值区间"
       ],
       "path": "basic/15_algorithms/sort_search.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.15_algorithms.unique",
@@ -7939,7 +7939,7 @@
         "检查保留区间"
       ],
       "path": "basic/15_algorithms/unique.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.16_utilities.bitset",
@@ -7965,7 +7965,7 @@
         "to_ulong"
       ],
       "path": "basic/16_utilities/bitset.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.16_utilities.complex",
@@ -7991,7 +7991,7 @@
         "复数乘法"
       ],
       "path": "basic/16_utilities/complex.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.16_utilities.math",
@@ -8018,7 +8018,7 @@
         "floor 与 ceil"
       ],
       "path": "basic/16_utilities/math.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.16_utilities.numeric_limits",
@@ -8044,7 +8044,7 @@
         "epsilon"
       ],
       "path": "basic/16_utilities/numeric_limits.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.16_utilities.pair",
@@ -8071,7 +8071,7 @@
         "字典序比较"
       ],
       "path": "basic/16_utilities/pair.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.16_utilities.valarray",
@@ -8097,7 +8097,7 @@
         "sum 求和"
       ],
       "path": "basic/16_utilities/valarray.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.17_streams.formatting",
@@ -8123,7 +8123,7 @@
         "classic locale 固定格式"
       ],
       "path": "basic/17_streams/formatting.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "basic.17_streams.getline",
@@ -8150,7 +8150,7 @@
         "EOF 与失败状态"
       ],
       "path": "basic/17_streams/getline.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "basic.17_streams.stream_state",
@@ -8176,7 +8176,7 @@
         "连续提取"
       ],
       "path": "basic/17_streams/stream_state.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.17_streams.string_stream",
@@ -8202,7 +8202,7 @@
         ">> 提取多个值"
       ],
       "path": "basic/17_streams/string_stream.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.18_language_topics.const_cast",
@@ -8227,7 +8227,7 @@
         "真正 const 对象的写入边界"
       ],
       "path": "basic/18_language_topics/const_cast.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.18_language_topics.member_pointer",
@@ -8254,7 +8254,7 @@
         ".* 调用成员函数"
       ],
       "path": "basic/18_language_topics/member_pointer.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.18_language_topics.mutable",
@@ -8279,7 +8279,7 @@
         "const 对象保留只读接口"
       ],
       "path": "basic/18_language_topics/mutable.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.18_language_topics.rtti",
@@ -8304,7 +8304,7 @@
         "基类引用保留派生类型"
       ],
       "path": "basic/18_language_topics/rtti.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.typeid_qualifiers",
@@ -8354,7 +8354,7 @@
         "只读取活动成员"
       ],
       "path": "basic/18_language_topics/union.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.18_language_topics.value_initialization",
@@ -8380,7 +8380,7 @@
         "聚合成员的值初始化"
       ],
       "path": "basic/18_language_topics/value_initialization.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.volatile_access",
@@ -8406,7 +8406,7 @@
         "https://en.cppreference.com/w/cpp/language/cv.html"
       ],
       "path": "basic/18_language_topics/volatile_access.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.19_library_topics.allocator",
@@ -8433,7 +8433,7 @@
         "deallocate 释放存储"
       ],
       "path": "basic/19_library_topics/allocator.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.19_library_topics.character_classification",
@@ -8459,7 +8459,7 @@
         "unsigned char 转换确保合法输入范围"
       ],
       "path": "basic/19_library_topics/character_classification.cpp",
-      "lines": 38
+      "lines": 39
     },
     {
       "id": "basic.19_library_topics.function_adapters",
@@ -8485,7 +8485,7 @@
         "find_if 应用谓词"
       ],
       "path": "basic/19_library_topics/function_adapters.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "basic.19_library_topics.locale",
@@ -8512,7 +8512,7 @@
         "字母大小写转换"
       ],
       "path": "basic/19_library_topics/locale.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.19_library_topics.object_representation",
@@ -8539,7 +8539,7 @@
         "https://en.cppreference.com/w/cpp/string/byte/memcpy.html"
       ],
       "path": "basic/19_library_topics/object_representation.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.19_library_topics.strtol",
@@ -8566,7 +8566,7 @@
         "无转换时的返回值"
       ],
       "path": "basic/19_library_topics/strtol.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "basic.19_library_topics.time_format",
@@ -8594,7 +8594,7 @@
         "写入长度"
       ],
       "path": "basic/19_library_topics/time_format.cpp",
-      "lines": 45
+      "lines": 46
     }
   ]
 }

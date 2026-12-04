@@ -36,6 +36,7 @@ int apply(int value, int (*operation)(int)) {
 }
 
 int main() {
+    // 定义函数指针 operation, 指向形参和返回类型均为 int 的函数, 用 square 的地址初始化.
     // 括号把 operation 与 * 结合, 声明为函数指针.
     int (*operation)(int) = &square;
     // ^       ^      ^       ^

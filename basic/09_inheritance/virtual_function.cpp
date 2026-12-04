@@ -29,10 +29,12 @@
 class Base {
    public:
     virtual ~Base() {}
+    // 定义 const 虚成员函数 value, 返回类型为 int.
     virtual int value() const { return 1; }
 };
 class Derived : public Base {
    public:
+    // 定义 Derived::value, 重写基类同签名的虚函数.
     virtual int value() const { return 2; }
 };
 

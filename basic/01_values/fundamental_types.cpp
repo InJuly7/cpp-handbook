@@ -28,12 +28,15 @@
 #include <cassert>
 
 int main() {
-    // int 表示整数, unsigned int 表示非负整数; double 表示浮点数.
+    // 定义 int 类型的变量 whole, 用 7 初始化它; int 是有符号整数类型.
     int whole = 7;
+    // 定义 unsigned int 类型的变量 natural; unsigned int 是无符号整数类型.
     unsigned int natural = 9u;
+    // 定义 double 浮点变量 fraction, 用 0.5 初始化它.
     double fraction = 0.5;
-    // char 保存字符, bool 保存 true 或 false.
+    // 定义 char 字符变量 letter, 用字符字面量 'A' 初始化它.
     char letter = 'A';
+    // 定义 bool 布尔变量 ready, 用 true 初始化它; bool 表示 true 或 false.
     bool ready = true;
     assert(whole == 7 && natural == 9u);
     assert(fraction * 2.0 == 1.0);

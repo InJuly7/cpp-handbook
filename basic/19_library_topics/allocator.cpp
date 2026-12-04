@@ -30,6 +30,7 @@
 #include <memory>
 
 int main() {
+    // 定义 int 类型的标准分配器 allocator, 对它进行默认初始化.
     std::allocator<int> allocator;
     // allocate 仅取得原始存储, construct 随后在其中构造对象.
     int* storage = allocator.allocate(1);

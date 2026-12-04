@@ -34,6 +34,7 @@ int main() {
     const char text[] = "123rest";
     char* end = 0;
     errno = 0;
+    // 调用 std::strtol, 传入字符串 text, 字符指针 end 的地址和基数 10, 用返回值初始化 value.
     // 基数 10 指定十进制; end 接收首个未转换字符的位置.
     long value = std::strtol(text, &end, 10);
     assert(errno == 0 && value == 123);

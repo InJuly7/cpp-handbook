@@ -29,6 +29,7 @@
 #include <deque>
 
 int main() {
+    // 定义元素类型为 int 的 deque 双端队列 values.
     std::deque<int> values;
     values.push_back(2);
     // deque 支持两端插入和删除, 同时支持用下标随机访问.

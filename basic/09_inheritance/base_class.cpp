@@ -35,6 +35,7 @@ class Base {
     explicit Base(int value) : value_(value) {}
     int value() const { return value_; }
 };
+// 定义公有继承 Base 的派生类 Derived; Base 是基类.
 class Derived : public Base {
    public:
     // 先用 Base(value) 初始化基类部分, 再构造派生类部分.

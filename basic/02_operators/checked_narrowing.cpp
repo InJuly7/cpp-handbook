@@ -31,7 +31,7 @@
 
 bool to_small(int input, signed char& output) {
     // 先检查目标类型范围, 通过后才转换并写入 output.
-    // [-128,127]
+    // signed char 的可表示范围由 SCHAR_MIN 和 SCHAR_MAX 给出.
     if (input < SCHAR_MIN || input > SCHAR_MAX) {
         return false;
     }

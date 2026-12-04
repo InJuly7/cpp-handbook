@@ -29,6 +29,8 @@
 #include <cassert>
 #include <cstddef>
 
+// 定义函数模板 count_of, T 是类型模板形参, N 是 std::size_t 类型的非类型模板形参.
+// 函数形参是含 N 个 const T 元素的数组的左值引用, 这里省略了形参名.
 // 数组引用保留数组类型, T 推导元素类型, N 推导元素个数.
 template <class T, std::size_t N>
 std::size_t count_of(const T (&)[N]) {

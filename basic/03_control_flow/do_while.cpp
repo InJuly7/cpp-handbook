@@ -27,6 +27,7 @@
 
 int main() {
     int visits = 0;
+    // do 后是循环体, while 后的 false 是循环条件.
     // do-while 先执行循环体, 所以初始条件为 false 也会执行一次.
     do {
         ++visits;

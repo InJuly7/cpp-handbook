@@ -34,6 +34,7 @@
 int main() {
     int day = 2;
     int hours = 0;
+    // 用 day 作为 switch 条件, 用 case 和 default 标签标记分支入口.
     switch (day) {
         // case 是入口标签, 不会自动结束分支.
         case 1:
@@ -46,6 +47,7 @@ int main() {
     }
     assert(hours == 8);
 
+    // 在 switch 条件中定义 int 变量 day, 用 7 初始化它.
     // 条件中声明变量从 C++98 就可用; day 的作用域止于此 switch.
     switch (int day = 7) {
         case 1:

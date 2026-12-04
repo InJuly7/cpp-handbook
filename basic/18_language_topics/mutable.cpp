@@ -28,6 +28,7 @@
 
 class Square {
     int side_;
+    // 声明 mutable int 数据成员 calls_.
     // mutable 允许 const 成员函数更新该成员, 用于记录辅助状态.
     mutable int calls_;
 

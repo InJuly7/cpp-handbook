@@ -29,6 +29,7 @@
 int main() {
     int value = 3;
     {
+        // 在内层块作用域定义同名 int 变量 value.
         // 内层 value 遮蔽外层同名变量, 两个对象各自保存值.
         int value = 8;
         assert(value == 8);

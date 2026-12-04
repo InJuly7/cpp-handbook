@@ -33,6 +33,7 @@
 int main() {
     std::list<int> values(3, 2);
     int sum = 0;
+    // 用 list<int>::const_iterator 声明循环迭代器 it, 从 values.begin() 遍历到尾后位置.
     // 迭代器遍历半开区间 [begin(), end()), const_iterator 用于只读访问.
     for (std::list<int>::const_iterator it = values.begin(); it != values.end(); ++it) {
         sum += *it;

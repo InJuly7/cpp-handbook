@@ -29,6 +29,7 @@
 
 int main() {
     int value = 6;
+    // 定义 void 指针 erased, 用 int 对象 value 的地址初始化它.
     void* erased = &value;
     // void* 暂时隐藏对象类型; 恢复为原来的 int* 后再访问对象.
     int* restored = static_cast<int*>(erased);
