@@ -30,6 +30,7 @@
 #include <utility>
 
 int main() {
+    // 定义 pair<int, char> 对象 first, 用 make_pair(1, 'b') 初始化它.
     std::pair<int, char> first = std::make_pair(1, 'b');
     std::pair<int, char> second = std::make_pair(2, 'a');
     assert(first.first == 1 && first.second == 'b');

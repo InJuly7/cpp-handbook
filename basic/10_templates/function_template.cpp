@@ -27,6 +27,7 @@
 
 #include <cassert>
 
+// 定义函数模板 larger, T 是类型模板形参, 形参 a, b 和返回值的类型都是 T.
 // T 是类型参数, 调用时确定为 int, double 等; 两个形参使用同一个 T.
 template <class T>
 T larger(T a, T b) {

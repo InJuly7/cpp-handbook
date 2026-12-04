@@ -5,39 +5,37 @@
 ## 基类, 派生类, 虚函数, 重写, 抽象类
 
 ```cpp
-// Type_1 是抽象基类: 含有纯虚函数, 不能直接创建 Type_1 对象.
+// 定义抽象基类 Type_1, 在其中声明纯虚函数 function.
 struct Type_1 {
     virtual int function() const = 0;
-    // 虚析构函数允许通过基类指针正确销毁派生对象.
+    // 定义虚析构函数 ~Type_1, 函数体为空.
     virtual ~Type_1() {}
 };
 // Type_2 公有继承 Type_1; Type_1 是基类, Type_2 是派生类.
-// final 禁止继续从 Type_2 派生. C++11 起.
+// 用 final 类说明符声明 Type_2.
 struct Type_2 final : public Type_1 {
-    // 重写基类虚函数; override 检查重写关系, const 等限定也须匹配.
+    // 定义 const 成员函数 function, 用 override 指明它重写基类虚函数.
     int function() const override { return 7; }
 };
 Type_2 object;
-// 基类引用绑定到派生对象, 保留其动态类型.
+// 定义 Type_1 左值引用 reference, 绑定到派生类对象 object.
 Type_1& reference = object;
-// 通过基类接口进行虚调用, 动态分派到 Type_2::function.
+// 通过基类引用 reference 调用虚函数 function, 用返回值初始化 variable.
 int variable = reference.function();
 ```
 
-## 向下转换, 类型查询, 切片与隐藏
+## 向下转换, 类型查询与切片
 
 ```cpp
-// 定义多态基类 Type_1, 用虚析构函数建立多态类型.
+// 定义多态基类 Type_1, 在其中定义虚析构函数.
 struct Type_1 { virtual ~Type_1() {} };
 struct Type_2 : Type_1 {};
 Type_2 object_1;
 Type_1& reference = object_1;
-// dynamic_cast 尝试向下转换, 成功时得到指向 Type_2 子对象的指针.
-// 指针形式转换失败时返回空指针; 引用形式失败时抛出 std::bad_cast.
+// 用 dynamic_cast 将基类指针 &reference 向下转换为 Type_2 指针, 初始化 pointer.
 Type_2* pointer = dynamic_cast<Type_2*>(&reference);
 // typeid 查询这个多态对象的动态类型.
 bool variable = typeid(reference) == typeid(Type_2);
-// 按值复制基类部分, 发生对象切片; object_2 本身是 Type_1 对象.
+// 定义基类对象 object_2, 用派生类对象 object_1 对它进行复制初始化.
 Type_1 object_2 = object_1;
-// 非虚同名成员的选择由静态类型决定, 称名字隐藏; 不称虚函数重写.
 ```

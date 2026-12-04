@@ -28,6 +28,7 @@
 #include <cassert>
 
 int main() {
+    // 定义 volatile int 对象 observed, 用 3 初始化它.
     volatile int observed = 3;
     // 每次经 volatile 左值读取都访问该对象, 复制出的普通 int 保留当次读值.
     int first = observed;

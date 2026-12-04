@@ -31,6 +31,7 @@ class Box {
 
    public:
     explicit Box(int value) : value_(value) {}
+    // 声明非成员函数 read, 并将它声明为 Box 的友元.
     // friend 授予这个非成员函数访问 Box 私有成员的权限.
     friend int read(const Box& box);
 };

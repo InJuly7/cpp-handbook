@@ -30,6 +30,7 @@
 #include <string>
 
 int main() {
+    // 定义 std::string 对象 text, 用 "cat" 直接初始化它, 调用字符串构造函数.
     std::string text("cat");
     // += 把字符序列追加到末尾, string 自动管理长度和存储.
     text += "s";

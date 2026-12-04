@@ -6,30 +6,29 @@
 
 ```cpp
 // T 由实参推导, T&& 在这里是转发引用. C++11 起.
-// const T&& 和已确定类型的 int&& 不是转发引用.
 template <class T>
 void function(std::vector<std::string>& parameter_1, T&& parameter_2) {
-    // std::forward<T> 保留调用方实参的值类别, 称完美转发.
-    // 左值仍按左值转发, 右值仍按右值转发.
+    // 调用 parameter_1 的 emplace_back, 用 std::forward<T> 完美转发 parameter_2.
     parameter_1.emplace_back(std::forward<T>(parameter_2));
 }
-// 引用折叠: 组合中出现左值引用时折叠为左值引用.
+// 定义 int 左值引用的类型别名 Alias_1; Alias_1&& 经引用折叠得到 int&.
 using Alias_1 = int&;
 using Alias_2 = Alias_1&&;
 static_assert(std::is_same<Alias_2, int&>::value, "reference collapsing");
 ```
 
-## 按值接收后移动, 移动回退, 拷贝消除
+## 按值形参, std::move 与返回表达式
 
 ```cpp
-// 按值形参先独立构造, 最后一次使用时移动到容器. C++11 起.
-// 左值实参通常拷贝构造形参; 不笼统断言每次传值都发生拷贝.
+// 定义函数 function_1, 形参 parameter_1 是 vector 左值引用, parameter_2 是 std::string 值形参.
 void function_1(std::vector<std::string>& parameter_1, std::string parameter_2) {
+    // 调用 parameter_1.push_back, 传入 std::move(parameter_2).
     parameter_1.push_back(std::move(parameter_2));
 }
-// std::move 不保证调用移动构造: const 对象或缺少移动接口时可能选择拷贝.
+// 定义 const std::string 对象 object_1, 用 "cat" 初始化它.
 const std::string object_1 = "cat";
+// 定义 std::string 对象 object_2, 用 std::move(object_1) 直接初始化它.
 std::string object_2(std::move(object_1));
-// C++17 起, 同类型纯右值直接构造结果对象, 不需要拷贝或移动.
+// 定义函数 function_2, 返回类型为 std::string, 返回表达式为 std::string("cat").
 std::string function_2() { return std::string("cat"); }
 ```

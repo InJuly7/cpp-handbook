@@ -30,6 +30,7 @@
 #include <cstring>
 
 int main() {
+    // 定义字符数组 text, 用字符串字面量 "cat" 初始化它, 由初始值确定数组长度.
     char text[] = "cat";
     // 数组大小包含末尾 \0, strlen 只统计它之前的字符.
     assert(sizeof(text) == 4);

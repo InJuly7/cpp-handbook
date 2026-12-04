@@ -26,6 +26,7 @@
 
 #include <cassert>
 
+// 定义带 inline 说明符的函数 square, 形参和返回类型都是 int.
 inline int square(int value) { return value * value; }
 
 int main() {

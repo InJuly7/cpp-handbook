@@ -32,6 +32,7 @@
 
 int main() {
     char buffer[16] = "cat";
+    // 调用 std::strcat, 将字符串 "s" 拼接到 buffer 中的字符串尾部.
     // strcat 在末尾追加, strcpy 从开头复制; 两者都要求目标容量充足.
     std::strcat(buffer, "s");
     assert(std::strcmp(buffer, "cats") == 0);

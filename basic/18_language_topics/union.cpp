@@ -26,6 +26,7 @@
 
 #include <cassert>
 
+// 定义联合体 Value, 声明 int 成员 number 和 double 成员 fraction.
 union Value {
     int number;
     double fraction;

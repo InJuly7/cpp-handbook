@@ -40,6 +40,7 @@ struct Sum {
 Sum operator+(const Value& a, const Value& b) { return Sum(a, b); }
 int main() {
     Value left(2), right(5);
+    // 用重载加法表达式 left + right 初始化代理对象 pending, 其类型为 Sum.
     // 这里只保存操作数引用; 转成 Value 时才读取当时的值并求和.
     Sum pending = left + right;
     // 物化为 Value 得到独立快照; pending 仍会观察后续的操作数变化.

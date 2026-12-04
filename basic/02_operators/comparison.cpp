@@ -28,6 +28,7 @@
 
 int main() {
     int score = 80;
+    // score == 80 和 score != 60 分别读作判断 score 是否等于 80, 是否不等于 60.
     assert(score == 80);
     assert(score != 60);
     // && 要求两边都成立, || 要求至少一边成立, ! 取反.

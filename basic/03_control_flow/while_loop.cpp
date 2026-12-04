@@ -30,6 +30,7 @@
 int main() {
     int value = 16;
     int steps = 0;
+    // while 循环的条件是 value > 1, 花括号中的语句构成循环体.
     // 每次进入循环体前检查条件; 更新 value 让条件最终变为 false.
     while (value > 1) {
         value /= 2;

@@ -28,16 +28,19 @@
 
 #include <cassert>
 
+// 定义类模板 Category 的主模板, T 是类型模板形参.
 template <class T>
 struct Category {
     enum { value = 0 };
 };
 template <class T>
+// 为 Category<T*> 定义类模板偏特化.
 // 偏特化匹配各种指针类型, T 继续由所指类型决定.
 struct Category<T*> {
     enum { value = 1 };
 };
 template <>
+// 用 template <> 为 Category<int> 定义全特化.
 // 全特化只匹配 int; 其他类型落入主模板.
 struct Category<int> {
     enum { value = 2 };

@@ -1,12 +1,12 @@
 # 学习进度
 
-已学习 46 / 326, 未学习 280.
+已学习 47 / 326, 未学习 279.
 
 目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
-- basic/ (demo 138, 45/93)
+- basic/ (demo 138, 46/92)
   - 01_values/ (demo 8, 8/0)
     - [constants.cpp](basic/01_values/constants.cpp) ✅ 12-03 17:33
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ✅ 12-04 11:40
@@ -45,11 +45,11 @@
     - [recursion.cpp](basic/04_functions/recursion.cpp) ✅ 12-04 18:00
     - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ✅ 12-04 11:40
     - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ✅ 12-04 18:00
-  - 05_arrays/ (demo 4, 2/2)
+  - 05_arrays/ (demo 4, 3/1)
     - [array.cpp](basic/05_arrays/array.cpp) ✅ 12-04 11:40
     - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ⬜
     - [c_string.cpp](basic/05_arrays/c_string.cpp) ✅ 12-04 14:42
-    - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ⬜
+    - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ✅ 12-04 18:45
   - 06_pointers/ (demo 9, 1/8)
     - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ✅ 12-04 18:00
     - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ⬜

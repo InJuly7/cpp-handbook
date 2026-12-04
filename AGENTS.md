@@ -10,7 +10,9 @@
 - 学习顺序和知识领域相互独立; 同一领域可跨基础与高级部分, 避免复制同一 demo.
 - 修改后执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`, 并用 GCC 和 Clang 的严格标准模式运行所有受影响示例. 完整基础区交付时运行全部示例.
 - 优先使用仓库技能 `.agents/skills/cpp-handbook-maintainer/SKILL.md` 处理后续学习与维护请求.
-- 编写或整理 CPP 注释时遵循 [C++ 常用说法与注释叙述规范](CPP_WORDING.md), 优先使用其中的准确称呼和句式; 新增常用表达时同步补充该文档.
+- 编写或整理 CPP 注释时参考 [C++ 代码读法与常用术语](CPP_WORDING.md). `cpp-wording/` 的用途是"给出代码, 怎样准确地读出来": 各主题只用代码加读法注释, 按语法分类, 不用表格, 不扩展运行现象, 后果, 原理, 使用建议或错误示范. 新增读法时补充对应主题; 命名和编写规则放在命名规范或维护约定中.
+
+- Demo 注释在知识点首次引入处补充准确的代码读法, 使用实际标识符, 并保留原有知识点说明. 首次引入按课程顺序与 `prerequisites` 判断; 已由先修讲过的语法直接使用, 不逐行补注释. `cpp-wording/` 只提供读法, demo 可继续说明当前知识点的行为与限制.
 
 # 学习记录
 

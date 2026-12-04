@@ -33,6 +33,7 @@ class Counter {
    public:
     Counter() : value_(0) {}
     Counter& add(int value) {
+        // 用 this->value_ 访问当前对象的数据成员 value_, 对它执行加 value 的复合赋值.
         this->value_ += value;
         // this 指向当前对象; 返回 *this 的引用, 下一次 add 继续作用于同一对象.
         return *this;

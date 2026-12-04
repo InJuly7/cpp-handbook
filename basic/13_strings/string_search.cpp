@@ -30,6 +30,7 @@
 
 int main() {
     std::string text("one,two,three");
+    // 调用 text.find, 传入字符字面量逗号, 用返回值初始化 size_type 变量 comma.
     // find 返回首个匹配位置, 找不到时返回 string::npos.
     std::string::size_type comma = text.find(',');
     assert(comma == 3);

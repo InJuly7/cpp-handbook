@@ -28,6 +28,7 @@
 #include <cassert>
 
 int main() {
+    // 用 new int(7) 创建并直接初始化一个动态 int 对象, 用所得指针初始化 value.
     // new 分配并初始化对象; 对应的 delete 结束对象生存期并释放存储.
     int* value = new int(7);
     assert(*value == 7);

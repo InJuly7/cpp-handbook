@@ -32,6 +32,7 @@
 int main() {
     int data[] = {1, 2, 3};
     std::vector<int> values(data, data + 3);
+    // 定义 vector<int>::reverse_iterator 类型的反向迭代器 it, 用 values.rbegin() 初始化.
     // rbegin() 从最后一个元素开始, ++it 向前一个元素移动.
     std::vector<int>::reverse_iterator it = values.rbegin();
     assert(*it == 3);

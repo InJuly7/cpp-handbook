@@ -29,10 +29,11 @@
 #include <limits>
 
 int main() {
-    // (std::numeric_limits<double>::is_integer) --> false
+    // 用 numeric_limits<int>::is_integer 查询 int 的整数类型特征.
+    // 对 double 作同一查询时结果为 false.
     assert(std::numeric_limits<int>::is_integer);
     assert(std::numeric_limits<unsigned int>::min() == 0);
-    assert(std::numeric_limits<int>::max() >= 32767);  // 2147483647
+    assert(std::numeric_limits<int>::max() >= 32767);  // 查询 int 的最大值, 不假定具体位数.
     assert(std::numeric_limits<double>::min() > 0.0);  // 浮点 min() 是最小正规正数.
     // std::numeric_limits<double>::lowest() 最小负数 [C++11]
     // epsilon 是 1 与下一个可表示浮点数的差值.

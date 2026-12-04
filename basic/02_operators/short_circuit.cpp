@@ -29,6 +29,7 @@
 
 int main() {
     int divisor = 0;
+    // 用逻辑与表达式初始化 safe, 左右操作数分别为两个比较表达式.
     // && 左边为 false 时跳过右边, 因而这里跳过了除法.
     bool safe = divisor != 0 && 8 / divisor == 2;
     assert(!safe);

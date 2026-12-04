@@ -30,6 +30,7 @@
 #include <cmath>
 
 int main() {
+    // 调用 std::sqrt, 传入 2.0 求平方根, 用返回值初始化 double 变量 root.
     double root = std::sqrt(2.0);
     // 浮点计算可能有舍入误差, 用差值的绝对值与容限比较.
     assert(std::fabs(root * root - 2.0) < 1e-12);

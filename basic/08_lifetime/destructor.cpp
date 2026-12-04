@@ -34,6 +34,7 @@ class Guard {
 
    public:
     Guard(int id, int& trace) : id_(id), trace_(trace) {}
+    // 定义 Guard 的析构函数 ~Guard, 无返回类型和形参.
     // 离开作用域时调用析构函数; 后构造的 second 先析构, 轨迹为 21.
     ~Guard() { trace_ = trace_ * 10 + id_; }
 };

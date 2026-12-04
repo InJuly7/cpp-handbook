@@ -33,11 +33,13 @@
 #include <utility>
 
 int main() {
+    // 定义键类型为 int 的 multiset 容器 numbers, 也称有序多重集合.
     // multi 容器保留重复键; equal_range 给出同一键的完整半开区间.
     std::multiset<int> numbers;
     numbers.insert(2);
     numbers.insert(2);
     assert(numbers.count(2) == 2);
+    // 定义 multimap 容器 groups, 键类型为 int, 映射值类型为 char.
     std::multimap<int, char> groups;
     groups.insert(std::make_pair(1, 'a'));
     groups.insert(std::make_pair(1, 'b'));

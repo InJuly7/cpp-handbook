@@ -30,7 +30,8 @@
 int main() {
     int first = 3;
     int second = 5;
-    // links 是含两个指针的数组; links[1] 取指针, *links[1] 访问 second.
+    // 定义指针数组 links, 含 2 个指向 int 的指针, 分别用 first 和 second 的地址初始化.
+    // links[1] 取出指针, *links[1] 访问 second.
     int* links[2] = {&first, &second};
     *links[1] = 7;
     assert(*links[0] == 3);

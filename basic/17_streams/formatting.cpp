@@ -35,6 +35,7 @@ int main() {
     // 固定 locale, 让十进制小数点等格式保持可预测.
     output.imbue(std::locale::classic());
     output << std::hex << 255 << ' ';
+    // 向 output 插入 dec, setfill 和 setw 操纵符, 再插入整数 7.
     // setw(3) 只设下一项宽度; setfill 设置补位字符.
     output << std::dec << std::setfill('0') << std::setw(3) << 7;
     // fixed 下的精度 2 表示保留两位小数.

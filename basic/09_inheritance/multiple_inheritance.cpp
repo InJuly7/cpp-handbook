@@ -36,6 +36,7 @@ struct Writer {
     virtual ~Writer() {}
     virtual void write(int value) = 0;
 };
+// 定义 Cell, 同时公有继承 Reader 和 Writer 两个基类, 称为多重继承.
 class Cell : public Reader, public Writer {
     int value_;
 

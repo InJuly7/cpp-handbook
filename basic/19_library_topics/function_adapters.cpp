@@ -31,6 +31,7 @@
 
 int main() {
     int values[] = {1, 3, 5};
+    // 调用 std::bind2nd, 将 greater<int> 函数对象与第二个实参 2 绑定.
     // 将 greater 的第二个参数固定为 2, 得到检查 元素 > 2 的一元谓词.
     int* found = std::find_if(values, values + 3, std::bind2nd(std::greater<int>(), 2));
     assert(found == values + 1);

@@ -31,6 +31,7 @@
 #include <string>
 
 int main() {
+    // 定义 map 关联容器 counts, 键类型为 std::string, 映射值类型为 int.
     std::map<std::string, int> counts;
     counts["cat"] = 2;
     counts["cat"] += 1;

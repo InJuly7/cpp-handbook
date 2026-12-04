@@ -30,6 +30,7 @@
 #include <cstddef>
 
 int main() {
+    // 定义含 4 个 int 元素的数组 values, 用 {2, 4} 对它进行聚合初始化.
     // 只给出前两个初值, 剩余元素自动补零; 下标从 0 开始.
     int values[4] = {2, 4};
     assert(values[2] == 0 && values[3] == 0);

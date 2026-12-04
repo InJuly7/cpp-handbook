@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.05_arrays.multidimensional",
-  "learned": false,
+  "learned": true,
   "title": "二维数组",
   "standard": "c++98",
   "section": "05_arrays",
@@ -27,7 +27,8 @@
 #include <cassert>
 
 int main() {
-    // grid 含 2 行, 每行 3 个 int; 两层下标依次选择行和列.
+    // 定义二维数组 grid, 可说"2 行 3 列", 也可说"含 2 个 int[3] 元素的数组".
+    // 两层下标依次选择行和列.
     int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
     int sum = 0;
     for (int row = 0; row < 2; ++row) {

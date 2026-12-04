@@ -27,6 +27,7 @@
 #include <cassert>
 
 int main() {
+    // 定义 const int 对象 count, 用 3 初始化它.
     // const 对象初始化后保持值不变; 这里的 count 也可作为数组长度.
     const int count = 3;
     int values[count] = {2, 4, 6};

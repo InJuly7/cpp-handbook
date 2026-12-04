@@ -30,6 +30,7 @@
 
 int main() {
     int values[] = {1, 1, 2, 2, 3};
+    // 调用 std::unique, 传入区间的起点和尾后指针, 用返回值初始化 end.
     // unique 压缩相邻重复项, 返回保留区间的尾后位置; 这里只检查该区间.
     int* end = std::unique(values, values + 5);
     assert(end - values == 3);

@@ -27,9 +27,11 @@
 
 #include <cassert>
 
+// 定义命名空间 geometry, 在其中定义函数 area.
 namespace geometry {
 int area(int side) { return side * side; }
 }  // namespace geometry
+// 将 geo 定义为 geometry 的命名空间别名.
 // 命名空间别名缩短限定名, geo::area 与 geometry::area 指向同一函数.
 namespace geo = geometry;
 

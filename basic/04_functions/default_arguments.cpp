@@ -26,6 +26,7 @@
 
 #include <cassert>
 
+// 为形参 height 指定默认实参 2.
 // 调用者省略尾部实参时, 会使用对应形参的默认实参; 显式传入的实参优先.
 int rectangle_area(int width, int height = 2) { return width * height; }
 
