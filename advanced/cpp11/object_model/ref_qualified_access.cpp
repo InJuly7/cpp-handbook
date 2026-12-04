@@ -32,9 +32,10 @@
 
 class Batch {
     std::vector<int> values_{2, 4};
-public:
+
+   public:
     std::vector<int>& data() & { return values_; }
-    const std::vector<int>& data() const & { return values_; }
+    const std::vector<int>& data() const& { return values_; }
     // 右值访问器返回拥有资源的值, 临时 Batch 析构后结果仍可继续使用.
     std::vector<int> data() && { return std::move(values_); }
 };

@@ -27,10 +27,14 @@
 
 int safe() noexcept { return 3; }
 int ordinary() { return 5; }
-template<class F>
+template <class F>
 // 内层 noexcept 查询调用是否承诺无异常, 外层把结果用作包装器的异常说明.
-int call(F operation) noexcept(noexcept(operation())) { return operation(); }
-struct Safe { int operator()() const noexcept { return 3; } };
+int call(F operation) noexcept(noexcept(operation())) {
+    return operation();
+}
+struct Safe {
+    int operator()() const noexcept { return 3; }
+};
 int main() {
     static_assert(noexcept(safe()), "nonthrowing declaration");
     static_assert(!noexcept(ordinary()), "potentially throwing declaration");

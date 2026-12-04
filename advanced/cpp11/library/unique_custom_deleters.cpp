@@ -32,7 +32,10 @@
 
 struct CountDelete {
     int* count;
-    void operator()(int* value) const noexcept { ++*count; delete value; }
+    void operator()(int* value) const noexcept {
+        ++*count;
+        delete value;
+    }
 };
 void plain_delete(int* value) noexcept { delete value; }
 int main() {
@@ -43,7 +46,9 @@ int main() {
         std::unique_ptr<int, CountDelete> owner(new int(7), CountDelete{&deleted});
         assert(*owner == 7);
         throw std::runtime_error("stop");
-    } catch (const std::runtime_error&) { caught = true; }
+    } catch (const std::runtime_error&) {
+        caught = true;
+    }
     assert(caught && deleted == 1);
     std::unique_ptr<int, decltype(&plain_delete)> other(new int(9), plain_delete);
     static_assert(!std::is_same<decltype(other), std::unique_ptr<int, CountDelete>>::value, "deleter in type");

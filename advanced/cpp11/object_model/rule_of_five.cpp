@@ -33,11 +33,11 @@
 
 class Box {
     std::unique_ptr<int> value_;
-public:
+
+   public:
     explicit Box(int value) : value_(new int(value)) {}
     ~Box() = default;
-    Box(const Box& other)
-        : value_(other.value_ ? new int(*other.value_) : nullptr) {}
+    Box(const Box& other) : value_(other.value_ ? new int(*other.value_) : nullptr) {}
     Box& operator=(const Box& other) {
         // 先深拷贝出临时对象, 成功后交换资源; 若构造抛出, 原目标仍保持原值.
         Box copy(other);

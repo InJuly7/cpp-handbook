@@ -26,8 +26,12 @@
 
 #include <cassert>
 
-struct ValueOnly { static const int limit = 3; };
-struct Referenced { static const int limit = 5; };
+struct ValueOnly {
+    static const int limit = 3;
+};
+struct Referenced {
+    static const int limit = 5;
+};
 // 绑定引用需要成员的存储定义; 类内已给初值, 类外提供定义.
 const int Referenced::limit;
 int read_value(int value) { return value; }

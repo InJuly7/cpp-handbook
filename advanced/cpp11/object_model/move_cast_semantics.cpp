@@ -29,7 +29,8 @@
 #include <type_traits>
 #include <utility>
 
-template<class T> typename std::remove_reference<T>::type&& as_rvalue(T&& value) noexcept {
+template <class T>
+typename std::remove_reference<T>::type&& as_rvalue(T&& value) noexcept {
     return static_cast<typename std::remove_reference<T>::type&&>(value);
 }
 struct Item {

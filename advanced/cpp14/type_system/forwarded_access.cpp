@@ -32,7 +32,7 @@
 #include <utility>
 #include <vector>
 
-template<class Container>
+template <class Container>
 decltype(auto) element(Container&& values, std::size_t index) {
     return std::forward<Container>(values)[index];
 }

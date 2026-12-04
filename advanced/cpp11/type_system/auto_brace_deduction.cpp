@@ -30,12 +30,18 @@
 #include <initializer_list>
 #include <type_traits>
 
-template<class T> T total(std::initializer_list<T> values) {
+template <class T>
+T total(std::initializer_list<T> values) {
     T sum{};
-    for (const T& value : values) { sum += value; }
+    for (const T& value : values) {
+        sum += value;
+    }
     return sum;
 }
-template<class T> int count(T values) { return static_cast<int>(values.size()); }
+template <class T>
+int count(T values) {
+    return static_cast<int>(values.size());
+}
 int main() {
     // 采用 N3922 缺陷修正后的规则, 当前编译器也将其应用于 C++11.
     auto scalar{8};

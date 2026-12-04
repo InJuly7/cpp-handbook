@@ -27,7 +27,8 @@
 
 class Count {
     int value_;
-public:
+
+   public:
     // explicit 让这个单参数构造函数用于显式构造.
     explicit Count(int value) : value_(value) {}
     int value() const { return value_; }

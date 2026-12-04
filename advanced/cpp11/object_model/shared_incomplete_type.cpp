@@ -32,13 +32,17 @@
 struct Implementation;
 class SharedState {
     std::shared_ptr<Implementation> impl_;
-public:
+
+   public:
     explicit SharedState(int value);
     // 此处 Implementation 仍是不完整类型, 隐式特殊成员可管理 shared_ptr.
     int value() const;
     void set(int value);
 };
-struct Implementation { int value; explicit Implementation(int n) : value(n) {} };
+struct Implementation {
+    int value;
+    explicit Implementation(int n) : value(n) {}
+};
 SharedState::SharedState(int value) : impl_(std::make_shared<Implementation>(value)) {}
 int SharedState::value() const { return impl_ ? impl_->value : 0; }
 void SharedState::set(int value) { impl_->value = value; }

@@ -26,12 +26,22 @@
 
 #include <cassert>
 
-template<class A, class B> struct Same { enum { value = false }; };
-template<class A> struct Same<A, A> { enum { value = true }; };
-template<class Expected, class T> bool value_is(T) {
+template <class A, class B>
+struct Same {
+    enum { value = false };
+};
+template <class A>
+struct Same<A, A> {
+    enum { value = true };
+};
+template <class Expected, class T>
+bool value_is(T) {
     return Same<Expected, T>::value;
 }
-template<class T> T increment_copy(T value) { return ++value; }
+template <class T>
+T increment_copy(T value) {
+    return ++value;
+}
 int main() {
     const int fixed = 8;
     const int& alias = fixed;

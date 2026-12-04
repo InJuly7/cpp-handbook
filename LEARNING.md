@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 0 / 324, 待复习 0.
+已学习 0 / 324, 待复习 1.
 
 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -8,7 +8,7 @@
 
 - basic/
   - 01_values/
-    - [constants.cpp](basic/01_values/constants.cpp) ⬜
+    - [constants.cpp](basic/01_values/constants.cpp) 🔄 12-03 17:33
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ⬜
     - [fundamental_types.cpp](basic/01_values/fundamental_types.cpp) ⬜
     - [literal_suffixes.cpp](basic/01_values/literal_suffixes.cpp) ⬜

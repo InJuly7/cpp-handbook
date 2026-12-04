@@ -28,8 +28,10 @@
 #include <type_traits>
 
 // 非类型参数的类型也由实参推导, 整数 1 与布尔 true 因类型不同而形成不同实例.
-template<auto Value>
-struct Constant { static constexpr auto value = Value; };
+template <auto Value>
+struct Constant {
+    static constexpr auto value = Value;
+};
 int main() {
     static_assert(Constant<3>::value == 3, "integer parameter");
     static_assert(Constant<true>::value, "boolean parameter");

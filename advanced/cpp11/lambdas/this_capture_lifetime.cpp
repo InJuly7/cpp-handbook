@@ -29,7 +29,8 @@
 
 class Threshold {
     int limit_;
-public:
+
+   public:
     explicit Threshold(int value) : limit_(value) {}
     void set(int value) { limit_ = value; }
     std::function<bool(int)> live() const {

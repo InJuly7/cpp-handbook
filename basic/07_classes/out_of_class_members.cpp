@@ -28,7 +28,8 @@
 
 class Meter {
     int value_;
-public:
+
+   public:
     explicit Meter(int value);
     void add(int amount);
     int value() const;

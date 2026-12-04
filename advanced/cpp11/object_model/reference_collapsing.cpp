@@ -30,14 +30,19 @@
 
 using Left = int&;
 using Right = int&&;
-template<class T> using Ref = T&&;
+template <class T>
+using Ref = T&&;
 // T 为 int& 时 T&& 折叠为 int&, T 为 int 时保留 int&&, 据此还原类别.
-template<class T> T&& forward_named(typename std::remove_reference<T>::type& value) noexcept {
+template <class T>
+T&& forward_named(typename std::remove_reference<T>::type& value) noexcept {
     return static_cast<T&&>(value);
 }
 int category(int&) { return 1; }
 int category(int&&) { return 2; }
-template<class T> int relay(T&& value) { return category(forward_named<T>(value)); }
+template <class T>
+int relay(T&& value) {
+    return category(forward_named<T>(value));
+}
 int main() {
     static_assert(std::is_same<Left&, int&>::value, "left and left");
     static_assert(std::is_same<Left&&, int&>::value, "left and right");

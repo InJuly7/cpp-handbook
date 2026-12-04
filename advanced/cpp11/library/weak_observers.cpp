@@ -29,18 +29,26 @@
 #include <memory>
 #include <vector>
 
-struct Observer { int total = 0; void receive(int value) { total += value; } };
+struct Observer {
+    int total = 0;
+    void receive(int value) { total += value; }
+};
 class Subject {
     std::vector<std::weak_ptr<Observer>> observers_;
-public:
+
+   public:
     void subscribe(const std::shared_ptr<Observer>& observer) { observers_.push_back(observer); }
     void publish(int value) {
         auto position = observers_.begin();
         while (position != observers_.end()) {
             // 每次通知只在调用期间持有强引用, 过期条目在此轮从订阅表移除.
             auto observer = position->lock();
-            if (observer) { observer->receive(value); ++position; }
-            else { position = observers_.erase(position); }
+            if (observer) {
+                observer->receive(value);
+                ++position;
+            } else {
+                position = observers_.erase(position);
+            }
         }
     }
     std::size_t size() const { return observers_.size(); }

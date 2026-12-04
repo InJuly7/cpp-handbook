@@ -31,7 +31,8 @@
 
 class Observed {
     mutable std::atomic<unsigned> calls_{0};
-public:
+
+   public:
     int read() const noexcept {
         // 计数只用于独立统计, relaxed 提供原子更新; 主线程在 join 后核对总数.
         calls_.fetch_add(1, std::memory_order_relaxed);
@@ -42,8 +43,16 @@ public:
 int main() {
     const Observed observed;
     int first = 0, second = 0;
-    std::thread a([&] { for (int i = 0; i < 100; ++i) { first += observed.read(); } });
-    std::thread b([&] { for (int i = 0; i < 100; ++i) { second += observed.read(); } });
+    std::thread a([&] {
+        for (int i = 0; i < 100; ++i) {
+            first += observed.read();
+        }
+    });
+    std::thread b([&] {
+        for (int i = 0; i < 100; ++i) {
+            second += observed.read();
+        }
+    });
     a.join();
     b.join();
     assert(first == 700 && second == 700 && observed.calls() == 200);

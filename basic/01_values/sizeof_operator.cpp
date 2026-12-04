@@ -31,7 +31,10 @@
 #include <climits>
 
 int calls = 0;
-int probe() { ++calls; return 3; }
+int probe() {
+    ++calls;
+    return 3;
+}
 int main() {
     // sizeof 查询表达式的类型大小, 这里的 probe() 保持未调用.
     std::size_t bytes = sizeof(probe());

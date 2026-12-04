@@ -29,7 +29,10 @@
 #include <string>
 
 struct Twice {
-    template<class T> T operator()(const T& value) const { return value + value; }
+    template <class T>
+    T operator()(const T& value) const {
+        return value + value;
+    }
 };
 int main() {
     // 占位符把调用实参交给模板 operator(), 同一个绑定对象可接受不同类型.

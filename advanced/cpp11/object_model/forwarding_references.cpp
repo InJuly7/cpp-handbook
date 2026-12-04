@@ -27,9 +27,11 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T>
+template <class T>
 // 这里 T 参与推导, T&& 是转发引用; 左值使 T 推导为左值引用.
-bool receives_lvalue(T&&) { return std::is_lvalue_reference<T>::value; }
+bool receives_lvalue(T&&) {
+    return std::is_lvalue_reference<T>::value;
+}
 int main() {
     int value = 3;
     bool from_lvalue = receives_lvalue(value);

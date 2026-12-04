@@ -30,7 +30,8 @@
 
 class Read {
     std::unique_ptr<int> value_;
-public:
+
+   public:
     // 把独占资源移动进成员, 函数对象自己拥有调用期间所需的数据.
     explicit Read(std::unique_ptr<int>&& value) : value_(std::move(value)) {}
     int operator()() const { return *value_; }

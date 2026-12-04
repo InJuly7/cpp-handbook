@@ -37,9 +37,7 @@ Point operator+(const Point& a, const Point& b) {
     return sum;
 }
 // operator== 定义 Point 的相等条件: 两个坐标分别相等.
-bool operator==(const Point& a, const Point& b) {
-    return a.x == b.x && a.y == b.y;
-}
+bool operator==(const Point& a, const Point& b) { return a.x == b.x && a.y == b.y; }
 
 int main() {
     Point a = {1, 2};

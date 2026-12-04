@@ -28,7 +28,8 @@
 
 class Value {
     int data_;
-public:
+
+   public:
     explicit Value(int data) : data_(data) {}
     // 拷贝构造从已有对象创建新对象, 各自保存独立的 data_.
     Value(const Value& other) : data_(other.data_) {}

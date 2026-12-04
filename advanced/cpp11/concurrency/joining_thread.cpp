@@ -32,19 +32,26 @@
 
 class JoiningThread {
     std::thread thread_;
-public:
+
+   public:
     explicit JoiningThread(std::thread&& thread) noexcept : thread_(std::move(thread)) {}
     JoiningThread(JoiningThread&&) noexcept = default;
     JoiningThread& operator=(JoiningThread&& other) {
         if (this != &other) {
             // 移动赋值前先 join 目标已有线程, 再接收源句柄的线程关联.
-            if (thread_.joinable()) { thread_.join(); }
+            if (thread_.joinable()) {
+                thread_.join();
+            }
             thread_ = std::move(other.thread_);
         }
         return *this;
     }
     // 作用域退出时自动 join, 异常展开也先等工作线程完成.
-    ~JoiningThread() { if (thread_.joinable()) { thread_.join(); } }
+    ~JoiningThread() {
+        if (thread_.joinable()) {
+            thread_.join();
+        }
+    }
 };
 void interrupted(int& result) {
     JoiningThread worker(std::thread([&result] { result = 7; }));
@@ -53,8 +60,11 @@ void interrupted(int& result) {
 int main() {
     int result = 0;
     bool caught = false;
-    try { interrupted(result); }
-    catch (const std::runtime_error&) { caught = true; }
+    try {
+        interrupted(result);
+    } catch (const std::runtime_error&) {
+        caught = true;
+    }
     assert(caught && result == 7);
     int first = 0, second = 0;
     {

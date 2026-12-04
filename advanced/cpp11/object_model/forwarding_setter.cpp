@@ -31,8 +31,10 @@
 
 class Label {
     std::string preview_, value_;
-public:
-    template<class T> void set(T&& text) {
+
+   public:
+    template <class T>
+    void set(T&& text) {
         // 转发前先以左值观察内容, 在最后一次使用时再 forward 给成员赋值.
         preview_ = text;
         value_ = std::forward<T>(text);

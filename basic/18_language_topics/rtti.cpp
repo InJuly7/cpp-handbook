@@ -26,7 +26,9 @@
 #include <cassert>
 #include <typeinfo>
 
-struct Base { virtual ~Base() {} };
+struct Base {
+    virtual ~Base() {}
+};
 struct Derived : Base {};
 
 int main() {

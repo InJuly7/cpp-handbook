@@ -46,9 +46,7 @@ int main() {
     assert(!moved.joinable());
     std::promise<int> signal;
     auto done = signal.get_future();
-    std::thread detached([](std::promise<int> owned) {
-        owned.set_value_at_thread_exit(9);
-    }, std::move(signal));
+    std::thread detached([](std::promise<int> owned) { owned.set_value_at_thread_exit(9); }, std::move(signal));
     detached.detach();
     // detach 后用独立的 future 等待退出信号, 线程持有自己的 promise.
     int value = done.get();

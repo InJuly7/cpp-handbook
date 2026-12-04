@@ -29,9 +29,11 @@
 
 int category(int&) { return 1; }
 int category(int&&) { return 2; }
-template<class T>
+template <class T>
 // 有名字的 value 表达式本身是左值; forward<T> 按原实参类别转发给重载.
-int relay(T&& value) { return category(std::forward<T>(value)); }
+int relay(T&& value) {
+    return category(std::forward<T>(value));
+}
 int main() {
     int value = 3;
     assert(relay(value) == 1);

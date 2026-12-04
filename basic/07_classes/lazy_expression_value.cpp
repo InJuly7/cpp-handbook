@@ -26,7 +26,10 @@
 
 #include <cassert>
 
-struct Value { int number; explicit Value(int n) : number(n) {} };
+struct Value {
+    int number;
+    explicit Value(int n) : number(n) {}
+};
 struct Sum {
     const Value& left;
     const Value& right;

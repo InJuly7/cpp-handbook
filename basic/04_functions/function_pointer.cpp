@@ -29,9 +29,7 @@
 
 int square(int value) { return value * value; }
 // operation 接收一个 int(int) 函数的指针, 调用由传入的函数决定.
-int apply(int value, int (*operation)(int)) {
-    return operation(value);
-}
+int apply(int value, int (*operation)(int)) { return operation(value); }
 
 int main() {
     // 括号把 operation 与 * 结合, 声明为函数指针.

@@ -27,7 +27,7 @@
 #include <cassert>
 #include <type_traits>
 
-template<bool Wide>
+template <bool Wide>
 // 条件为 true 选择第一个类型 double, 为 false 选择第二个类型 int.
 using Number = typename std::conditional<Wide, double, int>::type;
 int main() {

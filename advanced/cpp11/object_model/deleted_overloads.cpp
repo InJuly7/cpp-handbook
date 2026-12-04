@@ -34,9 +34,10 @@ bool permitted(char) = delete;
 bool permitted(bool) = delete;
 // 删除重载仍参与选择; float 提升为 double 比转成 int 更合适, 因而也被拒绝.
 bool permitted(double) = delete;
-template<class T> auto callable(int)
-    -> decltype(permitted(std::declval<T>()), std::true_type{});
-template<class> std::false_type callable(...);
+template <class T>
+auto callable(int) -> decltype(permitted(std::declval<T>()), std::true_type{});
+template <class>
+std::false_type callable(...);
 int main() {
     static_assert(decltype(callable<int>(0))::value, "int accepted");
     static_assert(!decltype(callable<char>(0))::value, "char deleted");

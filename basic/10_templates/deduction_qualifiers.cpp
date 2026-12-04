@@ -26,15 +26,24 @@
 
 #include <cassert>
 
-template<class A, class B> struct Same { enum { value = false }; };
-template<class A> struct Same<A, A> { enum { value = true }; };
-template<class Expected, class T> bool reference_is(T&) {
+template <class A, class B>
+struct Same {
+    enum { value = false };
+};
+template <class A>
+struct Same<A, A> {
+    enum { value = true };
+};
+template <class Expected, class T>
+bool reference_is(T&) {
     return Same<Expected, T>::value;
 }
-template<class Expected, class T> bool const_reference_is(const T&) {
+template <class Expected, class T>
+bool const_reference_is(const T&) {
     return Same<Expected, T>::value;
 }
-template<class Expected, class T> bool pointee_is(T*) {
+template <class Expected, class T>
+bool pointee_is(T*) {
     return Same<Expected, T>::value;
 }
 int main() {

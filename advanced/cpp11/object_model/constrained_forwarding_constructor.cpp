@@ -33,11 +33,12 @@
 
 class Named {
     std::string name_;
-public:
-    template<class T, class = typename std::enable_if<
-        !std::is_base_of<Named, typename std::decay<T>::type>::value &&
-        !std::is_integral<typename std::remove_reference<T>::type>::value &&
-        std::is_constructible<std::string, T&&>::value>::type>
+
+   public:
+    template <class T,
+              class = typename std::enable_if<!std::is_base_of<Named, typename std::decay<T>::type>::value &&
+                                              !std::is_integral<typename std::remove_reference<T>::type>::value &&
+                                              std::is_constructible<std::string, T&&>::value>::type>
     // 只让兼容字符串的实参进入转发构造; 自身, 派生类和整数交给对应普通构造.
     explicit Named(T&& text) : name_(std::forward<T>(text)) {}
     explicit Named(int index) : name_(std::to_string(index)) {}

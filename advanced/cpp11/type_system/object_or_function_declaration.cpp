@@ -27,7 +27,9 @@
 #include <cassert>
 #include <type_traits>
 
-struct Counter { int value = 0; };
+struct Counter {
+    int value = 0;
+};
 // 类型名后接名字和空圆括号是函数声明; 用空花括号定义对象.
 Counter declaration();
 int main() {

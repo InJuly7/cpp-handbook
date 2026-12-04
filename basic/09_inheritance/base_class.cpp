@@ -29,12 +29,13 @@
 
 class Base {
     int value_;
-public:
+
+   public:
     explicit Base(int value) : value_(value) {}
     int value() const { return value_; }
 };
 class Derived : public Base {
-public:
+   public:
     // 先用 Base(value) 初始化基类部分, 再构造派生类部分.
     explicit Derived(int value) : Base(value) {}
     int twice() const { return value() * 2; }

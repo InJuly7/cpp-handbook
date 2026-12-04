@@ -29,7 +29,9 @@
 // C++14 放宽 constexpr 函数体限制, 可用局部变量和循环完成常量求值.
 constexpr int sum_to(int count) {
     int sum = 0;
-    for (int value = 1; value <= count; ++value) { sum += value; }
+    for (int value = 1; value <= count; ++value) {
+        sum += value;
+    }
     return sum;
 }
 int main() {

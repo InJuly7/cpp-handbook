@@ -30,10 +30,10 @@
 #include <type_traits>
 #include <string>
 
-template<class T>
+template <class T>
 // size() 有效时逗号表达式产生 true_type; 无效时此候选替换失败, 转向省略号回退.
 auto has_size(int) -> decltype(std::declval<const T&>().size(), std::true_type{});
-template<class T>
+template <class T>
 std::false_type has_size(...);
 int main() {
     static_assert(decltype(has_size<std::string>(0))::value, "has size");

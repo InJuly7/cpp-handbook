@@ -32,7 +32,9 @@
 int main() {
     // 显式给出返回类型, 两处分支的花括号都据此构造 pair 结果.
     auto square_if_small = [](int input) -> std::pair<bool, int> {
-        if (input < 0 || input > 5) { return {false, 0}; }
+        if (input < 0 || input > 5) {
+            return {false, 0};
+        }
         return {true, input * input};
     };
     auto accepted = square_if_small(3);

@@ -34,10 +34,16 @@
 class Release {
     std::promise<void>& signal_;
     bool sent_;
-public:
+
+   public:
     explicit Release(std::promise<void>& signal) : signal_(signal), sent_(false) {}
     Release(const Release&) = delete;
-    void send() { if (!sent_) { signal_.set_value(); sent_ = true; } }
+    void send() {
+        if (!sent_) {
+            signal_.set_value();
+            sent_ = true;
+        }
+    }
     ~Release() { send(); }
 };
 void run(bool interrupt, std::atomic<int>& completed) {
@@ -54,9 +60,13 @@ void run(bool interrupt, std::atomic<int>& completed) {
             completed.fetch_add(1, std::memory_order_relaxed);
         }));
     }
-    if (interrupt) { throw std::runtime_error("setup interrupted"); }
+    if (interrupt) {
+        throw std::runtime_error("setup interrupted");
+    }
     release.send();
-    for (auto& result : tasks) { result.get(); }
+    for (auto& result : tasks) {
+        result.get();
+    }
 }
 int main() {
     std::atomic<int> completed{0};
@@ -64,7 +74,10 @@ int main() {
     assert(completed.load() == 2);
     completed.store(0);
     bool caught = false;
-    try { run(true, completed); }
-    catch (const std::runtime_error&) { caught = true; }
+    try {
+        run(true, completed);
+    } catch (const std::runtime_error&) {
+        caught = true;
+    }
     assert(caught && completed.load() == 2);
 }

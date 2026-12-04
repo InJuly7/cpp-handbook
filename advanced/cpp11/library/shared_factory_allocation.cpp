@@ -48,7 +48,9 @@ int Item::allocations = 0;
 int Item::deallocations = 0;
 int Item::alive = 0;
 int main() {
-    { std::shared_ptr<Item> direct(new Item); }
+    {
+        std::shared_ptr<Item> direct(new Item);
+    }
     assert(Item::allocations == 1 && Item::deallocations == 1 && Item::alive == 0);
     // make_shared 使用自身分配路径, 因而此处类专属 operator new 的计数保持原值.
     auto owner = std::make_shared<Item>();

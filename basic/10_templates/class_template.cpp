@@ -28,10 +28,12 @@
 #include <string>
 
 // T 作为成员和接口的类型参数, 在实例化 Box 时确定.
-template<class T>
+template <class T>
 class Box {
+    // class 中成员的默认访问权限为 private.
     T value_;
-public:
+
+   public:
     explicit Box(const T& value) : value_(value) {}
     const T& get() const { return value_; }
 };

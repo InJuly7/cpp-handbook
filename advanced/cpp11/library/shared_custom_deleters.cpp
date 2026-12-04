@@ -32,8 +32,14 @@
 
 int main() {
     int first_deleted = 0, second_deleted = 0;
-    auto first_cleanup = [&first_deleted](int* p) noexcept { ++first_deleted; delete p; };
-    auto second_cleanup = [&second_deleted](int* p) noexcept { ++second_deleted; delete p; };
+    auto first_cleanup = [&first_deleted](int* p) noexcept {
+        ++first_deleted;
+        delete p;
+    };
+    auto second_cleanup = [&second_deleted](int* p) noexcept {
+        ++second_deleted;
+        delete p;
+    };
     // shared_ptr 的模板类型只含元素类型, 删除器保存在共享状态中.
     std::shared_ptr<int> first(new int(3), first_cleanup);
     std::shared_ptr<int> second(new int(5), second_cleanup);

@@ -38,7 +38,10 @@ std::unique_ptr<int> make_value() {
 std::unique_ptr<int> return_parameter(std::unique_ptr<int> value) { return value; }
 // 面向这里的 C++11 规则, 对右值引用形参显式移动以构造返回值.
 std::unique_ptr<int> return_reference(std::unique_ptr<int>&& value) { return std::move(value); }
-template<class T> std::string return_forwarded(T&& value) { return std::forward<T>(value); }
+template <class T>
+std::string return_forwarded(T&& value) {
+    return std::forward<T>(value);
+}
 int main() {
     auto first = make_value();
     auto second = return_parameter(std::move(first));

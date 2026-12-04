@@ -31,13 +31,17 @@
 
 int main() {
     using std::placeholders::_1;
-    auto between = std::bind(std::logical_and<>{},
-        std::bind(std::less_equal<>{}, 2, _1),
-        std::bind(std::less_equal<>{}, _1, 6));
+    auto between = std::bind(std::logical_and<>{}, std::bind(std::less_equal<>{}, 2, _1), std::bind(std::less_equal<>{}, _1, 6));
     assert(between(3) && between(4.5) && !between(9));
     int first_calls = 0, second_calls = 0;
-    auto first = [&first_calls](int value) { ++first_calls; return value >= 0; };
-    auto second = [&second_calls](int value) { ++second_calls; return value <= 6; };
+    auto first = [&first_calls](int value) {
+        ++first_calls;
+        return value >= 0;
+    };
+    auto second = [&second_calls](int value) {
+        ++second_calls;
+        return value <= 6;
+    };
     auto bound = std::bind(std::logical_and<>{}, std::bind(first, _1), std::bind(second, _1));
     // 调用 logical_and 函数前两个实参都要先求值, 因而两个谓词都会执行.
     bool bound_result = bound(-1);

@@ -45,7 +45,9 @@ int main() {
             }
             changed.notify_one();
         };
-        if (early) { publish(); }
+        if (early) {
+            publish();
+        }
         std::thread consumer([&] {
             std::unique_lock<std::mutex> lock(mutex);
             // 持锁检查 ready, 未就绪则原子地解锁并等待; 唤醒后重新加锁检查谓词.
@@ -53,7 +55,9 @@ int main() {
             result = payload;
         });
         // 发布和等待的实际先后由调度决定, 共享的 ready 条件可应对两种顺序.
-        if (!early) { publish(); }
+        if (!early) {
+            publish();
+        }
         consumer.join();
         assert(result == 9);
     }

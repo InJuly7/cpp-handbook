@@ -42,18 +42,29 @@ int main() {
     int alive = 0;
     int caught = 0;
     // 工厂返回前已建立所有权, 无论两个实参按何种顺序求值, 抛出后资源都可清理.
-    try { consume(std::make_shared<Item>(alive), fail()); }
-    catch (const std::runtime_error&) { ++caught; }
+    try {
+        consume(std::make_shared<Item>(alive), fail());
+    } catch (const std::runtime_error&) {
+        ++caught;
+    }
     assert(alive == 0);
-    try { consume(std::make_unique<Item>(alive), fail()); }
-    catch (const std::runtime_error&) { ++caught; }
+    try {
+        consume(std::make_unique<Item>(alive), fail());
+    } catch (const std::runtime_error&) {
+        ++caught;
+    }
     assert(alive == 0);
     int deleted = 0;
     try {
-        auto cleanup = [&deleted](Item* p) noexcept { ++deleted; delete p; };
+        auto cleanup = [&deleted](Item* p) noexcept {
+            ++deleted;
+            delete p;
+        };
         // 自定义删除器先在独立语句中建立所有权, 再进入可能失败的调用.
         std::shared_ptr<Item> owner(new Item(alive), cleanup);
         consume(owner, fail());
-    } catch (const std::runtime_error&) { ++caught; }
+    } catch (const std::runtime_error&) {
+        ++caught;
+    }
     assert(alive == 0 && caught == 3 && deleted == 1);
 }

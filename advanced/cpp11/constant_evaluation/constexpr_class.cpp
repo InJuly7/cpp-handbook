@@ -32,7 +32,8 @@
 class Rectangle {
     int width_;
     int height_;
-public:
+
+   public:
     constexpr Rectangle(int width, int height) : width_(width), height_(height) {}
     constexpr int area() const { return width_ * height_; }
 };

@@ -32,7 +32,10 @@
 #include <vector>
 
 int total(const std::vector<int>& values) { return std::accumulate(values.begin(), values.end(), 0); }
-template<class T> int relay(T&& values) { return total(std::forward<T>(values)); }
+template <class T>
+int relay(T&& values) {
+    return total(std::forward<T>(values));
+}
 int main() {
     // 普通接口已有 vector 目标类型, 花括号可据此构造参数所需的临时对象.
     int direct = total({2, 4, 6});

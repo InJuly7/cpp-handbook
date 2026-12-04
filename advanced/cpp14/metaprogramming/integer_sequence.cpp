@@ -29,7 +29,7 @@
 #include <tuple>
 #include <utility>
 
-template<class Tuple, std::size_t... I>
+template <class Tuple, std::size_t... I>
 std::array<int, sizeof...(I)> values(const Tuple& tuple, std::index_sequence<I...>) {
     return {{std::get<I>(tuple)...}};
 }

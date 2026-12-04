@@ -29,14 +29,19 @@
 #include <utility>
 
 namespace sample {
-    struct Safe { int value; };
-    struct Risky { int value; };
-    void swap(Safe& a, Safe& b) noexcept { std::swap(a.value, b.value); }
-    void swap(Risky& a, Risky& b) noexcept(false) { std::swap(a.value, b.value); }
-}
+struct Safe {
+    int value;
+};
+struct Risky {
+    int value;
+};
+void swap(Safe& a, Safe& b) noexcept { std::swap(a.value, b.value); }
+void swap(Risky& a, Risky& b) noexcept(false) { std::swap(a.value, b.value); }
+}  // namespace sample
 using std::swap;
 // 非限定 swap 经 ADL 选择类型自己的重载, noexcept 同时查询这一选择的异常保证.
-template<class T> void exchange(T& a, T& b) noexcept(noexcept(swap(a, b))) {
+template <class T>
+void exchange(T& a, T& b) noexcept(noexcept(swap(a, b))) {
     swap(a, b);
 }
 int main() {

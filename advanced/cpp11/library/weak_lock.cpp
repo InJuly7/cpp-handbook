@@ -47,8 +47,11 @@ int main() {
     assert(!absent);
     bool caught = false;
     // 过期时 lock 返回空指针, 直接由 weak 构造 shared_ptr 则抛出 bad_weak_ptr.
-    try { std::shared_ptr<Item> required(weak); }
-    catch (const std::bad_weak_ptr&) { caught = true; }
+    try {
+        std::shared_ptr<Item> required(weak);
+    } catch (const std::bad_weak_ptr&) {
+        caught = true;
+    }
     assert(caught);
     weak.reset();
 }

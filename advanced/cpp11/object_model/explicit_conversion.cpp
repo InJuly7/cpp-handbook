@@ -28,7 +28,8 @@
 
 class Flag {
     bool value_;
-public:
+
+   public:
     explicit Flag(bool value) : value_(value) {}
     explicit operator bool() const { return value_; }
 };
@@ -36,7 +37,9 @@ int main() {
     Flag flag(true);
     bool entered = false;
     // explicit operator bool 可用于 if 等条件上下文, 也可由 static_cast 显式调用.
-    if (flag) { entered = true; }
+    if (flag) {
+        entered = true;
+    }
     static_assert(!std::is_convertible<Flag, bool>::value, "explicit conversion");
     assert(entered && static_cast<bool>(flag));
 }

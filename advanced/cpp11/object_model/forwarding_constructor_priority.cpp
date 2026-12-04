@@ -31,7 +31,8 @@
 struct Base {
     enum Route { copied, moved, forwarded };
     Route route;
-    template<class T> explicit Base(T&&) : route(forwarded) {}
+    template <class T>
+    explicit Base(T&&) : route(forwarded) {}
     Base(const Base&) : route(copied) {}
     Base(Base&&) noexcept : route(moved) {}
 };

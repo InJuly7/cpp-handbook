@@ -36,7 +36,8 @@ class Square {
     mutable bool ready_ = false;
     mutable int cached_ = 0;
     mutable int computations_ = 0;
-public:
+
+   public:
     explicit Square(int value) : input_(value) {}
     int value() const {
         std::lock_guard<std::mutex> lock(mutex_);

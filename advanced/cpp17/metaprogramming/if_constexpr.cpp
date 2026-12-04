@@ -28,7 +28,7 @@
 #include <type_traits>
 #include <string>
 
-template<class T>
+template <class T>
 int count(const T& value) {
     // 按编译期条件选择分支; 对当前模板实例, 舍弃分支中的依赖代码无需实例化.
     if constexpr (std::is_integral<T>::value) {

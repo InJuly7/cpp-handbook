@@ -30,7 +30,9 @@
 // initializer_list 接收花括号元素序列, 其中的元素以 const 方式访问.
 int sum(std::initializer_list<int> values) {
     int result = 0;
-    for (int value : values) { result += value; }
+    for (int value : values) {
+        result += value;
+    }
     return result;
 }
 int main() {

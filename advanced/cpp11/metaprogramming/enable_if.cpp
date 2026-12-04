@@ -27,11 +27,15 @@
 #include <cassert>
 #include <type_traits>
 
-template<class T>
+template <class T>
 // 条件为 true 时产生 int 返回类型; 为 false 时缺少 type, 替换失败并移除候选.
-typename std::enable_if<std::is_integral<T>::value, int>::type category(T) { return 1; }
-template<class T>
-typename std::enable_if<std::is_floating_point<T>::value, int>::type category(T) { return 2; }
+typename std::enable_if<std::is_integral<T>::value, int>::type category(T) {
+    return 1;
+}
+template <class T>
+typename std::enable_if<std::is_floating_point<T>::value, int>::type category(T) {
+    return 2;
+}
 int main() {
     assert(category(3) == 1);
     assert(category(0.5) == 2);

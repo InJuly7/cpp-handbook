@@ -27,8 +27,12 @@
 #include <cassert>
 #include <type_traits>
 
-struct Plain { int value; };
-struct Interface { virtual ~Interface() {} };
+struct Plain {
+    int value;
+};
+struct Interface {
+    virtual ~Interface() {}
+};
 struct Concrete : Interface {};
 int main() {
     static_assert(!std::is_polymorphic<Plain>::value, "ordinary class");

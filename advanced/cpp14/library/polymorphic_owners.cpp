@@ -36,7 +36,8 @@ struct Source {
 };
 class Constant : public Source {
     int value_;
-public:
+
+   public:
     explicit Constant(int value) : value_(value) {}
     int value() const override { return value_; }
 };
@@ -46,6 +47,8 @@ int main() {
     objects.push_back(std::make_unique<Constant>(3));
     objects.push_back(std::make_unique<Constant>(7));
     int sum = 0;
-    for (const auto& object : objects) { sum += object->value(); }
+    for (const auto& object : objects) {
+        sum += object->value();
+    }
     assert(objects.size() == 2 && sum == 10);
 }

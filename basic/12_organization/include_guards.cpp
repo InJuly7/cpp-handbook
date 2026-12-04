@@ -28,13 +28,17 @@
 
 #ifndef HANDBOOK_RECORD_DEFINED
 #define HANDBOOK_RECORD_DEFINED
-struct Record { int value; };
+struct Record {
+    int value;
+};
 #endif
 
 // 在同一文件中再次处理相同保护块, 展示包含保护机制.
 #ifndef HANDBOOK_RECORD_DEFINED
 #define HANDBOOK_RECORD_DEFINED
-struct Record { int value; };
+struct Record {
+    int value;
+};
 #endif
 
 int main() {

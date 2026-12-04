@@ -32,8 +32,13 @@
 struct Record {
     int route;
     // 成员模板与特殊成员分开, 这里仍会隐式生成拷贝和移动操作.
-    template<class T> explicit Record(const T&) : route(1) {}
-    template<class T> Record& operator=(const T&) { route = 2; return *this; }
+    template <class T>
+    explicit Record(const T&) : route(1) {}
+    template <class T>
+    Record& operator=(const T&) {
+        route = 2;
+        return *this;
+    }
 };
 int main() {
     static_assert(std::is_copy_constructible<Record>::value, "implicit copy constructor");

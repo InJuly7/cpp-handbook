@@ -39,7 +39,9 @@ struct Deleted {
     Deleted(const Deleted&) = default;
     Deleted(Deleted&&) = delete;
 };
-struct Holder { Deleted member; };
+struct Holder {
+    Deleted member;
+};
 int main() {
     // 此萃取查询能否从右值构造, 即使用的是 const 引用拷贝构造也会为 true.
     static_assert(std::is_move_constructible<CopyOnly>::value, "rvalue can be copied");
