@@ -26,7 +26,8 @@
 
 #include <cassert>
 
-// 按值形参 a 接收 value 的副本, 修改 a 保留原实参的值.
+// 形参 a 按值接收 value 的副本, 修改 a 保留原实参的值.
+// 形参 b 按值接收实参表达式 4 的值.
 int add(int a, int b) {
     a += b;
     return a;

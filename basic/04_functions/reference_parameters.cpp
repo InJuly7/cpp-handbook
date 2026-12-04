@@ -26,7 +26,8 @@
 
 #include <cassert>
 
-// 引用形参直接绑定实参对象, 对 a, b 赋值会修改调用者的数据.
+// 形参 a, b 都是 int 类型的左值引用, 调用时分别绑定到对应的实参对象.
+// 形参是实参对象的别名, 对 a, b 赋值会修改调用者的数据.
 void swap_values(int& a, int& b) {
     int saved = a;
     a = b;
@@ -36,9 +37,10 @@ void swap_values(int& a, int& b) {
 int main() {
     int a = 2;
     int b = 5;
+    // a, b 是 int 类型的对象; 对象不只指类的实例.
     swap_values(a, b);
     assert(a == 5 && b == 2);
-    // 引用是已有对象的别名, 通过 alias 赋值就是修改 a.
+    // alias 是 int 类型的左值引用, 绑定到对象 a; 通过 alias 赋值就是修改 a.
     int& alias = a;
     alias = 9;
     assert(a == 9);

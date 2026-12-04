@@ -32,7 +32,7 @@ class Value {
 
    public:
     explicit Value(int data) : data_(data) {}
-    // 末尾的 const 使这个成员函数也能用于 const 对象.
+    // 末尾的 const 表示: 这个成员函数不能通过当前对象修改普通数据成员, 因此允许 const 对象调用它.
     int get() const { return data_; }
     // 修改接口用于可变对象, 与 const 读取接口分开.
     void set(int data) { data_ = data; }

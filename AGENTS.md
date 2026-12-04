@@ -10,6 +10,7 @@
 - 学习顺序和知识领域相互独立; 同一领域可跨基础与高级部分, 避免复制同一 demo.
 - 修改后执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`, 并用 GCC 和 Clang 的严格标准模式运行所有受影响示例. 完整基础区交付时运行全部示例.
 - 优先使用仓库技能 `.agents/skills/cpp-handbook-maintainer/SKILL.md` 处理后续学习与维护请求.
+- 编写或整理 CPP 注释时遵循 [C++ 常用说法与注释叙述规范](CPP_WORDING.md), 优先使用其中的准确称呼和句式; 新增常用表达时同步补充该文档.
 
 # 学习记录
 
