@@ -13,11 +13,11 @@
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
 | [address_dereference.cpp](address_dereference.cpp): 取地址与解引用 | 取地址与解引用; 通过指针修改对象; 零指针初始化 | [variables.cpp](../01_values/variables.cpp) | [x] |
-| [pointer_const.cpp](pointer_const.cpp): 指针与 const | 指向常量的指针; 指针本身为 const; 两者同时为 const | [address_dereference.cpp](address_dereference.cpp), [constants.cpp](../01_values/constants.cpp) | [ ] |
-| [pointer_arithmetic.cpp](pointer_arithmetic.cpp): 数组内指针运算 | 数组到指针转换; 数组内偏移与距离; 尾后指针; 半开区间遍历 | [address_dereference.cpp](address_dereference.cpp), [array.cpp](../05_arrays/array.cpp) | [ ] |
-| [void_pointer.cpp](void_pointer.cpp): void 指针恢复原类型 | 对象指针转 void*; static_cast 恢复原类型; 经恢复后的指针写入 | [address_dereference.cpp](address_dereference.cpp), [conversions.cpp](../02_operators/conversions.cpp) | [ ] |
-| [pointer_to_pointer.cpp](pointer_to_pointer.cpp): 二级指针修改指向 | 二级指针; 通过指针参数修改调用方指针 | [address_dereference.cpp](address_dereference.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [ ] |
-| [pointer_reference.cpp](pointer_reference.cpp): 指针的引用 | int*&amp; 绑定指针变量; 通过引用参数改变调用方指向; 通过新指向修改目标对象 | [address_dereference.cpp](address_dereference.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
-| [pointer_array.cpp](pointer_array.cpp): 指针数组 | 数组元素类型为指针; 下标取得指针后解引用; 不同元素访问不同对象 | [array.cpp](../05_arrays/array.cpp), [address_dereference.cpp](address_dereference.cpp) | [ ] |
-| [array_pointer.cpp](array_pointer.cpp): 指向数组的指针 | 用括号声明数组指针; 解引用后得到整行数组; 指针递增跨越一个数组元素; 用元素类型计算行长度 | [multidimensional.cpp](../05_arrays/multidimensional.cpp), [pointer_arithmetic.cpp](pointer_arithmetic.cpp) | [ ] |
-| [const_pointer_copy.cpp](const_pointer_copy.cpp): 复制指针时的 const 层次 | 复制时允许去掉指针本身的 const; 复制保留所指对象的 const; 副本可以独立改换指向 | [pointer_const.cpp](pointer_const.cpp), [conversions.cpp](../02_operators/conversions.cpp) | [ ] |
+| [pointer_const.cpp](pointer_const.cpp): 指针与 const | 指向常量的指针; 指针本身为 const; 两者同时为 const | [address_dereference.cpp](address_dereference.cpp), [constants.cpp](../01_values/constants.cpp) | [x] |
+| [pointer_arithmetic.cpp](pointer_arithmetic.cpp): 数组内指针运算 | 数组到指针转换; 数组内偏移与距离; 尾后指针; 半开区间遍历 | [address_dereference.cpp](address_dereference.cpp), [array.cpp](../05_arrays/array.cpp) | [x] |
+| [void_pointer.cpp](void_pointer.cpp): void 指针恢复原类型 | 对象指针转 void*; static_cast 恢复原类型; 经恢复后的指针写入 | [address_dereference.cpp](address_dereference.cpp), [conversions.cpp](../02_operators/conversions.cpp) | [x] |
+| [pointer_to_pointer.cpp](pointer_to_pointer.cpp): 二级指针修改指向 | 二级指针; 通过指针参数修改调用方指针 | [address_dereference.cpp](address_dereference.cpp), [value_parameters.cpp](../04_functions/value_parameters.cpp) | [x] |
+| [pointer_reference.cpp](pointer_reference.cpp): 指针的引用 | int*&amp; 绑定指针变量; 通过引用参数改变调用方指向; 通过新指向修改目标对象 | [address_dereference.cpp](address_dereference.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [x] |
+| [pointer_array.cpp](pointer_array.cpp): 指针数组 | 数组元素类型为指针; 下标取得指针后解引用; 不同元素访问不同对象 | [array.cpp](../05_arrays/array.cpp), [address_dereference.cpp](address_dereference.cpp) | [x] |
+| [array_pointer.cpp](array_pointer.cpp): 指向数组的指针 | 用括号声明数组指针; 解引用后得到整行数组; 指针递增跨越一个数组元素; 用元素类型计算行长度 | [multidimensional.cpp](../05_arrays/multidimensional.cpp), [pointer_arithmetic.cpp](pointer_arithmetic.cpp) | [x] |
+| [const_pointer_copy.cpp](const_pointer_copy.cpp): 复制指针时的 const 层次 | 复制时允许去掉指针本身的 const; 复制保留所指对象的 const; 副本可以独立改换指向 | [pointer_const.cpp](pointer_const.cpp), [conversions.cpp](../02_operators/conversions.cpp) | [x] |

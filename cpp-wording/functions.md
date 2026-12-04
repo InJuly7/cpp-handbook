@@ -40,6 +40,20 @@ int main() {
 }
 ```
 
+## 引用返回类型与调用结果
+
+```cpp
+// 定义函数 function, 形参 parameter 为 int 左值引用, 返回类型为 int 左值引用.
+int& function(int& parameter) { return parameter; }
+int variable_1 = 3;
+// 用 function(variable_1) 返回的引用初始化 reference, reference 绑定到 variable_1.
+int& reference = function(variable_1);
+// 用 function(variable_1) 所指代对象的值初始化 int 变量 variable_2.
+int variable_2 = function(variable_1);
+// 将 7 赋给调用表达式 function(variable_1) 所指代的 variable_1.
+function(variable_1) = 7;
+```
+
 ## const 引用形参与转换得到的临时对象
 
 ```cpp

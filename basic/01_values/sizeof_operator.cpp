@@ -39,6 +39,8 @@ int probe() {
 int main() {
     // 用 sizeof(probe()) 查询表达式 probe() 的类型大小, 初始化 std::size_t 变量 bytes.
     // sizeof 的表达式操作数不被求值, 这里的 probe() 保持未调用.
+    // std::size_t 是实现定义的无符号整数类型, 可能是 unsigned int 或 unsigned long 等.
+    // 具体类型和字节数取决于实现, 不固定为 unsigned long 或 8 字节.
     std::size_t bytes = sizeof(probe());
     assert(calls == 0);
     assert(bytes == sizeof(int));

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_reference",
-  "learned": false,
+  "learned": true,
   "title": "指针的引用",
   "standard": "c++98",
   "section": "06_pointers",

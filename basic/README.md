@@ -11,7 +11,7 @@
 | [01_values/](01_values/README.md) | 变量与类型 | 认识变量的创建与赋值, 基本类型, 常量, 作用域, 枚举和字面量. |
 | [02_operators/](02_operators/README.md) | 运算与转换 | 练习四则运算, 比较与逻辑判断, 自增, 位运算和类型转换. |
 | [03_control_flow/](03_control_flow/README.md) | 条件与循环 | 用分支选择执行路径, 用循环重复计算, 用 break 和 continue 控制循环. |
-| [04_functions/](04_functions/README.md) | 函数 | 把计算封装为函数, 掌握值与引用传参, 重载, 默认参数, 递归和回调. |
+| [04_functions/](04_functions/README.md) | 函数 | 把计算封装为函数, 掌握值与引用传参, 引用返回值, 重载, 默认参数, 递归和回调. |
 | [05_arrays/](05_arrays/README.md) | 数组与字符序列 | 使用一维与二维数组, 理解字符序列终止符和数组参数的长度传递. |
 | [06_pointers/](06_pointers/README.md) | 指针 | 通过地址访问对象, 区分指针与 const, 练习数组内指针运算和多级指针. |
 | [07_classes/](07_classes/README.md) | 结构体与类 | 从结构体组织数据到类封装状态, 学习构造, 成员接口, 友元和运算符重载. |

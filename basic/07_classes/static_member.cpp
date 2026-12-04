@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.static_member",
-  "learned": false,
+  "learned": true,
   "title": "静态数据与成员函数",
   "standard": "c++98",
   "section": "07_classes",
@@ -46,5 +46,6 @@ int main() {
     Ticket first;
     Ticket second;
     assert(first.number() == 1 && second.number() == 2);
+    // 静态成员函数可以通过类名加 :: 调用, 不需要创建对象.
     assert(Ticket::issued() == 2);
 }

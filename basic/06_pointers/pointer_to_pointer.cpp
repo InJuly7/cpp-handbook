@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_to_pointer",
-  "learned": false,
+  "learned": true,
   "title": "二级指针修改指向",
   "standard": "c++98",
   "section": "06_pointers",

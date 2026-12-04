@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.pointer_arithmetic",
-  "learned": false,
+  "learned": true,
   "title": "数组内指针运算",
   "standard": "c++98",
   "section": "06_pointers",
@@ -34,6 +34,7 @@ int main() {
     int* begin = values;
     // 指针加 3 跨过 3 个元素, 得到尾后位置; [begin, end) 包含整个数组.
     int* end = values + 3;
+    // end - begin 表示从 begin 到 end 的元素距离, 这里为 3.
     assert(end - begin == 3);
     assert(*(begin + 1) == 4);
     int sum = 0;

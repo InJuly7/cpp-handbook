@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.06_pointers.const_pointer_copy",
-  "learned": false,
+  "learned": true,
   "title": "复制指针时的 const 层次",
   "standard": "c++98",
   "section": "06_pointers",
@@ -38,5 +38,5 @@ int main() {
     int copied = *view;
     copied = 7;
     assert(copied == 7 && second == 5);
-    // int* writable = fixed; // 所指对象的 const 限定应当保留.
+    // int* writable = fixed; // 所指对象的 const 限定应当保留; 丢弃了所指 int 类型的 const. --> 编译错误!
 }

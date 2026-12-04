@@ -58,6 +58,7 @@
       "demos": [
         "basic.04_functions.value_parameters",
         "basic.04_functions.reference_parameters",
+        "basic.04_functions.reference_return",
         "basic.04_functions.const_reference",
         "basic.04_functions.default_arguments",
         "basic.04_functions.overloading",
@@ -65,7 +66,7 @@
         "basic.04_functions.function_pointer",
         "basic.04_functions.copy_before_filter"
       ],
-      "summary": "把计算封装为函数, 掌握值与引用传参, 重载, 默认参数, 递归和回调."
+      "summary": "把计算封装为函数, 掌握值与引用传参, 引用返回值, 重载, 默认参数, 递归和回调."
     },
     {
       "id": "05_arrays",

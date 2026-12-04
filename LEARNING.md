@@ -1,12 +1,12 @@
 # 学习进度
 
-已学习 47 / 326, 未学习 279.
+已学习 57 / 327, 未学习 270.
 
 目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
-- basic/ (demo 138, 46/92)
+- basic/ (demo 139, 56/83)
   - 01_values/ (demo 8, 8/0)
     - [constants.cpp](basic/01_values/constants.cpp) ✅ 12-03 17:33
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ✅ 12-04 11:40
@@ -36,7 +36,7 @@
     - [if_else.cpp](basic/03_control_flow/if_else.cpp) ✅ 12-04 14:45
     - [switch.cpp](basic/03_control_flow/switch.cpp) ✅ 12-04 18:00
     - [while_loop.cpp](basic/03_control_flow/while_loop.cpp) ✅ 12-04 18:00
-  - 04_functions/ (demo 8, 8/0)
+  - 04_functions/ (demo 9, 8/1)
     - [const_reference.cpp](basic/04_functions/const_reference.cpp) ✅ 12-04 18:00
     - [copy_before_filter.cpp](basic/04_functions/copy_before_filter.cpp) ✅ 12-04 18:04
     - [default_arguments.cpp](basic/04_functions/default_arguments.cpp) ✅ 12-04 18:00
@@ -44,23 +44,24 @@
     - [overloading.cpp](basic/04_functions/overloading.cpp) ✅ 12-04 18:00
     - [recursion.cpp](basic/04_functions/recursion.cpp) ✅ 12-04 18:00
     - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ✅ 12-04 11:40
+    - [reference_return.cpp](basic/04_functions/reference_return.cpp) ⬜
     - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ✅ 12-04 18:00
-  - 05_arrays/ (demo 4, 3/1)
+  - 05_arrays/ (demo 4, 4/0)
     - [array.cpp](basic/05_arrays/array.cpp) ✅ 12-04 11:40
-    - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ⬜
+    - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ✅ 12-04 22:13
     - [c_string.cpp](basic/05_arrays/c_string.cpp) ✅ 12-04 14:42
     - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ✅ 12-04 18:45
-  - 06_pointers/ (demo 9, 1/8)
+  - 06_pointers/ (demo 9, 9/0)
     - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ✅ 12-04 18:00
-    - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ⬜
-    - [const_pointer_copy.cpp](basic/06_pointers/const_pointer_copy.cpp) ⬜
-    - [pointer_arithmetic.cpp](basic/06_pointers/pointer_arithmetic.cpp) ⬜
-    - [pointer_array.cpp](basic/06_pointers/pointer_array.cpp) ⬜
-    - [pointer_const.cpp](basic/06_pointers/pointer_const.cpp) ⬜
-    - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ⬜
-    - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ⬜
-    - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ⬜
-  - 07_classes/ (demo 12, 5/7)
+    - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ✅ 12-04 22:13
+    - [const_pointer_copy.cpp](basic/06_pointers/const_pointer_copy.cpp) ✅ 12-04 22:13
+    - [pointer_arithmetic.cpp](basic/06_pointers/pointer_arithmetic.cpp) ✅ 12-04 22:13
+    - [pointer_array.cpp](basic/06_pointers/pointer_array.cpp) ✅ 12-04 22:13
+    - [pointer_const.cpp](basic/06_pointers/pointer_const.cpp) ✅ 12-04 22:13
+    - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ✅ 12-04 22:13
+    - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ✅ 12-04 22:13
+    - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ✅ 12-04 22:13
+  - 07_classes/ (demo 12, 6/6)
     - [const_member.cpp](basic/07_classes/const_member.cpp) ✅ 12-04 18:00
     - [constructor.cpp](basic/07_classes/constructor.cpp) ✅ 12-04 11:40
     - [encapsulation.cpp](basic/07_classes/encapsulation.cpp) ✅ 12-04 18:00
@@ -70,7 +71,7 @@
     - [operator_overload.cpp](basic/07_classes/operator_overload.cpp) ⬜
     - [out_of_class_members.cpp](basic/07_classes/out_of_class_members.cpp) ⬜
     - [static_const_definition.cpp](basic/07_classes/static_const_definition.cpp) ⬜
-    - [static_member.cpp](basic/07_classes/static_member.cpp) ⬜
+    - [static_member.cpp](basic/07_classes/static_member.cpp) ✅ 12-04 22:13
     - [struct.cpp](basic/07_classes/struct.cpp) ✅ 12-04 11:40
     - [this_pointer.cpp](basic/07_classes/this_pointer.cpp) ⬜
   - 08_lifetime/ (demo 7, 1/6)
