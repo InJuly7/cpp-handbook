@@ -1,0 +1,50 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.return_move_eligibility",
+  "title": "返回局部对象和引用形参",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "return_move_eligibility"
+  ],
+  "knowledge_points": [
+    "局部对象直接 return 保留 NRVO 和隐式移动机会",
+    "传值形参可隐式移动到结果",
+    "C++11 的右值引用形参显式移动",
+    "转发引用按原值类别构造返回值"
+  ],
+  "prerequisites": [
+    "advanced.object_model.move_semantics",
+    "advanced.object_model.perfect_forwarding"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/copy_elision.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <memory>
+#include <string>
+#include <utility>
+
+std::unique_ptr<int> make_value() {
+    std::unique_ptr<int> local(new int(8));
+    return local;
+}
+std::unique_ptr<int> return_parameter(std::unique_ptr<int> value) { return value; }
+std::unique_ptr<int> return_reference(std::unique_ptr<int>&& value) { return std::move(value); }
+template<class T> std::string return_forwarded(T&& value) { return std::forward<T>(value); }
+int main() {
+    auto first = make_value();
+    auto second = return_parameter(std::move(first));
+    auto third = return_reference(std::move(second));
+    assert(!first && !second && *third == 8);
+    std::string source = "east";
+    auto copy = return_forwarded(source);
+    auto owned = return_forwarded(std::string("west"));
+    assert(source == "east" && copy == "east" && owned == "west");
+    // return std::move(local); 会妨碍 NRVO, 直接返回局部对象即可.
+}

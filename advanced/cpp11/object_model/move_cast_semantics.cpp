@@ -1,0 +1,53 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.move_cast_semantics",
+  "title": "move 的转换与 const 拷贝回退",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "move_cast_semantics"
+  ],
+  "knowledge_points": [
+    "move 只产生右值引用表达式",
+    "转换本身保持对象状态",
+    "remove_reference 和 static_cast 构造同类转换",
+    "const 右值可匹配拷贝构造"
+  ],
+  "prerequisites": [
+    "advanced.object_model.value_categories",
+    "advanced.metaprogramming.type_traits"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/utility/move.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+#include <utility>
+
+template<class T> typename std::remove_reference<T>::type&& as_rvalue(T&& value) noexcept {
+    return static_cast<typename std::remove_reference<T>::type&&>(value);
+}
+struct Item {
+    int value;
+    int route;
+    explicit Item(int n) : value(n), route(0) {}
+    Item(const Item& other) : value(other.value), route(1) {}
+    Item(Item&& other) noexcept : value(other.value), route(2) { other.value = 0; }
+};
+int main() {
+    Item original(7);
+    auto&& cast = as_rvalue(original);
+    static_assert(std::is_same<decltype(cast), Item&&>::value, "rvalue reference");
+    assert(original.value == 7 && original.route == 0);
+    Item moved(std::move(original));
+    assert(moved.value == 7 && moved.route == 2 && original.value == 0);
+    const Item fixed(9);
+    static_assert(std::is_same<decltype(std::move(fixed)), const Item&&>::value, "const preserved");
+    Item copied(std::move(fixed));
+    assert(copied.value == 9 && copied.route == 1 && fixed.value == 9);
+}

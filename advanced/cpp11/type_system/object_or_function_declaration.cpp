@@ -1,0 +1,37 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.object_or_function_declaration",
+  "title": "空花括号构造与函数声明",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "object_or_function_declaration"
+  ],
+  "knowledge_points": [
+    "空圆括号可声明函数",
+    "空花括号构造对象",
+    "is_function 区分声明类型"
+  ],
+  "prerequisites": [
+    "advanced.type_system.list_initialization",
+    "advanced.metaprogramming.type_traits"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/initialization.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+struct Counter { int value = 0; };
+Counter declaration();
+int main() {
+    Counter object{};
+    static_assert(std::is_function<decltype(declaration)>::value, "function declaration");
+    static_assert(std::is_same<decltype(object), Counter>::value, "object definition");
+    assert(object.value == 0);
+}

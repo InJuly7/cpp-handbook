@@ -1,0 +1,49 @@
+/* demo-meta
+{
+  "id": "advanced.library.shared_custom_deleters",
+  "title": "共享指针隐藏删除器类型",
+  "standard": "c++11",
+  "section": "library",
+  "kind": "library",
+  "tags": [
+    "library",
+    "shared_custom_deleters"
+  ],
+  "knowledge_points": [
+    "不同删除器产生相同 shared_ptr 类型",
+    "get_deleter 查询保存的删除器",
+    "共享指针可统一存入容器",
+    "最后一个拥有者调用各自的删除器"
+  ],
+  "prerequisites": [
+    "advanced.library.shared_ptr",
+    "advanced.lambdas.lambda_captures"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <memory>
+#include <type_traits>
+#include <vector>
+
+int main() {
+    int first_deleted = 0, second_deleted = 0;
+    auto first_cleanup = [&first_deleted](int* p) noexcept { ++first_deleted; delete p; };
+    auto second_cleanup = [&second_deleted](int* p) noexcept { ++second_deleted; delete p; };
+    std::shared_ptr<int> first(new int(3), first_cleanup);
+    std::shared_ptr<int> second(new int(5), second_cleanup);
+    static_assert(!std::is_same<decltype(first_cleanup), decltype(second_cleanup)>::value, "different closure types");
+    static_assert(std::is_same<decltype(first), decltype(second)>::value, "same shared pointer type");
+    assert(std::get_deleter<decltype(first_cleanup)>(first) != nullptr);
+    assert(std::get_deleter<decltype(second_cleanup)>(first) == nullptr);
+    std::vector<std::shared_ptr<int>> owners{first, second};
+    first.reset();
+    second.reset();
+    assert(first_deleted == 0 && second_deleted == 0);
+    owners.clear();
+    assert(first_deleted == 1 && second_deleted == 1);
+}

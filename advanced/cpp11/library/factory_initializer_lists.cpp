@@ -1,0 +1,41 @@
+/* demo-meta
+{
+  "id": "advanced.library.factory_initializer_lists",
+  "title": "智能指针工厂转发列表对象",
+  "standard": "c++11",
+  "section": "library",
+  "kind": "library",
+  "tags": [
+    "library",
+    "factory_initializer_lists"
+  ],
+  "knowledge_points": [
+    "工厂的普通参数使用圆括号构造对象",
+    "initializer_list 对象为花括号提供可推导类型",
+    "allocate_shared 接收标准分配器"
+  ],
+  "prerequisites": [
+    "advanced.library.shared_ptr",
+    "advanced.type_system.auto_brace_deduction"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <initializer_list>
+#include <memory>
+#include <vector>
+
+int main() {
+    auto repeated = std::make_shared<std::vector<int>>(3, 8);
+    auto items = {3, 8};
+    auto elements = std::make_shared<std::vector<int>>(items);
+    auto allocated = std::allocate_shared<std::vector<int>>(std::allocator<std::vector<int>>{}, items);
+    assert(repeated->size() == 3 && repeated->at(2) == 8);
+    assert(elements->size() == 2 && elements->at(0) == 3);
+    assert(*allocated == *elements);
+    // make_shared<std::vector<int>>({3, 8}); 花括号本身无法推导参数包.
+}

@@ -1,0 +1,42 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.factory_initialization_syntax",
+  "title": "工厂模板中的初始化语法",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "factory_initialization_syntax"
+  ],
+  "knowledge_points": [
+    "圆括号构造 vector 的数量和值",
+    "花括号构造 vector 的元素序列",
+    "参数包转发保留两种接口语义"
+  ],
+  "prerequisites": [
+    "advanced.metaprogramming.variadic_templates",
+    "advanced.object_model.perfect_forwarding"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/list_initialization.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <utility>
+#include <vector>
+
+template<class T, class... Args> T with_parentheses(Args&&... args) {
+    return T(std::forward<Args>(args)...);
+}
+template<class T, class... Args> T with_braces(Args&&... args) {
+    return T{std::forward<Args>(args)...};
+}
+int main() {
+    auto repeated = with_parentheses<std::vector<int>>(3, 8);
+    auto elements = with_braces<std::vector<int>>(3, 8);
+    assert(repeated.size() == 3 && repeated[0] == 8 && repeated[2] == 8);
+    assert(elements.size() == 2 && elements[0] == 3 && elements[1] == 8);
+}

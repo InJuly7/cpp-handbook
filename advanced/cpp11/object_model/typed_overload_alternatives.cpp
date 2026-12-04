@@ -1,0 +1,56 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.typed_overload_alternatives",
+  "title": "通过明确类型和名称选择接口",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "typed_overload_alternatives"
+  ],
+  "knowledge_points": [
+    "不同名称分别处理文本和索引",
+    "const 引用接口复制所需值",
+    "按值构造函数接收字符串并移动到成员",
+    "明确类型的整数重载接受 short 提升"
+  ],
+  "prerequisites": [
+    "advanced.object_model.move_semantics",
+    "basic.13_strings.string_operations"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/overload_resolution.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <string>
+#include <utility>
+#include <vector>
+
+class Registry {
+    std::vector<std::string> names_;
+public:
+    void add_name(const std::string& text) { names_.push_back(text); }
+    void add_index(int index) { names_.push_back(std::to_string(index)); }
+    const std::vector<std::string>& names() const { return names_; }
+};
+class Entry {
+    std::string name_;
+public:
+    explicit Entry(std::string name) : name_(std::move(name)) {}
+    explicit Entry(int index) : name_(std::to_string(index)) {}
+    const std::string& name() const { return name_; }
+};
+int main() {
+    std::string text = "oak";
+    short index = 4;
+    Registry registry;
+    registry.add_name(text);
+    registry.add_index(index);
+    Entry named(text), indexed(index), literal("elm");
+    assert(text == "oak" && registry.names()[0] == "oak" && registry.names()[1] == "4");
+    assert(named.name() == "oak" && indexed.name() == "4" && literal.name() == "elm");
+}

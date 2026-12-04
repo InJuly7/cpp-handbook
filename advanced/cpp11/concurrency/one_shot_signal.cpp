@@ -1,0 +1,57 @@
+/* demo-meta
+{
+  "id": "advanced.concurrency.one_shot_signal",
+  "title": "void future 传递一次性事件",
+  "standard": "c++11",
+  "section": "concurrency",
+  "kind": "library",
+  "tags": [
+    "concurrency",
+    "one_shot_signal"
+  ],
+  "knowledge_points": [
+    "promise<void> 只发布完成事件",
+    "信号可先于接收方等待发生",
+    "future 的等待同步信号前的写入",
+    "同一个 promise 重复设置会报错"
+  ],
+  "prerequisites": [
+    "advanced.concurrency.future_results",
+    "advanced.concurrency.thread_joinable_states"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/thread/promise.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <future>
+#include <functional>
+#include <system_error>
+#include <thread>
+#include <utility>
+
+int main() {
+    std::promise<void> start;
+    auto signal = start.get_future();
+    int result = 0;
+    std::thread worker([](std::future<void> ready, int& value) {
+        ready.get();
+        value = 7;
+    }, std::move(signal), std::ref(result));
+    start.set_value();
+    worker.join();
+    assert(result == 7);
+    bool caught = false;
+    try { start.set_value(); }
+    catch (const std::future_error& error) {
+        caught = error.code() == std::make_error_code(std::future_errc::promise_already_satisfied);
+    }
+    assert(caught);
+    std::promise<void> early;
+    early.set_value();
+    auto already_ready = early.get_future();
+    already_ready.get();
+    assert(!already_ready.valid());
+}

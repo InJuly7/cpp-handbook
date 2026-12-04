@@ -10,3 +10,5 @@
 | --- | --- | --- |
 | [optional.cpp](optional.cpp): optional 表示可缺失的值 | 空状态与有值状态;  value_or 提供回退;  emplace 构造值;  reset 回到空状态 | [destructor.cpp](../../../basic/08_lifetime/destructor.cpp) |
 | [variant.cpp](variant.cpp): variant 保存多种候选类型 | monostate 作为初始状态;  按类型赋值切换候选;  holds_alternative 查询;  get_if 安全访问 | [nullptr.cpp](../../cpp11/type_system/nullptr.cpp), [string_operations.cpp](../../../basic/13_strings/string_operations.cpp) |
+| [shared_array.cpp](shared_array.cpp): C++17 的共享数组所有权 | shared_ptr&lt;T[]&gt; 从 C++17 起提供数组支持; operator[] 访问数组元素; 拷贝共享同一数组; 最后一个拥有者执行数组销毁 | [shared_ptr.cpp](../../cpp11/library/shared_ptr.cpp), [unique_array_ownership.cpp](../../cpp11/library/unique_array_ownership.cpp) |
+| [weak_from_this.cpp](weak_from_this.cpp): weak_from_this 与共享所有权前置条件 | C++17 的 weak_from_this 返回弱引用; 未建立共享所有权时弱引用为空; 共享工厂创建后可安全锁定; C++17 的 shared_from_this 失败抛出 bad_weak_ptr | [shared_from_this.cpp](../../cpp11/library/shared_from_this.cpp) |

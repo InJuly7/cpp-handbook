@@ -1,0 +1,49 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.auto_brace_deduction",
+  "title": "auto 的直接列表和复制列表推导",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "auto_brace_deduction"
+  ],
+  "knowledge_points": [
+    "单元素直接列表推导为元素类型",
+    "复制列表推导 initializer_list",
+    "initializer_list 形参可推导元素类型",
+    "普通 T 形参需要有类型的实参"
+  ],
+  "prerequisites": [
+    "advanced.type_system.auto_deduction",
+    "advanced.type_system.initializer_list"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/auto.html",
+    "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <initializer_list>
+#include <type_traits>
+
+template<class T> T total(std::initializer_list<T> values) {
+    T sum{};
+    for (const T& value : values) { sum += value; }
+    return sum;
+}
+template<class T> int count(T values) { return static_cast<int>(values.size()); }
+int main() {
+    // 采用 N3922 缺陷修正后的规则, 当前编译器也将其应用于 C++11.
+    auto scalar{8};
+    auto list = {8};
+    static_assert(std::is_same<decltype(scalar), int>::value, "direct list");
+    static_assert(std::is_same<decltype(list), std::initializer_list<int>>::value, "copy list");
+    int sum = total({2, 3, 4});
+    int typed_count = count(std::initializer_list<int>{2, 3});
+    assert(sum == 9 && typed_count == 2 && scalar == *list.begin());
+    // count({2, 3}); 需要能推导 T 的有类型表达式.
+}

@@ -1,0 +1,43 @@
+/* demo-meta
+{
+  "id": "advanced.library.const_iterator_positions",
+  "title": "使用 const_iterator 指定插入位置",
+  "standard": "c++11",
+  "section": "library",
+  "kind": "library",
+  "tags": [
+    "library",
+    "const_iterator_positions"
+  ],
+  "knowledge_points": [
+    "cbegin 和 cend 获取只读迭代器",
+    "find 只读查找",
+    "insert 接受 const_iterator 位置",
+    "用返回的 iterator 继续访问"
+  ],
+  "prerequisites": [
+    "basic.15_algorithms.find_count",
+    "basic.14_containers.vector"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/container/vector/insert.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <algorithm>
+#include <type_traits>
+#include <vector>
+
+int main() {
+    std::vector<int> values{2, 6, 8};
+    auto position = std::find(values.cbegin(), values.cend(), 6);
+    static_assert(std::is_same<decltype(position), std::vector<int>::const_iterator>::value, "read only position");
+    auto inserted = values.insert(position, 4);
+    assert(*inserted == 4 && values.size() == 4 && values[2] == 6);
+    // insert 之后使用新返回的迭代器, 旧位置可能已失效.
+    auto absent = std::find(values.cbegin(), values.cend(), 99);
+    auto appended = values.insert(absent, 10);
+    assert(*appended == 10 && values.back() == 10);
+}

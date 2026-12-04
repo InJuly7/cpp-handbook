@@ -1,0 +1,40 @@
+/* demo-meta
+{
+  "id": "advanced.concurrency.packaged_task_thread",
+  "title": "packaged_task 传递线程计算结果",
+  "standard": "c++11",
+  "section": "concurrency",
+  "kind": "library",
+  "tags": [
+    "concurrency",
+    "packaged_task_thread"
+  ],
+  "knowledge_points": [
+    "packaged_task 保存可调用对象与共享状态",
+    "get_future 取得结果通道",
+    "移动任务进入 thread",
+    "先 join 再读取可能抛出的任务结果"
+  ],
+  "prerequisites": [
+    "advanced.concurrency.future_results",
+    "advanced.concurrency.thread_joinable_states"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/thread/packaged_task.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <future>
+#include <thread>
+#include <utility>
+
+int main() {
+    std::packaged_task<int(int)> task([](int value) { return value * value; });
+    auto result = task.get_future();
+    std::thread worker(std::move(task), 6);
+    worker.join();
+    int value = result.get();
+    assert(value == 36 && !worker.joinable());
+}

@@ -1,0 +1,82 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.unique_pimpl",
+  "title": "在完整实现类型之后定义特殊成员",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "unique_pimpl"
+  ],
+  "knowledge_points": [
+    "unique_ptr 成员可指向前置声明类型",
+    "实现类型完整后定义析构和移动",
+    "拷贝操作显式深拷贝实现对象",
+    "移动后的对象可重新赋值使用"
+  ],
+  "prerequisites": [
+    "advanced.library.unique_ptr",
+    "advanced.object_model.rule_of_five"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/pimpl.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <memory>
+#include <utility>
+#include <vector>
+
+// 接口区域.
+class Ledger {
+    struct Impl;
+    std::unique_ptr<Impl> impl_;
+public:
+    explicit Ledger(int value);
+    ~Ledger();
+    Ledger(Ledger&&) noexcept;
+    Ledger& operator=(Ledger&&) noexcept;
+    Ledger(const Ledger&);
+    Ledger& operator=(const Ledger&);
+    int value() const;
+    void set(int value);
+};
+// 实现区域, 在同一 CPP 中保持定义顺序.
+struct Ledger::Impl {
+    std::vector<int> values;
+    explicit Impl(int value) : values(1, value) {}
+};
+Ledger::Ledger(int value) : impl_(new Impl(value)) {}
+Ledger::~Ledger() = default;
+Ledger::Ledger(Ledger&&) noexcept = default;
+Ledger& Ledger::operator=(Ledger&&) noexcept = default;
+Ledger::Ledger(const Ledger& other)
+    : impl_(other.impl_ ? new Impl(*other.impl_) : nullptr) {}
+Ledger& Ledger::operator=(const Ledger& other) {
+    Ledger copy(other);
+    impl_.swap(copy.impl_);
+    return *this;
+}
+int Ledger::value() const { return impl_ ? impl_->values[0] : 0; }
+void Ledger::set(int value) {
+    if (impl_) { impl_->values[0] = value; }
+    else { impl_.reset(new Impl(value)); }
+}
+int main() {
+    Ledger original(3);
+    Ledger copy(original);
+    copy.set(7);
+    assert(original.value() == 3 && copy.value() == 7);
+    Ledger assigned(0);
+    assigned = copy;
+    copy.set(9);
+    assert(assigned.value() == 7);
+    Ledger moved(std::move(original));
+    original.set(11);
+    assert(moved.value() == 3 && original.value() == 11);
+    assigned = std::move(moved);
+    assert(assigned.value() == 3);
+}

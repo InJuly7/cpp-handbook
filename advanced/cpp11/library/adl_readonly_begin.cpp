@@ -1,0 +1,51 @@
+/* demo-meta
+{
+  "id": "advanced.library.adl_readonly_begin",
+  "title": "通过 ADL 获取只读范围起点",
+  "standard": "c++11",
+  "section": "library",
+  "kind": "library",
+  "tags": [
+    "library",
+    "adl_readonly_begin"
+  ],
+  "knowledge_points": [
+    "const 引用让普通容器产生只读迭代器",
+    "std::begin 支持原生数组",
+    "非限定调用通过 ADL 找到自由函数"
+  ],
+  "prerequisites": [
+    "basic.12_organization.namespaces",
+    "advanced.type_system.trailing_return"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/iterator/begin.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <iterator>
+#include <type_traits>
+#include <vector>
+
+namespace sample {
+    struct Range { int values[2]; };
+    const int* begin(const Range& range) { return range.values; }
+}
+namespace access {
+    using std::begin;
+    template<class C> auto readonly_begin(const C& container) -> decltype(begin(container)) {
+        return begin(container);
+    }
+}
+int main() {
+    int array[] = {3, 5};
+    std::vector<int> vector{7, 9};
+    sample::Range range{{11, 13}};
+    auto first = access::readonly_begin(array);
+    static_assert(std::is_same<decltype(first), const int*>::value, "array const pointer");
+    assert(*first == 3);
+    assert(*access::readonly_begin(vector) == 7);
+    assert(*access::readonly_begin(range) == 11);
+}

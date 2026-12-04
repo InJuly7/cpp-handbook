@@ -1,0 +1,44 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.proxy_snapshot",
+  "title": "代理对象与显式值快照",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "proxy_snapshot"
+  ],
+  "knowledge_points": [
+    "auto 可保存 vector<bool> 代理",
+    "代理写入仍操作原容器",
+    "static_cast<bool> 提取独立值",
+    "临时容器中的值在语句内完成提取"
+  ],
+  "prerequisites": [
+    "advanced.type_system.auto_deduction",
+    "basic.14_containers.vector"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+#include <vector>
+
+std::vector<bool> flags() { return {true, false}; }
+int main() {
+    auto storage = flags();
+    auto proxy = storage[0];
+    auto snapshot = static_cast<bool>(storage[0]);
+    static_assert(std::is_same<decltype(proxy), std::vector<bool>::reference>::value, "proxy type");
+    static_assert(std::is_same<decltype(snapshot), bool>::value, "owned bool");
+    proxy = false;
+    assert(!storage[0] && snapshot);
+    auto owned = static_cast<bool>(flags()[0]);
+    assert(owned);
+    // auto dangling = flags()[0]; 代理依赖的临时容器随语句结束销毁.
+}

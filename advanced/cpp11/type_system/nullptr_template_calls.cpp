@@ -1,0 +1,52 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.nullptr_template_calls",
+  "title": "模板调用中保留 nullptr 的指针语义",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "nullptr_template_calls"
+  ],
+  "knowledge_points": [
+    "nullptr_t 在模板推导后仍可转换为指针",
+    "锁保护封装保持空指针调用",
+    "nullptr 可构造空智能指针",
+    "整型变量和空指针常量的类型边界"
+  ],
+  "prerequisites": [
+    "advanced.type_system.nullptr",
+    "advanced.library.mutex"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/nullptr.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <cstddef>
+#include <memory>
+#include <mutex>
+#include <type_traits>
+
+bool raw_empty(int* value) { return value == nullptr; }
+bool shared_empty(std::shared_ptr<int> value) { return !value; }
+bool unique_empty(std::unique_ptr<int> value) { return !value; }
+template<class Function, class Pointer>
+auto locked(Function function, std::mutex& mutex, Pointer pointer)
+    -> decltype(function(pointer)) {
+    std::lock_guard<std::mutex> guard(mutex);
+    return function(pointer);
+}
+int main() {
+    std::mutex mutex;
+    auto empty = nullptr;
+    static_assert(std::is_same<decltype(empty), std::nullptr_t>::value, "nullptr type");
+    bool raw = locked(raw_empty, mutex, empty);
+    bool shared = locked(shared_empty, mutex, nullptr);
+    bool unique = locked(unique_empty, mutex, nullptr);
+    assert(raw && shared && unique);
+    // locked(raw_empty, mutex, 0); 推导得到 int, 函数内的变量不是空指针常量.
+}

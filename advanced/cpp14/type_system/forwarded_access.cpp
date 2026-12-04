@@ -1,0 +1,47 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.forwarded_access",
+  "title": "转发容器与返回结果的生命周期",
+  "standard": "c++14",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "forwarded_access"
+  ],
+  "knowledge_points": [
+    "decltype(auto) 保留下标结果类型",
+    "std::forward 保留容器值类别",
+    "在临时容器销毁前提取元素值",
+    "给稳定对象的引用保留生命周期"
+  ],
+  "prerequisites": [
+    "advanced.type_system.decltype_auto",
+    "advanced.object_model.perfect_forwarding"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/decltype.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <cstddef>
+#include <string>
+#include <type_traits>
+#include <utility>
+#include <vector>
+
+template<class Container>
+decltype(auto) element(Container&& values, std::size_t index) {
+    return std::forward<Container>(values)[index];
+}
+int main() {
+    std::vector<std::string> names{"oak", "elm"};
+    decltype(auto) alias = element(names, 0);
+    static_assert(std::is_same<decltype(alias), std::string&>::value, "preserved reference");
+    alias = "ash";
+    auto owned = element(std::vector<std::string>{"fir"}, 0);
+    assert(names[0] == "ash" && owned == "fir");
+    // auto& dangling = element(std::vector<std::string>{"fir"}, 0); 临时容器随语句结束销毁.
+}

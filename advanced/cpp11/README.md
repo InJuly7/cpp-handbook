@@ -12,3 +12,4 @@
 | [constant_evaluation/](constant_evaluation/README.md) | 常量求值 | 区分编译期求值和运行期调用, 练习字面量与常量表达式. |
 | [lambdas/](lambdas/README.md) | Lambda | 用闭包表达局部计算, 理解捕获状态与参数类型推导. |
 | [library/](library/README.md) | 标准库工具 | 使用标准容器, 资源管理, 可调用包装器和其他独立工具. |
+| [concurrency/](concurrency/README.md) | 并发与任务 | 用同步机制管理线程生命周期, 传递任务结果和发布共享数据. |

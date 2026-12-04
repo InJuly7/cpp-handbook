@@ -1,0 +1,52 @@
+/* demo-meta
+{
+  "id": "advanced.metaprogramming.deleted_specializations",
+  "title": "删除函数模板的特定实例",
+  "standard": "c++11",
+  "section": "metaprogramming",
+  "kind": "language",
+  "tags": [
+    "metaprogramming",
+    "deleted_specializations"
+  ],
+  "knowledge_points": [
+    "显式特化可声明为 delete",
+    "const 指针具有独立的模板实参",
+    "成员模板在命名空间中声明删除特化"
+  ],
+  "prerequisites": [
+    "advanced.object_model.deleted_functions",
+    "basic.10_templates.specialization"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/template_specialization.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+#include <utility>
+
+template<class T> bool readable(T* pointer) { return pointer != nullptr; }
+template<> bool readable<void>(void*) = delete;
+template<> bool readable<const void>(const void*) = delete;
+template<> bool readable<char>(char*) = delete;
+template<> bool readable<const char>(const char*) = delete;
+struct Reader {
+    template<class T> bool accepts(T* pointer) const { return pointer != nullptr; }
+};
+template<> bool Reader::accepts<void>(void*) const = delete;
+template<class T> auto allowed(int)
+    -> decltype(readable(std::declval<T*>()), std::true_type{});
+template<class> std::false_type allowed(...);
+int main() {
+    int value = 3;
+    static_assert(decltype(allowed<int>(0))::value, "ordinary object");
+    static_assert(!decltype(allowed<void>(0))::value, "void deleted");
+    static_assert(!decltype(allowed<const void>(0))::value, "const void deleted");
+    static_assert(!decltype(allowed<char>(0))::value, "char deleted");
+    static_assert(!decltype(allowed<const char>(0))::value, "const char deleted");
+    Reader reader;
+    assert(readable(&value) && reader.accepts(&value));
+}

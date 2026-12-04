@@ -1,0 +1,56 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.forwarding_reference_boundaries",
+  "title": "转发引用的推导与语法边界",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "forwarding_reference_boundaries"
+  ],
+  "knowledge_points": [
+    "推导的 T&& 可接收左值和右值",
+    "const T&& 是普通右值引用",
+    "vector<T>&& 具有固定的外层类型",
+    "类模板的 T&& 形参类型已确定"
+  ],
+  "prerequisites": [
+    "advanced.object_model.forwarding_references",
+    "advanced.metaprogramming.type_traits"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/reference.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+#include <utility>
+#include <vector>
+
+template<class T> bool accepts_lvalue(T&&) { return std::is_lvalue_reference<T>::value; }
+template<class T> int const_rvalue(const T&& value) { return value; }
+template<class T> std::size_t vector_rvalue(std::vector<T>&& values) { return values.size(); }
+template<class T> struct Sink {
+    T value{};
+    void push(T&& item) { value = std::move(item); }
+    template<class U> void set(U&& item) { value = std::forward<U>(item); }
+};
+int main() {
+    int number = 4;
+    const int fixed = 6;
+    assert(accepts_lvalue(number) && accepts_lvalue(fixed));
+    assert(!accepts_lvalue(8));
+    assert(const_rvalue(9) == 9);
+    assert(vector_rvalue(std::vector<int>{1, 2}) == 2);
+    Sink<int> sink;
+    static_assert(std::is_same<decltype(&Sink<int>::push), void (Sink<int>::*)(int&&)>::value, "class type already fixed");
+    sink.set(number);
+    assert(sink.value == 4);
+    sink.push(7);
+    assert(sink.value == 7);
+    // sink.push(number); T 在实例化 Sink<int> 时已经确定.
+    // const_rvalue(number); const T&& 仅绑定右值.
+}

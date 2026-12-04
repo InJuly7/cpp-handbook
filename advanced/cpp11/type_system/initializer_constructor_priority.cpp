@@ -1,0 +1,57 @@
+/* demo-meta
+{
+  "id": "advanced.type_system.initializer_constructor_priority",
+  "title": "列表构造函数的优先级与空列表",
+  "standard": "c++11",
+  "section": "type_system",
+  "kind": "language",
+  "tags": [
+    "type_system",
+    "initializer_constructor_priority"
+  ],
+  "knowledge_points": [
+    "花括号优先匹配 initializer_list 构造函数",
+    "空花括号调用默认构造函数",
+    "显式空列表与含零元素的列表不同",
+    "列表元素不可转换时使用普通重载"
+  ],
+  "prerequisites": [
+    "advanced.type_system.initializer_list",
+    "basic.07_classes.constructor"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/list_initialization.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <cstddef>
+#include <initializer_list>
+#include <string>
+
+struct Choice {
+    int route;
+    std::size_t count;
+    Choice() : route(0), count(0) {}
+    Choice(int, bool) : route(1), count(0) {}
+    Choice(std::initializer_list<int> items) : route(2), count(items.size()) {}
+};
+struct TextChoice {
+    int route;
+    TextChoice(int, bool) : route(1) {}
+    TextChoice(std::initializer_list<std::string>) : route(2) {}
+};
+int main() {
+    Choice ordinary(4, true);
+    Choice list{4, true};
+    Choice empty{};
+    Choice explicit_empty({});
+    Choice nested{{}};
+    TextChoice fallback{4, true};
+    assert(ordinary.route == 1 && list.route == 2 && list.count == 2);
+    assert(empty.route == 0 && explicit_empty.route == 2 && explicit_empty.count == 0);
+    // 内层 {} 值初始化一个 int, 外层列表含一个元素.
+    assert(nested.route == 2 && nested.count == 1);
+    assert(fallback.route == 1);
+}

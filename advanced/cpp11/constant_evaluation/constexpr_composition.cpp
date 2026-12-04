@@ -1,0 +1,52 @@
+/* demo-meta
+{
+  "id": "advanced.constant_evaluation.constexpr_composition",
+  "title": "组合 constexpr 对象与函数",
+  "standard": "c++11",
+  "section": "constant_evaluation",
+  "kind": "language",
+  "tags": [
+    "constant_evaluation",
+    "constexpr_composition"
+  ],
+  "knowledge_points": [
+    "constexpr 构造函数创建字面值对象",
+    "成员查询和非成员函数组合求值",
+    "结果成为整数模板实参",
+    "同一函数接受运行期对象"
+  ],
+  "prerequisites": [
+    "advanced.constant_evaluation.constexpr_class",
+    "advanced.constant_evaluation.const_and_constexpr"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/constexpr.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <array>
+
+class Interval {
+    int first_, last_;
+public:
+    constexpr Interval(int first, int last) : first_(first), last_(last) {}
+    constexpr int first() const { return first_; }
+    constexpr int last() const { return last_; }
+    constexpr int width() const { return last_ - first_; }
+};
+constexpr Interval covering(const Interval& a, const Interval& b) {
+    return Interval(a.first() < b.first() ? a.first() : b.first(),
+                    a.last() > b.last() ? a.last() : b.last());
+}
+int main() {
+    constexpr Interval a(2, 5), b(4, 9);
+    constexpr auto combined = covering(a, b);
+    static_assert(combined.width() == 7, "composed constant");
+    std::array<int, combined.width()> storage{};
+    int end = 12;
+    Interval runtime(3, end);
+    auto result = covering(runtime, b);
+    assert(storage.size() == 7 && result.width() == 9);
+}

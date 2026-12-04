@@ -1,0 +1,40 @@
+/* demo-meta
+{
+  "id": "advanced.object_model.destructor_exception_specification",
+  "title": "析构函数的默认异常说明",
+  "standard": "c++11",
+  "section": "object_model",
+  "kind": "language",
+  "tags": [
+    "object_model",
+    "destructor_exception_specification"
+  ],
+  "knowledge_points": [
+    "普通析构函数默认不抛出异常",
+    "成员析构的异常说明影响隐式析构",
+    "基类析构的异常说明传播到派生类",
+    "is_nothrow_destructible 查询接口保证"
+  ],
+  "prerequisites": [
+    "advanced.object_model.noexcept",
+    "advanced.metaprogramming.type_traits"
+  ],
+  "references": [
+    "https://en.cppreference.com/w/cpp/language/destructor.html"
+  ]
+}
+*/
+
+#include <cassert>
+#include <type_traits>
+
+struct Plain { ~Plain() {} };
+struct Potential { ~Potential() noexcept(false) {} };
+struct Member { Potential value; };
+struct Derived : Potential {};
+int main() {
+    static_assert(std::is_nothrow_destructible<Plain>::value, "default guarantee");
+    static_assert(!std::is_nothrow_destructible<Potential>::value, "potentially throwing interface");
+    static_assert(!std::is_nothrow_destructible<Member>::value, "member propagation");
+    static_assert(!std::is_nothrow_destructible<Derived>::value, "base propagation");
+}
