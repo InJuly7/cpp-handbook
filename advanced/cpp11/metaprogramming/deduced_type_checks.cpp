@@ -36,7 +36,13 @@ void inspect(const T& param) {
     // T 是推导出的指针类型, decltype(param) 则额外保留形参声明中的 const 和 &.
     static_assert(std::is_same<decltype(param), const int* const&>::value, "parameter type");
     assert(*param == 7);
-    // Display<decltype(param)> show; 取消注释可让编译器显示类型.
+    /*
+     * 错误用法, 不执行:
+     * Display 只有声明而没有定义, 不能创建对象; 诊断会显示实例化后的类型.
+     * GCC 14 诊断示例:
+     * 'Display<const int* const&> show' has incomplete type
+     * Display<decltype(param)> show;
+     */
 }
 int main() {
     const int value = 7;

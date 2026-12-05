@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.nonvirtual_hiding",
-  "learned": false,
+  "learned": true,
   "title": "非虚成员隐藏与静态类型",
   "standard": "c++98",
   "section": "09_inheritance",

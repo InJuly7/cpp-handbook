@@ -42,5 +42,10 @@ int main() {
     bool word = std::regex_match("oak", patterns[0]);
     bool number = std::regex_match("123", patterns[1]);
     assert(word && number && !std::regex_match("123", patterns[0]));
-    // patterns.emplace_back(nullptr); 空指针不满足有效字符序列的前置条件.
+    /*
+     * 错误用法, 不执行:
+     * 空指针不满足有效字符序列的前置条件, 执行此构造会产生未定义行为.
+     * 此代码可以编译, 没有标准要求的编译报错.
+     * patterns.emplace_back(nullptr);
+     */
 }

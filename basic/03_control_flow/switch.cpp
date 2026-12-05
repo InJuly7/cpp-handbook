@@ -109,5 +109,12 @@ int main() {
     }
     // 没有匹配项且没有 default 时, 整个 switch 主体不执行.
     assert(result == 42);
-    // 错误用法: switch (1.5) {} 或 switch ("start") {}.
+    /*
+     * 错误用法, 不执行:
+     * switch 条件必须是整型, 枚举或可转换为这些类型的类对象, double 和字符串不符合要求.
+     * GCC 14 诊断示例:
+     * switch quantity not an integer
+     * switch (1.5) {}
+     * switch ("start") {}
+     */
 }

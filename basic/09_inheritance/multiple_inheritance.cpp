@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.multiple_inheritance",
-  "learned": false,
+  "learned": true,
   "title": "多重继承与基类接口转换",
   "standard": "c++98",
   "section": "09_inheritance",

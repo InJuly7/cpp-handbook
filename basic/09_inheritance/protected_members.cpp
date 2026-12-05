@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.protected_members",
-  "learned": false,
+  "learned": true,
   "title": "protected 成员与派生类接口",
   "standard": "c++98",
   "section": "09_inheritance",
@@ -44,5 +44,11 @@ int main() {
     Counter counter(3);
     counter.add(4);
     assert(counter.value() == 7);
-    // counter.value_ = 9; // 通过类的公有接口访问受保护状态.
+    /*
+     * 错误用法, 不执行:
+     * main 不能直接访问 Base 的 protected 成员, 应通过 Counter 的公有接口访问.
+     * GCC 14 诊断示例:
+     * 'int Base::value_' is protected within this context
+     * counter.value_ = 9;
+     */
 }

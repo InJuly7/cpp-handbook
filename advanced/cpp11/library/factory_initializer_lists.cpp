@@ -40,5 +40,11 @@ int main() {
     assert(repeated->size() == 3 && repeated->at(2) == 8);
     assert(elements->size() == 2 && elements->at(0) == 3);
     assert(*allocated == *elements);
-    // make_shared<std::vector<int>>({3, 8}); 花括号本身无法推导参数包.
+    /*
+     * 错误用法, 不执行:
+     * 裸花括号没有可供工厂函数参数包推导的类型.
+     * GCC 14 诊断示例:
+     * too many arguments to function 'std::shared_ptr<typename std::enable_if<(! std::is_array<_Tp>::value), _Tp>::type> std::make_shared(_Args&& ...) [with _Tp = vector<int>; _Args = {}; typename enable_if<(! is_array<_Tp>::value), _Tp>::type = vector<int>]'
+     * std::make_shared<std::vector<int>>({3, 8});
+     */
 }

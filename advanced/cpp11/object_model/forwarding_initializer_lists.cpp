@@ -45,5 +45,11 @@ int main() {
     int typed_list = relay(list);
     int typed_container = relay(std::vector<int>{2, 4, 6});
     assert(direct == 12 && typed_list == 12 && typed_container == 12);
-    // relay({2, 4, 6}); 裸花括号无法为普通 T&& 推导类型.
+    /*
+     * 错误用法, 不执行:
+     * 裸花括号不能为普通转发引用形参 T&& 推导 T.
+     * GCC 14 诊断示例:
+     * no matching function for call to 'relay(<brace-enclosed initializer list>)'
+     * relay({2, 4, 6});
+     */
 }

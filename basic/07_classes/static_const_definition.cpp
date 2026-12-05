@@ -39,7 +39,8 @@ struct Referenced {
 const int Referenced::limit;
 /*
  * 错误用法, 不执行:
- * 类内已给初值, 类外不能重复初始化.
+ * 类内已给初值, 类外不能重复初始化; 此例替换上面的类外定义.
+ * GCC 14 诊断示例:
  * duplicate initialization of 'Referenced::limit'
  * const int Referenced::limit = 5;
  */
@@ -62,17 +63,21 @@ int main() {
 
     /*
      * 错误用法, 不执行:
-     * ValueOnly::limit 缺少类外定义, 通常链接报错.
+     * ValueOnly::limit 缺少类外定义, 链接报错.
+     * GNU ld 诊断示例:
      * undefined reference to `ValueOnly::limit'
      * read_reference(ValueOnly::limit);
      *
-     * 创建 ValueOnly 对象也不能代替静态成员的定义.
-     * ValueOnly object;
+     * 创建 ValueOnly 对象也不能代替静态成员的定义, 链接报错.
+     * GNU ld 诊断示例:
      * undefined reference to `ValueOnly::limit'
+     * ValueOnly object;
      * read_reference(object.limit);
      *
-     * 若删去上面的 const int DeclaredOnly::limit = 7;
+     * 若删去类外定义, 按值读取 DeclaredOnly::limit 也缺少定义, 链接报错.
+     * GNU ld 诊断示例:
      * undefined reference to `DeclaredOnly::limit'
-     * read_value(DeclaredOnly::limit) 按值读取也缺少定义.
+     * // 删去上面的 const int DeclaredOnly::limit = 7;
+     * read_value(DeclaredOnly::limit);
      */
 }

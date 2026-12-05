@@ -42,5 +42,11 @@ int main() {
     assert(direct.value() == 3 && converted.value() == 5);
     // 若不加 explicit, 可将 int 类型的字面值 3 隐式转换为 Count, 用于初始化 implicit.
     // explicit 禁止通过这个构造函数进行隐式转换, 因此下面的复制初始化不允许.
-    // Count implicit = 3;
+    /*
+     * 错误用法, 不执行:
+     * 复制初始化不能使用 explicit 构造函数进行隐式转换.
+     * GCC 14 诊断示例:
+     * conversion from 'int' to non-scalar type 'Count' requested
+     * Count implicit = 3;
+     */
 }

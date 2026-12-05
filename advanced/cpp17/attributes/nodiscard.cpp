@@ -30,5 +30,11 @@
 int main() {
     int count = available();
     assert(count == 3);
-    // available(); // 丢弃结果时编译器可发出诊断.
+    /*
+     * 错误用法, 不执行:
+     * 丢弃 nodiscard 返回值会触发警告; 仓库的 -Werror 将警告视为编译错误.
+     * GCC 14 开启 -Werror 后的诊断示例:
+     * ignoring return value of 'int available()', declared with attribute 'nodiscard' [-Werror=unused-result]
+     * available();
+     */
 }

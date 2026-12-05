@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.virtual_function",
-  "learned": false,
+  "learned": true,
   "title": "虚函数动态分派",
   "standard": "c++98",
   "section": "09_inheritance",
@@ -41,6 +41,8 @@ class Derived : public Base {
 int main() {
     Derived object;
     const Base& base = object;
+    // 派生类没有重写该虚函数时, 会使用继承来的实现
+    // 普通虚函数调用会根据实际对象的类型选择实现
     // 通过基类引用调用虚函数, 实际选择 Derived 对应的实现.
     assert(base.value() == 2);
 }

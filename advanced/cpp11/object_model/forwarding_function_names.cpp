@@ -52,5 +52,11 @@ int main() {
     int deduced_instance = relay(static_cast<Function>(double_value));
     assert(direct == 6 && forwarded == 6 && cast == 6);
     assert(instantiated == 8 && deduced_instance == 8);
-    // relay(transform); 重载集本身无法确定 T.
+    /*
+     * 错误用法, 不执行:
+     * transform 是重载集, 缺少目标签名时无法确定转发模板的 T.
+     * GCC 14 诊断示例:
+     * no matching function for call to 'relay(<unresolved overloaded function type>)'
+     * relay(transform);
+     */
 }

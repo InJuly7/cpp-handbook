@@ -41,7 +41,10 @@ class Value {
 
 int main() {
     Value original(3);
+    // 拷贝构造的两种常见写法, 都是调用的 Value(const Value& other) 构造函数
     Value copy(original);
+    Value copy_ = original;
+    copy_.set(9);
     copy.set(8);
-    assert(original.get() == 3 && copy.get() == 8);
+    assert(original.get() == 3 && copy.get() == 8 && copy_.get() == 9);
 }

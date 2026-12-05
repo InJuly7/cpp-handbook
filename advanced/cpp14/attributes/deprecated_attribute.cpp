@@ -30,5 +30,11 @@
 int current_value() { return 2; }
 int main() {
     assert(current_value() == 2);
-    // old_value(); // 调用会触发弃用诊断.
+    /*
+     * 错误用法, 不执行:
+     * 调用弃用接口会触发警告; 仓库的 -Werror 将警告视为编译错误.
+     * GCC 14 开启 -Werror 后的诊断示例:
+     * 'int old_value()' is deprecated: use current_value [-Werror=deprecated-declarations]
+     * old_value();
+     */
 }

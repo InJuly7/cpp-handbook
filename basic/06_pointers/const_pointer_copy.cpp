@@ -38,5 +38,11 @@ int main() {
     int copied = *view;
     copied = 7;
     assert(copied == 7 && second == 5);
-    // int* writable = fixed; // 所指对象的 const 限定应当保留; 丢弃了所指 int 类型的 const. --> 编译错误!
+    /*
+     * 错误用法, 不执行:
+     * 复制指针不能丢弃所指 int 的 const 限定.
+     * GCC 14 诊断示例:
+     * invalid conversion from 'const int*' to 'int*' [-fpermissive]
+     * int* writable = fixed;
+     */
 }

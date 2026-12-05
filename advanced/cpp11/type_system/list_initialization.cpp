@@ -38,5 +38,11 @@ int main() {
     Point point{2, 4};
     assert(zero == 0 && count == 3);
     assert(point.x == 2 && point.y == 4);
-    // int narrowed{2.5}; // 收窄转换要求编译器诊断.
+    /*
+     * 错误用法, 不执行:
+     * 列表初始化禁止从 double 到 int 的收窄转换.
+     * GCC 14 诊断示例:
+     * narrowing conversion of '2.5e+0' from 'double' to 'int' [-Wnarrowing]
+     * int narrowed{2.5};
+     */
 }

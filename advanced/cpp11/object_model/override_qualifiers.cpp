@@ -38,7 +38,13 @@ struct Derived : Base {
     // 重写要求 const 和引用限定匹配; & 与 && 分别限定对象的左值和右值调用.
     int read() const& override { return 3; }
     int take() && override { return 4; }
-    // int read() & override; 与基类的 const 限定不匹配.
+    /*
+     * 错误用法, 不执行:
+     * read 缺少基类接口的 const 限定, 因而没有重写目标, 不能标记 override.
+     * GCC 14 诊断示例:
+     * 'int Derived::read() &' marked 'override', but does not override
+     * int read() & override;
+     */
 };
 struct Legacy {
     int override() const { return 5; }

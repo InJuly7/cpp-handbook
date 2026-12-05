@@ -426,7 +426,7 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/const_and_constexpr.cpp",
-      "lines": 38
+      "lines": 44
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_extent",
@@ -613,7 +613,7 @@
         "https://en.cppreference.com/w/cpp/language/static_assert.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/static_assert.cpp",
-      "lines": 42
+      "lines": 51
     },
     {
       "id": "advanced.constant_evaluation.user_literals",
@@ -1227,7 +1227,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/factory_initializer_lists.cpp",
-      "lines": 44
+      "lines": 50
     },
     {
       "id": "advanced.library.integer_types",
@@ -1331,7 +1331,7 @@
         "https://en.cppreference.com/w/cpp/regex/basic_regex/basic_regex.html"
       ],
       "path": "advanced/cpp11/library/regex_emplacement.cpp",
-      "lines": 46
+      "lines": 51
     },
     {
       "id": "advanced.library.shared_custom_deleters",
@@ -1889,7 +1889,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deduced_type_checks.cpp",
-      "lines": 44
+      "lines": 50
     },
     {
       "id": "advanced.metaprogramming.deleted_specializations",
@@ -2179,7 +2179,7 @@
         "https://en.cppreference.com/w/cpp/language/bit_field.html"
       ],
       "path": "advanced/cpp11/object_model/bit_field_forwarding.cpp",
-      "lines": 51
+      "lines": 57
     },
     {
       "id": "advanced.object_model.conditional_swap_noexcept",
@@ -2470,7 +2470,7 @@
         "https://en.cppreference.com/w/cpp/language/overloaded_address.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_function_names.cpp",
-      "lines": 56
+      "lines": 62
     },
     {
       "id": "advanced.object_model.forwarding_initializer_lists",
@@ -2497,7 +2497,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_initializer_lists.cpp",
-      "lines": 49
+      "lines": 55
     },
     {
       "id": "advanced.object_model.forwarding_overload_priority",
@@ -2551,7 +2551,7 @@
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_reference_boundaries.cpp",
-      "lines": 71
+      "lines": 83
     },
     {
       "id": "advanced.object_model.forwarding_references",
@@ -2868,7 +2868,7 @@
         "https://en.cppreference.com/w/cpp/language/override.html"
       ],
       "path": "advanced/cpp11/object_model/override_qualifiers.cpp",
-      "lines": 53
+      "lines": 59
     },
     {
       "id": "advanced.object_model.perfect_forwarding",
@@ -3246,7 +3246,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/type_system/auto_brace_deduction.cpp",
-      "lines": 57
+      "lines": 63
     },
     {
       "id": "advanced.type_system.auto_deduction",
@@ -3590,7 +3590,7 @@
         "https://en.cppreference.com/w/cpp/language/list_initialization.html"
       ],
       "path": "advanced/cpp11/type_system/list_initialization.cpp",
-      "lines": 42
+      "lines": 48
     },
     {
       "id": "advanced.type_system.nullptr",
@@ -3643,7 +3643,7 @@
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr_template_calls.cpp",
-      "lines": 53
+      "lines": 60
     },
     {
       "id": "advanced.type_system.object_or_function_declaration",
@@ -3696,7 +3696,7 @@
         "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"
       ],
       "path": "advanced/cpp11/type_system/proxy_snapshot.cpp",
-      "lines": 47
+      "lines": 52
     },
     {
       "id": "advanced.type_system.range_for",
@@ -3850,7 +3850,7 @@
         "https://en.cppreference.com/w/cpp/language/attributes/deprecated.html"
       ],
       "path": "advanced/cpp14/attributes/deprecated_attribute.cpp",
-      "lines": 34
+      "lines": 40
     },
     {
       "id": "advanced.constant_evaluation.binary_literals",
@@ -4382,7 +4382,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/auto_deduction_contexts.cpp",
-      "lines": 46
+      "lines": 58
     },
     {
       "id": "advanced.type_system.decltype_auto",
@@ -4435,7 +4435,7 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp14/type_system/forwarded_access.cpp",
-      "lines": 49
+      "lines": 54
     },
     {
       "id": "advanced.type_system.return_deduction",
@@ -4538,7 +4538,7 @@
         "https://en.cppreference.com/w/cpp/language/attributes/nodiscard.html"
       ],
       "path": "advanced/cpp17/attributes/nodiscard.cpp",
-      "lines": 34
+      "lines": 40
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_generation",
@@ -5635,7 +5635,7 @@
         "case 常量与分支块作用域"
       ],
       "path": "basic/03_control_flow/switch.cpp",
-      "lines": 113
+      "lines": 120
     },
     {
       "id": "basic.03_control_flow.while_loop",
@@ -5869,7 +5869,7 @@
         "https://en.cppreference.com/w/cpp/language/return.html"
       ],
       "path": "basic/04_functions/reference_return.cpp",
-      "lines": 61
+      "lines": 65
     },
     {
       "id": "basic.04_functions.value_parameters",
@@ -6079,7 +6079,7 @@
         "https://en.cppreference.com/w/cpp/language/implicit_conversion.html"
       ],
       "path": "basic/06_pointers/const_pointer_copy.cpp",
-      "lines": 42
+      "lines": 48
     },
     {
       "id": "basic.06_pointers.pointer_arithmetic",
@@ -6337,7 +6337,7 @@
         "显式创建临时对象"
       ],
       "path": "basic/07_classes/explicit_conversion.cpp",
-      "lines": 46
+      "lines": 52
     },
     {
       "id": "basic.07_classes.friend",
@@ -6467,7 +6467,7 @@
         "https://en.cppreference.com/w/cpp/language/static.html"
       ],
       "path": "basic/07_classes/static_const_definition.cpp",
-      "lines": 78
+      "lines": 83
     },
     {
       "id": "basic.07_classes.static_member",
@@ -6549,7 +6549,7 @@
     },
     {
       "id": "basic.08_lifetime.copy_assignment",
-      "learned": false,
+      "learned": true,
       "title": "拷贝赋值与自赋值",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6572,7 +6572,7 @@
         "自赋值"
       ],
       "path": "basic/08_lifetime/copy_assignment.cpp",
-      "lines": 53
+      "lines": 57
     },
     {
       "id": "basic.08_lifetime.copy_constructor",
@@ -6598,11 +6598,11 @@
         "拷贝后对象独立修改"
       ],
       "path": "basic/08_lifetime/copy_constructor.cpp",
-      "lines": 47
+      "lines": 50
     },
     {
       "id": "basic.08_lifetime.destructor",
-      "learned": false,
+      "learned": true,
       "title": "作用域结束与析构顺序",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6629,7 +6629,7 @@
     },
     {
       "id": "basic.08_lifetime.new_array",
-      "learned": false,
+      "learned": true,
       "title": "动态数组与 delete[]",
       "standard": "c++03",
       "section": "08_lifetime",
@@ -6655,7 +6655,7 @@
     },
     {
       "id": "basic.08_lifetime.new_delete",
-      "learned": false,
+      "learned": true,
       "title": "动态对象与释放",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6677,11 +6677,11 @@
         "指针置零"
       ],
       "path": "basic/08_lifetime/new_delete.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "basic.08_lifetime.raii",
-      "learned": false,
+      "learned": true,
       "title": "RAII 与禁止拷贝的资源所有者",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6703,11 +6703,11 @@
         "私有且未定义的拷贝操作限制复制"
       ],
       "path": "basic/08_lifetime/raii.cpp",
-      "lines": 47
+      "lines": 74
     },
     {
       "id": "basic.08_lifetime.rule_of_three",
-      "learned": false,
+      "learned": true,
       "title": "资源类的深拷贝",
       "standard": "c++98",
       "section": "08_lifetime",
@@ -6734,7 +6734,7 @@
     },
     {
       "id": "basic.09_inheritance.abstract_class",
-      "learned": false,
+      "learned": true,
       "title": "纯虚函数与抽象接口",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6756,11 +6756,11 @@
         "通过接口调用"
       ],
       "path": "basic/09_inheritance/abstract_class.cpp",
-      "lines": 49
+      "lines": 51
     },
     {
       "id": "basic.09_inheritance.base_class",
-      "learned": false,
+      "learned": true,
       "title": "公有继承与基类初始化",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6786,8 +6786,36 @@
       "lines": 51
     },
     {
+      "id": "basic.09_inheritance.base_construction_order",
+      "learned": true,
+      "title": "基类构造选择与初始化顺序",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "base_construction_order"
+      ],
+      "knowledge_points": [
+        "省略基类初始化器时调用可用的基类默认构造函数",
+        "基类没有默认构造函数时, 派生类必须显式选择可用构造函数",
+        "显式选择基类带参构造函数, 不属于虚函数重写",
+        "基类构造, 派生类成员初始化, 派生类构造函数体的顺序",
+        "构造函数不能声明为 virtual"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.base_class",
+        "basic.09_inheritance.virtual_function"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/constructor.html"
+      ],
+      "path": "basic/09_inheritance/base_construction_order.cpp",
+      "lines": 91
+    },
+    {
       "id": "basic.09_inheritance.dynamic_cast",
-      "learned": false,
+      "learned": true,
       "title": "运行时安全向下转换",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6813,7 +6841,7 @@
     },
     {
       "id": "basic.09_inheritance.multiple_inheritance",
-      "learned": false,
+      "learned": true,
       "title": "多重继承与基类接口转换",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6840,7 +6868,7 @@
     },
     {
       "id": "basic.09_inheritance.nonvirtual_hiding",
-      "learned": false,
+      "learned": true,
       "title": "非虚成员隐藏与静态类型",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6865,7 +6893,7 @@
     },
     {
       "id": "basic.09_inheritance.protected_members",
-      "learned": false,
+      "learned": true,
       "title": "protected 成员与派生类接口",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6887,11 +6915,64 @@
         "https://en.cppreference.com/w/cpp/language/access.html"
       ],
       "path": "basic/09_inheritance/protected_members.cpp",
-      "lines": 48
+      "lines": 54
+    },
+    {
+      "id": "basic.09_inheritance.pure_virtual_destructor",
+      "learned": true,
+      "title": "纯虚析构函数仍须定义",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "pure_virtual_destructor"
+      ],
+      "knowledge_points": [
+        "纯虚析构函数使基类成为抽象类",
+        "纯虚析构函数必须提供类外定义",
+        "隐式生成的派生类析构函数也能覆盖基类纯虚析构函数"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.abstract_class",
+        "basic.09_inheritance.virtual_destructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/destructor.html",
+        "https://en.cppreference.com/w/cpp/language/abstract_class.html"
+      ],
+      "path": "basic/09_inheritance/pure_virtual_destructor.cpp",
+      "lines": 69
+    },
+    {
+      "id": "basic.09_inheritance.pure_virtual_override",
+      "learned": true,
+      "title": "将已有虚函数重新声明为纯虚函数",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "pure_virtual_override"
+      ],
+      "knowledge_points": [
+        "派生类可把已有实现的虚函数重新声明为纯虚函数",
+        "最终覆盖函数为纯虚函数时, 类仍是抽象类",
+        "后续派生类提供具体实现后才能实例化",
+        "限定调用仍可复用最初基类的实现"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.abstract_class"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/abstract_class.html"
+      ],
+      "path": "basic/09_inheritance/pure_virtual_override.cpp",
+      "lines": 69
     },
     {
       "id": "basic.09_inheritance.slicing",
-      "learned": false,
+      "learned": true,
       "title": "按值复制基类产生切片",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6913,11 +6994,11 @@
         "基类引用保留动态类型"
       ],
       "path": "basic/09_inheritance/slicing.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "basic.09_inheritance.virtual_destructor",
-      "learned": false,
+      "learned": true,
       "title": "通过基类指针析构",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6940,11 +7021,11 @@
         "delete 触发派生类析构"
       ],
       "path": "basic/09_inheritance/virtual_destructor.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "basic.09_inheritance.virtual_function",
-      "learned": false,
+      "learned": true,
       "title": "虚函数动态分派",
       "standard": "c++98",
       "section": "09_inheritance",
@@ -6965,7 +7046,7 @@
         "通过基类引用动态分派"
       ],
       "path": "basic/09_inheritance/virtual_function.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "basic.10_templates.class_template",

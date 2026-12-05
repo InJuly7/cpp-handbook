@@ -55,7 +55,11 @@ int main() {
     assert(number == 12 && alias == 12 && snapshot == 7);
 
     // number 在以上调用结束后仍然存活; 返回引用不会延长被引用对象的生命周期.
-    // 错误示范, 不执行:
-    // 函数结束时 local 的生命周期结束, 返回的引用就悬空了
-    // int& bad() { int local = 0; return local; }
+    /*
+     * 错误用法, 不执行:
+     * 函数结束时 local 的生命周期结束, 返回的引用悬空; 此函数应定义在命名空间作用域.
+     * GCC 14 警告示例:
+     * reference to local variable 'local' returned [-Wreturn-local-addr]
+     * int& bad() { int local = 0; return local; }
+     */
 }

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.new_delete",
-  "learned": false,
+  "learned": true,
   "title": "动态对象与释放",
   "standard": "c++98",
   "section": "08_lifetime",
@@ -34,6 +34,7 @@ int main() {
     assert(*value == 7);
     *value = 9;
     assert(*value == 9);
+    // 释放指针指向的对象所占的存储空间
     delete value;
     // delete 后把这个指针置零, 后续仅检查空指针状态.
     value = 0;

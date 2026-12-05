@@ -38,5 +38,14 @@ struct Fixed {
 int main() {
     Fixed<int, 3> fixed = {{1, 2, 3}};
     assert(fixed.values[2] == 3);
-    // Fixed<double, 0> invalid; // 编译期约束失败.
+    /*
+     * 错误用法, 不执行:
+     * double 和大小 0 同时违反两个 static_assert 条件, 且标准 C++ 不允许零长度数组.
+     * GCC 14 诊断示例:
+     * static assertion failed: size must be positive
+     * static assertion failed: integer elements required
+     * ISO C++ forbids zero-size array [-Wpedantic]
+     * zero-size array member 'Fixed<double, 0>::values' in an otherwise empty 'struct Fixed<double, 0>' [-Wpedantic]
+     * Fixed<double, 0> invalid;
+     */
 }

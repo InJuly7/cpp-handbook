@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.rule_of_three",
-  "learned": false,
+  "learned": true,
   "title": "资源类的深拷贝",
   "standard": "c++98",
   "section": "08_lifetime",

@@ -66,6 +66,18 @@ int main() {
     assert(sink.value == 4);
     sink.push(7);
     assert(sink.value == 7);
-    // sink.push(number); T 在实例化 Sink<int> 时已经确定.
-    // const_rvalue(number); const T&& 仅绑定右值.
+    /*
+     * 错误用法, 不执行:
+     * Sink<int> 的 push 形参已固定为 int&&, 不能绑定左值 number.
+     * GCC 14 诊断示例:
+     * cannot bind rvalue reference of type 'int&&' to lvalue of type 'int'
+     * sink.push(number);
+     */
+    /*
+     * 错误用法, 不执行:
+     * const T&& 是普通右值引用, 不能绑定左值 number.
+     * GCC 14 诊断示例:
+     * cannot bind rvalue reference of type 'const int&&' to lvalue of type 'int'
+     * const_rvalue(number);
+     */
 }
