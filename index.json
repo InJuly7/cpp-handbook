@@ -5845,7 +5845,7 @@
     },
     {
       "id": "basic.04_functions.reference_return",
-      "learned": false,
+      "learned": true,
       "title": "函数返回引用",
       "standard": "c++98",
       "section": "04_functions",
@@ -5869,7 +5869,7 @@
         "https://en.cppreference.com/w/cpp/language/return.html"
       ],
       "path": "basic/04_functions/reference_return.cpp",
-      "lines": 59
+      "lines": 61
     },
     {
       "id": "basic.04_functions.value_parameters",
@@ -6341,7 +6341,7 @@
     },
     {
       "id": "basic.07_classes.friend",
-      "learned": false,
+      "learned": true,
       "title": "友元函数访问私有成员",
       "standard": "c++98",
       "section": "07_classes",
@@ -6366,7 +6366,7 @@
     },
     {
       "id": "basic.07_classes.lazy_expression_value",
-      "learned": false,
+      "learned": true,
       "title": "延迟表达式与值物化",
       "standard": "c++98",
       "section": "07_classes",
@@ -6388,11 +6388,11 @@
         "https://en.cppreference.com/w/cpp/language/cast_operator.html"
       ],
       "path": "basic/07_classes/lazy_expression_value.cpp",
-      "lines": 52
+      "lines": 62
     },
     {
       "id": "basic.07_classes.operator_overload",
-      "learned": false,
+      "learned": true,
       "title": "运算符重载",
       "standard": "c++98",
       "section": "07_classes",
@@ -6419,7 +6419,7 @@
     },
     {
       "id": "basic.07_classes.out_of_class_members",
-      "learned": false,
+      "learned": true,
       "title": "类外定义成员函数",
       "standard": "c++98",
       "section": "07_classes",
@@ -6445,7 +6445,7 @@
     },
     {
       "id": "basic.07_classes.static_const_definition",
-      "learned": false,
+      "learned": true,
       "title": "静态常量的值使用与引用使用",
       "standard": "c++98",
       "section": "07_classes",
@@ -6467,7 +6467,7 @@
         "https://en.cppreference.com/w/cpp/language/static.html"
       ],
       "path": "basic/07_classes/static_const_definition.cpp",
-      "lines": 46
+      "lines": 78
     },
     {
       "id": "basic.07_classes.static_member",
@@ -6522,7 +6522,7 @@
     },
     {
       "id": "basic.07_classes.this_pointer",
-      "learned": false,
+      "learned": true,
       "title": "this 指针与链式调用",
       "standard": "c++98",
       "section": "07_classes",

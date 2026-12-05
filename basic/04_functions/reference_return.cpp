@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.04_functions.reference_return",
-  "learned": false,
+  "learned": true,
   "title": "函数返回引用",
   "standard": "c++98",
   "section": "04_functions",
@@ -55,5 +55,7 @@ int main() {
     assert(number == 12 && alias == 12 && snapshot == 7);
 
     // number 在以上调用结束后仍然存活; 返回引用不会延长被引用对象的生命周期.
-    // 错误示范, 不执行: int& bad() { int local = 0; return local; }
+    // 错误示范, 不执行:
+    // 函数结束时 local 的生命周期结束, 返回的引用就悬空了
+    // int& bad() { int local = 0; return local; }
 }
