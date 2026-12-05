@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.friend",
-  "learned": false,
+  "learned": true,
   "title": "友元函数访问私有成员",
   "standard": "c++98",
   "section": "07_classes",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.07_classes.static_const_definition",
-  "learned": false,
+  "learned": true,
   "title": "静态常量的值使用与引用使用",
   "standard": "c++98",
   "section": "07_classes",
@@ -28,19 +28,51 @@
 #include <cassert>
 
 struct ValueOnly {
+    // 类内给出常量值 3, 可用于常量表达式, 例如数组长度.
     static const int limit = 3;
 };
 struct Referenced {
     static const int limit = 5;
 };
-// 绑定引用需要成员的存储定义; 类内已给初值, 类外提供定义.
+// 引用绑定 Referenced::limit 时需要类外定义.
+// 初值已在类内给出, 这里不再写 = 5; 定义的仍是同一个成员.
 const int Referenced::limit;
+/*
+ * 错误用法, 不执行:
+ * 类内已给初值, 类外不能重复初始化.
+ * duplicate initialization of 'Referenced::limit'
+ * const int Referenced::limit = 5;
+ */
+
+struct DeclaredOnly {
+    // 这里只声明静态常量 limit, 没有给出初值.
+    static const int limit;
+};
+// 类内没有初值时, 在类外定义并初始化; 按值读取时也需要这个定义.
+const int DeclaredOnly::limit = 7;
+
 int read_value(int value) { return value; }
 int read_reference(const int& value) { return value; }
 int main() {
     // 这里按值读取整型常量, 仅有类内初始化即可.
     int value = read_value(ValueOnly::limit);
     int referenced = read_reference(Referenced::limit);
-    assert(value == 3 && referenced == 5);
-    // read_reference(ValueOnly::limit); 引用使用需要相应的类外定义.
+    int declared = read_value(DeclaredOnly::limit);
+    assert(value == 3 && referenced == 5 && declared == 7);
+
+    /*
+     * 错误用法, 不执行:
+     * ValueOnly::limit 缺少类外定义, 通常链接报错.
+     * undefined reference to `ValueOnly::limit'
+     * read_reference(ValueOnly::limit);
+     *
+     * 创建 ValueOnly 对象也不能代替静态成员的定义.
+     * ValueOnly object;
+     * undefined reference to `ValueOnly::limit'
+     * read_reference(object.limit);
+     *
+     * 若删去上面的 const int DeclaredOnly::limit = 7;
+     * undefined reference to `DeclaredOnly::limit'
+     * read_value(DeclaredOnly::limit) 按值读取也缺少定义.
+     */
 }
