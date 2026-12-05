@@ -169,14 +169,31 @@ class LearningTests(unittest.TestCase):
         self.mark(advanced)
         self.refresh()
         tree = self.table()
-        for line in ('- basic/ (demo 2, 1/1)', '  - values/ (demo 2, 1/1)',
-                     '- advanced/ (demo 1, 1/0)', '  - cpp11/ (demo 1, 1/0)',
-                     '    - lambdas/ (demo 1, 1/0)'):
+        for line in ('<summary>basic/ (demo 2, 1/2)</summary>',
+                     '<summary>values/ (demo 2, 1/2)</summary>',
+                     '<summary>advanced/ (demo 1, 1/1)</summary>',
+                     '<summary>cpp11/ (demo 1, 1/1)</summary>',
+                     '<summary>lambdas/ (demo 1, 1/1)</summary>'):
             self.assertIn(line, tree)
         self.assertIn('已学习 2 / 3, 未学习 1.', tree)
-        self.assertLess(tree.index('- basic/'), tree.index('- advanced/'))
+        self.assertLess(tree.index('<summary>basic/'), tree.index('<summary>advanced/'))
         self.assertEqual(tree.count('[value.cpp]'), 1)
         self.assertEqual(tree.count('[capture.cpp]'), 1)
+        folders = []
+        for line in tree.splitlines():
+            row = line.strip()
+            if row == '- <details>':
+                folders.append(None)
+            elif row.startswith('<summary>'):
+                folders[-1] = row.removeprefix('<summary>').split('/ (demo', 1)[0]
+            elif row == '</details>':
+                self.assertTrue(folders)
+                folders.pop()
+            elif link := re.match(r'- \[[^\]]+\]\(([^)]+\.cpp)\)', row):
+                self.assertEqual(tuple(folders), Path(link[1]).parts[:-1])
+        self.assertEqual(folders, [])
+        self.assertEqual(tree.count('<details>'), 5)
+        self.assertNotIn('<details open', tree)
 
     def test_explicit_code_reset_affects_only_selected_demos(self):
         second, _ = self.add_second()

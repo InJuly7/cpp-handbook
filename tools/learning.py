@@ -173,23 +173,32 @@ def render(demos, records, root):
             counts[folders[:depth]][0 if learned else 1] += 1
     learned = sum(records.get(demo['id'], {}).get('learned', False) for demo in demos)
     lines = ['# 学习进度', '', f'已学习 {learned} / {len(demos)}, 未学习 {len(demos) - learned}.', '',
-             '目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.', '',
+             '点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.', '',
              '\u2705 已学习, \u2b1c 未学习.', '']
     previous = ()
     for demo in sorted(demos, key=lambda demo: (demo['path'].startswith('advanced/'), demo['path'])):
         record = records.get(demo['id'], {})
         learned = record.get('learned', False)
         folders = Path(demo['path']).parts[:-1]
-        for depth, folder in enumerate(folders):
+        common = 0
+        while common < min(len(previous), len(folders)) and previous[common] == folders[common]:
+            common += 1
+        for depth in range(len(previous) - 1, common - 1, -1):
+            lines.extend(['', '  ' * (depth + 1) + '</details>', ''])
+        for depth in range(common, len(folders)):
+            folder = folders[depth]
             prefix = folders[:depth + 1]
-            if prefix != previous[:depth + 1]:
-                done, remaining = counts[prefix]
-                lines.append('  ' * depth + f'- {folder}/ (demo {done + remaining}, {done}/{remaining})')
+            done, remaining = counts[prefix]
+            total = done + remaining
+            lines.extend(['  ' * depth + '- <details>',
+                          '  ' * (depth + 1) + f'<summary>{folder}/ (demo {total}, {done}/{total})</summary>', ''])
         suffix = f' {record["learned_at"]}' if learned and record.get('learned_at') else ''
         state = '\u2705' if learned else '\u2b1c'
         lines.append('  ' * len(folders) + f'- {handbook.demo_link(demo, ".")} {state}{suffix}')
         previous = folders
-    return '\n'.join(lines) + '\n'
+    for depth in range(len(previous) - 1, -1, -1):
+        lines.extend(['', '  ' * (depth + 1) + '</details>', ''])
+    return '\n'.join(lines).rstrip() + '\n'
 
 
 def refresh(demos=None, root=handbook.ROOT, now=None, reset_targets=()):

@@ -2,12 +2,16 @@
 
 已学习 64 / 327, 未学习 263.
 
-目录计数: 已学习/未学习. 时间使用本机时区, 格式为 MM-DD HH:MM.
+点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
-- basic/ (demo 139, 63/76)
-  - 01_values/ (demo 8, 8/0)
+- <details>
+  <summary>basic/ (demo 139, 63/139)</summary>
+
+  - <details>
+    <summary>01_values/ (demo 8, 8/8)</summary>
+
     - [constants.cpp](basic/01_values/constants.cpp) ✅ 12-03 17:33
     - [enum_typedef.cpp](basic/01_values/enum_typedef.cpp) ✅ 12-04 11:40
     - [fundamental_types.cpp](basic/01_values/fundamental_types.cpp) ✅ 12-04 11:40
@@ -16,7 +20,12 @@
     - [scope.cpp](basic/01_values/scope.cpp) ✅ 12-04 11:40
     - [sizeof_operator.cpp](basic/01_values/sizeof_operator.cpp) ✅ 12-04 11:40
     - [variables.cpp](basic/01_values/variables.cpp) ✅ 12-04 11:40
-  - 02_operators/ (demo 12, 12/0)
+
+    </details>
+
+  - <details>
+    <summary>02_operators/ (demo 12, 12/12)</summary>
+
     - [arithmetic.cpp](basic/02_operators/arithmetic.cpp) ✅ 12-04 14:42
     - [assignment_increment.cpp](basic/02_operators/assignment_increment.cpp) ✅ 12-04 14:42
     - [binary_fields.cpp](basic/02_operators/binary_fields.cpp) ✅ 12-04 14:42
@@ -29,14 +38,24 @@
     - [conversions.cpp](basic/02_operators/conversions.cpp) ✅ 12-04 11:40
     - [short_circuit.cpp](basic/02_operators/short_circuit.cpp) ✅ 12-04 14:42
     - [unsigned_arithmetic.cpp](basic/02_operators/unsigned_arithmetic.cpp) ✅ 12-04 14:42
-  - 03_control_flow/ (demo 6, 6/0)
+
+    </details>
+
+  - <details>
+    <summary>03_control_flow/ (demo 6, 6/6)</summary>
+
     - [break_continue.cpp](basic/03_control_flow/break_continue.cpp) ✅ 12-04 18:00
     - [do_while.cpp](basic/03_control_flow/do_while.cpp) ✅ 12-04 18:00
     - [for_loop.cpp](basic/03_control_flow/for_loop.cpp) ✅ 12-04 18:00
     - [if_else.cpp](basic/03_control_flow/if_else.cpp) ✅ 12-04 14:45
     - [switch.cpp](basic/03_control_flow/switch.cpp) ✅ 12-04 18:00
     - [while_loop.cpp](basic/03_control_flow/while_loop.cpp) ✅ 12-04 18:00
-  - 04_functions/ (demo 9, 9/0)
+
+    </details>
+
+  - <details>
+    <summary>04_functions/ (demo 9, 9/9)</summary>
+
     - [const_reference.cpp](basic/04_functions/const_reference.cpp) ✅ 12-04 18:00
     - [copy_before_filter.cpp](basic/04_functions/copy_before_filter.cpp) ✅ 12-04 18:04
     - [default_arguments.cpp](basic/04_functions/default_arguments.cpp) ✅ 12-04 18:00
@@ -46,12 +65,22 @@
     - [reference_parameters.cpp](basic/04_functions/reference_parameters.cpp) ✅ 12-04 11:40
     - [reference_return.cpp](basic/04_functions/reference_return.cpp) ✅ 12-05 13:15
     - [value_parameters.cpp](basic/04_functions/value_parameters.cpp) ✅ 12-04 18:00
-  - 05_arrays/ (demo 4, 4/0)
+
+    </details>
+
+  - <details>
+    <summary>05_arrays/ (demo 4, 4/4)</summary>
+
     - [array.cpp](basic/05_arrays/array.cpp) ✅ 12-04 11:40
     - [array_parameter.cpp](basic/05_arrays/array_parameter.cpp) ✅ 12-04 22:13
     - [c_string.cpp](basic/05_arrays/c_string.cpp) ✅ 12-04 14:42
     - [multidimensional.cpp](basic/05_arrays/multidimensional.cpp) ✅ 12-04 18:45
-  - 06_pointers/ (demo 9, 9/0)
+
+    </details>
+
+  - <details>
+    <summary>06_pointers/ (demo 9, 9/9)</summary>
+
     - [address_dereference.cpp](basic/06_pointers/address_dereference.cpp) ✅ 12-04 18:00
     - [array_pointer.cpp](basic/06_pointers/array_pointer.cpp) ✅ 12-04 22:13
     - [const_pointer_copy.cpp](basic/06_pointers/const_pointer_copy.cpp) ✅ 12-04 22:13
@@ -61,7 +90,12 @@
     - [pointer_reference.cpp](basic/06_pointers/pointer_reference.cpp) ✅ 12-04 22:13
     - [pointer_to_pointer.cpp](basic/06_pointers/pointer_to_pointer.cpp) ✅ 12-04 22:13
     - [void_pointer.cpp](basic/06_pointers/void_pointer.cpp) ✅ 12-04 22:13
-  - 07_classes/ (demo 12, 12/0)
+
+    </details>
+
+  - <details>
+    <summary>07_classes/ (demo 12, 12/12)</summary>
+
     - [const_member.cpp](basic/07_classes/const_member.cpp) ✅ 12-04 18:00
     - [constructor.cpp](basic/07_classes/constructor.cpp) ✅ 12-04 11:40
     - [encapsulation.cpp](basic/07_classes/encapsulation.cpp) ✅ 12-04 18:00
@@ -74,7 +108,12 @@
     - [static_member.cpp](basic/07_classes/static_member.cpp) ✅ 12-04 22:13
     - [struct.cpp](basic/07_classes/struct.cpp) ✅ 12-04 11:40
     - [this_pointer.cpp](basic/07_classes/this_pointer.cpp) ✅ 12-05 13:15
-  - 08_lifetime/ (demo 7, 1/6)
+
+    </details>
+
+  - <details>
+    <summary>08_lifetime/ (demo 7, 1/7)</summary>
+
     - [copy_assignment.cpp](basic/08_lifetime/copy_assignment.cpp) ⬜
     - [copy_constructor.cpp](basic/08_lifetime/copy_constructor.cpp) ✅ 12-04 18:00
     - [destructor.cpp](basic/08_lifetime/destructor.cpp) ⬜
@@ -82,7 +121,12 @@
     - [new_delete.cpp](basic/08_lifetime/new_delete.cpp) ⬜
     - [raii.cpp](basic/08_lifetime/raii.cpp) ⬜
     - [rule_of_three.cpp](basic/08_lifetime/rule_of_three.cpp) ⬜
-  - 09_inheritance/ (demo 9, 0/9)
+
+    </details>
+
+  - <details>
+    <summary>09_inheritance/ (demo 9, 0/9)</summary>
+
     - [abstract_class.cpp](basic/09_inheritance/abstract_class.cpp) ⬜
     - [base_class.cpp](basic/09_inheritance/base_class.cpp) ⬜
     - [dynamic_cast.cpp](basic/09_inheritance/dynamic_cast.cpp) ⬜
@@ -92,7 +136,12 @@
     - [slicing.cpp](basic/09_inheritance/slicing.cpp) ⬜
     - [virtual_destructor.cpp](basic/09_inheritance/virtual_destructor.cpp) ⬜
     - [virtual_function.cpp](basic/09_inheritance/virtual_function.cpp) ⬜
-  - 10_templates/ (demo 8, 0/8)
+
+    </details>
+
+  - <details>
+    <summary>10_templates/ (demo 8, 0/8)</summary>
+
     - [class_template.cpp](basic/10_templates/class_template.cpp) ⬜
     - [deduction_decay.cpp](basic/10_templates/deduction_decay.cpp) ⬜
     - [deduction_qualifiers.cpp](basic/10_templates/deduction_qualifiers.cpp) ⬜
@@ -101,22 +150,42 @@
     - [function_template.cpp](basic/10_templates/function_template.cpp) ⬜
     - [non_type_parameter.cpp](basic/10_templates/non_type_parameter.cpp) ⬜
     - [specialization.cpp](basic/10_templates/specialization.cpp) ⬜
-  - 11_exceptions/ (demo 3, 0/3)
+
+    </details>
+
+  - <details>
+    <summary>11_exceptions/ (demo 3, 0/3)</summary>
+
     - [rethrow.cpp](basic/11_exceptions/rethrow.cpp) ⬜
     - [stack_unwinding.cpp](basic/11_exceptions/stack_unwinding.cpp) ⬜
     - [throw_catch.cpp](basic/11_exceptions/throw_catch.cpp) ⬜
-  - 12_organization/ (demo 6, 0/6)
+
+    </details>
+
+  - <details>
+    <summary>12_organization/ (demo 6, 0/6)</summary>
+
     - [declaration_definition.cpp](basic/12_organization/declaration_definition.cpp) ⬜
     - [include_guards.cpp](basic/12_organization/include_guards.cpp) ⬜
     - [inline_function.cpp](basic/12_organization/inline_function.cpp) ⬜
     - [namespaces.cpp](basic/12_organization/namespaces.cpp) ⬜
     - [preprocessor.cpp](basic/12_organization/preprocessor.cpp) ⬜
     - [static_local.cpp](basic/12_organization/static_local.cpp) ⬜
-  - 13_strings/ (demo 3, 1/2)
+
+    </details>
+
+  - <details>
+    <summary>13_strings/ (demo 3, 1/3)</summary>
+
     - [cstring_operations.cpp](basic/13_strings/cstring_operations.cpp) ⬜
     - [string_operations.cpp](basic/13_strings/string_operations.cpp) ✅ 12-04 18:00
     - [string_search.cpp](basic/13_strings/string_search.cpp) ⬜
-  - 14_containers/ (demo 9, 0/9)
+
+    </details>
+
+  - <details>
+    <summary>14_containers/ (demo 9, 0/9)</summary>
+
     - [deque.cpp](basic/14_containers/deque.cpp) ⬜
     - [list.cpp](basic/14_containers/list.cpp) ⬜
     - [map.cpp](basic/14_containers/map.cpp) ⬜
@@ -126,7 +195,12 @@
     - [set.cpp](basic/14_containers/set.cpp) ⬜
     - [stack.cpp](basic/14_containers/stack.cpp) ⬜
     - [vector.cpp](basic/14_containers/vector.cpp) ⬜
-  - 15_algorithms/ (demo 9, 0/9)
+
+    </details>
+
+  - <details>
+    <summary>15_algorithms/ (demo 9, 0/9)</summary>
+
     - [erase_remove.cpp](basic/15_algorithms/erase_remove.cpp) ⬜
     - [find_count.cpp](basic/15_algorithms/find_count.cpp) ⬜
     - [functor_transform.cpp](basic/15_algorithms/functor_transform.cpp) ⬜
@@ -136,19 +210,34 @@
     - [reverse_iterator.cpp](basic/15_algorithms/reverse_iterator.cpp) ⬜
     - [sort_search.cpp](basic/15_algorithms/sort_search.cpp) ⬜
     - [unique.cpp](basic/15_algorithms/unique.cpp) ⬜
-  - 16_utilities/ (demo 6, 1/5)
+
+    </details>
+
+  - <details>
+    <summary>16_utilities/ (demo 6, 1/6)</summary>
+
     - [bitset.cpp](basic/16_utilities/bitset.cpp) ⬜
     - [complex.cpp](basic/16_utilities/complex.cpp) ⬜
     - [math.cpp](basic/16_utilities/math.cpp) ⬜
     - [numeric_limits.cpp](basic/16_utilities/numeric_limits.cpp) ✅ 12-04 11:40
     - [pair.cpp](basic/16_utilities/pair.cpp) ⬜
     - [valarray.cpp](basic/16_utilities/valarray.cpp) ⬜
-  - 17_streams/ (demo 4, 0/4)
+
+    </details>
+
+  - <details>
+    <summary>17_streams/ (demo 4, 0/4)</summary>
+
     - [formatting.cpp](basic/17_streams/formatting.cpp) ⬜
     - [getline.cpp](basic/17_streams/getline.cpp) ⬜
     - [stream_state.cpp](basic/17_streams/stream_state.cpp) ⬜
     - [string_stream.cpp](basic/17_streams/string_stream.cpp) ⬜
-  - 18_language_topics/ (demo 8, 0/8)
+
+    </details>
+
+  - <details>
+    <summary>18_language_topics/ (demo 8, 0/8)</summary>
+
     - [const_cast.cpp](basic/18_language_topics/const_cast.cpp) ⬜
     - [member_pointer.cpp](basic/18_language_topics/member_pointer.cpp) ⬜
     - [mutable.cpp](basic/18_language_topics/mutable.cpp) ⬜
@@ -157,7 +246,12 @@
     - [union.cpp](basic/18_language_topics/union.cpp) ⬜
     - [value_initialization.cpp](basic/18_language_topics/value_initialization.cpp) ⬜
     - [volatile_access.cpp](basic/18_language_topics/volatile_access.cpp) ⬜
-  - 19_library_topics/ (demo 7, 0/7)
+
+    </details>
+
+  - <details>
+    <summary>19_library_topics/ (demo 7, 0/7)</summary>
+
     - [allocator.cpp](basic/19_library_topics/allocator.cpp) ⬜
     - [character_classification.cpp](basic/19_library_topics/character_classification.cpp) ⬜
     - [function_adapters.cpp](basic/19_library_topics/function_adapters.cpp) ⬜
@@ -165,9 +259,21 @@
     - [object_representation.cpp](basic/19_library_topics/object_representation.cpp) ⬜
     - [strtol.cpp](basic/19_library_topics/strtol.cpp) ⬜
     - [time_format.cpp](basic/19_library_topics/time_format.cpp) ⬜
-- advanced/ (demo 188, 1/187)
-  - cpp11/ (demo 144, 0/144)
-    - concurrency/ (demo 15, 0/15)
+
+    </details>
+
+
+  </details>
+
+- <details>
+  <summary>advanced/ (demo 188, 1/188)</summary>
+
+  - <details>
+    <summary>cpp11/ (demo 144, 0/144)</summary>
+
+    - <details>
+      <summary>concurrency/ (demo 15, 0/15)</summary>
+
       - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ⬜
       - [atomic_publication.cpp](advanced/cpp11/concurrency/atomic_publication.cpp) ⬜
       - [atomic_read_modify_write.cpp](advanced/cpp11/concurrency/atomic_read_modify_write.cpp) ⬜
@@ -183,7 +289,12 @@
       - [packaged_task_thread.cpp](advanced/cpp11/concurrency/packaged_task_thread.cpp) ⬜
       - [shared_future_results.cpp](advanced/cpp11/concurrency/shared_future_results.cpp) ⬜
       - [thread_joinable_states.cpp](advanced/cpp11/concurrency/thread_joinable_states.cpp) ⬜
-    - constant_evaluation/ (demo 9, 0/9)
+
+      </details>
+
+    - <details>
+      <summary>constant_evaluation/ (demo 9, 0/9)</summary>
+
       - [const_and_constexpr.cpp](advanced/cpp11/constant_evaluation/const_and_constexpr.cpp) ⬜
       - [constexpr_array_extent.cpp](advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp) ⬜
       - [constexpr_class.cpp](advanced/cpp11/constant_evaluation/constexpr_class.cpp) ⬜
@@ -193,7 +304,12 @@
       - [constexpr_recursion.cpp](advanced/cpp11/constant_evaluation/constexpr_recursion.cpp) ⬜
       - [static_assert.cpp](advanced/cpp11/constant_evaluation/static_assert.cpp) ⬜
       - [user_literals.cpp](advanced/cpp11/constant_evaluation/user_literals.cpp) ⬜
-    - lambdas/ (demo 11, 0/11)
+
+      </details>
+
+    - <details>
+      <summary>lambdas/ (demo 11, 0/11)</summary>
+
       - [bind_evaluation_time.cpp](advanced/cpp11/lambdas/bind_evaluation_time.cpp) ⬜
       - [bind_generic_callable.cpp](advanced/cpp11/lambdas/bind_generic_callable.cpp) ⬜
       - [bind_move_storage.cpp](advanced/cpp11/lambdas/bind_move_storage.cpp) ⬜
@@ -205,7 +321,12 @@
       - [move_owned_functor.cpp](advanced/cpp11/lambdas/move_owned_functor.cpp) ⬜
       - [static_storage_access.cpp](advanced/cpp11/lambdas/static_storage_access.cpp) ⬜
       - [this_capture_lifetime.cpp](advanced/cpp11/lambdas/this_capture_lifetime.cpp) ⬜
-    - library/ (demo 33, 0/33)
+
+      </details>
+
+    - <details>
+      <summary>library/ (demo 33, 0/33)</summary>
+
       - [adl_readonly_begin.cpp](advanced/cpp11/library/adl_readonly_begin.cpp) ⬜
       - [array_element_moves.cpp](advanced/cpp11/library/array_element_moves.cpp) ⬜
       - [binary16_decode.cpp](advanced/cpp11/library/binary16_decode.cpp) ⬜
@@ -239,7 +360,12 @@
       - [weak_cache.cpp](advanced/cpp11/library/weak_cache.cpp) ⬜
       - [weak_lock.cpp](advanced/cpp11/library/weak_lock.cpp) ⬜
       - [weak_observers.cpp](advanced/cpp11/library/weak_observers.cpp) ⬜
-    - metaprogramming/ (demo 12, 0/12)
+
+      </details>
+
+    - <details>
+      <summary>metaprogramming/ (demo 12, 0/12)</summary>
+
       - [conditional_type.cpp](advanced/cpp11/metaprogramming/conditional_type.cpp) ⬜
       - [declval.cpp](advanced/cpp11/metaprogramming/declval.cpp) ⬜
       - [deduced_type_checks.cpp](advanced/cpp11/metaprogramming/deduced_type_checks.cpp) ⬜
@@ -252,7 +378,12 @@
       - [polymorphic_traits.cpp](advanced/cpp11/metaprogramming/polymorphic_traits.cpp) ⬜
       - [type_traits.cpp](advanced/cpp11/metaprogramming/type_traits.cpp) ⬜
       - [variadic_templates.cpp](advanced/cpp11/metaprogramming/variadic_templates.cpp) ⬜
-    - object_model/ (demo 39, 0/39)
+
+      </details>
+
+    - <details>
+      <summary>object_model/ (demo 39, 0/39)</summary>
+
       - [assignment_parameter_strategies.cpp](advanced/cpp11/object_model/assignment_parameter_strategies.cpp) ⬜
       - [bit_field_forwarding.cpp](advanced/cpp11/object_model/bit_field_forwarding.cpp) ⬜
       - [conditional_swap_noexcept.cpp](advanced/cpp11/object_model/conditional_swap_noexcept.cpp) ⬜
@@ -292,7 +423,12 @@
       - [unique_pimpl.cpp](advanced/cpp11/object_model/unique_pimpl.cpp) ⬜
       - [value_categories.cpp](advanced/cpp11/object_model/value_categories.cpp) ⬜
       - [value_parameter_sink.cpp](advanced/cpp11/object_model/value_parameter_sink.cpp) ⬜
-    - type_system/ (demo 25, 0/25)
+
+      </details>
+
+    - <details>
+      <summary>type_system/ (demo 25, 0/25)</summary>
+
       - [alias_dependent_types.cpp](advanced/cpp11/type_system/alias_dependent_types.cpp) ⬜
       - [alignment.cpp](advanced/cpp11/type_system/alignment.cpp) ⬜
       - [auto_brace_deduction.cpp](advanced/cpp11/type_system/auto_brace_deduction.cpp) ⬜
@@ -318,62 +454,145 @@
       - [subscript_return_types.cpp](advanced/cpp11/type_system/subscript_return_types.cpp) ⬜
       - [trailing_return.cpp](advanced/cpp11/type_system/trailing_return.cpp) ⬜
       - [type_aliases.cpp](advanced/cpp11/type_system/type_aliases.cpp) ⬜
-  - cpp14/ (demo 24, 1/23)
-    - attributes/ (demo 1, 0/1)
+
+      </details>
+
+
+    </details>
+
+  - <details>
+    <summary>cpp14/ (demo 24, 1/24)</summary>
+
+    - <details>
+      <summary>attributes/ (demo 1, 0/1)</summary>
+
       - [deprecated_attribute.cpp](advanced/cpp14/attributes/deprecated_attribute.cpp) ⬜
-    - constant_evaluation/ (demo 4, 1/3)
+
+      </details>
+
+    - <details>
+      <summary>constant_evaluation/ (demo 4, 1/4)</summary>
+
       - [binary_literals.cpp](advanced/cpp14/constant_evaluation/binary_literals.cpp) ✅ 12-04 11:40
       - [constexpr_member_mutation.cpp](advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp) ⬜
       - [digit_separators.cpp](advanced/cpp14/constant_evaluation/digit_separators.cpp) ⬜
       - [relaxed_constexpr.cpp](advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp) ⬜
-    - lambdas/ (demo 6, 0/6)
+
+      </details>
+
+    - <details>
+      <summary>lambdas/ (demo 6, 0/6)</summary>
+
       - [generic_forwarding_wrapper.cpp](advanced/cpp14/lambdas/generic_forwarding_wrapper.cpp) ⬜
       - [generic_lambda.cpp](advanced/cpp14/lambdas/generic_lambda.cpp) ⬜
       - [init_capture.cpp](advanced/cpp14/lambdas/init_capture.cpp) ⬜
       - [lambda_bind_predicates.cpp](advanced/cpp14/lambdas/lambda_bind_predicates.cpp) ⬜
       - [member_init_capture.cpp](advanced/cpp14/lambdas/member_init_capture.cpp) ⬜
       - [move_capture.cpp](advanced/cpp14/lambdas/move_capture.cpp) ⬜
-    - library/ (demo 6, 0/6)
+
+      </details>
+
+    - <details>
+      <summary>library/ (demo 6, 0/6)</summary>
+
       - [chrono_literals.cpp](advanced/cpp14/library/chrono_literals.cpp) ⬜
       - [factory_exception_safety.cpp](advanced/cpp14/library/factory_exception_safety.cpp) ⬜
       - [make_unique.cpp](advanced/cpp14/library/make_unique.cpp) ⬜
       - [nonmember_const_iterators.cpp](advanced/cpp14/library/nonmember_const_iterators.cpp) ⬜
       - [polymorphic_owners.cpp](advanced/cpp14/library/polymorphic_owners.cpp) ⬜
       - [unique_polymorphic_factory.cpp](advanced/cpp14/library/unique_polymorphic_factory.cpp) ⬜
-    - metaprogramming/ (demo 3, 0/3)
+
+      </details>
+
+    - <details>
+      <summary>metaprogramming/ (demo 3, 0/3)</summary>
+
       - [integer_sequence.cpp](advanced/cpp14/metaprogramming/integer_sequence.cpp) ⬜
       - [trait_aliases.cpp](advanced/cpp14/metaprogramming/trait_aliases.cpp) ⬜
       - [variable_templates.cpp](advanced/cpp14/metaprogramming/variable_templates.cpp) ⬜
-    - type_system/ (demo 4, 0/4)
+
+      </details>
+
+    - <details>
+      <summary>type_system/ (demo 4, 0/4)</summary>
+
       - [auto_deduction_contexts.cpp](advanced/cpp14/type_system/auto_deduction_contexts.cpp) ⬜
       - [decltype_auto.cpp](advanced/cpp14/type_system/decltype_auto.cpp) ⬜
       - [forwarded_access.cpp](advanced/cpp14/type_system/forwarded_access.cpp) ⬜
       - [return_deduction.cpp](advanced/cpp14/type_system/return_deduction.cpp) ⬜
-  - cpp17/ (demo 20, 0/20)
-    - attributes/ (demo 3, 0/3)
+
+      </details>
+
+
+    </details>
+
+  - <details>
+    <summary>cpp17/ (demo 20, 0/20)</summary>
+
+    - <details>
+      <summary>attributes/ (demo 3, 0/3)</summary>
+
       - [fallthrough.cpp](advanced/cpp17/attributes/fallthrough.cpp) ⬜
       - [maybe_unused.cpp](advanced/cpp17/attributes/maybe_unused.cpp) ⬜
       - [nodiscard.cpp](advanced/cpp17/attributes/nodiscard.cpp) ⬜
-    - constant_evaluation/ (demo 1, 0/1)
+
+      </details>
+
+    - <details>
+      <summary>constant_evaluation/ (demo 1, 0/1)</summary>
+
       - [constexpr_array_generation.cpp](advanced/cpp17/constant_evaluation/constexpr_array_generation.cpp) ⬜
-    - control_flow/ (demo 1, 0/1)
+
+      </details>
+
+    - <details>
+      <summary>control_flow/ (demo 1, 0/1)</summary>
+
       - [switch_init.cpp](advanced/cpp17/control_flow/switch_init.cpp) ⬜
-    - library/ (demo 4, 0/4)
+
+      </details>
+
+    - <details>
+      <summary>library/ (demo 4, 0/4)</summary>
+
       - [optional.cpp](advanced/cpp17/library/optional.cpp) ⬜
       - [shared_array.cpp](advanced/cpp17/library/shared_array.cpp) ⬜
       - [variant.cpp](advanced/cpp17/library/variant.cpp) ⬜
       - [weak_from_this.cpp](advanced/cpp17/library/weak_from_this.cpp) ⬜
-    - metaprogramming/ (demo 6, 0/6)
+
+      </details>
+
+    - <details>
+      <summary>metaprogramming/ (demo 6, 0/6)</summary>
+
       - [auto_nttp.cpp](advanced/cpp17/metaprogramming/auto_nttp.cpp) ⬜
       - [fold_expression.cpp](advanced/cpp17/metaprogramming/fold_expression.cpp) ⬜
       - [if_constexpr.cpp](advanced/cpp17/metaprogramming/if_constexpr.cpp) ⬜
       - [logical_traits.cpp](advanced/cpp17/metaprogramming/logical_traits.cpp) ⬜
       - [trait_variables.cpp](advanced/cpp17/metaprogramming/trait_variables.cpp) ⬜
       - [void_t.cpp](advanced/cpp17/metaprogramming/void_t.cpp) ⬜
-    - object_model/ (demo 3, 0/3)
+
+      </details>
+
+    - <details>
+      <summary>object_model/ (demo 3, 0/3)</summary>
+
       - [guaranteed_copy_elision.cpp](advanced/cpp17/object_model/guaranteed_copy_elision.cpp) ⬜
       - [inline_variables.cpp](advanced/cpp17/object_model/inline_variables.cpp) ⬜
       - [nested_namespaces.cpp](advanced/cpp17/object_model/nested_namespaces.cpp) ⬜
-    - type_system/ (demo 2, 0/2)
+
+      </details>
+
+    - <details>
+      <summary>type_system/ (demo 2, 0/2)</summary>
+
       - [class_template_deduction.cpp](advanced/cpp17/type_system/class_template_deduction.cpp) ⬜
       - [structured_bindings.cpp](advanced/cpp17/type_system/structured_bindings.cpp) ⬜
+
+      </details>
+
+
+    </details>
+
+
+  </details>

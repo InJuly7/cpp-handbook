@@ -18,7 +18,7 @@
 
 - 用户可编辑 CPP 顶部元数据的 `learned: true/false`, 主题 `README.md` 的 `[x]/[ ]`, 或 `LEARNING.md` 的已学习/未学习图标.
 - 提交 PR 前执行一次 `python3 tools/learning.py progress`, 合并并同步三处状态. 任一处为已学习时, 三处统一为已学习. `check` 检查状态一致性并提示同步命令.
-- `LEARNING.md` 按文件夹层级缩进到 demo.cpp, 每级目录显示 demo 总数及已学习/未学习数量. demo 使用两种状态图标, 学习时间保存为本机时区的 `MM-DD HH:MM`.
+- `LEARNING.md` 按文件夹层级提供可点击折叠的列表到 demo.cpp, 每级目录显示 demo 总数及已学习/总数. demo 使用两种状态图标, 学习时间保存为本机时区的 `MM-DD HH:MM`.
 - 用户让 Codex 给 demo 添加 C++ 代码后, 执行 `python3 tools/learning.py reset <id或路径> ...`, 将对应 demo 的三处状态设为未学习. 格式化, 注释整理和用户自行修改保留学习状态.
 - 新 demo 的 `learned` 初始值为 `false`. 稳定 id 关联本地时间缓存 `codex-output/learning/progress.json`.
 
