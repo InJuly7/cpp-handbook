@@ -6890,6 +6890,33 @@
       "lines": 48
     },
     {
+      "id": "basic.09_inheritance.pure_virtual_destructor",
+      "learned": false,
+      "title": "纯虚析构函数仍须定义",
+      "standard": "c++98",
+      "section": "09_inheritance",
+      "kind": "language",
+      "tags": [
+        "inheritance",
+        "pure_virtual_destructor"
+      ],
+      "knowledge_points": [
+        "纯虚析构函数使基类成为抽象类",
+        "纯虚析构函数必须提供类外定义",
+        "隐式生成的派生类析构函数也能覆盖基类纯虚析构函数"
+      ],
+      "prerequisites": [
+        "basic.09_inheritance.abstract_class",
+        "basic.09_inheritance.virtual_destructor"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/destructor.html",
+        "https://en.cppreference.com/w/cpp/language/abstract_class.html"
+      ],
+      "path": "basic/09_inheritance/pure_virtual_destructor.cpp",
+      "lines": 63
+    },
+    {
       "id": "basic.09_inheritance.slicing",
       "learned": false,
       "title": "按值复制基类产生切片",

@@ -1,13 +1,13 @@
 # 学习进度
 
-已学习 64 / 327, 未学习 263.
+已学习 64 / 328, 未学习 264.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
 - <details>
-  <summary>basic/ (demo 139, 63/139)</summary>
+  <summary>basic/ (demo 140, 63/140)</summary>
 
   - <details>
     <summary>01_values/ (demo 8, 8/8)</summary>
@@ -125,7 +125,7 @@
     </details>
 
   - <details>
-    <summary>09_inheritance/ (demo 9, 0/9)</summary>
+    <summary>09_inheritance/ (demo 10, 0/10)</summary>
 
     - [abstract_class.cpp](basic/09_inheritance/abstract_class.cpp) ⬜
     - [base_class.cpp](basic/09_inheritance/base_class.cpp) ⬜
@@ -133,6 +133,7 @@
     - [multiple_inheritance.cpp](basic/09_inheritance/multiple_inheritance.cpp) ⬜
     - [nonvirtual_hiding.cpp](basic/09_inheritance/nonvirtual_hiding.cpp) ⬜
     - [protected_members.cpp](basic/09_inheritance/protected_members.cpp) ⬜
+    - [pure_virtual_destructor.cpp](basic/09_inheritance/pure_virtual_destructor.cpp) ⬜
     - [slicing.cpp](basic/09_inheritance/slicing.cpp) ⬜
     - [virtual_destructor.cpp](basic/09_inheritance/virtual_destructor.cpp) ⬜
     - [virtual_function.cpp](basic/09_inheritance/virtual_function.cpp) ⬜

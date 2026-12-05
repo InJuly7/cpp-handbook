@@ -141,6 +141,7 @@
         "basic.09_inheritance.virtual_function",
         "basic.09_inheritance.abstract_class",
         "basic.09_inheritance.virtual_destructor",
+        "basic.09_inheritance.pure_virtual_destructor",
         "basic.09_inheritance.dynamic_cast",
         "basic.09_inheritance.slicing",
         "basic.09_inheritance.nonvirtual_hiding",

@@ -24,6 +24,17 @@ Type_1& reference = object;
 int variable = reference.function();
 ```
 
+## 纯虚析构函数的声明与定义
+
+```cpp
+struct Type_1 {
+    // 声明 Type_1 的纯虚析构函数 ~Type_1.
+    virtual ~Type_1() = 0;
+};
+// 在类外定义 Type_1 的析构函数 ~Type_1, 函数体为空.
+Type_1::~Type_1() {}
+```
+
 ## 向下转换, 类型查询与切片
 
 ```cpp
