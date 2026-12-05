@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.pure_virtual_destructor",
-  "learned": false,
+  "learned": true,
   "title": "纯虚析构函数仍须定义",
   "standard": "c++98",
   "section": "09_inheritance",
@@ -51,7 +51,13 @@ struct ImplicitDestructor : Base {
 
 int main() {
     int trace = 0;
-    // Base object(trace); --> 错误: Base 是抽象类, 即使纯虚析构函数已有定义.
+    /*
+     * 错误用法, 不执行:
+     * Base 的析构函数即使已有类外定义, 纯虚声明仍使 Base 成为抽象类.
+     * GCC 14 诊断示例:
+     * cannot declare variable 'abstract_object' to be of abstract type 'Base'
+     * Base abstract_object(trace);
+     */
     Base* object = new Derived(trace);
     delete object;
     assert(trace == 12);

@@ -47,5 +47,11 @@ int main() {
     unsigned result = relay(copy);
     flags.count = 9;
     assert(snapshot == 17 && result == 17 && copy == 17 && flags.count == 9);
-    // relay(flags.count); 非 const 引用无法直接绑定位域.
+    /*
+     * 错误用法, 不执行:
+     * 转发左值时形成的非 const 引用不能直接绑定位域.
+     * GCC 14 诊断示例:
+     * cannot bind bit-field 'flags.Flags::count' to 'unsigned int&'
+     * relay(flags.count);
+     */
 }

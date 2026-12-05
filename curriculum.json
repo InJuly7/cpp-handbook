@@ -139,7 +139,9 @@
       "demos": [
         "basic.09_inheritance.base_class",
         "basic.09_inheritance.virtual_function",
+        "basic.09_inheritance.base_construction_order",
         "basic.09_inheritance.abstract_class",
+        "basic.09_inheritance.pure_virtual_override",
         "basic.09_inheritance.virtual_destructor",
         "basic.09_inheritance.pure_virtual_destructor",
         "basic.09_inheritance.dynamic_cast",

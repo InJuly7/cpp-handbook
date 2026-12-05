@@ -53,5 +53,11 @@ int main() {
     int sum = total({2, 3, 4});
     int typed_count = count(std::initializer_list<int>{2, 3});
     assert(sum == 9 && typed_count == 2 && scalar == *list.begin());
-    // count({2, 3}); 需要能推导 T 的有类型表达式.
+    /*
+     * 错误用法, 不执行:
+     * 裸花括号不能为普通 T 形参推导类型.
+     * GCC 14 诊断示例:
+     * no matching function for call to 'count(<brace-enclosed initializer list>)'
+     * count({2, 3});
+     */
 }

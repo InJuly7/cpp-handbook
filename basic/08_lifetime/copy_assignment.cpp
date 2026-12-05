@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.08_lifetime.copy_assignment",
-  "learned": false,
+  "learned": true,
   "title": "拷贝赋值与自赋值",
   "standard": "c++98",
   "section": "08_lifetime",
@@ -45,9 +45,13 @@ class Value {
 int main() {
     Value a(3);
     Value b(8);
-    a = b;
+    // 把 b 的数值 写进a, 返回 Value 引用绑定的是 Value a
+    // 调用的是 a.operator=(b)
+    Value& result = (a = b);
+    assert(&result == &a);
     assert(a.get() == 8);
     const Value& alias = a;
+    // a.operator=(alias) 自赋值
     a = alias;
     assert(a.get() == 8);
 }

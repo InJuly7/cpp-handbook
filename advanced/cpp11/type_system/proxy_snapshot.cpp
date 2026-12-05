@@ -43,5 +43,10 @@ int main() {
     assert(!storage[0] && snapshot);
     auto owned = static_cast<bool>(flags()[0]);
     assert(owned);
-    // auto dangling = flags()[0]; 代理依赖的临时容器随语句结束销毁.
+    /*
+     * 错误用法, 不执行:
+     * 代理依赖的临时容器随语句结束销毁, 后续通过 dangling 读写元素会产生未定义行为.
+     * 此代码可以编译, 没有标准要求的编译报错.
+     * auto dangling = flags()[0];
+     */
 }

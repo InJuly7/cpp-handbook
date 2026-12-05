@@ -41,6 +41,18 @@ int main() {
     assert(values.size() == 3 && values[2] == 7);
     reset(std::vector<int>{9});
     assert(values.size() == 1 && values[0] == 9);
-    // reset({3, 5}); 裸花括号无法推导泛型形参.
-    // auto make_list() { return {3, 5}; } 返回值同样需要有类型的表达式.
+    /*
+     * 错误用法, 不执行:
+     * 裸花括号不能为泛型 Lambda 的 auto 形参推导类型.
+     * GCC 14 诊断示例:
+     * no match for call to '(main()::<lambda(const auto:1&)>) (<brace-enclosed initializer list>)'
+     * reset({3, 5});
+     */
+    /*
+     * 错误用法, 不执行:
+     * 此函数应定义在命名空间作用域, 但裸花括号仍不能用于推导 auto 返回类型.
+     * GCC 14 诊断示例:
+     * returning initializer list
+     * auto make_list() { return {3, 5}; }
+     */
 }

@@ -45,5 +45,10 @@ int main() {
     // 访问器返回元素引用, 此处用 auto 及时复制成独立 string, 在临时容器析构前完成.
     auto owned = element(std::vector<std::string>{"fir"}, 0);
     assert(names[0] == "ash" && owned == "fir");
-    // auto& dangling = element(std::vector<std::string>{"fir"}, 0); 临时容器随语句结束销毁.
+    /*
+     * 错误用法, 不执行:
+     * 临时容器随语句结束销毁, dangling 随即悬空, 后续通过它访问元素会产生未定义行为.
+     * 此代码可以编译, 没有标准要求的编译报错.
+     * auto& dangling = element(std::vector<std::string>{"fir"}, 0);
+     */
 }

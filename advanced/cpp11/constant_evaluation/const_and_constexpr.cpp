@@ -34,5 +34,11 @@ int main() {
     constexpr int compile_time_value = 7;
     static_assert(compile_time_value == 7, "constant expression");
     assert(runtime_value == 5);
-    // constexpr int invalid = current_value(); // 普通函数调用不满足此处的常量表达式要求.
+    /*
+     * 错误用法, 不执行:
+     * current_value 不是 constexpr 函数, 调用结果不能初始化此 constexpr 变量.
+     * GCC 14 诊断示例:
+     * call to non-'constexpr' function 'int current_value()'
+     * constexpr int invalid = current_value();
+     */
 }

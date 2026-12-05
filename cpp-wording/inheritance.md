@@ -24,15 +24,41 @@ Type_1& reference = object;
 int variable = reference.function();
 ```
 
-## 纯虚析构函数的声明与定义
+## 基类构造与成员初始化
 
 ```cpp
 struct Type_1 {
+    Type_1() {}
+    explicit Type_1(int) {}
+};
+struct Type_2 : Type_1 {
+    // 定义 Type_2 的默认构造函数, 省略基类初始化器.
+    Type_2() {}
+    // 定义 Type_2(int), 用基类初始化器 Type_1(parameter) 初始化基类子对象.
+    explicit Type_2(int parameter) : Type_1(parameter) {}
+};
+```
+
+## 重新声明纯虚函数与纯虚析构函数的定义
+
+```cpp
+struct Type_1 {
+    virtual int function() const { return 1; }
     // 声明 Type_1 的纯虚析构函数 ~Type_1.
     virtual ~Type_1() = 0;
 };
 // 在类外定义 Type_1 的析构函数 ~Type_1, 函数体为空.
 Type_1::~Type_1() {}
+struct Type_2 : Type_1 {
+    // 将重写 Type_1::function 的 Type_2::function 声明为纯虚函数.
+    virtual int function() const = 0;
+};
+struct Type_3 : Type_2 {
+    int function() const {
+        // 用限定名 Type_1::function() 调用基类实现, 返回调用结果.
+        return Type_1::function();
+    }
+};
 ```
 
 ## 向下转换, 类型查询与切片

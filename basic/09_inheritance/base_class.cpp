@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.09_inheritance.base_class",
-  "learned": false,
+  "learned": true,
   "title": "公有继承与基类初始化",
   "standard": "c++98",
   "section": "09_inheritance",

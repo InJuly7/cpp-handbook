@@ -49,5 +49,12 @@ int main() {
     bool shared = locked(shared_empty, mutex, nullptr);
     bool unique = locked(unique_empty, mutex, nullptr);
     assert(raw && shared && unique);
-    // locked(raw_empty, mutex, 0); 推导得到 int, 函数内的变量不是空指针常量.
+    /*
+     * 错误用法, 不执行:
+     * Pointer 被推导为 int, 包装器内的 pointer 变量不是空指针常量, 不能传给 int* 形参.
+     * GCC 14 诊断示例:
+     * no matching function for call to 'locked(bool (&)(int*), std::mutex&, int)'
+     * invalid conversion from 'int' to 'int*' [-fpermissive]
+     * locked(raw_empty, mutex, 0);
+     */
 }

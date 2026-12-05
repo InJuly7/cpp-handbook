@@ -1,13 +1,13 @@
 # 学习进度
 
-已学习 64 / 328, 未学习 264.
+已学习 82 / 330, 未学习 248.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
 ✅ 已学习, ⬜ 未学习.
 
 - <details>
-  <summary>basic/ (demo 140, 63/140)</summary>
+  <summary>basic/ (demo 142, 81/142)</summary>
 
   - <details>
     <summary>01_values/ (demo 8, 8/8)</summary>
@@ -112,31 +112,33 @@
     </details>
 
   - <details>
-    <summary>08_lifetime/ (demo 7, 1/7)</summary>
+    <summary>08_lifetime/ (demo 7, 7/7)</summary>
 
-    - [copy_assignment.cpp](basic/08_lifetime/copy_assignment.cpp) ⬜
+    - [copy_assignment.cpp](basic/08_lifetime/copy_assignment.cpp) ✅ 12-05 16:20
     - [copy_constructor.cpp](basic/08_lifetime/copy_constructor.cpp) ✅ 12-04 18:00
-    - [destructor.cpp](basic/08_lifetime/destructor.cpp) ⬜
-    - [new_array.cpp](basic/08_lifetime/new_array.cpp) ⬜
-    - [new_delete.cpp](basic/08_lifetime/new_delete.cpp) ⬜
-    - [raii.cpp](basic/08_lifetime/raii.cpp) ⬜
-    - [rule_of_three.cpp](basic/08_lifetime/rule_of_three.cpp) ⬜
+    - [destructor.cpp](basic/08_lifetime/destructor.cpp) ✅ 12-05 16:20
+    - [new_array.cpp](basic/08_lifetime/new_array.cpp) ✅ 12-05 16:20
+    - [new_delete.cpp](basic/08_lifetime/new_delete.cpp) ✅ 12-05 16:20
+    - [raii.cpp](basic/08_lifetime/raii.cpp) ✅ 12-05 16:20
+    - [rule_of_three.cpp](basic/08_lifetime/rule_of_three.cpp) ✅ 12-05 16:20
 
     </details>
 
   - <details>
-    <summary>09_inheritance/ (demo 10, 0/10)</summary>
+    <summary>09_inheritance/ (demo 12, 12/12)</summary>
 
-    - [abstract_class.cpp](basic/09_inheritance/abstract_class.cpp) ⬜
-    - [base_class.cpp](basic/09_inheritance/base_class.cpp) ⬜
-    - [dynamic_cast.cpp](basic/09_inheritance/dynamic_cast.cpp) ⬜
-    - [multiple_inheritance.cpp](basic/09_inheritance/multiple_inheritance.cpp) ⬜
-    - [nonvirtual_hiding.cpp](basic/09_inheritance/nonvirtual_hiding.cpp) ⬜
-    - [protected_members.cpp](basic/09_inheritance/protected_members.cpp) ⬜
-    - [pure_virtual_destructor.cpp](basic/09_inheritance/pure_virtual_destructor.cpp) ⬜
-    - [slicing.cpp](basic/09_inheritance/slicing.cpp) ⬜
-    - [virtual_destructor.cpp](basic/09_inheritance/virtual_destructor.cpp) ⬜
-    - [virtual_function.cpp](basic/09_inheritance/virtual_function.cpp) ⬜
+    - [abstract_class.cpp](basic/09_inheritance/abstract_class.cpp) ✅ 12-05 15:21
+    - [base_class.cpp](basic/09_inheritance/base_class.cpp) ✅ 12-05 15:21
+    - [base_construction_order.cpp](basic/09_inheritance/base_construction_order.cpp) ✅ 12-05 16:20
+    - [dynamic_cast.cpp](basic/09_inheritance/dynamic_cast.cpp) ✅ 12-05 16:20
+    - [multiple_inheritance.cpp](basic/09_inheritance/multiple_inheritance.cpp) ✅ 12-05 16:20
+    - [nonvirtual_hiding.cpp](basic/09_inheritance/nonvirtual_hiding.cpp) ✅ 12-05 16:20
+    - [protected_members.cpp](basic/09_inheritance/protected_members.cpp) ✅ 12-05 16:20
+    - [pure_virtual_destructor.cpp](basic/09_inheritance/pure_virtual_destructor.cpp) ✅ 12-05 16:20
+    - [pure_virtual_override.cpp](basic/09_inheritance/pure_virtual_override.cpp) ✅ 12-05 16:20
+    - [slicing.cpp](basic/09_inheritance/slicing.cpp) ✅ 12-05 16:20
+    - [virtual_destructor.cpp](basic/09_inheritance/virtual_destructor.cpp) ✅ 12-05 16:20
+    - [virtual_function.cpp](basic/09_inheritance/virtual_function.cpp) ✅ 12-05 15:21
 
     </details>
 
