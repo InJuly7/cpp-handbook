@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.specialization",
-  "learned": false,
+  "learned": true,
   "title": "类模板全特化与偏特化",
   "standard": "c++98",
   "section": "10_templates",
@@ -47,7 +47,10 @@ struct Category<int> {
 };
 
 int main() {
+    // 模板形参 T, 模板实参 double --> T: double, 使用主模板
     assert(Category<double>::value == 0);
+    // 偏特化模式 T*, 模板实参 double* --> T: double, 使用指针偏特化
     assert(Category<double*>::value == 1);
+    // 全特化模式 int, 模板实参 int --> 使用 int 全特化, 没有待推导的 T
     assert(Category<int>::value == 2);
 }

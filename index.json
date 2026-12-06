@@ -7050,7 +7050,7 @@
     },
     {
       "id": "basic.10_templates.class_template",
-      "learned": false,
+      "learned": true,
       "title": "类模板",
       "standard": "c++98",
       "section": "10_templates",
@@ -7072,11 +7072,11 @@
         "const 引用读取保存的值"
       ],
       "path": "basic/10_templates/class_template.cpp",
-      "lines": 48
+      "lines": 51
     },
     {
       "id": "basic.10_templates.deduction_decay",
-      "learned": false,
+      "learned": true,
       "title": "数组和函数实参的退化推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -7098,11 +7098,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_decay.cpp",
-      "lines": 60
+      "lines": 66
     },
     {
       "id": "basic.10_templates.deduction_qualifiers",
-      "learned": false,
+      "learned": true,
       "title": "引用和指针形参的类型推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -7124,11 +7124,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_qualifiers.cpp",
-      "lines": 64
+      "lines": 72
     },
     {
       "id": "basic.10_templates.deduction_value_cv",
-      "learned": false,
+      "learned": true,
       "title": "按值推导中的限定符层次",
       "standard": "c++98",
       "section": "10_templates",
@@ -7150,11 +7150,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "basic/10_templates/deduction_value_cv.cpp",
-      "lines": 59
+      "lines": 65
     },
     {
       "id": "basic.10_templates.dependent_typename",
-      "learned": false,
+      "learned": true,
       "title": "依赖类型与 typename",
       "standard": "c++98",
       "section": "10_templates",
@@ -7176,11 +7176,11 @@
         "使用容器 value_type"
       ],
       "path": "basic/10_templates/dependent_typename.cpp",
-      "lines": 41
+      "lines": 53
     },
     {
       "id": "basic.10_templates.function_template",
-      "learned": false,
+      "learned": true,
       "title": "函数模板与参数推导",
       "standard": "c++98",
       "section": "10_templates",
@@ -7202,11 +7202,11 @@
         "显式指定模板实参"
       ],
       "path": "basic/10_templates/function_template.cpp",
-      "lines": 44
+      "lines": 53
     },
     {
       "id": "basic.10_templates.non_type_parameter",
-      "learned": false,
+      "learned": true,
       "title": "非类型模板参数与数组引用",
       "standard": "c++98",
       "section": "10_templates",
@@ -7229,11 +7229,11 @@
         "从实参数组推导长度"
       ],
       "path": "basic/10_templates/non_type_parameter.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.10_templates.specialization",
-      "learned": false,
+      "learned": true,
       "title": "类模板全特化与偏特化",
       "standard": "c++98",
       "section": "10_templates",
@@ -7256,11 +7256,11 @@
         "用枚举常量区分类别"
       ],
       "path": "basic/10_templates/specialization.cpp",
-      "lines": 53
+      "lines": 56
     },
     {
       "id": "basic.11_exceptions.rethrow",
-      "learned": false,
+      "learned": true,
       "title": "重抛保留原异常",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -7282,11 +7282,11 @@
         "外层按原类型捕获"
       ],
       "path": "basic/11_exceptions/rethrow.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "basic.11_exceptions.stack_unwinding",
-      "learned": false,
+      "learned": true,
       "title": "异常展开与自动析构",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -7312,7 +7312,7 @@
     },
     {
       "id": "basic.11_exceptions.throw_catch",
-      "learned": false,
+      "learned": true,
       "title": "抛出与捕获异常",
       "standard": "c++98",
       "section": "11_exceptions",
@@ -7340,7 +7340,7 @@
     },
     {
       "id": "basic.12_organization.declaration_definition",
-      "learned": false,
+      "learned": true,
       "title": "声明与定义",
       "standard": "c++98",
       "section": "12_organization",
@@ -7367,7 +7367,7 @@
     },
     {
       "id": "basic.12_organization.include_guards",
-      "learned": false,
+      "learned": true,
       "title": "包含保护的条件编译机制",
       "standard": "c++98",
       "section": "12_organization",
@@ -7389,11 +7389,11 @@
         "https://en.cppreference.com/w/cpp/preprocessor/conditional.html"
       ],
       "path": "basic/12_organization/include_guards.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "basic.12_organization.inline_function",
-      "learned": false,
+      "learned": true,
       "title": "inline 函数",
       "standard": "c++98",
       "section": "12_organization",
@@ -7414,11 +7414,11 @@
         "内联展开属于编译器决策"
       ],
       "path": "basic/12_organization/inline_function.cpp",
-      "lines": 35
+      "lines": 37
     },
     {
       "id": "basic.12_organization.namespaces",
-      "learned": false,
+      "learned": true,
       "title": "命名空间与别名",
       "standard": "c++98",
       "section": "12_organization",
@@ -7444,7 +7444,7 @@
     },
     {
       "id": "basic.12_organization.preprocessor",
-      "learned": false,
+      "learned": true,
       "title": "宏与条件编译",
       "standard": "c++98",
       "section": "12_organization",
@@ -7469,7 +7469,7 @@
     },
     {
       "id": "basic.12_organization.static_local",
-      "learned": false,
+      "learned": true,
       "title": "局部静态变量",
       "standard": "c++98",
       "section": "12_organization",
@@ -7492,11 +7492,11 @@
         "连续调用返回不同编号"
       ],
       "path": "basic/12_organization/static_local.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.13_strings.cstring_operations",
-      "learned": false,
+      "learned": true,
       "title": "C 字符串复制与连接",
       "standard": "c++98",
       "section": "13_strings",
@@ -7551,7 +7551,7 @@
     },
     {
       "id": "basic.13_strings.string_search",
-      "learned": false,
+      "learned": true,
       "title": "string 查找与子串",
       "standard": "c++98",
       "section": "13_strings",
@@ -7573,11 +7573,11 @@
         "erase 删除"
       ],
       "path": "basic/13_strings/string_search.cpp",
-      "lines": 45
+      "lines": 51
     },
     {
       "id": "basic.14_containers.deque",
-      "learned": false,
+      "learned": true,
       "title": "deque 双端插入",
       "standard": "c++98",
       "section": "14_containers",
@@ -7599,11 +7599,11 @@
         "下标随机访问"
       ],
       "path": "basic/14_containers/deque.cpp",
-      "lines": 41
+      "lines": 53
     },
     {
       "id": "basic.14_containers.list",
-      "learned": false,
+      "learned": true,
       "title": "list 节点转移",
       "standard": "c++98",
       "section": "14_containers",
@@ -7626,11 +7626,11 @@
         "转移后的源容器"
       ],
       "path": "basic/14_containers/list.cpp",
-      "lines": 47
+      "lines": 57
     },
     {
       "id": "basic.14_containers.map",
-      "learned": false,
+      "learned": true,
       "title": "map 键值映射",
       "standard": "c++98",
       "section": "14_containers",
@@ -7653,11 +7653,11 @@
         "find 查询"
       ],
       "path": "basic/14_containers/map.cpp",
-      "lines": 45
+      "lines": 51
     },
     {
       "id": "basic.14_containers.multi_containers",
-      "learned": false,
+      "learned": true,
       "title": "允许重复键的关联容器",
       "standard": "c++98",
       "section": "14_containers",
@@ -7681,12 +7681,12 @@
         "equal_range 遍历同键区间"
       ],
       "path": "basic/14_containers/multi_containers.cpp",
-      "lines": 54
+      "lines": 57
     },
     {
       "id": "basic.14_containers.priority_queue",
-      "learned": false,
-      "title": "priority_queue 优先取最大值",
+      "learned": true,
+      "title": "priority_queue 大根堆与小根堆",
       "standard": "c++98",
       "section": "14_containers",
       "kind": "library",
@@ -7704,15 +7704,17 @@
       "knowledge_points": [
         "按优先级取出",
         "默认最大值优先",
+        "区间构造自动建立大根堆",
+        "greater 比较规则建立小根堆",
         "top 查询",
         "pop 后更新最大值"
       ],
       "path": "basic/14_containers/priority_queue.cpp",
-      "lines": 42
+      "lines": 73
     },
     {
       "id": "basic.14_containers.queue",
-      "learned": false,
+      "learned": true,
       "title": "queue 先进先出",
       "standard": "c++98",
       "section": "14_containers",
@@ -7734,11 +7736,11 @@
         "size"
       ],
       "path": "basic/14_containers/queue.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "basic.14_containers.set",
-      "learned": false,
+      "learned": true,
       "title": "set 去重与排序",
       "standard": "c++98",
       "section": "14_containers",
@@ -7761,11 +7763,11 @@
         "按键删除"
       ],
       "path": "basic/14_containers/set.cpp",
-      "lines": 46
+      "lines": 49
     },
     {
       "id": "basic.14_containers.stack",
-      "learned": false,
+      "learned": true,
       "title": "stack 后进先出",
       "standard": "c++98",
       "section": "14_containers",
@@ -7787,11 +7789,11 @@
         "empty 与 size"
       ],
       "path": "basic/14_containers/stack.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.14_containers.vector",
-      "learned": false,
+      "learned": true,
       "title": "vector 动态数组",
       "standard": "c++98",
       "section": "14_containers",
@@ -7817,7 +7819,7 @@
     },
     {
       "id": "basic.15_algorithms.erase_remove",
-      "learned": false,
+      "learned": true,
       "title": "erase remove 删除元素",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7839,11 +7841,11 @@
         "erase 真正删除尾部"
       ],
       "path": "basic/15_algorithms/erase_remove.cpp",
-      "lines": 43
+      "lines": 46
     },
     {
       "id": "basic.15_algorithms.find_count",
-      "learned": false,
+      "learned": true,
       "title": "查找与计数",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7865,11 +7867,11 @@
         "count 统计匹配个数"
       ],
       "path": "basic/15_algorithms/find_count.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.15_algorithms.functor_transform",
-      "learned": false,
+      "learned": true,
       "title": "函数对象与 transform",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7891,11 +7893,11 @@
         "transform 逐元素写入目标区间"
       ],
       "path": "basic/15_algorithms/functor_transform.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "basic.15_algorithms.inserter",
-      "learned": false,
+      "learned": true,
       "title": "插入迭代器",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7917,11 +7919,11 @@
         "复制时自动扩展目标容器"
       ],
       "path": "basic/15_algorithms/inserter.cpp",
-      "lines": 40
+      "lines": 47
     },
     {
       "id": "basic.15_algorithms.iterator_range",
-      "learned": false,
+      "learned": true,
       "title": "迭代器半开区间",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7944,11 +7946,11 @@
         "distance 计算距离"
       ],
       "path": "basic/15_algorithms/iterator_range.cpp",
-      "lines": 46
+      "lines": 49
     },
     {
       "id": "basic.15_algorithms.numeric_algorithms",
-      "learned": false,
+      "learned": true,
       "title": "累加与部分和",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7970,11 +7972,11 @@
         "inner_product 内积"
       ],
       "path": "basic/15_algorithms/numeric_algorithms.cpp",
-      "lines": 42
+      "lines": 43
     },
     {
       "id": "basic.15_algorithms.reverse_iterator",
-      "learned": false,
+      "learned": true,
       "title": "反向迭代器",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -7996,11 +7998,11 @@
         "随机访问迭代器距离"
       ],
       "path": "basic/15_algorithms/reverse_iterator.cpp",
-      "lines": 42
+      "lines": 50
     },
     {
       "id": "basic.15_algorithms.sort_search",
-      "learned": false,
+      "learned": true,
       "title": "排序与二分查找",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -8023,11 +8025,11 @@
         "重复值区间"
       ],
       "path": "basic/15_algorithms/sort_search.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "basic.15_algorithms.unique",
-      "learned": false,
+      "learned": true,
       "title": "unique 压缩相邻重复值",
       "standard": "c++98",
       "section": "15_algorithms",
@@ -8038,18 +8040,20 @@
       ],
       "prerequisites": [
         "basic.05_arrays.array",
-        "basic.06_pointers.pointer_arithmetic"
+        "basic.06_pointers.pointer_arithmetic",
+        "basic.14_containers.vector"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/algorithm/unique.html"
       ],
       "knowledge_points": [
         "只压缩相邻重复元素",
+        "不相邻的重复元素仍然保留",
         "返回新的逻辑尾部",
         "检查保留区间"
       ],
       "path": "basic/15_algorithms/unique.cpp",
-      "lines": 38
+      "lines": 55
     },
     {
       "id": "basic.16_utilities.bitset",
@@ -8504,9 +8508,10 @@
         "volatile_access"
       ],
       "knowledge_points": [
+        "普通 int 与 volatile int 的访问语义对照",
         "通过 volatile 左值执行读取和写入",
         "复制出的普通数值具有独立状态",
-        "示例使用单线程普通对象展示语言访问规则"
+        "数值断言不能验证访问是否被优化掉"
       ],
       "prerequisites": [
         "basic.01_values.constants",
@@ -8516,7 +8521,7 @@
         "https://en.cppreference.com/w/cpp/language/cv.html"
       ],
       "path": "basic/18_language_topics/volatile_access.cpp",
-      "lines": 41
+      "lines": 87
     },
     {
       "id": "basic.19_library_topics.allocator",

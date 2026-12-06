@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.preprocessor",
-  "learned": false,
+  "learned": true,
   "title": "宏与条件编译",
   "standard": "c++98",
   "section": "12_organization",

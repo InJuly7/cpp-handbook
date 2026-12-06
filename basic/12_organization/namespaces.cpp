@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.namespaces",
-  "learned": false,
+  "learned": true,
   "title": "命名空间与别名",
   "standard": "c++98",
   "section": "12_organization",

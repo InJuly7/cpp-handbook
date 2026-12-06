@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.inline_function",
-  "learned": false,
+  "learned": true,
   "title": "inline 函数",
   "standard": "c++98",
   "section": "12_organization",
@@ -27,6 +27,8 @@
 #include <cassert>
 
 // 定义带 inline 说明符的函数 square, 形参和返回类型都是 int.
+// inline 允许把函数定义放进头文件,让多个 .cpp 包含.
+// 是否内联展开由编译器决定
 inline int square(int value) { return value * value; }
 
 int main() {

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.12_organization.include_guards",
-  "learned": false,
+  "learned": true,
   "title": "包含保护的条件编译机制",
   "standard": "c++98",
   "section": "12_organization",
@@ -36,6 +36,7 @@ struct Record {
 #endif
 
 // 在同一文件中再次处理相同保护块, 展示包含保护机制.
+// 第二次遇到相同的 #ifndef 时,宏已经定义,整块代码被跳过,因此不会重复定义 Record
 #ifndef HANDBOOK_RECORD_DEFINED
 #define HANDBOOK_RECORD_DEFINED
 struct Record {
