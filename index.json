@@ -8504,9 +8504,10 @@
         "volatile_access"
       ],
       "knowledge_points": [
+        "普通 int 与 volatile int 的访问语义对照",
         "通过 volatile 左值执行读取和写入",
         "复制出的普通数值具有独立状态",
-        "示例使用单线程普通对象展示语言访问规则"
+        "数值断言不能验证访问是否被优化掉"
       ],
       "prerequisites": [
         "basic.01_values.constants",
@@ -8516,7 +8517,7 @@
         "https://en.cppreference.com/w/cpp/language/cv.html"
       ],
       "path": "basic/18_language_topics/volatile_access.cpp",
-      "lines": 41
+      "lines": 69
     },
     {
       "id": "basic.19_library_topics.allocator",
