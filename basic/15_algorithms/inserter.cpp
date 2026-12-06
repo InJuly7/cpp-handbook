@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.inserter",
-  "learned": false,
+  "learned": true,
   "title": "插入迭代器",
   "standard": "c++98",
   "section": "15_algorithms",
@@ -35,6 +35,13 @@ int main() {
     std::vector<int> values;
     // 调用 std::copy, 源区间为 [data, data + 3), 输出位置为 back_inserter(values).
     // back_inserter 把输出赋值转换为 push_back, 复制过程中自动追加元素.
-    std::copy(data, data + 3, std::back_inserter(values));
+    // std::copy(data, data + 3, std::back_inserter(values));
+
+    // 创建 vector<int> 容器的尾插迭代器
+    std::back_insert_iterator<std::vector<int> > out = std::back_inserter(values);
+    for (int* p = data; p != data + 3; p++) {
+        *out = *p;  // values.push_back(*p)
+    }
+    assert(values.front() == 2);
     assert(values.size() == 3 && values[2] == 6);
 }

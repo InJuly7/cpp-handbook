@@ -12,11 +12,11 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [function_template.cpp](function_template.cpp): 函数模板与参数推导 | template 类型参数; 从实参推导类型; 显式指定模板实参 | [overloading.cpp](../04_functions/overloading.cpp), [conditional.cpp](../02_operators/conditional.cpp) | [ ] |
-| [class_template.cpp](class_template.cpp): 类模板 | 类模板定义; 按类型实例化; const 引用读取保存的值 | [constructor.cpp](../07_classes/constructor.cpp), [const_reference.cpp](../04_functions/const_reference.cpp) | [ ] |
-| [non_type_parameter.cpp](non_type_parameter.cpp): 非类型模板参数与数组引用 | 整型非类型模板参数; 数组引用形参; 从实参数组推导长度 | [function_template.cpp](function_template.cpp), [array.cpp](../05_arrays/array.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [ ] |
-| [specialization.cpp](specialization.cpp): 类模板全特化与偏特化 | 类模板主模板; 指针类型偏特化; int 全特化; 用枚举常量区分类别 | [class_template.cpp](class_template.cpp), [enum_typedef.cpp](../01_values/enum_typedef.cpp) | [ ] |
-| [dependent_typename.cpp](dependent_typename.cpp): 依赖类型与 typename | 依赖于模板参数的嵌套类型; typename 消歧义; 使用容器 value_type | [class_template.cpp](class_template.cpp), [vector.cpp](../14_containers/vector.cpp) | [ ] |
-| [deduction_qualifiers.cpp](deduction_qualifiers.cpp): 引用和指针形参的类型推导 | T&amp; 保留实参的 const; const T&amp; 将 const 放在形参模式中; T* 从指针推导所指类型 | [function_template.cpp](function_template.cpp), [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [ ] |
-| [deduction_value_cv.cpp](deduction_value_cv.cpp): 按值推导中的限定符层次 | 按值推导移除顶层 const 和 volatile; 指针所指对象的 const 得到保留; 副本可独立修改 | [function_template.cpp](function_template.cpp), [const_pointer_copy.cpp](../06_pointers/const_pointer_copy.cpp) | [ ] |
-| [deduction_decay.cpp](deduction_decay.cpp): 数组和函数实参的退化推导 | 按值形参使数组退化为指针; 引用形参保留数组类型和长度; 函数实参分别推导为指针和引用 | [function_template.cpp](function_template.cpp), [non_type_parameter.cpp](non_type_parameter.cpp) | [ ] |
+| [function_template.cpp](function_template.cpp): 函数模板与参数推导 | template 类型参数; 从实参推导类型; 显式指定模板实参 | [overloading.cpp](../04_functions/overloading.cpp), [conditional.cpp](../02_operators/conditional.cpp) | [x] |
+| [class_template.cpp](class_template.cpp): 类模板 | 类模板定义; 按类型实例化; const 引用读取保存的值 | [constructor.cpp](../07_classes/constructor.cpp), [const_reference.cpp](../04_functions/const_reference.cpp) | [x] |
+| [non_type_parameter.cpp](non_type_parameter.cpp): 非类型模板参数与数组引用 | 整型非类型模板参数; 数组引用形参; 从实参数组推导长度 | [function_template.cpp](function_template.cpp), [array.cpp](../05_arrays/array.cpp), [reference_parameters.cpp](../04_functions/reference_parameters.cpp) | [x] |
+| [specialization.cpp](specialization.cpp): 类模板全特化与偏特化 | 类模板主模板; 指针类型偏特化; int 全特化; 用枚举常量区分类别 | [class_template.cpp](class_template.cpp), [enum_typedef.cpp](../01_values/enum_typedef.cpp) | [x] |
+| [dependent_typename.cpp](dependent_typename.cpp): 依赖类型与 typename | 依赖于模板参数的嵌套类型; typename 消歧义; 使用容器 value_type | [class_template.cpp](class_template.cpp), [vector.cpp](../14_containers/vector.cpp) | [x] |
+| [deduction_qualifiers.cpp](deduction_qualifiers.cpp): 引用和指针形参的类型推导 | T&amp; 保留实参的 const; const T&amp; 将 const 放在形参模式中; T* 从指针推导所指类型 | [function_template.cpp](function_template.cpp), [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [x] |
+| [deduction_value_cv.cpp](deduction_value_cv.cpp): 按值推导中的限定符层次 | 按值推导移除顶层 const 和 volatile; 指针所指对象的 const 得到保留; 副本可独立修改 | [function_template.cpp](function_template.cpp), [const_pointer_copy.cpp](../06_pointers/const_pointer_copy.cpp) | [x] |
+| [deduction_decay.cpp](deduction_decay.cpp): 数组和函数实参的退化推导 | 按值形参使数组退化为指针; 引用形参保留数组类型和长度; 函数实参分别推导为指针和引用 | [function_template.cpp](function_template.cpp), [non_type_parameter.cpp](non_type_parameter.cpp) | [x] |

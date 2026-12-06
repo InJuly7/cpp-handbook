@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.14_containers.queue",
-  "learned": false,
+  "learned": true,
   "title": "queue 先进先出",
   "standard": "c++98",
   "section": "14_containers",
@@ -30,11 +30,12 @@
 
 int main() {
     // 定义元素类型为 int 的 queue 队列适配器 values.
-    std::queue<int> values;
-    values.push(1);
-    values.push(2);
+    // 以下按队首到队尾列出元素.
+    std::queue<int> values; // values 为 {}.
+    values.push(1); // values 为 {1}.
+    values.push(2); // values 为 {1, 2}.
     assert(values.front() == 1 && values.back() == 2);
-    // queue 按先进先出顺序, pop 移除最早入队的元素.
-    values.pop();
+    // queue 按先进先出顺序, pop 移除最早入队(队首)的元素.
+    values.pop(); // values 为 {2}.
     assert(values.front() == 2 && values.size() == 1);
 }

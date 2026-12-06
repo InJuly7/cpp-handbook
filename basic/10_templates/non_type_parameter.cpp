@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.non_type_parameter",
-  "learned": false,
+  "learned": true,
   "title": "非类型模板参数与数组引用",
   "standard": "c++98",
   "section": "10_templates",
@@ -40,6 +40,8 @@ std::size_t count_of(const T (&)[N]) {
 int main() {
     int values[3] = {1, 2, 3};
     char text[] = "cat";
+    // 形参 const T (&)[N], 实参 int[3] --> T: int, N: 3
     assert(count_of(values) == 3);
+    // 形参 const T (&)[N], 实参 char[4] --> T: char, N: 4
     assert(count_of(text) == 4);
 }

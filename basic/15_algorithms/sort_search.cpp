@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.sort_search",
-  "learned": false,
+  "learned": true,
   "title": "排序与二分查找",
   "standard": "c++98",
   "section": "15_algorithms",
@@ -39,4 +39,6 @@ int main() {
     int* first = std::lower_bound(values, values + 4, 3);
     int* last = std::upper_bound(values, values + 4, 3);
     assert(last - first == 2);
+    assert(first == &values[1]);
+    assert(last == &values[3]);
 }

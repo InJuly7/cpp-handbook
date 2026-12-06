@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.iterator_range",
-  "learned": false,
+  "learned": true,
   "title": "迭代器半开区间",
   "standard": "c++98",
   "section": "15_algorithms",
@@ -31,7 +31,7 @@
 #include <iterator>
 
 int main() {
-    std::list<int> values(3, 2);
+    std::list<int> values (3, 2);  // {2, 2, 2}
     int sum = 0;
     // 用 list<int>::const_iterator 声明循环迭代器 it, 从 values.begin() 遍历到尾后位置.
     // 迭代器遍历半开区间 [begin(), end()), const_iterator 用于只读访问.
@@ -43,4 +43,7 @@ int main() {
     // advance 移动迭代器, distance 计算区间跨过的元素个数.
     std::advance(it, 2);
     assert(*it == 2 && std::distance(values.begin(), it) == 2);
+    std::advance(it, 1); // 也可以 ++it;
+    assert(it == values.end());
+
 }

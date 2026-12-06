@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.deduction_decay",
-  "learned": false,
+  "learned": true,
   "title": "数组和函数实参的退化推导",
   "standard": "c++98",
   "section": "10_templates",
@@ -32,6 +32,7 @@ template <class A, class B>
 struct Same {
     enum { value = false };
 };
+// 偏特化: 只匹配两个类型相同的情况
 template <class A>
 struct Same<A, A> {
     enum { value = true };
@@ -52,9 +53,14 @@ std::size_t extent(T (&)[N]) {
 int square(int value) { return value * value; }
 int main() {
     const char word[] = "cat";
+    // 形参 T, 实参 const char[4] --> T: const char*
     assert(by_value<const char*>(word));
+    // 形参 T&, 实参 const char[4] --> T: const char[4]
     assert(by_reference<const char[4]>(word));
+    // 形参 T (&)[N], 实参 const char[4] --> T: const char, N: 4
     assert(extent(word) == 4);
+    // 形参 T, 实参 int(int) --> T: int (*)(int)
     assert(by_value<int (*)(int)>(square));
+    // 形参 T&, 实参 int(int) --> T: int(int)
     assert(by_reference<int(int)>(square));
 }

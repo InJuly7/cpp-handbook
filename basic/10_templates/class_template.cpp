@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.10_templates.class_template",
-  "learned": false,
+  "learned": true,
   "title": "类模板",
   "standard": "c++98",
   "section": "10_templates",
@@ -42,7 +42,10 @@ class Box {
 
 int main() {
     // Box<int> 和 Box<std::string> 是同一模板生成的两种不同类型.
+    // Box<int> 显式指定 T: int, 构造形参 const T&, 实参 int --> 绑定 const int&
     Box<int> number(7);
+    // Box<std::string> 显式指定 T: std::string, 构造形参 const T&, 实参 const char[4]
+    // --> 转换为临时 std::string, 绑定 const std::string&; 此处不推导 T.
     Box<std::string> text("cat");
     assert(number.get() == 7 && text.get() == "cat");
 }

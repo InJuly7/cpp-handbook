@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.13_strings.cstring_operations",
-  "learned": false,
+  "learned": true,
   "title": "C 字符串复制与连接",
   "standard": "c++98",
   "section": "13_strings",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.15_algorithms.functor_transform",
-  "learned": false,
+  "learned": true,
   "title": "函数对象与 transform",
   "standard": "c++98",
   "section": "15_algorithms",
@@ -40,6 +40,8 @@ int main() {
     int values[] = {1, 2, 3};
     int result[3] = {0, 0, 0};
     // transform 对每个输入元素调用函数对象, 依次写入目标区间.
+    // transform 遍历输入区间, 对每个元素调用 Multiply 对象的 operator() 操作, 将返回值依次写入result
+    // 如果一个类实例支持通过 operator() 像函数一样调用, 就称实例为函数对象 也叫仿函数
     std::transform(values, values + 3, result, Multiply(3));
     assert(result[0] == 3 && result[2] == 9);
 }

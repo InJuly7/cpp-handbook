@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.11_exceptions.rethrow",
-  "learned": false,
+  "learned": true,
   "title": "重抛保留原异常",
   "standard": "c++98",
   "section": "11_exceptions",
@@ -33,8 +33,9 @@
 void forward_error() {
     try {
         throw std::runtime_error("failed");
-    } catch (const std::exception&) {
-        // 空操作数的 throw 重抛当前异常, 保留原来的 runtime_error 类型.
+    } catch (const std::exception&) { // 先被内部的 catch (const std::exception&) 捕获
+        // std::runtime_error 继承自 std::exception, 基类引用也能捕获它, 绑定的异常对象仍然是 std::runtime_error 类型
+        // 空操作数的 throw 重抛当前异常, 保留原来的 std::runtime_error 类型.
         throw;
     }
 }
