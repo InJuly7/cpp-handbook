@@ -54,6 +54,7 @@ int main() {
     }
     assert(Item::allocations == 1 && Item::deallocations == 1 && Item::alive == 0);
     // make_shared 使用自身分配路径, 因而此处类专属 operator new 的计数保持原值.
+    // 用 std::make_shared<Item>() 创建 Item, 用返回的共享指针初始化 owner.
     auto owner = std::make_shared<Item>();
     std::weak_ptr<Item> weak = owner;
     assert(Item::allocations == 1 && Item::alive == 1);

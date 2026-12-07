@@ -36,6 +36,7 @@ class Observed {
    public:
     int read() const noexcept {
         // 计数只用于独立统计, relaxed 提供原子更新; 主线程在 join 后核对总数.
+        // 调用 calls_.fetch_add, 用 std::memory_order_relaxed 执行原子加 1.
         calls_.fetch_add(1, std::memory_order_relaxed);
         return 7;
     }

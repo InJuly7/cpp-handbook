@@ -45,6 +45,7 @@ struct Holder {
 };
 int main() {
     // 此萃取查询能否从右值构造, 即使用的是 const 引用拷贝构造也会为 true.
+    // 用 std::is_move_constructible<CopyOnly> 查询能否用 CopyOnly 右值构造对象.
     static_assert(std::is_move_constructible<CopyOnly>::value, "rvalue can be copied");
     static_assert(!std::is_move_constructible<Deleted>::value, "deleted candidate selected");
     // 因成员导致隐式删除的默认移动构造被忽略, Holder 仍可回退到拷贝.

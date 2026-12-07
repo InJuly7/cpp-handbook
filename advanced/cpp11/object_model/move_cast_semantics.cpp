@@ -32,6 +32,7 @@
 
 template <class T>
 typename std::remove_reference<T>::type&& as_rvalue(T&& value) noexcept {
+    // 从 T 去掉引用后加上 &&, 将 value 显式转换到该右值引用类型.
     return static_cast<typename std::remove_reference<T>::type&&>(value);
 }
 struct Item {

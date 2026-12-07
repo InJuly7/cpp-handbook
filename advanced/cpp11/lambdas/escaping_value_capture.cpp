@@ -33,6 +33,7 @@
 std::function<bool(int)> make_filter() {
     int divisor = 3;
     // 返回的闭包拥有 divisor 的副本, 工厂函数返回后仍可安全调用.
+    // 返回按值捕获 divisor 的 Lambda, 以该闭包构造 std::function<bool(int)> 结果.
     return [divisor](int value) { return value % divisor == 0; };
 }
 int main() {

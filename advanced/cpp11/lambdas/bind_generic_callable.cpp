@@ -37,6 +37,7 @@ struct Twice {
 };
 int main() {
     // 占位符把调用实参交给模板 operator(), 同一个绑定对象可接受不同类型.
+    // 将函数对象 Twice{} 和占位符 std::placeholders::_1 传给 std::bind, 用结果初始化 repeated.
     auto repeated = std::bind(Twice{}, std::placeholders::_1);
     assert(repeated(3) == 6);
     assert(repeated(1.5) == 3.0);

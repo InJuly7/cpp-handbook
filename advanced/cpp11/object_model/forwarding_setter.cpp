@@ -38,6 +38,7 @@ class Label {
     void set(T&& text) {
         // 转发前先以左值观察内容, 在最后一次使用时再 forward 给成员赋值.
         preview_ = text;
+        // 用 std::forward<T>(text) 的结果给成员 value_ 赋值.
         value_ = std::forward<T>(text);
     }
     const std::string& value() const { return value_; }

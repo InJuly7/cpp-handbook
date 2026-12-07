@@ -35,6 +35,7 @@ thread_local int local_count = 0;
 int main() {
     const auto caller = std::this_thread::get_id();
     local_count = 5;
+    // 调用 std::async, 对 Lambda 任务指定 std::launch::deferred, 用得到的 future 初始化 deferred.
     auto deferred = std::async(std::launch::deferred, [caller] {
         ++local_count;
         return std::this_thread::get_id() == caller;
@@ -44,6 +45,7 @@ int main() {
     assert(status == std::future_status::deferred && local_count == 5);
     bool same_thread = deferred.get();
     // async 策略使用其他线程, 因而 local_count 取该线程独立的初始值.
+    // 调用 std::async, 对另一个 Lambda 任务显式指定 std::launch::async.
     auto asynchronous = std::async(std::launch::async, [caller] {
         ++local_count;
         return std::this_thread::get_id() != caller && local_count == 1;

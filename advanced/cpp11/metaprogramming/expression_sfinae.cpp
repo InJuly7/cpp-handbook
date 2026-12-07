@@ -33,6 +33,7 @@
 
 template <class T>
 // size() 有效时逗号表达式产生 true_type; 无效时此候选替换失败, 转向省略号回退.
+// 声明 has_size, 用 decltype 查询逗号表达式的类型, 左操作数检查 size() 调用, 右操作数是 std::true_type{}.
 auto has_size(int) -> decltype(std::declval<const T&>().size(), std::true_type{});
 template <class T>
 std::false_type has_size(...);

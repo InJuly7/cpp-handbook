@@ -32,6 +32,7 @@ class Flag {
 
    public:
     explicit Flag(bool value) : value_(value) {}
+    // 定义显式转换函数 operator bool, 它是 const 成员函数, 转换目标类型是 bool.
     explicit operator bool() const { return value_; }
 };
 int main() {

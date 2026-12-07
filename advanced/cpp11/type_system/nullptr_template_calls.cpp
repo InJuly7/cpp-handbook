@@ -45,7 +45,9 @@ int main() {
     // 模板推导保留 nullptr_t, 进入包装器后仍可转换为目标接口所需的空指针.
     auto empty = nullptr;
     static_assert(std::is_same<decltype(empty), std::nullptr_t>::value, "nullptr type");
+    // 用 raw_empty, mutex 和 empty 调用 locked, 将 Pointer 推导为 std::nullptr_t.
     bool raw = locked(raw_empty, mutex, empty);
+    // 用 nullptr 分别调用接收空 shared_ptr 和空 unique_ptr 的封装.
     bool shared = locked(shared_empty, mutex, nullptr);
     bool unique = locked(unique_empty, mutex, nullptr);
     assert(raw && shared && unique);

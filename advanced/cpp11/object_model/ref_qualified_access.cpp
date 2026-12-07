@@ -35,9 +35,11 @@ class Batch {
     std::vector<int> values_{2, 4};
 
    public:
+    // 定义带 & 引用限定的 data, 返回 values_ 的左值引用; 下方保留 const 左值访问重载.
     std::vector<int>& data() & { return values_; }
     const std::vector<int>& data() const& { return values_; }
     // 右值访问器返回拥有资源的值, 临时 Batch 析构后结果仍可继续使用.
+    // 定义带 && 引用限定的 data, 将 values_ 移动到按值返回的结果.
     std::vector<int> data() && { return std::move(values_); }
 };
 int main() {

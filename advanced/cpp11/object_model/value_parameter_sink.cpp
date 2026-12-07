@@ -36,6 +36,7 @@ class Names {
 
    public:
     // 左值先复制成独立形参, 函数最后一次使用形参时把它移动进容器.
+    // 定义按值接收 std::string 的 add, 将 std::move(value) 传给 values_.push_back.
     void add(std::string value) { values_.push_back(std::move(value)); }
     const std::vector<std::string>& values() const { return values_; }
 };

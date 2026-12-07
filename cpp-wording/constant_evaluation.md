@@ -31,3 +31,12 @@ std::size_t variable_3 = alignof(double);
 // 用 decltype 获取 std::declval<const std::string&>().size() 的类型, 定义类型别名 Alias.
 using Alias = decltype(std::declval<const std::string&>().size());
 ```
+
+## 用户自定义字面量
+
+```cpp
+// 定义用户自定义字面量运算符 operator"" _minutes, 形参和返回类型是 unsigned long long.
+constexpr unsigned long long operator"" _minutes(unsigned long long parameter) { return parameter * 60; }
+// 用用户自定义字面量 3_minutes 初始化 constexpr 变量 variable.
+constexpr unsigned long long variable = 3_minutes;
+```

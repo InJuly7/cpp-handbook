@@ -32,6 +32,7 @@
 
 struct Implementation;
 class SharedState {
+    // 声明共享指针成员 impl_, 模板实参 Implementation 此处是不完整类型.
     std::shared_ptr<Implementation> impl_;
 
    public:

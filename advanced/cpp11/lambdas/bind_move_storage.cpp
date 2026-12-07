@@ -35,6 +35,7 @@
 int main() {
     std::unique_ptr<int> owner(new int(6));
     // bind 移动保存 owner; 调用时将内部保存的对象以左值交给目标函数.
+    // 调用 std::bind, 传入读取独占指针的 Lambda 和 std::move(owner), 用结果初始化 read.
     auto read = std::bind([](const std::unique_ptr<int>& value) { return *value; }, std::move(owner));
     std::vector<int> values{2, 4};
     auto grow = std::bind(

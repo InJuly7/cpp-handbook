@@ -30,6 +30,7 @@
 
 template <class A, class B>
 // 尾置返回类型位于形参之后, 可使用 a, b 查询表达式 a + b 的类型.
+// 定义函数模板 add, auto 占位, -> decltype(a + b) 给出尾置返回类型.
 auto add(A a, B b) -> decltype(a + b) {
     return a + b;
 }

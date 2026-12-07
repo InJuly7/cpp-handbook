@@ -42,6 +42,7 @@ int main() {
     int direct = total({2, 4, 6});
     auto list = {2, 4, 6};
     // 转发入口需要有类型的表达式才能推导 T, list 已具有 initializer_list 类型.
+    // 用列表对象 list 调用 relay; 下方用显式构造的 vector<int> 临时对象调用同一个模板.
     int typed_list = relay(list);
     int typed_container = relay(std::vector<int>{2, 4, 6});
     assert(direct == 12 && typed_list == 12 && typed_container == 12);

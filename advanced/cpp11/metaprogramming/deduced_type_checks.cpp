@@ -34,6 +34,7 @@ template <class T>
 void inspect(const T& param) {
     static_assert(std::is_same<T, const int*>::value, "deduced T");
     // T 是推导出的指针类型, decltype(param) 则额外保留形参声明中的 const 和 &.
+    // 用 std::is_same 比较 param 的声明类型和 const int* const&.
     static_assert(std::is_same<decltype(param), const int* const&>::value, "parameter type");
     assert(*param == 7);
     /*

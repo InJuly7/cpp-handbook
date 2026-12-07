@@ -30,6 +30,7 @@
 
 template <bool Wide>
 // 条件为 true 选择第一个类型 double, 为 false 选择第二个类型 int.
+// 定义别名模板 Number, 用 std::conditional<Wide, double, int>::type 取得所选类型.
 using Number = typename std::conditional<Wide, double, int>::type;
 int main() {
     static_assert(std::is_same<Number<true>, double>::value, "wide choice");

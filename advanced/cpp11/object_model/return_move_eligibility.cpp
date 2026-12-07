@@ -36,6 +36,7 @@ std::unique_ptr<int> make_value() {
     // 直接返回局部对象保留 NRVO 机会, 未消除时可隐式移动到返回结果.
     return local;
 }
+// return_parameter 按值接收 value, 用具名形参作为返回表达式.
 std::unique_ptr<int> return_parameter(std::unique_ptr<int> value) { return value; }
 // 面向这里的 C++11 规则, 对右值引用形参显式移动以构造返回值.
 std::unique_ptr<int> return_reference(std::unique_ptr<int>&& value) { return std::move(value); }

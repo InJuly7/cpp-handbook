@@ -55,6 +55,7 @@ int main() {
     static_assert(std::is_same<decltype(std::move_if_noexcept(safe)), Safe&&>::value, "safe move");
     static_assert(std::is_same<decltype(std::move_if_noexcept(only)), MoveOnly&&>::value, "move only");
     // 可拷贝且移动可能抛出时给出 const 左值引用, 从而选择拷贝构造.
+    // 用 std::move_if_noexcept(risky) 直接初始化 copied, 所得 const Risky& 匹配拷贝构造.
     Risky copied(std::move_if_noexcept(risky));
     // 移动承诺无异常时给出右值引用; 仅能移动的类型也保留右值路径.
     Safe moved(std::move_if_noexcept(safe));

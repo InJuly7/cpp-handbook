@@ -44,6 +44,7 @@ int relay(T&& function) {
 int main() {
     int direct = apply(transform);
     // 先给出目标函数指针签名, 从重载集中选出唯一函数, 再参与模板推导.
+    // 用重载名 transform 初始化 Function 类型的函数指针 selected, 按目标签名选定重载.
     Function selected = transform;
     int forwarded = relay(selected);
     int cast = relay(static_cast<Function>(transform));

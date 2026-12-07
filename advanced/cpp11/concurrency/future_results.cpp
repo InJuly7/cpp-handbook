@@ -31,9 +31,11 @@
 #include <stdexcept>
 
 int main() {
+    // 调用 std::async 提交 Lambda 任务, 用返回的 std::future<int> 初始化 answer.
     auto answer = std::async([] { return 6 * 7; });
     assert(answer.valid());
     // get 取得结果并释放此 future 的共享状态, 之后 valid() 为 false.
+    // 调用 answer.get(), 用共享状态中的 int 结果初始化 value.
     int value = answer.get();
     assert(value == 42 && !answer.valid());
     auto failed = std::async([]() -> int { throw std::runtime_error("task failed"); });

@@ -32,6 +32,7 @@
 
 int main() {
     // 显式给出返回类型, 两处分支的花括号都据此构造 pair 结果.
+    // 用 Lambda 初始化 square_if_small, 尾置返回类型为 std::pair<bool, int>.
     auto square_if_small = [](int input) -> std::pair<bool, int> {
         if (input < 0 || input > 5) {
             return {false, 0};

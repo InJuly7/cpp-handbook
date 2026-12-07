@@ -33,6 +33,7 @@ int main() {
     auto first = [seed]() mutable { return ++seed; };
     auto second = first;
     // 不同 Lambda 表达式生成不同闭包类型, 拷贝 first 则保留同一类型.
+    // 用另一条 Lambda 表达式初始化 other; 上方的 second 由 first 复制初始化.
     auto other = [seed]() mutable { return ++seed; };
     static_assert(std::is_same<decltype(first), decltype(second)>::value, "same closure class");
     static_assert(!std::is_same<decltype(first), decltype(other)>::value, "distinct lambda expressions");

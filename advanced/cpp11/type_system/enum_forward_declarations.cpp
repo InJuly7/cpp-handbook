@@ -30,6 +30,7 @@
 #include <type_traits>
 
 // 限域枚举默认底层类型为 int, 普通枚举前置声明则需要明确底层类型.
+// 前置声明限域枚举 Mode, 下方前置声明底层类型为 unsigned int 的非限域枚举 State.
 enum class Mode;
 enum State : unsigned int;
 struct Record {
@@ -41,6 +42,7 @@ enum State : unsigned int { pending, ready };
 int main() {
     int idle = 4;
     Record record{Mode::idle, ready};
+    // 用 std::underlying_type<Mode>::type 取得 Mode 的底层类型.
     static_assert(std::is_same<std::underlying_type<Mode>::type, int>::value, "default underlying type");
     static_assert(std::is_same<std::underlying_type<State>::type, unsigned int>::value, "fixed underlying type");
     static_assert(!std::is_convertible<Mode, int>::value, "scoped boundary");

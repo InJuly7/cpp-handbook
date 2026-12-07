@@ -44,6 +44,7 @@ struct Restored {
     Restored() = default;
     ~Restored() = default;
     // 显式 default 重新请求移动构造和移动赋值, 让 unique_ptr 成员转移所有权.
+    // 显式默认化 Restored 的移动构造和移动赋值.
     Restored(Restored&&) = default;
     Restored& operator=(Restored&&) = default;
 };

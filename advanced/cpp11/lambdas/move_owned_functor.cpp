@@ -34,6 +34,7 @@ class Read {
 
    public:
     // 把独占资源移动进成员, 函数对象自己拥有调用期间所需的数据.
+    // 定义 Read 的构造函数, 将形参 value 的独占资源移动到成员 value_.
     explicit Read(std::unique_ptr<int>&& value) : value_(std::move(value)) {}
     int operator()() const { return *value_; }
 };

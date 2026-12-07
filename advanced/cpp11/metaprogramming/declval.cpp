@@ -35,6 +35,7 @@ struct Item {
 };
 int main() {
     // declval 在未求值上下文中提供假想引用, 无需实际构造 Item 就能查询成员结果类型.
+    // 用 decltype 查询 std::declval<const Item&>().value() 的结果类型, 定义别名 Result.
     using Result = decltype(std::declval<const Item&>().value());
     static_assert(std::is_same<Result, double>::value, "member result");
     Item item(3);

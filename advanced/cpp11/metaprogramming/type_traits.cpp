@@ -29,9 +29,11 @@
 #include <type_traits>
 
 int main() {
+    // 用 std::is_integral<int>::value 查询 int 是否为整数类型.
     static_assert(std::is_integral<int>::value, "integer");
     static_assert(!std::is_integral<double>::value, "floating point");
     // 类型变换通过 ::type 给出结果; remove_reference 去引用, decay 还执行退化.
+    // 将 std::remove_reference<int&> 的结果类型命名为 Value.
     using Value = std::remove_reference<int&>::type;
     using Pointer = std::decay<int[3]>::type;
     static_assert(std::is_same<Value, int>::value, "remove reference");

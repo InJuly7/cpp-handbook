@@ -34,9 +34,10 @@ int main() {
     std::atomic<bool> ready{false};
     std::thread producer([&] {
         payload = 42;
-        // 默认的顺序一致性 store 发布前面的 payload 写入.
+        // 调用 ready.store(true) 原子写入就绪标记. 默认的顺序一致性内存序发布前面的 payload 写入.
         ready.store(true);
     });
+    // 循环调用 ready.load() 原子读取就绪标记, 直到读到 true.
     while (!ready.load()) {
         std::this_thread::yield();
     }

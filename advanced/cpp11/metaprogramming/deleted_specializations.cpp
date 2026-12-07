@@ -35,6 +35,7 @@ bool readable(T* pointer) {
 }
 // 分别删除特定模板实参的特化, const void 与 void 对应两个独立特化.
 template <>
+// 将 readable<void> 的显式特化定义为删除函数.
 bool readable<void>(void*) = delete;
 template <>
 bool readable<const void>(const void*) = delete;
@@ -50,6 +51,7 @@ struct Reader {
 };
 // 成员函数模板的显式特化也在命名空间作用域声明.
 template <>
+// 在命名空间作用域将 Reader::accepts<void> 的显式特化定义为删除函数.
 bool Reader::accepts<void>(void*) const = delete;
 template <class T>
 auto allowed(int) -> decltype(readable(std::declval<T*>()), std::true_type{});

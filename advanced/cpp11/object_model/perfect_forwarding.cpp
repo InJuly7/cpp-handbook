@@ -33,6 +33,7 @@ int category(int&&) { return 2; }
 template <class T>
 // 有名字的 value 表达式本身是左值; forward<T> 按原实参类别转发给重载.
 int relay(T&& value) {
+    // 将 std::forward<T>(value) 作为实参调用 category, 返回所选重载的结果.
     return category(std::forward<T>(value));
 }
 int main() {

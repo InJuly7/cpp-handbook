@@ -42,6 +42,7 @@ int main() {
     Token source;
     Token copy(source);
     // 先转为数值再放入花括号, 使该调用明确选择 initializer_list 构造函数.
+    // 将 source 显式转换为 float, 用含该结果的列表直接初始化 list_copy.
     Token list_copy{static_cast<float>(source)};
     Token move(std::move(source));
     Token list_move{static_cast<float>(std::move(source))};

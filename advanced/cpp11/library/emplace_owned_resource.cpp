@@ -72,6 +72,7 @@ int main() {
         delete item;
     };
     // 先建立资源拥有者, 再尝试可能分配失败的容器插入.
+    // 用 new Item(alive) 创建资源, 以 cleanup 为删除器构造共享指针 owner.
     Pointer owner(new Item(alive), cleanup);
     fail = true;
     bool caught = false;

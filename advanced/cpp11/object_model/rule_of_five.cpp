@@ -45,6 +45,7 @@ class Box {
         value_.swap(copy.value_);
         return *this;
     }
+    // 将 Box 的移动构造和移动赋值显式默认化, 并声明为 noexcept.
     Box(Box&&) noexcept = default;
     Box& operator=(Box&&) noexcept = default;
     bool empty() const { return !value_; }

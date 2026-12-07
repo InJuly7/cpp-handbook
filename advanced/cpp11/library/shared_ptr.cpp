@@ -30,6 +30,7 @@
 #include <memory>
 
 int main() {
+    // 调用 std::make_shared<int>(3), 用返回的共享所有权指针初始化 first.
     std::shared_ptr<int> first = std::make_shared<int>(3);
     assert(first.use_count() == 1);
     {

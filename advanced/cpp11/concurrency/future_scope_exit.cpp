@@ -31,6 +31,7 @@
 int main() {
     int completed = 0;
     {
+        // 调用异步 future 的 share(), 用返回的 shared_future 初始化 result.
         auto result = std::async(std::launch::async, [&completed] { completed = 7; }).share();
         {
             auto copy = result;

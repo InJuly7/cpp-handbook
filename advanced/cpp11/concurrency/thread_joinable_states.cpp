@@ -38,7 +38,7 @@ int main() {
     auto completion = exited.get_future();
     std::thread running([&exited] { exited.set_value_at_thread_exit(); });
     completion.get();
-    // 线程已退出仍与句柄关联; joinable 表示这种关联, 而非线程正在执行.
+    // 用 running.joinable() 查询 running 是否关联线程. 线程结束后, 直到 join 或 detach 仍保持关联.
     assert(running.joinable());
     // 移动转交线程关联, join 或 detach 则解除当前句柄的关联.
     std::thread moved(std::move(running));
@@ -48,6 +48,7 @@ int main() {
     std::promise<int> signal;
     auto done = signal.get_future();
     std::thread detached([](std::promise<int> owned) { owned.set_value_at_thread_exit(9); }, std::move(signal));
+    // 调用 detached.detach(), 分离所关联的线程.
     detached.detach();
     // detach 后用独立的 future 等待退出信号, 线程持有自己的 promise.
     int value = done.get();

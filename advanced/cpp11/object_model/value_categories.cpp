@@ -33,6 +33,7 @@
 int category(int&) { return 1; }
 int category(int&&) { return 2; }
 int main() {
+    // 定义 int 右值引用 named, 绑定到由 7 实体化的临时 int 对象.
     int&& named = 7;
     static_assert(std::is_same<decltype(named), int&&>::value, "declared reference type");
     static_assert(std::is_same<decltype((named)), int&>::value, "named expression is an lvalue");

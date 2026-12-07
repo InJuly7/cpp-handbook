@@ -42,10 +42,12 @@ int main() {
         delete p;
     };
     // shared_ptr 的模板类型只含元素类型, 删除器保存在共享状态中.
+    // 用原始指针和 first_cleanup 初始化 first; 下方的 second 使用同一指针类型和另一删除器.
     std::shared_ptr<int> first(new int(3), first_cleanup);
     std::shared_ptr<int> second(new int(5), second_cleanup);
     static_assert(!std::is_same<decltype(first_cleanup), decltype(second_cleanup)>::value, "different closure types");
     static_assert(std::is_same<decltype(first), decltype(second)>::value, "same shared pointer type");
+    // 用 std::get_deleter 按 first_cleanup 的闭包类型查询 first 保存的删除器.
     assert(std::get_deleter<decltype(first_cleanup)>(first) != nullptr);
     assert(std::get_deleter<decltype(second_cleanup)>(first) == nullptr);
     std::vector<std::shared_ptr<int>> owners{first, second};

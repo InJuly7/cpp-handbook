@@ -33,7 +33,8 @@ int twice(int value) { return value * 2; }
 int main() {
     int value = 4;
     const int fixed = 5;
-    // auto&& 依实参类别折叠引用; 值形式 auto 会让数组和函数退化, auto& 则保留它们.
+    // auto&& 按初始化表达式的值类别推导并折叠引用. 按值推导会让数组和函数退化, auto& 则保留它们的类型.
+    // 用 auto&& 定义 left, constant 和 temporary, 分别绑定到 value, fixed 和由 6 实体化的临时对象.
     auto&& left = value;
     auto&& constant = fixed;
     auto&& temporary = 6;
@@ -41,6 +42,7 @@ int main() {
     static_assert(std::is_same<decltype(constant), const int&>::value, "const lvalue");
     static_assert(std::is_same<decltype(temporary), int&&>::value, "rvalue");
     const char text[] = "sun";
+    // 用 auto 从 text 推导出指针类型, 用 auto& 从 text 推导出数组引用类型.
     auto pointer = text;
     auto& array = text;
     auto function_pointer = twice;

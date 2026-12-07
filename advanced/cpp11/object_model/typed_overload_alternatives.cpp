@@ -37,6 +37,7 @@ class Registry {
    public:
     void add_name(const std::string& text) { names_.push_back(text); }
     // 用不同名字明确区分文本和索引入口, short 可提升为 int 进入索引接口.
+    // 定义接收 int 的 add_index, 与接收 const std::string& 的 add_name 分别处理索引和文本.
     void add_index(int index) { names_.push_back(std::to_string(index)); }
     const std::vector<std::string>& names() const { return names_; }
 };

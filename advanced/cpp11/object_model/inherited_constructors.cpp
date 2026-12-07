@@ -30,8 +30,8 @@ struct Base {
     int value;
     explicit Base(int number) : value(number) {}
 };
-// using Base::Base 继承基类构造, 可直接用相应实参初始化 Derived.
 struct Derived : Base {
+    // 在 Derived 中用 using Base::Base 继承基类构造函数, 可直接用相应实参初始化 Derived.
     using Base::Base;
 };
 int main() {

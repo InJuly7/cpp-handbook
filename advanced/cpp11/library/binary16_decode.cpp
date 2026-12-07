@@ -52,6 +52,7 @@ Decoded decode(std::uint_least16_t code) {
     const unsigned int significand = exponent == 0 ? fraction : 1024u + fraction;
     // 小数域已按整数保存, 指数再减去 10 位缩放量; ldexp 计算 significand * 2^power.
     const int power = exponent == 0 ? -24 : static_cast<int>(exponent) - 25;
+    // 调用 std::ldexp, 将 significand 转成 double 并按 2 的 power 次幂缩放, 得到 magnitude.
     const double magnitude = std::ldexp(static_cast<double>(significand), power);
     const Kind kind = exponent == 0 && fraction == 0 ? Kind::zero : Kind::finite;
     return {kind, negative, negative ? -magnitude : magnitude};

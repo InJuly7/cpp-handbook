@@ -32,7 +32,9 @@ struct Base {
     virtual int value() const { return 1; }
 };
 // final 类终止后续继承; override 在编译期核对成员是否确实重写基类虚函数.
+// 定义继承 Base 的 final 类 Derived.
 struct Derived final : Base {
+    // 定义 Derived::value, 用 override 标明它重写 Base::value.
     int value() const override { return 2; }
 };
 int main() {

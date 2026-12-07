@@ -31,7 +31,7 @@
 
 int main() {
     std::vector<int> original{1, 2, 3};
-    // std::move 将表达式转为右值, 此处由 vector 的移动构造接管内容.
+    // 用 std::move(original) 直接初始化 moved. std::move 产生将亡值, 由 vector 的移动构造接管内容.
     std::vector<int> moved(std::move(original));
     assert(moved.size() == 3 && moved[2] == 3);
     // 移后状态有效, 具体内容由类型的接口约定决定.

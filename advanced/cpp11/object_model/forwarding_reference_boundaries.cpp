@@ -36,6 +36,7 @@ bool accepts_lvalue(T&&) {
     return std::is_lvalue_reference<T>::value;
 }
 template <class T>
+// const_rvalue 接收 const T 的右值引用; 下方 vector_rvalue 接收 std::vector<T> 的右值引用.
 int const_rvalue(const T&& value) {
     return value;
 }

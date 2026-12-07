@@ -35,6 +35,7 @@ int main() {
     std::promise<std::unique_ptr<int>> producer;
     auto once = producer.get_future();
     // share 转交共享状态给可复制句柄, 原 future 随即失效.
+    // 调用 once.share(), 用返回的 std::shared_future<std::unique_ptr<int>> 初始化 shared.
     auto shared = once.share();
     auto copy = shared;
     assert(!once.valid());

@@ -34,6 +34,7 @@ struct Record {
     int route;
     // 成员模板与特殊成员分开, 这里仍会隐式生成拷贝和移动操作.
     template <class T>
+    // 定义 Record 的构造函数模板, 形参为 const T&; 下方还定义同类形参的赋值运算符模板.
     explicit Record(const T&) : route(1) {}
     template <class T>
     Record& operator=(const T&) {

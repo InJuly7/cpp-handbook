@@ -33,6 +33,7 @@
 
 template <class F, class... Args>
 // 包装器固定 async 策略, 返回类型对应带该策略的实际 std::async 调用.
+// 定义 launch, 以固定 std::launch::async 策略的 std::async 调用确定尾置返回类型.
 auto launch(F&& function, Args&&... args) -> decltype(std::async(std::launch::async, std::forward<F>(function), std::forward<Args>(args)...)) {
     return std::async(std::launch::async, std::forward<F>(function), std::forward<Args>(args)...);
 }

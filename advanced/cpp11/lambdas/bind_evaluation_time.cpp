@@ -34,9 +34,11 @@ int main() {
     using std::placeholders::_1;
     int clock = 10;
     // 普通绑定实参在创建 bind 时求值, 此处保存 13.
+    // 用 clock + 3 和占位符 _1 绑定 combine 的两个参数, 得到早求值的绑定对象 early.
     auto early = std::bind(combine, clock + 3, _1);
     auto late = [&clock](int offset) { return combine(clock + 3, offset); };
     // 嵌套 bind 在外层调用时求值, 与 Lambda 函数体一样读取那时的 clock.
+    // 在外层 std::bind 的第一个绑定实参位置传入内层绑定对象, 用外层结果初始化 nested.
     auto nested = std::bind(combine, std::bind(std::plus<int>{}, std::ref(clock), 3), _1);
     clock = 20;
     int first = early(1);

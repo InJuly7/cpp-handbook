@@ -33,6 +33,7 @@ struct Plain {
     ~Plain() {}
 };
 struct Potential {
+    // 定义 Potential 的析构函数, 用 noexcept(false) 指定其可以抛出异常.
     ~Potential() noexcept(false) {}
 };
 // 成员或基类具有可能抛出的析构接口时, 隐式析构的异常说明随之改变.
@@ -41,6 +42,7 @@ struct Member {
 };
 struct Derived : Potential {};
 int main() {
+    // 用 std::is_nothrow_destructible 查询 Plain 的析构是否保证不抛出异常.
     static_assert(std::is_nothrow_destructible<Plain>::value, "default guarantee");
     static_assert(!std::is_nothrow_destructible<Potential>::value, "potentially throwing interface");
     static_assert(!std::is_nothrow_destructible<Member>::value, "member propagation");

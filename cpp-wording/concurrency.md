@@ -64,3 +64,16 @@ object_5();
 // 调用 async, 指定 launch::deferred 延迟策略, 传入返回 9 的 Lambda 任务.
 auto object_7 = std::async(std::launch::deferred, [] { return 9; });
 ```
+
+## 线程句柄与等待状态
+
+```cpp
+std::thread object_1([] {});
+// 查询线程句柄 object_1 是否关联线程.
+bool variable_1 = object_1.joinable();
+// 调用 object_1.detach(), 分离所关联的线程.
+object_1.detach();
+auto object_2 = std::async(std::launch::deferred, [] { return 7; });
+// 对 object_2 发起超时为零秒的等待, 将返回状态与 future_status::deferred 比较.
+bool variable_2 = object_2.wait_for(std::chrono::seconds(0)) == std::future_status::deferred;
+```
