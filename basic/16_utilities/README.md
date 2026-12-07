@@ -12,9 +12,9 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [pair.cpp](pair.cpp): pair 与字典序比较 | pair 保存两个值; make_pair 推导类型; first 与 second; 字典序比较 | [struct.cpp](../07_classes/struct.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [ ] |
+| [pair.cpp](pair.cpp): pair 与字典序比较 | pair 保存两个值; make_pair 推导类型; first 与 second; 字典序比较 | [struct.cpp](../07_classes/struct.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [x] |
 | [numeric_limits.cpp](numeric_limits.cpp): 查询数值类型范围 | 数值类型特征; 整数范围; 浮点最小正规正数; epsilon | [fundamental_types.cpp](../01_values/fundamental_types.cpp) | [x] |
-| [bitset.cpp](bitset.cpp): bitset 固定位数的位集合 | 固定数量的位; test 与 count; set, reset 和 flip; to_ulong | [bitwise.cpp](../02_operators/bitwise.cpp) | [ ] |
-| [complex.cpp](complex.cpp): complex 复数运算 | 实部与虚部; 复数加法; conj 共轭; 复数乘法 | [arithmetic.cpp](../02_operators/arithmetic.cpp) | [ ] |
-| [valarray.cpp](valarray.cpp): valarray 逐元素运算 | 由数组构造 valarray; 逐元素乘法; sum 求和 | [array.cpp](../05_arrays/array.cpp), [arithmetic.cpp](../02_operators/arithmetic.cpp) | [ ] |
-| [math.cpp](math.cpp): cmath 与浮点误差容限 | sqrt 平方根; fabs 绝对值; 误差容限比较; floor 与 ceil | [arithmetic.cpp](../02_operators/arithmetic.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [ ] |
+| [bitset.cpp](bitset.cpp): bitset 固定位数的位集合 | 固定数量的位; test 与 count; set, reset 和 flip; to_ulong | [bitwise.cpp](../02_operators/bitwise.cpp) | [x] |
+| [complex.cpp](complex.cpp): complex 复数运算 | 实部与虚部; 复数加法; conj 共轭; 复数乘法 | [arithmetic.cpp](../02_operators/arithmetic.cpp) | [x] |
+| [valarray.cpp](valarray.cpp): valarray 逐元素运算 | 由数组构造 valarray; 逐元素乘法; sum 求和 | [array.cpp](../05_arrays/array.cpp), [arithmetic.cpp](../02_operators/arithmetic.cpp) | [x] |
+| [math.cpp](math.cpp): cmath 与浮点误差容限 | sqrt 平方根; fabs 绝对值; 误差容限比较; floor 与 ceil; pow 幂运算, log10 常用对数, cos 余弦 | [arithmetic.cpp](../02_operators/arithmetic.cpp), [comparison.cpp](../02_operators/comparison.cpp) | [x] |

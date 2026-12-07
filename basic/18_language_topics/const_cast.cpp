@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.const_cast",
-  "learned": false,
+  "learned": true,
   "title": "恢复原本可变对象的可写视图",
   "standard": "c++98",
   "section": "18_language_topics",
@@ -34,5 +34,10 @@ int main() {
     int* writable = const_cast<int*>(view);
     *writable = 5;
     assert(value == 5);
-    // 对象本身为 const 时, 去掉 const 后写入是未定义行为.
+    /* 对象本身为 const 时, 去掉指针类型上的 const 后写入是未定义行为.
+    const int value_ = 10;
+    view = &value_;
+    writable = const_cast<int*>(view);
+    *writable = 20;
+    */
 }

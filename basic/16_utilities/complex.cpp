@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.complex",
-  "learned": false,
+  "learned": true,
   "title": "complex 复数运算",
   "standard": "c++98",
   "section": "16_utilities",

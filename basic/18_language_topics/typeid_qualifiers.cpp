@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.typeid_qualifiers",
-  "learned": false,
+  "learned": true,
   "title": "typeid 的引用与限定符规则",
   "standard": "c++98",
   "section": "18_language_topics",
@@ -30,10 +30,15 @@
 int main() {
     int value = 3;
     const int& alias = value;
-    const int* pointer = &value;
-    // typeid 的类型身份忽略引用及顶层 const/volatile, 仍保留指针所指类型的限定.
+    int* const p = &value;
+    // typeid 的类型身份忽略引用及顶层 const/volatile.
     assert(typeid(alias) == typeid(int));
     assert(typeid(const volatile int&) == typeid(int));
+    assert(typeid(const int) == typeid(int));
+    assert(typeid(const volatile int) == typeid(int));
+    assert(typeid(int*) == typeid(p));
+    // 但保留指针所指类型的限定, 保留底层const
+    const int* pointer = &value;
     assert(typeid(pointer) == typeid(const int*));
     assert(typeid(pointer) != typeid(int*));
     // type_info::name() 的文本由实现决定, 类型身份通过 == 比较.

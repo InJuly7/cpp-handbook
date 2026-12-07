@@ -12,7 +12,7 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [string_stream.cpp](string_stream.cpp): 字符串流的格式化与解析 | ostringstream 写入; str() 取得字符串; istringstream 解析; &gt;&gt; 提取多个值 | [string_operations.cpp](../13_strings/string_operations.cpp) | [ ] |
-| [stream_state.cpp](stream_state.cpp): 流失败状态与恢复 | 提取失败与 fail(); clear() 重置状态; 重新读取原输入; 连续提取 | [string_stream.cpp](string_stream.cpp) | [ ] |
-| [getline.cpp](getline.cpp): getline 读取内存中的一行 | getline 读取整行; 换行符作为分隔; 保留行内空格; EOF 与失败状态 | [string_stream.cpp](string_stream.cpp), [stream_state.cpp](stream_state.cpp) | [ ] |
-| [formatting.cpp](formatting.cpp): 流格式控制 | hex 与 dec 进制; setfill 与 setw; fixed 与 setprecision; classic locale 固定格式 | [string_stream.cpp](string_stream.cpp) | [ ] |
+| [string_stream.cpp](string_stream.cpp): 字符串流的格式化与解析 | ostringstream 写入; str() 取得字符串; istringstream 解析; &gt;&gt; 提取多个值 | [string_operations.cpp](../13_strings/string_operations.cpp) | [x] |
+| [stream_state.cpp](stream_state.cpp): 流失败状态与恢复 | 提取失败与 fail(); clear() 重置状态; 重新读取原输入; 连续提取 | [string_stream.cpp](string_stream.cpp) | [x] |
+| [getline.cpp](getline.cpp): getline 读取内存中的一行 | getline 读取整行; 换行符作为分隔; 保留行内空格; EOF 与失败状态 | [string_stream.cpp](string_stream.cpp), [stream_state.cpp](stream_state.cpp) | [x] |
+| [formatting.cpp](formatting.cpp): 流格式控制 | hex 与 dec 进制; setfill 与 setw; fixed 与 setprecision; classic locale 与 imbue 设置区域规则; 自定义 numpunct 对比小数分隔符; 连续写入与 str() 取得格式化结果 | [string_stream.cpp](string_stream.cpp), [virtual_function.cpp](../09_inheritance/virtual_function.cpp) | [x] |

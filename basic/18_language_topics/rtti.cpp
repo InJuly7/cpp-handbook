@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.rtti",
-  "learned": false,
+  "learned": true,
   "title": "typeid 查询多态对象类型",
   "standard": "c++98",
   "section": "18_language_topics",
@@ -39,4 +39,7 @@ int main() {
     // 对多态对象的引用使用 typeid, 查询到实际对象的动态类型.
     assert(typeid(base) == typeid(Derived));
     assert(typeid(base) != typeid(Base));
+    const std::type_info& actual = typeid(child);
+    const std::type_info& expected = typeid(Base);
+    assert(actual != expected);
 }

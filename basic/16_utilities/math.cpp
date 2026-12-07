@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.16_utilities.math",
-  "learned": false,
+  "learned": true,
   "title": "cmath 与浮点误差容限",
   "standard": "c++98",
   "section": "16_utilities",
@@ -21,7 +21,8 @@
     "sqrt 平方根",
     "fabs 绝对值",
     "误差容限比较",
-    "floor 与 ceil"
+    "floor 与 ceil",
+    "pow 幂运算, log10 常用对数, cos 余弦"
   ]
 }
 */
@@ -38,4 +39,8 @@ int main() {
     assert(std::floor(2.75) == 2.0);
     assert(std::ceil(2.25) == 3.0);
     assert(std::fabs(-3.0) == 3.0);
+
+    assert(std::fabs(std::pow(2.0, 3.0) - 8.0) < 1e-12);
+    assert(std::fabs(std::log10(100.0) - 2.0) < 1e-12);
+    assert(std::fabs(std::cos(0.0) - 1.0) < 1e-12); // 三角函数的角度单位是弧度.
 }

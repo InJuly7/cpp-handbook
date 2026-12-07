@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.value_initialization",
-  "learned": false,
+  "learned": true,
   "title": "C++03 值初始化",
   "standard": "c++03",
   "section": "18_language_topics",
@@ -39,4 +39,7 @@ int main() {
     Pair pair = Pair();
     assert(number == 0);
     assert(pair.first == 0 && pair.second == 0);
+    // Pair 也是聚合体, 使用空的聚合初始化列表时两个 int 成员均初始化为 0.
+    Pair pair_ = {};
+    assert(pair_.first == 0 && pair_.second == 0);
 }

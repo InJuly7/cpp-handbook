@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.union",
-  "learned": false,
+  "learned": true,
   "title": "union 当前活动成员",
   "standard": "c++98",
   "section": "18_language_topics",
@@ -33,11 +33,10 @@ union Value {
 };
 
 int main() {
-    Value value;
+    Value value;  // 只读取当前活动成员, 读取非活动成员, 不一定会报错, 属于未定义行为
     value.number = 7;
     assert(value.number == 7);
-    // union 成员共享存储, 写入 fraction 后它成为当前活动成员.
+    // union 成员共享存储, 写入 fraction 后它成为当前活动成员, 通常一次只能使用一个成员.
     value.fraction = 0.5;
     assert(value.fraction == 0.5);
-    // 只读取当前活动成员.
 }

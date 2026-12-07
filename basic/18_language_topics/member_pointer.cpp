@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.18_language_topics.member_pointer",
-  "learned": false,
+  "learned": true,
   "title": "成员指针",
   "standard": "c++98",
   "section": "18_language_topics",
@@ -35,6 +35,7 @@ struct Value {
 
 int main() {
     Value value = {3};
+    Value value_ = {10};
     // 定义指向 Value 的 int 数据成员的成员指针 member, 用 &Value::data 初始化它.
     // 成员指针标识类中的成员, 使用时通过 .* 与具体对象结合.
     int Value::* member = &Value::data;
@@ -42,6 +43,13 @@ int main() {
     int (Value::*method)() const = &Value::doubled;
     value.*member = 5;
     assert(value.data == 5);
-    // 成员函数指针先与对象结合, 再用 () 调用.
+    // method 指定要调用的成员函数, value 指定调用时 this 指向的对象.
+    // (value.*method)() 在 value 上调用该函数, doubled() 读取的是 value.data.
     assert((value.*method)() == 10);
+
+    value_.*member = 20;
+    assert(value_.data == 20);
+    // 而 (value_.*method)() 调用时候读取的是 value_.data.
+    assert((value_.*method)() == 40);
+
 }
