@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.perfect_forwarding",
-    "basic.13_strings.string_operations"
+    "basic.13_strings.string_operations",
+    "advanced.object_model.value_categories"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/forward.html"

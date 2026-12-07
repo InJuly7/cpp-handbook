@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.move_semantics",
-    "advanced.object_model.perfect_forwarding"
+    "advanced.object_model.perfect_forwarding",
+    "advanced.type_system.auto_deduction",
+    "advanced.library.unique_ptr"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/copy_elision.html"

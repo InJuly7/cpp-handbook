@@ -18,7 +18,10 @@
   ],
   "prerequisites": [
     "advanced.concurrency.async_launch_policies",
-    "advanced.object_model.perfect_forwarding"
+    "advanced.object_model.perfect_forwarding",
+    "advanced.metaprogramming.variadic_templates",
+    "advanced.metaprogramming.pack_expansion",
+    "advanced.library.reference_wrapper"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/async.html"

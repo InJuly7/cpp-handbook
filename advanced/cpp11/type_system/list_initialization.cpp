@@ -17,7 +17,8 @@
     " 收窄转换的编译边界"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.07_classes.struct",
+    "basic.02_operators.conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/list_initialization.html"

@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.noexcept",
-    "basic.12_organization.namespaces"
+    "basic.12_organization.namespaces",
+    "advanced.library.adl_readonly_begin"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/algorithm/swap.html"

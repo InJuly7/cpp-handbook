@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.perfect_forwarding",
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/vector/emplace_back.html"

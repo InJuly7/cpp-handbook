@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.shared_ptr",
-    "advanced.library.weak_lock"
+    "advanced.library.weak_lock",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"

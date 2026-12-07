@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"

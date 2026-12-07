@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.decltype",
-    "advanced.object_model.value_categories"
+    "advanced.object_model.value_categories",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"

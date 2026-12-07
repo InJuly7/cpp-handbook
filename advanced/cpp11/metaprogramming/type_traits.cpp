@@ -16,8 +16,12 @@
     " decay 将数组类型退化为指针"
   ],
   "prerequisites": [
+    "basic.10_templates.dependent_typename",
+    "advanced.constant_evaluation.static_assert",
+    "basic.04_functions.reference_parameters",
+    "basic.05_arrays.array",
     "advanced.type_system.type_aliases",
-    "basic.10_templates.dependent_typename"
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/is_same.html"

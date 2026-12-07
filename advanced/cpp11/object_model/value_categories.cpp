@@ -17,8 +17,10 @@
     "重载验证表达式类别"
   ],
   "prerequisites": [
-    "advanced.object_model.forwarding_references",
-    "advanced.type_system.decltype"
+    "advanced.type_system.decltype",
+    "advanced.object_model.move_semantics",
+    "advanced.object_model.rvalue_references",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/value_category.html"

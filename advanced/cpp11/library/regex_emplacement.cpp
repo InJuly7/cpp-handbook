@@ -18,7 +18,10 @@
   ],
   "prerequisites": [
     "advanced.type_system.list_initialization",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.type_traits",
+    "advanced.library.emplace_positions",
+    "advanced.object_model.explicit_conversion",
+    "advanced.type_system.nullptr"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/regex/basic_regex/basic_regex.html"

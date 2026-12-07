@@ -19,7 +19,9 @@
   "prerequisites": [
     "advanced.type_system.scoped_enums",
     "advanced.library.std_tuple",
-    "advanced.constant_evaluation.constexpr_function"
+    "advanced.constant_evaluation.constexpr_function",
+    "advanced.type_system.auto_deduction",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/enum.html"

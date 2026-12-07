@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.lambdas.lambda_captures",
-    "advanced.lambdas.bind_move_storage"
+    "advanced.lambdas.bind_placeholders",
+    "advanced.library.reference_wrapper"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional/bind.html"

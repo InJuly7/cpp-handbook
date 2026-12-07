@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "basic.12_organization.namespaces",
-    "advanced.type_system.trailing_return"
+    "advanced.type_system.trailing_return",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/iterator/begin.html"

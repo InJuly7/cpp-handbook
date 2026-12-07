@@ -17,7 +17,7 @@
   ],
   "prerequisites": [
     "advanced.lambdas.lambda_captures",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/lambda.html"

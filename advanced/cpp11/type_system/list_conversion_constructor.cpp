@@ -17,7 +17,10 @@
   ],
   "prerequisites": [
     "advanced.type_system.initializer_list",
-    "advanced.object_model.move_semantics"
+    "advanced.object_model.move_semantics",
+    "advanced.type_system.initializer_constructor_priority",
+    "advanced.object_model.noexcept",
+    "basic.07_classes.explicit_conversion"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/list_initialization.html"

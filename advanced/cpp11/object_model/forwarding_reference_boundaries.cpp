@@ -18,7 +18,10 @@
   ],
   "prerequisites": [
     "advanced.object_model.forwarding_references",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.type_traits",
+    "advanced.object_model.move_semantics",
+    "advanced.object_model.perfect_forwarding",
+    "advanced.object_model.reference_collapsing"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/reference.html"

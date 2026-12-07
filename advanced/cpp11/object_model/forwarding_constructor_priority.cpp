@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.member_templates_special_members",
-    "basic.09_inheritance.base_class"
+    "basic.09_inheritance.base_class",
+    "advanced.object_model.forwarding_overload_priority",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/overload_resolution.html"

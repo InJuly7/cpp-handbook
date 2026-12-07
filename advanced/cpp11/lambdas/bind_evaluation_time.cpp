@@ -17,8 +17,9 @@
     "用确定的逻辑时钟观察差异"
   ],
   "prerequisites": [
-    "advanced.lambdas.bind_move_storage",
-    "advanced.lambdas.lambda_captures"
+    "advanced.lambdas.lambda_captures",
+    "advanced.lambdas.bind_reference_storage",
+    "advanced.library.reference_wrapper"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional/bind.html"

@@ -175,6 +175,29 @@ def validate_curriculum(demos, root=ROOT, area='basic'):
     return sections
 
 
+def cpp11_learning_order(sections, by_id):
+    # The curriculum lists topics. Visit C++11 prerequisites before each demo,
+    # including prerequisites in another topic, to form a single reading order.
+    ordered = {}
+
+    def visit(ident):
+        if ident in ordered:
+            return
+        for prerequisite in by_id[ident]['prerequisites']:
+            demo = by_id[prerequisite]
+            if demo['standard'] == 'c++11':
+                visit(prerequisite)
+            elif demo['standard'] not in ('c++98', 'c++03'):
+                raise HandbookError(f'{ident}: C++11 prerequisite {prerequisite} requires '
+                                    f'{demo["standard"]}')
+        ordered[ident] = by_id[ident]
+
+    for section in sections:
+        for ident in section['demos']:
+            visit(ident)
+    return ordered.values()
+
+
 def generated(demos, sections, advanced_sections=(), learning_status=None):
     by_id = {demo['id']: demo for demo in demos}
     learning_status = learning_status or {}
@@ -223,25 +246,40 @@ def generated(demos, sections, advanced_sections=(), learning_status=None):
             folder = standard.replace('c++', 'cpp')
             lines.append(f'| [{label}]({folder}/README.md) | '
                          + ', '.join(cell(s['title']) for s in selected) + ' |')
-            standard_lines = [f'# {label}', '', marker, '', '[高级主题](../README.md)', '',
-                              '| 文件夹 | 主题 | 学习内容 |', '| --- | --- | --- |']
+            standard_lines = [f'# {label}', '', marker, '', '[高级主题](../README.md)', '']
+            learning_order = list(cpp11_learning_order(selected, by_id)) if standard == 'c++11' else []
+            if learning_order:
+                standard_lines += ['[从第一个示例开始](#学习顺序)', '',
+                                   '## 按主题查阅', '']
+            standard_lines += ['| 文件夹 | 主题 | 学习内容 |', '| --- | --- | --- |']
             for section in selected:
                 standard_lines.append(f'| [{section["id"]}/]({section["id"]}/README.md) | '
                                       f'{cell(section["title"])} | {cell(section["summary"])} |')
                 directory = f'advanced/{folder}/{section["id"]}'
-                topic_lines = [f'# {section["title"]}', '', marker, '', section['summary'], '',
-                               f'[{label} 导览](../README.md)', '',
+                overview = (f'[{label} 学习顺序](../README.md#学习顺序)' if learning_order
+                            else f'[{label} 导览](../README.md)')
+                topic_lines = [f'# {section["title"]}', '', marker, '', section['summary'], '', overview, '',
                                '学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.', '',
                                '| Demo | 小知识点 | 先修 .cpp | 已学习 |', '| --- | --- | --- | --- |']
-                for ident in section['demos']:
-                    demo = by_id[ident]
+                if learning_order:
+                    topic_demos = [demo for demo in learning_order if demo['section'] == section['id']]
+                else:
+                    topic_demos = [by_id[ident] for ident in section['demos']]
+                for demo in topic_demos:
+                    ident = demo['id']
                     prereqs = ', '.join(demo_link(by_id[pre], directory)
                                         for pre in demo['prerequisites']) or '无'
                     points = '; '.join(cell(point) for point in demo['knowledge_points'])
                     topic_lines.append(f'| {demo_link(demo, directory)}: {cell(demo["title"])} | '
                                        f'{points} | {prereqs} | {mark(ident)} |')
                 outputs[f'{directory}/README.md'] = '\n'.join(topic_lines) + '\n'
-            outputs[f'advanced/{folder}/README.md'] = '\n'.join(standard_lines) + '\n'
+            directory = f'advanced/{folder}'
+            if learning_order:
+                standard_lines += ['', '## 学习顺序', '',
+                                   '按先修关系跨主题排列. 基础先修见各主题的先修 .cpp 列.', '']
+                for position, demo in enumerate(learning_order, start=1):
+                    standard_lines.append(f'{position}. {demo_link(demo, directory)}: {demo["title"]}')
+            outputs[f'{directory}/README.md'] = '\n'.join(standard_lines) + '\n'
         outputs['advanced/README.md'] = '\n'.join(lines) + '\n'
     return outputs
 

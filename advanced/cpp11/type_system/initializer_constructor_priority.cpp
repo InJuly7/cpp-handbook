@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.initializer_list",
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "basic.04_functions.overloading"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/list_initialization.html"

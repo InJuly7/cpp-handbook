@@ -16,7 +16,8 @@
     " 显式转换取得整数值"
   ],
   "prerequisites": [
-    "basic.01_values.enum_typedef"
+    "basic.01_values.enum_typedef",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/enum.html"

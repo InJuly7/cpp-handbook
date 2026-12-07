@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.mutex",
-    "advanced.concurrency.thread_joinable_states"
+    "advanced.type_system.range_for",
+    "advanced.concurrency.thread_start_join"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/condition_variable.html"

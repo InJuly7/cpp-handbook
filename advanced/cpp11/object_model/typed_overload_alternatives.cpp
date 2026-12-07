@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.move_semantics",
-    "basic.13_strings.string_operations"
+    "basic.13_strings.string_operations",
+    "advanced.library.string_conversions",
+    "basic.04_functions.overloading"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/overload_resolution.html"

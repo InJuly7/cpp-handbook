@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.concurrency.thread_joinable_states",
-    "advanced.object_model.move_semantics"
+    "advanced.object_model.move_semantics",
+    "advanced.object_model.noexcept",
+    "advanced.object_model.defaulted_functions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/thread.html"

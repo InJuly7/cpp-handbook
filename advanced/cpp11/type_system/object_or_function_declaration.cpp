@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.list_initialization",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.type_traits",
+    "advanced.type_system.decltype"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/initialization.html"

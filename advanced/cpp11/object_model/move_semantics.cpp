@@ -17,7 +17,9 @@
   ],
   "prerequisites": [
     "advanced.type_system.list_initialization",
-    "basic.08_lifetime.copy_constructor"
+    "basic.08_lifetime.copy_constructor",
+    "advanced.object_model.rvalue_references",
+    "basic.14_containers.vector"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/move.html"

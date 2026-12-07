@@ -16,8 +16,8 @@
     "同一个 bind 对象支持多种参数类型"
   ],
   "prerequisites": [
-    "advanced.lambdas.bind_move_storage",
-    "basic.10_templates.function_template"
+    "basic.10_templates.function_template",
+    "advanced.lambdas.bind_placeholders"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional/bind.html"

@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.library.unique_ptr",
-    "advanced.object_model.noexcept"
+    "advanced.object_model.noexcept",
+    "advanced.type_system.decltype",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"

@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.metaprogramming.enable_if",
-    "advanced.object_model.forwarding_constructor_priority"
+    "advanced.object_model.forwarding_constructor_priority",
+    "advanced.object_model.perfect_forwarding",
+    "advanced.library.string_conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/enable_if.html",

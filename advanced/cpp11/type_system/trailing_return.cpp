@@ -17,7 +17,9 @@
   ],
   "prerequisites": [
     "advanced.type_system.decltype",
-    "basic.10_templates.function_template"
+    "basic.10_templates.function_template",
+    "advanced.type_system.auto_deduction",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/function.html"

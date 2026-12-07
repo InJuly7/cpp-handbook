@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "advanced.object_model.forwarding_references"
+    "advanced.object_model.reference_collapsing",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/auto.html"

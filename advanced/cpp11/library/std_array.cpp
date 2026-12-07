@@ -17,7 +17,8 @@
     " 与原生数组的类型区别"
   ],
   "prerequisites": [
-    "basic.05_arrays.array"
+    "basic.05_arrays.array",
+    "advanced.type_system.list_initialization"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/array.html"

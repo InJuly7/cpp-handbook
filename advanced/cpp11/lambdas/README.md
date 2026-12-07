@@ -4,7 +4,7 @@
 
 用闭包表达局部计算, 理解捕获状态与参数类型推导.
 
-[C++11 导览](../README.md)
+[C++11 学习顺序](../README.md#学习顺序)
 
 学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
@@ -15,9 +15,10 @@
 | [escaping_value_capture.cpp](escaping_value_capture.cpp): 让捕获值与闭包一起存活 | 按值捕获保存工厂中的局部数据; 返回闭包后仍可使用快照; 同步算法中的引用捕获依赖当前作用域 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |
 | [this_capture_lifetime.cpp](this_capture_lifetime.cpp): 捕获 this 与保存成员快照 | this 捕获保存对象指针而非成员副本; 复制局部成员值让闭包独立于原对象; 原对象存活时才调用依赖 this 的闭包 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |
 | [static_storage_access.cpp](static_storage_access.cpp): 闭包访问静态存储期对象 | 静态存储期对象通过名称访问; 空捕获列表也可读取静态对象; 局部值快照与静态对象变化独立 | [lambda_captures.cpp](lambda_captures.cpp), [static_local.cpp](../../../basic/12_organization/static_local.cpp) | [ ] |
-| [closure_types.cpp](closure_types.cpp): 闭包类型身份与副本状态 | 同一 Lambda 的副本具有相同闭包类型; 不同 Lambda 表达式具有不同类型; mutable 更新各自的值捕获副本 | [lambda_captures.cpp](lambda_captures.cpp), [type_traits.cpp](../metaprogramming/type_traits.cpp) | [ ] |
-| [move_owned_functor.cpp](move_owned_functor.cpp): 手写拥有独占资源的函数对象 | 构造函数将资源移动到函数对象成员; operator() 提供调用接口; 隐式移动转移函数对象的成员资源 | [unique_ptr.cpp](../library/unique_ptr.cpp), [functor_transform.cpp](../../../basic/15_algorithms/functor_transform.cpp) | [ ] |
-| [bind_move_storage.cpp](bind_move_storage.cpp): bind 保存移动资源并传入 Lambda | bind 移动保存右值实参; 调用时将保存对象作为左值传给 Lambda; const 引用参数读取资源; 可变引用参数更新 bind 内部状态 | [unique_ptr.cpp](../library/unique_ptr.cpp), [lambda_captures.cpp](lambda_captures.cpp) | [ ] |
-| [bind_evaluation_time.cpp](bind_evaluation_time.cpp): bind 实参保存与延迟求值 | bind 创建时先求值普通实参; Lambda 函数体在调用时求值; 嵌套 bind 在调用外层对象时求值; 用确定的逻辑时钟观察差异 | [bind_move_storage.cpp](bind_move_storage.cpp), [lambda_captures.cpp](lambda_captures.cpp) | [ ] |
-| [bind_reference_storage.cpp](bind_reference_storage.cpp): bind 的副本与显式引用保存 | 普通 bind 实参按衰退后的类型保存; std::ref 请求引用语义; Lambda 的值捕获和引用捕获明确表达依赖; 存储方式独立于目标函数形参的 const 引用 | [lambda_captures.cpp](lambda_captures.cpp), [bind_move_storage.cpp](bind_move_storage.cpp) | [ ] |
-| [bind_generic_callable.cpp](bind_generic_callable.cpp): bind 保存具有模板调用运算符的对象 | 函数对象可提供模板 operator(); bind 占位符将调用实参转发给函数对象; 同一个 bind 对象支持多种参数类型 | [bind_move_storage.cpp](bind_move_storage.cpp), [function_template.cpp](../../../basic/10_templates/function_template.cpp) | [ ] |
+| [closure_types.cpp](closure_types.cpp): 闭包类型身份与副本状态 | 同一 Lambda 的副本具有相同闭包类型; 不同 Lambda 表达式具有不同类型; mutable 更新各自的值捕获副本 | [lambda_captures.cpp](lambda_captures.cpp), [is_same.cpp](../metaprogramming/is_same.cpp) | [ ] |
+| [move_owned_functor.cpp](move_owned_functor.cpp): 手写拥有独占资源的函数对象 | 构造函数将资源移动到函数对象成员; operator() 提供调用接口; 隐式移动转移函数对象的成员资源 | [unique_ptr.cpp](../library/unique_ptr.cpp), [functor_transform.cpp](../../../basic/15_algorithms/functor_transform.cpp), [implicit_move_generation.cpp](../object_model/implicit_move_generation.cpp) | [ ] |
+| [bind_placeholders.cpp](bind_placeholders.cpp): bind 固定参数与占位符 | 绑定对象保存普通实参的值; 占位符按调用位置选择实参; 调换占位符可改变实参顺序 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [function_pointer.cpp](../../../basic/04_functions/function_pointer.cpp), [functor_transform.cpp](../../../basic/15_algorithms/functor_transform.cpp) | [ ] |
+| [bind_move_storage.cpp](bind_move_storage.cpp): bind 保存移动资源并传入 Lambda | bind 移动保存右值实参; 调用时将保存对象作为左值传给 Lambda; const 引用参数读取资源; 可变引用参数更新 bind 内部状态 | [unique_ptr.cpp](../library/unique_ptr.cpp), [lambda_captures.cpp](lambda_captures.cpp), [bind_placeholders.cpp](bind_placeholders.cpp) | [ ] |
+| [bind_reference_storage.cpp](bind_reference_storage.cpp): bind 的副本与显式引用保存 | 普通 bind 实参按衰退后的类型保存; std::ref 请求引用语义; Lambda 的值捕获和引用捕获明确表达依赖; 存储方式独立于目标函数形参的 const 引用 | [lambda_captures.cpp](lambda_captures.cpp), [bind_placeholders.cpp](bind_placeholders.cpp), [reference_wrapper.cpp](../library/reference_wrapper.cpp) | [ ] |
+| [bind_evaluation_time.cpp](bind_evaluation_time.cpp): bind 实参保存与延迟求值 | bind 创建时先求值普通实参; Lambda 函数体在调用时求值; 嵌套 bind 在调用外层对象时求值; 用确定的逻辑时钟观察差异 | [lambda_captures.cpp](lambda_captures.cpp), [bind_reference_storage.cpp](bind_reference_storage.cpp), [reference_wrapper.cpp](../library/reference_wrapper.cpp) | [ ] |
+| [bind_generic_callable.cpp](bind_generic_callable.cpp): bind 保存具有模板调用运算符的对象 | 函数对象可提供模板 operator(); bind 占位符将调用实参转发给函数对象; 同一个 bind 对象支持多种参数类型 | [function_template.cpp](../../../basic/10_templates/function_template.cpp), [bind_placeholders.cpp](bind_placeholders.cpp) | [ ] |

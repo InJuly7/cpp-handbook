@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.unique_ptr",
-    "basic.08_lifetime.destructor"
+    "basic.08_lifetime.destructor",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"

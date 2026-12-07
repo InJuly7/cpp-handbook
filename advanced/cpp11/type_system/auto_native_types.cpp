@@ -18,7 +18,10 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "advanced.library.unordered_containers"
+    "advanced.library.unordered_containers",
+    "advanced.type_system.range_for",
+    "advanced.library.std_function",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/auto.html"

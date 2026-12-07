@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 143 / 330, 未学习 187.
+已学习 144 / 336, 未学习 192.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,13 +269,13 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 188, 1/188)</summary>
+  <summary>advanced/ (demo 194, 2/194)</summary>
 
   - <details>
-    <summary>cpp11/ (demo 144, 0/144)</summary>
+    <summary>cpp11/ (demo 150, 1/150)</summary>
 
     - <details>
-      <summary>concurrency/ (demo 15, 0/15)</summary>
+      <summary>concurrency/ (demo 17, 0/17)</summary>
 
       - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ⬜
       - [atomic_publication.cpp](advanced/cpp11/concurrency/atomic_publication.cpp) ⬜
@@ -290,13 +290,15 @@
       - [joining_thread.cpp](advanced/cpp11/concurrency/joining_thread.cpp) ⬜
       - [one_shot_signal.cpp](advanced/cpp11/concurrency/one_shot_signal.cpp) ⬜
       - [packaged_task_thread.cpp](advanced/cpp11/concurrency/packaged_task_thread.cpp) ⬜
+      - [promise_future.cpp](advanced/cpp11/concurrency/promise_future.cpp) ⬜
       - [shared_future_results.cpp](advanced/cpp11/concurrency/shared_future_results.cpp) ⬜
       - [thread_joinable_states.cpp](advanced/cpp11/concurrency/thread_joinable_states.cpp) ⬜
+      - [thread_start_join.cpp](advanced/cpp11/concurrency/thread_start_join.cpp) ⬜
 
       </details>
 
     - <details>
-      <summary>constant_evaluation/ (demo 9, 0/9)</summary>
+      <summary>constant_evaluation/ (demo 9, 1/9)</summary>
 
       - [const_and_constexpr.cpp](advanced/cpp11/constant_evaluation/const_and_constexpr.cpp) ⬜
       - [constexpr_array_extent.cpp](advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp) ⬜
@@ -305,17 +307,18 @@
       - [constexpr_function.cpp](advanced/cpp11/constant_evaluation/constexpr_function.cpp) ⬜
       - [constexpr_pointers.cpp](advanced/cpp11/constant_evaluation/constexpr_pointers.cpp) ⬜
       - [constexpr_recursion.cpp](advanced/cpp11/constant_evaluation/constexpr_recursion.cpp) ⬜
-      - [static_assert.cpp](advanced/cpp11/constant_evaluation/static_assert.cpp) ⬜
+      - [static_assert.cpp](advanced/cpp11/constant_evaluation/static_assert.cpp) ✅ 12-07 18:00
       - [user_literals.cpp](advanced/cpp11/constant_evaluation/user_literals.cpp) ⬜
 
       </details>
 
     - <details>
-      <summary>lambdas/ (demo 11, 0/11)</summary>
+      <summary>lambdas/ (demo 12, 0/12)</summary>
 
       - [bind_evaluation_time.cpp](advanced/cpp11/lambdas/bind_evaluation_time.cpp) ⬜
       - [bind_generic_callable.cpp](advanced/cpp11/lambdas/bind_generic_callable.cpp) ⬜
       - [bind_move_storage.cpp](advanced/cpp11/lambdas/bind_move_storage.cpp) ⬜
+      - [bind_placeholders.cpp](advanced/cpp11/lambdas/bind_placeholders.cpp) ⬜
       - [bind_reference_storage.cpp](advanced/cpp11/lambdas/bind_reference_storage.cpp) ⬜
       - [closure_types.cpp](advanced/cpp11/lambdas/closure_types.cpp) ⬜
       - [escaping_value_capture.cpp](advanced/cpp11/lambdas/escaping_value_capture.cpp) ⬜
@@ -328,7 +331,7 @@
       </details>
 
     - <details>
-      <summary>library/ (demo 33, 0/33)</summary>
+      <summary>library/ (demo 34, 0/34)</summary>
 
       - [adl_readonly_begin.cpp](advanced/cpp11/library/adl_readonly_begin.cpp) ⬜
       - [array_element_moves.cpp](advanced/cpp11/library/array_element_moves.cpp) ⬜
@@ -344,6 +347,7 @@
       - [integer_types.cpp](advanced/cpp11/library/integer_types.cpp) ⬜
       - [mutex.cpp](advanced/cpp11/library/mutex.cpp) ⬜
       - [random_engine.cpp](advanced/cpp11/library/random_engine.cpp) ⬜
+      - [reference_wrapper.cpp](advanced/cpp11/library/reference_wrapper.cpp) ⬜
       - [regex_emplacement.cpp](advanced/cpp11/library/regex_emplacement.cpp) ⬜
       - [shared_custom_deleters.cpp](advanced/cpp11/library/shared_custom_deleters.cpp) ⬜
       - [shared_factory_allocation.cpp](advanced/cpp11/library/shared_factory_allocation.cpp) ⬜
@@ -367,7 +371,7 @@
       </details>
 
     - <details>
-      <summary>metaprogramming/ (demo 12, 0/12)</summary>
+      <summary>metaprogramming/ (demo 13, 0/13)</summary>
 
       - [conditional_type.cpp](advanced/cpp11/metaprogramming/conditional_type.cpp) ⬜
       - [declval.cpp](advanced/cpp11/metaprogramming/declval.cpp) ⬜
@@ -377,6 +381,7 @@
       - [expression_sfinae.cpp](advanced/cpp11/metaprogramming/expression_sfinae.cpp) ⬜
       - [integral_constant.cpp](advanced/cpp11/metaprogramming/integral_constant.cpp) ⬜
       - [integral_tag_dispatch.cpp](advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp) ⬜
+      - [is_same.cpp](advanced/cpp11/metaprogramming/is_same.cpp) ⬜
       - [pack_expansion.cpp](advanced/cpp11/metaprogramming/pack_expansion.cpp) ⬜
       - [polymorphic_traits.cpp](advanced/cpp11/metaprogramming/polymorphic_traits.cpp) ⬜
       - [type_traits.cpp](advanced/cpp11/metaprogramming/type_traits.cpp) ⬜
@@ -385,7 +390,7 @@
       </details>
 
     - <details>
-      <summary>object_model/ (demo 39, 0/39)</summary>
+      <summary>object_model/ (demo 40, 0/40)</summary>
 
       - [assignment_parameter_strategies.cpp](advanced/cpp11/object_model/assignment_parameter_strategies.cpp) ⬜
       - [bit_field_forwarding.cpp](advanced/cpp11/object_model/bit_field_forwarding.cpp) ⬜
@@ -420,6 +425,7 @@
       - [reference_collapsing.cpp](advanced/cpp11/object_model/reference_collapsing.cpp) ⬜
       - [return_move_eligibility.cpp](advanced/cpp11/object_model/return_move_eligibility.cpp) ⬜
       - [rule_of_five.cpp](advanced/cpp11/object_model/rule_of_five.cpp) ⬜
+      - [rvalue_references.cpp](advanced/cpp11/object_model/rvalue_references.cpp) ⬜
       - [shared_incomplete_type.cpp](advanced/cpp11/object_model/shared_incomplete_type.cpp) ⬜
       - [thread_local.cpp](advanced/cpp11/object_model/thread_local.cpp) ⬜
       - [typed_overload_alternatives.cpp](advanced/cpp11/object_model/typed_overload_alternatives.cpp) ⬜

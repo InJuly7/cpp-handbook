@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.concurrency.future_results",
-    "advanced.object_model.thread_local"
+    "advanced.object_model.thread_local",
+    "advanced.library.duration"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/async.html"

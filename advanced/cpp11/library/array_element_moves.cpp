@@ -19,7 +19,8 @@
   "prerequisites": [
     "advanced.library.std_array",
     "advanced.library.unique_ptr",
-    "advanced.object_model.move_semantics"
+    "advanced.object_model.move_semantics",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/array.html"

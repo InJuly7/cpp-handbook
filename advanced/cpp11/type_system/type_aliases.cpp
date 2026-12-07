@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "basic.01_values.enum_typedef",
-    "basic.10_templates.class_template"
+    "basic.10_templates.class_template",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/type_alias.html"
