@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.concurrency.future_results",
-    "advanced.concurrency.thread_joinable_states"
+    "advanced.concurrency.thread_joinable_states",
+    "advanced.concurrency.joining_thread"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/packaged_task.html"

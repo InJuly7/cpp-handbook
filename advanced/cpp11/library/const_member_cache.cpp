@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.mutex",
-    "basic.18_language_topics.mutable"
+    "basic.18_language_topics.mutable",
+    "advanced.concurrency.thread_joinable_states"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/mutex.html"

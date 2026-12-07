@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "basic.01_values.constants",
-    "basic.04_functions.value_parameters"
+    "basic.04_functions.value_parameters",
+    "advanced.constant_evaluation.static_assert"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/constexpr.html"

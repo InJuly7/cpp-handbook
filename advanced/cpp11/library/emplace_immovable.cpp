@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.deleted_functions",
-    "advanced.library.std_tuple"
+    "advanced.library.std_tuple",
+    "advanced.library.emplace_positions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/map/emplace.html"

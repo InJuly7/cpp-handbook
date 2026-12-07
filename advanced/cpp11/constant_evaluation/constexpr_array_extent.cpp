@@ -17,7 +17,9 @@
   ],
   "prerequisites": [
     "basic.10_templates.non_type_parameter",
-    "advanced.library.std_array"
+    "advanced.library.std_array",
+    "advanced.constant_evaluation.constexpr_function",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"

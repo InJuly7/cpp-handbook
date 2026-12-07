@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.constant_evaluation.constexpr_class",
-    "advanced.constant_evaluation.const_and_constexpr"
+    "advanced.constant_evaluation.const_and_constexpr",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/constexpr.html"

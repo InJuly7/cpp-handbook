@@ -16,7 +16,8 @@
     " 显式 static_cast 转换"
   ],
   "prerequisites": [
-    "basic.07_classes.explicit_conversion"
+    "basic.07_classes.explicit_conversion",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/explicit.html"

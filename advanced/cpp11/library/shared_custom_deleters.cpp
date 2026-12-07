@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.library.shared_ptr",
-    "advanced.lambdas.lambda_captures"
+    "advanced.lambdas.lambda_captures",
+    "advanced.object_model.noexcept",
+    "advanced.type_system.nullptr"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"

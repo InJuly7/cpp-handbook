@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.move_semantics",
-    "basic.14_containers.vector"
+    "basic.14_containers.vector",
+    "basic.04_functions.value_parameters"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/function.html"

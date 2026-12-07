@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.perfect_forwarding",
-    "basic.02_operators.conversions"
+    "basic.02_operators.conversions",
+    "advanced.type_system.auto_deduction",
+    "advanced.type_system.list_initialization"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/bit_field.html"

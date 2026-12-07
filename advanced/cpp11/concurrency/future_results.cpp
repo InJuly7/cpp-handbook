@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.lambdas.lambda_captures",
-    "basic.11_exceptions.throw_catch"
+    "basic.11_exceptions.throw_catch",
+    "advanced.lambdas.lambda_results"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/async.html"

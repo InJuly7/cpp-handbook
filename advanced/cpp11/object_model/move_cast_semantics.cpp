@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.value_categories",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.type_traits",
+    "advanced.type_system.auto_deduction",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/move.html"

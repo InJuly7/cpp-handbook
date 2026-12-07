@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "basic.10_templates.function_template",
-    "basic.04_functions.reference_parameters"
+    "basic.04_functions.reference_parameters",
+    "advanced.type_system.type_aliases"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/reference.html"

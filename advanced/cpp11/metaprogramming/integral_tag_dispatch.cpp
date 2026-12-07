@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.metaprogramming.integral_constant",
-    "advanced.object_model.perfect_forwarding"
+    "advanced.object_model.perfect_forwarding",
+    "advanced.library.string_conversions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/is_integral.html"

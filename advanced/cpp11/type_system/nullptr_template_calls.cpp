@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.type_system.nullptr",
-    "advanced.library.mutex"
+    "advanced.library.mutex",
+    "advanced.library.shared_ptr",
+    "advanced.type_system.trailing_return"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/nullptr.html"

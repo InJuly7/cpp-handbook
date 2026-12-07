@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.defaulted_functions",
-    "advanced.library.unique_ptr"
+    "advanced.library.unique_ptr",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/move_constructor.html"

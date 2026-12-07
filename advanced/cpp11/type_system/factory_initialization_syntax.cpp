@@ -17,7 +17,11 @@
   ],
   "prerequisites": [
     "advanced.metaprogramming.variadic_templates",
-    "advanced.object_model.perfect_forwarding"
+    "advanced.object_model.perfect_forwarding",
+    "advanced.type_system.auto_deduction",
+    "advanced.metaprogramming.pack_expansion",
+    "advanced.type_system.list_initialization",
+    "basic.14_containers.vector"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/list_initialization.html"

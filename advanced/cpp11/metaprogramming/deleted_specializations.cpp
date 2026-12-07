@@ -17,7 +17,11 @@
   ],
   "prerequisites": [
     "advanced.object_model.deleted_functions",
-    "basic.10_templates.specialization"
+    "basic.10_templates.specialization",
+    "advanced.metaprogramming.declval",
+    "advanced.metaprogramming.integral_constant",
+    "advanced.type_system.nullptr",
+    "advanced.type_system.trailing_return"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/template_specialization.html"

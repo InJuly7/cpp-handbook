@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.constant_evaluation.constexpr_function",
-    "basic.06_pointers.pointer_const"
+    "basic.06_pointers.pointer_const",
+    "advanced.type_system.decltype"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/constant_expression.html"

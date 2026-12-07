@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.type_traits",
+    "advanced.concurrency.atomic_read_modify_write"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/atomic/atomic.html"

@@ -16,7 +16,8 @@
     " 使用另一类型的对齐要求"
   ],
   "prerequisites": [
-    "basic.07_classes.struct"
+    "basic.07_classes.struct",
+    "advanced.constant_evaluation.static_assert"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/alignas.html"

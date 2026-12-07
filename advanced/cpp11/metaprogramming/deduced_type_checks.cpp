@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.metaprogramming.type_traits",
-    "advanced.type_system.decltype"
+    "advanced.type_system.decltype",
+    "basic.10_templates.function_template"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"

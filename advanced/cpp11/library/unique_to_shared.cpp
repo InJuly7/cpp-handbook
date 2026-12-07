@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.unique_custom_deleters",
-    "advanced.library.shared_ptr"
+    "advanced.library.shared_ptr",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"

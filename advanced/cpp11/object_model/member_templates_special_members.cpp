@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "basic.10_templates.function_template",
-    "advanced.object_model.defaulted_functions"
+    "advanced.object_model.defaulted_functions",
+    "advanced.object_model.move_semantics",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/copy_constructor.html"

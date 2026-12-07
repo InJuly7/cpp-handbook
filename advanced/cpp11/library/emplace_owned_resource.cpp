@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.shared_custom_deleters",
-    "basic.19_library_topics.allocator"
+    "basic.19_library_topics.allocator",
+    "advanced.type_system.type_aliases"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/list/emplace_back.html",

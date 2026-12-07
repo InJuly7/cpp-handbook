@@ -17,7 +17,8 @@
     "volatile 无法替代此同步协议"
   ],
   "prerequisites": [
-    "advanced.concurrency.atomic_read_modify_write"
+    "advanced.concurrency.atomic_read_modify_write",
+    "basic.18_language_topics.volatile_access"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/atomic/memory_order.html"

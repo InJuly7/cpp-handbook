@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.decltype",
-    "basic.07_classes.constructor"
+    "basic.07_classes.constructor",
+    "advanced.type_system.type_aliases"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/declval.html"

@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.shared_ptr",
-    "basic.09_inheritance.base_class"
+    "basic.09_inheritance.base_class",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"

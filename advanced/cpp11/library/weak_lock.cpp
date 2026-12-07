@@ -17,7 +17,8 @@
     "从过期弱引用构造 shared_ptr 抛出异常"
   ],
   "prerequisites": [
-    "advanced.library.shared_ptr"
+    "advanced.library.shared_ptr",
+    "advanced.type_system.auto_deduction"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"

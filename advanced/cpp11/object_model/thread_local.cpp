@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.lambdas.lambda_captures",
-    "basic.12_organization.static_local"
+    "basic.12_organization.static_local",
+    "advanced.concurrency.thread_joinable_states"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/storage_duration.html"

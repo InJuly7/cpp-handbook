@@ -17,7 +17,10 @@
   ],
   "prerequisites": [
     "basic.01_values.constants",
-    "basic.04_functions.reference_parameters"
+    "basic.04_functions.reference_parameters",
+    "advanced.type_system.decltype",
+    "advanced.constant_evaluation.static_assert",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/auto.html"

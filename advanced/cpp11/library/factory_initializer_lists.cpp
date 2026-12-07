@@ -17,7 +17,9 @@
   ],
   "prerequisites": [
     "advanced.library.shared_ptr",
-    "advanced.type_system.auto_brace_deduction"
+    "advanced.type_system.auto_brace_deduction",
+    "basic.19_library_topics.allocator",
+    "advanced.type_system.factory_initialization_syntax"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"

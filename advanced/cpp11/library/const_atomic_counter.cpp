@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.thread_local",
-    "basic.18_language_topics.mutable"
+    "basic.18_language_topics.mutable",
+    "advanced.concurrency.atomic_read_modify_write",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"

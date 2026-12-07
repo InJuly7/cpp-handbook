@@ -16,7 +16,9 @@
     " 左值表达式产生引用类型"
   ],
   "prerequisites": [
-    "basic.04_functions.reference_parameters"
+    "basic.04_functions.reference_parameters",
+    "advanced.constant_evaluation.static_assert",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"

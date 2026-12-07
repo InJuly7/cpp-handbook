@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.override_final",
-    "advanced.object_model.value_categories"
+    "advanced.object_model.value_categories",
+    "advanced.object_model.ref_qualified_access"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/override.html"

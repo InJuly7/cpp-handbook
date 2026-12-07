@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.forwarding_references",
-    "advanced.type_system.type_aliases"
+    "advanced.type_system.type_aliases",
+    "advanced.type_system.auto_deduction",
+    "advanced.object_model.noexcept"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/reference.html"

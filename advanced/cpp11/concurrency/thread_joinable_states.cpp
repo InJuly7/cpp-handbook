@@ -17,7 +17,8 @@
     "detach 后通过独立信号等待线程退出"
   ],
   "prerequisites": [
-    "advanced.concurrency.future_results"
+    "advanced.concurrency.future_results",
+    "advanced.object_model.move_semantics"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/thread.html",

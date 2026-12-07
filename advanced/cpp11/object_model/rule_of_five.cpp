@@ -20,7 +20,9 @@
   "prerequisites": [
     "basic.08_lifetime.rule_of_three",
     "advanced.library.unique_ptr",
-    "advanced.object_model.defaulted_functions"
+    "advanced.object_model.defaulted_functions",
+    "advanced.object_model.noexcept",
+    "advanced.type_system.nullptr"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/rule_of_three.html"

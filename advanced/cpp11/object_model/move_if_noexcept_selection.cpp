@@ -18,7 +18,9 @@
   ],
   "prerequisites": [
     "advanced.object_model.noexcept",
-    "advanced.object_model.move_semantics"
+    "advanced.object_model.move_semantics",
+    "advanced.type_system.decltype",
+    "advanced.object_model.deleted_functions"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/move_if_noexcept.html"

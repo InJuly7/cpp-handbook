@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.library.unique_ptr",
-    "basic.15_algorithms.functor_transform"
+    "basic.15_algorithms.functor_transform",
+    "advanced.object_model.implicit_move_generation"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional.html"

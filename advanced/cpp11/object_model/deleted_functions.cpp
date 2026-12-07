@@ -16,7 +16,8 @@
     " 类型萃取检查可构造性"
   ],
   "prerequisites": [
-    "advanced.object_model.defaulted_functions"
+    "advanced.object_model.defaulted_functions",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/function.html"

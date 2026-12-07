@@ -4,18 +4,18 @@
 
 区分编译期求值和运行期调用, 练习字面量与常量表达式.
 
-[C++11 导览](../README.md)
+[C++11 学习顺序](../README.md#学习顺序)
 
 学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [constexpr_function.cpp](constexpr_function.cpp): constexpr 常量与函数 | constexpr 变量;  单返回语句的 constexpr 函数;  同一函数也接收运行时值 | [constants.cpp](../../../basic/01_values/constants.cpp), [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [ ] |
-| [static_assert.cpp](static_assert.cpp): static_assert 编译期断言 | 常量表达式断言;  类型条件断言;  诊断消息 | [type_traits.cpp](../metaprogramming/type_traits.cpp), [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp) | [ ] |
+| [static_assert.cpp](static_assert.cpp): static_assert 编译期断言 | 常量表达式断言; 模板实例化时检查依赖模板实参的条件;  诊断消息 | [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp), [class_template.cpp](../../../basic/10_templates/class_template.cpp) | [ ] |
+| [constexpr_function.cpp](constexpr_function.cpp): constexpr 常量与函数 | constexpr 变量;  单返回语句的 constexpr 函数;  同一函数也接收运行时值 | [constants.cpp](../../../basic/01_values/constants.cpp), [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp), [static_assert.cpp](static_assert.cpp) | [ ] |
 | [user_literals.cpp](user_literals.cpp): 用户定义字面量 | 以下划线开头的自定义后缀;  整数字面量参数;  constexpr 单位转换 | [constexpr_function.cpp](constexpr_function.cpp) | [ ] |
-| [constexpr_pointers.cpp](constexpr_pointers.cpp): constexpr 指针与引用 | 静态存储期对象地址作为常量表达式; constexpr 指针本身为 const; 所指对象可独立限定 const; 常量表达式引用绑定已有对象 | [constexpr_function.cpp](constexpr_function.cpp), [pointer_const.cpp](../../../basic/06_pointers/pointer_const.cpp) | [ ] |
+| [constexpr_pointers.cpp](constexpr_pointers.cpp): constexpr 指针与引用 | 静态存储期对象地址作为常量表达式; constexpr 指针本身为 const; 所指对象可独立限定 const; 常量表达式引用绑定已有对象 | [constexpr_function.cpp](constexpr_function.cpp), [pointer_const.cpp](../../../basic/06_pointers/pointer_const.cpp), [decltype.cpp](../type_system/decltype.cpp) | [ ] |
 | [constexpr_class.cpp](constexpr_class.cpp): constexpr 构造与字面值类 | constexpr 构造函数初始化成员; constexpr 成员函数读取状态; 对象参与常量求值; 成员结果作为非类型模板实参 | [constexpr_function.cpp](constexpr_function.cpp), [constructor.cpp](../../../basic/07_classes/constructor.cpp), [std_array.cpp](../library/std_array.cpp) | [ ] |
 | [constexpr_recursion.cpp](constexpr_recursion.cpp): constexpr 递归计算 | 单返回表达式中的条件递归; 递归终止条件; 编译期常量结果; 运行期实参调用同一函数 | [constexpr_function.cpp](constexpr_function.cpp), [recursion.cpp](../../../basic/04_functions/recursion.cpp) | [ ] |
 | [const_and_constexpr.cpp](const_and_constexpr.cpp): const 与常量表达式 | const 对象可由普通函数初始化; constexpr 初始化要求常量表达式; constexpr 值用于静态断言 | [constants.cpp](../../../basic/01_values/constants.cpp), [constexpr_function.cpp](constexpr_function.cpp) | [ ] |
-| [constexpr_array_extent.cpp](constexpr_array_extent.cpp): 编译期提取原生数组长度 | 数组引用形参推导长度; constexpr 结果用作 array 的模板实参; noexcept 表达查询 | [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp), [std_array.cpp](../library/std_array.cpp) | [ ] |
-| [constexpr_composition.cpp](constexpr_composition.cpp): 组合 constexpr 对象与函数 | constexpr 构造函数创建字面值对象; 成员查询和非成员函数组合求值; 结果成为整数模板实参; 同一函数接受运行期对象 | [constexpr_class.cpp](constexpr_class.cpp), [const_and_constexpr.cpp](const_and_constexpr.cpp) | [ ] |
+| [constexpr_array_extent.cpp](constexpr_array_extent.cpp): 编译期提取原生数组长度 | 数组引用形参推导长度; constexpr 结果用作 array 的模板实参; noexcept 表达查询 | [non_type_parameter.cpp](../../../basic/10_templates/non_type_parameter.cpp), [std_array.cpp](../library/std_array.cpp), [constexpr_function.cpp](constexpr_function.cpp), [noexcept.cpp](../object_model/noexcept.cpp) | [ ] |
+| [constexpr_composition.cpp](constexpr_composition.cpp): 组合 constexpr 对象与函数 | constexpr 构造函数创建字面值对象; 成员查询和非成员函数组合求值; 结果成为整数模板实参; 同一函数接受运行期对象 | [constexpr_class.cpp](constexpr_class.cpp), [const_and_constexpr.cpp](const_and_constexpr.cpp), [auto_deduction.cpp](../type_system/auto_deduction.cpp) | [ ] |

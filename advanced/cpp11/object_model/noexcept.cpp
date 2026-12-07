@@ -16,7 +16,8 @@
     " 根据被调用函数传播异常说明"
   ],
   "prerequisites": [
-    "basic.04_functions.function_pointer"
+    "basic.04_functions.function_pointer",
+    "advanced.constant_evaluation.static_assert"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/noexcept_spec.html"

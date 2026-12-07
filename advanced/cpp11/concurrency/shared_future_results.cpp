@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.concurrency.future_results",
-    "advanced.library.unique_ptr"
+    "advanced.library.unique_ptr",
+    "advanced.concurrency.one_shot_signal"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/shared_future.html"

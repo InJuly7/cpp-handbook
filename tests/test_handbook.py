@@ -223,6 +223,28 @@ class HandbookTests(unittest.TestCase):
         with self.assertRaisesRegex(handbook.HandbookError, 'stale or missing'):
             handbook.index_or_check('check', self.root)
 
+    def test_cpp11_guide_places_cross_topic_prerequisites_first(self):
+        basic = dict(self.meta, path='basic/01_values/value.cpp')
+        assertion = dict(id='advanced.constants.static_assert', section='constants', path=(
+            'advanced/cpp11/constants/static_assert.cpp'), title='编译期断言',
+            standard='c++11', prerequisites=[basic['id']])
+        deduction = dict(id='advanced.types.auto_deduction', section='types', path=(
+            'advanced/cpp11/types/auto_deduction.cpp'), title='类型推导',
+            standard='c++11', prerequisites=[assertion['id']])
+        sections = [
+            dict(id='types', title='类型', summary='学习类型.', standard='c++11',
+                 demos=[deduction['id']]),
+            dict(id='constants', title='常量', summary='学习常量.', standard='c++11',
+                 demos=[assertion['id']]),
+        ]
+        for demo in (assertion, deduction):
+            demo['knowledge_points'] = ['规则']
+        guide = handbook.generated([basic, deduction, assertion], [], sections)[
+            'advanced/cpp11/README.md']
+        self.assertIn('1. [static_assert.cpp](constants/static_assert.cpp)', guide)
+        self.assertIn('2. [auto_deduction.cpp](types/auto_deduction.cpp)', guide)
+        self.assertNotIn('[value.cpp]', guide)
+
     def args(self, **kwargs):
         return argparse.Namespace(compiler='g++', section=None, id=None, sanitize=False, **kwargs)
 

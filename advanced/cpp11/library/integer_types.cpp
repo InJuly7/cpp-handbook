@@ -17,7 +17,8 @@
     "long long 的标准最低范围"
   ],
   "prerequisites": [
-    "basic.16_utilities.numeric_limits"
+    "basic.16_utilities.numeric_limits",
+    "advanced.type_system.type_aliases"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/integer.html"

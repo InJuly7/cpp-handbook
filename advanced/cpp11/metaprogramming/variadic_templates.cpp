@@ -17,7 +17,8 @@
     " 空包与多个类型实例化"
   ],
   "prerequisites": [
-    "basic.10_templates.class_template"
+    "basic.10_templates.class_template",
+    "advanced.constant_evaluation.constexpr_function"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/parameter_pack.html"

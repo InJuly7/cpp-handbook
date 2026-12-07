@@ -17,7 +17,8 @@
     "通过同步后的数据验证完成而非测量时间"
   ],
   "prerequisites": [
-    "advanced.concurrency.async_launch_policies"
+    "advanced.concurrency.async_launch_policies",
+    "advanced.concurrency.shared_future_results"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/future/~future.html"

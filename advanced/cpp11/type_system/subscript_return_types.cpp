@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.trailing_return",
-    "advanced.type_system.decltype"
+    "advanced.type_system.decltype",
+    "advanced.type_system.proxy_snapshot"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"
