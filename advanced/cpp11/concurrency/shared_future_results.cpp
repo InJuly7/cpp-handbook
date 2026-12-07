@@ -17,9 +17,10 @@
     "get 返回共享状态中结果的 const 引用"
   ],
   "prerequisites": [
-    "advanced.concurrency.future_results",
     "advanced.library.unique_ptr",
-    "advanced.concurrency.one_shot_signal"
+    "advanced.concurrency.promise_future",
+    "advanced.metaprogramming.is_same",
+    "advanced.type_system.decltype"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/shared_future.html"

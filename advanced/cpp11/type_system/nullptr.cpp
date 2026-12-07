@@ -18,7 +18,8 @@
   "prerequisites": [
     "basic.06_pointers.address_dereference",
     "basic.04_functions.overloading",
-    "advanced.type_system.decltype"
+    "advanced.type_system.decltype",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/nullptr.html"

@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.object_model.move_semantics",
-    "advanced.type_system.auto_deduction"
+    "advanced.type_system.auto_deduction",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/member_functions.html"

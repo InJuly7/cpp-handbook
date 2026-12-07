@@ -22,7 +22,8 @@
     "advanced.concurrency.async_launch_policies",
     "advanced.concurrency.atomic_read_modify_write",
     "advanced.type_system.range_for",
-    "advanced.object_model.deleted_functions"
+    "advanced.object_model.deleted_functions",
+    "advanced.concurrency.promise_future"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/promise.html"

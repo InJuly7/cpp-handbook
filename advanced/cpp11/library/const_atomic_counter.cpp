@@ -20,7 +20,8 @@
     "advanced.object_model.thread_local",
     "basic.18_language_topics.mutable",
     "advanced.concurrency.atomic_read_modify_write",
-    "advanced.object_model.noexcept"
+    "advanced.object_model.noexcept",
+    "advanced.concurrency.thread_start_join"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"

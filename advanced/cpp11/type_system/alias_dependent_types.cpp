@@ -20,7 +20,8 @@
     "advanced.type_system.type_aliases",
     "basic.10_templates.dependent_typename",
     "basic.04_functions.function_pointer",
-    "basic.14_containers.list"
+    "basic.14_containers.list",
+    "advanced.metaprogramming.type_traits"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/type_alias.html",

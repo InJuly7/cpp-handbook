@@ -16,9 +16,9 @@
     "声明未定义模板可用于诊断观察"
   ],
   "prerequisites": [
-    "advanced.metaprogramming.type_traits",
     "advanced.type_system.decltype",
-    "basic.10_templates.function_template"
+    "basic.10_templates.function_template",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"

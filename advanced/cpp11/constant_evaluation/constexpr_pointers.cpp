@@ -19,7 +19,8 @@
   "prerequisites": [
     "advanced.constant_evaluation.constexpr_function",
     "basic.06_pointers.pointer_const",
-    "advanced.type_system.decltype"
+    "advanced.type_system.decltype",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/constant_expression.html"

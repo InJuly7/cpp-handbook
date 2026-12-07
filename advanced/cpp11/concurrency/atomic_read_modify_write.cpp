@@ -17,7 +17,8 @@
     "join 后验证多线程计数结果"
   ],
   "prerequisites": [
-    "advanced.concurrency.thread_joinable_states"
+    "advanced.concurrency.atomic_value_snapshot",
+    "advanced.concurrency.thread_start_join"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/atomic/atomic.html"

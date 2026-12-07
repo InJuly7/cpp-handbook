@@ -18,7 +18,7 @@
   "prerequisites": [
     "basic.04_functions.reference_parameters",
     "advanced.constant_evaluation.static_assert",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/decltype.html"

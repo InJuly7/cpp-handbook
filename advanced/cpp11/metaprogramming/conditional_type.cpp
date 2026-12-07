@@ -17,7 +17,7 @@
   ],
   "prerequisites": [
     "advanced.type_system.type_aliases",
-    "advanced.metaprogramming.type_traits"
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/conditional.html"

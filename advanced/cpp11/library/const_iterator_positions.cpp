@@ -19,7 +19,8 @@
   "prerequisites": [
     "basic.15_algorithms.find_count",
     "basic.14_containers.vector",
-    "advanced.type_system.auto_deduction"
+    "advanced.type_system.auto_deduction",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/container/vector/insert.html"

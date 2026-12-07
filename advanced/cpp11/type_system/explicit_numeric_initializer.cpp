@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "basic.02_operators.conversions"
+    "basic.02_operators.conversions",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/auto.html"

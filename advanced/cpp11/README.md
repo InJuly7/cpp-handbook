@@ -23,59 +23,59 @@
 按先修关系跨主题排列. 基础先修见各主题的先修 .cpp 列.
 
 1. [static_assert.cpp](constant_evaluation/static_assert.cpp): static_assert 编译期断言
-2. [type_traits.cpp](metaprogramming/type_traits.cpp): 标准类型萃取
+2. [is_same.cpp](metaprogramming/is_same.cpp): is_same 判断类型相同
 3. [decltype.cpp](type_system/decltype.cpp): decltype 与表达式类型
 4. [auto_deduction.cpp](type_system/auto_deduction.cpp): auto 类型推导
 5. [trailing_return.cpp](type_system/trailing_return.cpp): 尾置返回类型
 6. [type_aliases.cpp](type_system/type_aliases.cpp): using 与别名模板
-7. [scoped_enums.cpp](type_system/scoped_enums.cpp): 枚举类与底层类型
-8. [nullptr.cpp](type_system/nullptr.cpp): nullptr 与空指针重载
-9. [alignment.cpp](type_system/alignment.cpp): alignas 与 alignof
-10. [list_initialization.cpp](type_system/list_initialization.cpp): 列表初始化
-11. [range_for.cpp](type_system/range_for.cpp): 范围 for 循环
-12. [initializer_list.cpp](type_system/initializer_list.cpp): initializer_list 列表参数
-13. [forwarding_references.cpp](object_model/forwarding_references.cpp): 转发引用与引用折叠
-14. [noexcept.cpp](object_model/noexcept.cpp): noexcept 说明与查询
-15. [reference_collapsing.cpp](object_model/reference_collapsing.cpp): 引用折叠的四种组合与应用
-16. [auto_reference_forms.cpp](type_system/auto_reference_forms.cpp): auto 引用形式与退化规则
-17. [auto_brace_deduction.cpp](type_system/auto_brace_deduction.cpp): auto 的直接列表和复制列表推导
-18. [proxy_snapshot.cpp](type_system/proxy_snapshot.cpp): 代理对象与显式值快照
-19. [subscript_return_types.cpp](type_system/subscript_return_types.cpp): 尾置返回类型保留下标结果
-20. [unordered_containers.cpp](library/unordered_containers.cpp): 无序关联容器
-21. [lambda_captures.cpp](lambdas/lambda_captures.cpp): Lambda 捕获与可变闭包
-22. [std_function.cpp](library/std_function.cpp): function 保存可调用对象
-23. [auto_native_types.cpp](type_system/auto_native_types.cpp): auto 保留容器和闭包的实际类型
-24. [explicit_numeric_initializer.cpp](type_system/explicit_numeric_initializer.cpp): 显式数值初始化控制 auto 结果
-25. [initializer_constructor_priority.cpp](type_system/initializer_constructor_priority.cpp): 列表构造函数的优先级与空列表
-26. [move_semantics.cpp](object_model/move_semantics.cpp): 移动与有效的移后对象
-27. [list_conversion_constructor.cpp](type_system/list_conversion_constructor.cpp): 列表重载与拷贝移动构造的选择
-28. [constexpr_function.cpp](constant_evaluation/constexpr_function.cpp): constexpr 常量与函数
-29. [variadic_templates.cpp](metaprogramming/variadic_templates.cpp): 可变参数模板与参数包大小
-30. [perfect_forwarding.cpp](object_model/perfect_forwarding.cpp): 完美转发保持值类别
-31. [std_array.cpp](library/std_array.cpp): array 固定大小容器
-32. [pack_expansion.cpp](metaprogramming/pack_expansion.cpp): 参数包展开
-33. [factory_initialization_syntax.cpp](type_system/factory_initialization_syntax.cpp): 工厂模板中的初始化语法
-34. [object_or_function_declaration.cpp](type_system/object_or_function_declaration.cpp): 空花括号构造与函数声明
-35. [mutex.cpp](library/mutex.cpp): 互斥量与作用域锁
-36. [unique_ptr.cpp](library/unique_ptr.cpp): unique_ptr 独占资源
-37. [shared_ptr.cpp](library/shared_ptr.cpp): shared_ptr 共享所有权
-38. [nullptr_template_calls.cpp](type_system/nullptr_template_calls.cpp): 模板调用中保留 nullptr 的指针语义
-39. [alias_dependent_types.cpp](type_system/alias_dependent_types.cpp): 别名模板与依赖类型名称
-40. [enum_forward_declarations.cpp](type_system/enum_forward_declarations.cpp): 枚举前置声明与底层类型
-41. [std_tuple.cpp](library/std_tuple.cpp): tuple 异构值与解包
-42. [enum_tuple_indices.cpp](type_system/enum_tuple_indices.cpp): 枚举值命名 tuple 索引
-43. [value_categories.cpp](object_model/value_categories.cpp): 具名右值引用的值类别
-44. [decltype_expression_categories.cpp](type_system/decltype_expression_categories.cpp): decltype 的成员名称与值类别规则
-45. [explicit_conversion.cpp](object_model/explicit_conversion.cpp): 显式类型转换函数
-46. [defaulted_functions.cpp](object_model/defaulted_functions.cpp): 显式默认特殊成员函数
-47. [deleted_functions.cpp](object_model/deleted_functions.cpp): 删除函数限制接口
-48. [override_final.cpp](object_model/override_final.cpp): override 与 final
-49. [inherited_constructors.cpp](object_model/inherited_constructors.cpp): 继承构造函数
-50. [delegating_constructors.cpp](object_model/delegating_constructors.cpp): 委托构造函数
-51. [default_member_initializers.cpp](object_model/default_member_initializers.cpp): 默认成员初始化器
-52. [lambda_results.cpp](lambdas/lambda_results.cpp): Lambda 显式返回类型与分支结果
-53. [future_results.cpp](concurrency/future_results.cpp): 通过 future 获取任务结果和异常
-54. [thread_joinable_states.cpp](concurrency/thread_joinable_states.cpp): 线程句柄的可结合状态
+7. [type_traits.cpp](metaprogramming/type_traits.cpp): 标准类型萃取
+8. [scoped_enums.cpp](type_system/scoped_enums.cpp): 枚举类与底层类型
+9. [nullptr.cpp](type_system/nullptr.cpp): nullptr 与空指针重载
+10. [alignment.cpp](type_system/alignment.cpp): alignas 与 alignof
+11. [list_initialization.cpp](type_system/list_initialization.cpp): 列表初始化
+12. [range_for.cpp](type_system/range_for.cpp): 范围 for 循环
+13. [initializer_list.cpp](type_system/initializer_list.cpp): initializer_list 列表参数
+14. [rvalue_references.cpp](object_model/rvalue_references.cpp): 右值引用绑定临时对象
+15. [move_semantics.cpp](object_model/move_semantics.cpp): 移动与有效的移后对象
+16. [value_categories.cpp](object_model/value_categories.cpp): 具名右值引用的值类别
+17. [forwarding_references.cpp](object_model/forwarding_references.cpp): 转发引用与引用折叠
+18. [noexcept.cpp](object_model/noexcept.cpp): noexcept 说明与查询
+19. [reference_collapsing.cpp](object_model/reference_collapsing.cpp): 引用折叠的四种组合与应用
+20. [auto_reference_forms.cpp](type_system/auto_reference_forms.cpp): auto 引用形式与退化规则
+21. [auto_brace_deduction.cpp](type_system/auto_brace_deduction.cpp): auto 的直接列表和复制列表推导
+22. [proxy_snapshot.cpp](type_system/proxy_snapshot.cpp): 代理对象与显式值快照
+23. [subscript_return_types.cpp](type_system/subscript_return_types.cpp): 尾置返回类型保留下标结果
+24. [unordered_containers.cpp](library/unordered_containers.cpp): 无序关联容器
+25. [lambda_captures.cpp](lambdas/lambda_captures.cpp): Lambda 捕获与可变闭包
+26. [std_function.cpp](library/std_function.cpp): function 保存可调用对象
+27. [auto_native_types.cpp](type_system/auto_native_types.cpp): auto 保留容器和闭包的实际类型
+28. [explicit_numeric_initializer.cpp](type_system/explicit_numeric_initializer.cpp): 显式数值初始化控制 auto 结果
+29. [initializer_constructor_priority.cpp](type_system/initializer_constructor_priority.cpp): 列表构造函数的优先级与空列表
+30. [list_conversion_constructor.cpp](type_system/list_conversion_constructor.cpp): 列表重载与拷贝移动构造的选择
+31. [constexpr_function.cpp](constant_evaluation/constexpr_function.cpp): constexpr 常量与函数
+32. [variadic_templates.cpp](metaprogramming/variadic_templates.cpp): 可变参数模板与参数包大小
+33. [perfect_forwarding.cpp](object_model/perfect_forwarding.cpp): 完美转发保持值类别
+34. [std_array.cpp](library/std_array.cpp): array 固定大小容器
+35. [pack_expansion.cpp](metaprogramming/pack_expansion.cpp): 参数包展开
+36. [factory_initialization_syntax.cpp](type_system/factory_initialization_syntax.cpp): 工厂模板中的初始化语法
+37. [object_or_function_declaration.cpp](type_system/object_or_function_declaration.cpp): 空花括号构造与函数声明
+38. [mutex.cpp](library/mutex.cpp): 互斥量与作用域锁
+39. [unique_ptr.cpp](library/unique_ptr.cpp): unique_ptr 独占资源
+40. [shared_ptr.cpp](library/shared_ptr.cpp): shared_ptr 共享所有权
+41. [nullptr_template_calls.cpp](type_system/nullptr_template_calls.cpp): 模板调用中保留 nullptr 的指针语义
+42. [alias_dependent_types.cpp](type_system/alias_dependent_types.cpp): 别名模板与依赖类型名称
+43. [enum_forward_declarations.cpp](type_system/enum_forward_declarations.cpp): 枚举前置声明与底层类型
+44. [std_tuple.cpp](library/std_tuple.cpp): tuple 异构值与解包
+45. [enum_tuple_indices.cpp](type_system/enum_tuple_indices.cpp): 枚举值命名 tuple 索引
+46. [decltype_expression_categories.cpp](type_system/decltype_expression_categories.cpp): decltype 的成员名称与值类别规则
+47. [explicit_conversion.cpp](object_model/explicit_conversion.cpp): 显式类型转换函数
+48. [defaulted_functions.cpp](object_model/defaulted_functions.cpp): 显式默认特殊成员函数
+49. [deleted_functions.cpp](object_model/deleted_functions.cpp): 删除函数限制接口
+50. [override_final.cpp](object_model/override_final.cpp): override 与 final
+51. [inherited_constructors.cpp](object_model/inherited_constructors.cpp): 继承构造函数
+52. [delegating_constructors.cpp](object_model/delegating_constructors.cpp): 委托构造函数
+53. [default_member_initializers.cpp](object_model/default_member_initializers.cpp): 默认成员初始化器
+54. [thread_start_join.cpp](concurrency/thread_start_join.cpp): 启动线程与 join
 55. [thread_local.cpp](object_model/thread_local.cpp): thread_local 线程独立状态
 56. [rule_of_five.cpp](object_model/rule_of_five.cpp): 资源类的五个特殊成员函数
 57. [declval.cpp](metaprogramming/declval.cpp): declval 用于未求值表达式
@@ -120,49 +120,55 @@
 96. [const_and_constexpr.cpp](constant_evaluation/const_and_constexpr.cpp): const 与常量表达式
 97. [constexpr_array_extent.cpp](constant_evaluation/constexpr_array_extent.cpp): 编译期提取原生数组长度
 98. [constexpr_composition.cpp](constant_evaluation/constexpr_composition.cpp): 组合 constexpr 对象与函数
-99. [escaping_value_capture.cpp](lambdas/escaping_value_capture.cpp): 让捕获值与闭包一起存活
-100. [this_capture_lifetime.cpp](lambdas/this_capture_lifetime.cpp): 捕获 this 与保存成员快照
-101. [static_storage_access.cpp](lambdas/static_storage_access.cpp): 闭包访问静态存储期对象
-102. [closure_types.cpp](lambdas/closure_types.cpp): 闭包类型身份与副本状态
-103. [move_owned_functor.cpp](lambdas/move_owned_functor.cpp): 手写拥有独占资源的函数对象
-104. [bind_move_storage.cpp](lambdas/bind_move_storage.cpp): bind 保存移动资源并传入 Lambda
-105. [bind_reference_storage.cpp](lambdas/bind_reference_storage.cpp): bind 的副本与显式引用保存
-106. [bind_evaluation_time.cpp](lambdas/bind_evaluation_time.cpp): bind 实参保存与延迟求值
-107. [bind_generic_callable.cpp](lambdas/bind_generic_callable.cpp): bind 保存具有模板调用运算符的对象
-108. [duration.cpp](library/duration.cpp): chrono 时长与单位转换
-109. [random_engine.cpp](library/random_engine.cpp): 随机引擎与分布
-110. [integer_types.cpp](library/integer_types.cpp): 可移植整数类型与最低位数
-111. [binary16_decode.cpp](library/binary16_decode.cpp): 二进制浮点编码的数学解码
-112. [uniform_real_distribution.cpp](library/uniform_real_distribution.cpp): 实数随机分布
-113. [const_iterator_positions.cpp](library/const_iterator_positions.cpp): 使用 const_iterator 指定插入位置
-114. [const_member_cache.cpp](library/const_member_cache.cpp): 互斥量保护 const 成员缓存
-115. [atomic_read_modify_write.cpp](concurrency/atomic_read_modify_write.cpp): 原子读改写与分步操作
-116. [const_atomic_counter.cpp](library/const_atomic_counter.cpp): 原子计数器记录 const 调用
-117. [unique_custom_deleters.cpp](library/unique_custom_deleters.cpp): 独占指针的删除器类型与异常清理
-118. [unique_to_shared.cpp](library/unique_to_shared.cpp): 从独占所有权升级为共享所有权
-119. [unique_array_ownership.cpp](library/unique_array_ownership.cpp): 独占数组的访问与统一销毁
-120. [shared_custom_deleters.cpp](library/shared_custom_deleters.cpp): 共享指针隐藏删除器类型
-121. [shared_from_this.cpp](library/shared_from_this.cpp): 从成员函数共享已有所有权
-122. [weak_lock.cpp](library/weak_lock.cpp): 弱引用锁定与过期处理
-123. [weak_cache.cpp](library/weak_cache.cpp): 弱引用缓存按需复用对象
-124. [weak_observers.cpp](library/weak_observers.cpp): 观察者列表使用非拥有引用
-125. [weak_backlinks.cpp](library/weak_backlinks.cpp): 弱反向链接打破所有权环
-126. [factory_initializer_lists.cpp](library/factory_initializer_lists.cpp): 智能指针工厂转发列表对象
-127. [shared_factory_allocation.cpp](library/shared_factory_allocation.cpp): 共享工厂与类专属分配函数
-128. [array_element_moves.cpp](library/array_element_moves.cpp): array 逐元素转移所有权
-129. [emplace_positions.cpp](library/emplace_positions.cpp): 序列容器的置入位置接口
-130. [emplace_immovable.cpp](library/emplace_immovable.cpp): 直接构造不可移动元素与键值部分
-131. [regex_emplacement.cpp](library/regex_emplacement.cpp): 置入函数调用 explicit 构造函数
-132. [emplace_owned_resource.cpp](library/emplace_owned_resource.cpp): 容器分配前先建立资源所有权
-133. [async_launch_policies.cpp](concurrency/async_launch_policies.cpp): 显式异步与延迟执行策略
-134. [future_deferred_status.cpp](concurrency/future_deferred_status.cpp): 等待逻辑显式处理延迟状态
-135. [forced_async.cpp](concurrency/forced_async.cpp): 转发参数并固定异步策略
-136. [joining_thread.cpp](concurrency/joining_thread.cpp): RAII 在线程退出路径上完成 join
-137. [one_shot_signal.cpp](concurrency/one_shot_signal.cpp): void future 传递一次性事件
-138. [shared_future_results.cpp](concurrency/shared_future_results.cpp): 多个 future 读取同一共享结果
-139. [future_scope_exit.cpp](concurrency/future_scope_exit.cpp): future 析构与共享状态的来源
-140. [packaged_task_thread.cpp](concurrency/packaged_task_thread.cpp): packaged_task 传递线程计算结果
-141. [condition_variable_predicate.cpp](concurrency/condition_variable_predicate.cpp): 持久条件配合条件变量等待
-142. [broadcast_release_guard.cpp](concurrency/broadcast_release_guard.cpp): 共享事件与异常路径释放等待者
-143. [atomic_value_snapshot.cpp](concurrency/atomic_value_snapshot.cpp): 原子对象与普通数值快照
-144. [atomic_publication.cpp](concurrency/atomic_publication.cpp): 原子标记发布普通数据
+99. [lambda_results.cpp](lambdas/lambda_results.cpp): Lambda 显式返回类型与分支结果
+100. [escaping_value_capture.cpp](lambdas/escaping_value_capture.cpp): 让捕获值与闭包一起存活
+101. [this_capture_lifetime.cpp](lambdas/this_capture_lifetime.cpp): 捕获 this 与保存成员快照
+102. [static_storage_access.cpp](lambdas/static_storage_access.cpp): 闭包访问静态存储期对象
+103. [closure_types.cpp](lambdas/closure_types.cpp): 闭包类型身份与副本状态
+104. [move_owned_functor.cpp](lambdas/move_owned_functor.cpp): 手写拥有独占资源的函数对象
+105. [bind_placeholders.cpp](lambdas/bind_placeholders.cpp): bind 固定参数与占位符
+106. [bind_move_storage.cpp](lambdas/bind_move_storage.cpp): bind 保存移动资源并传入 Lambda
+107. [reference_wrapper.cpp](library/reference_wrapper.cpp): ref 与 cref 引用包装器
+108. [bind_reference_storage.cpp](lambdas/bind_reference_storage.cpp): bind 的副本与显式引用保存
+109. [bind_evaluation_time.cpp](lambdas/bind_evaluation_time.cpp): bind 实参保存与延迟求值
+110. [bind_generic_callable.cpp](lambdas/bind_generic_callable.cpp): bind 保存具有模板调用运算符的对象
+111. [duration.cpp](library/duration.cpp): chrono 时长与单位转换
+112. [random_engine.cpp](library/random_engine.cpp): 随机引擎与分布
+113. [integer_types.cpp](library/integer_types.cpp): 可移植整数类型与最低位数
+114. [binary16_decode.cpp](library/binary16_decode.cpp): 二进制浮点编码的数学解码
+115. [uniform_real_distribution.cpp](library/uniform_real_distribution.cpp): 实数随机分布
+116. [const_iterator_positions.cpp](library/const_iterator_positions.cpp): 使用 const_iterator 指定插入位置
+117. [const_member_cache.cpp](library/const_member_cache.cpp): 互斥量保护 const 成员缓存
+118. [atomic_value_snapshot.cpp](concurrency/atomic_value_snapshot.cpp): 原子对象与普通数值快照
+119. [atomic_read_modify_write.cpp](concurrency/atomic_read_modify_write.cpp): 原子读改写与分步操作
+120. [const_atomic_counter.cpp](library/const_atomic_counter.cpp): 原子计数器记录 const 调用
+121. [unique_custom_deleters.cpp](library/unique_custom_deleters.cpp): 独占指针的删除器类型与异常清理
+122. [unique_to_shared.cpp](library/unique_to_shared.cpp): 从独占所有权升级为共享所有权
+123. [unique_array_ownership.cpp](library/unique_array_ownership.cpp): 独占数组的访问与统一销毁
+124. [shared_custom_deleters.cpp](library/shared_custom_deleters.cpp): 共享指针隐藏删除器类型
+125. [shared_from_this.cpp](library/shared_from_this.cpp): 从成员函数共享已有所有权
+126. [weak_lock.cpp](library/weak_lock.cpp): 弱引用锁定与过期处理
+127. [weak_cache.cpp](library/weak_cache.cpp): 弱引用缓存按需复用对象
+128. [weak_observers.cpp](library/weak_observers.cpp): 观察者列表使用非拥有引用
+129. [weak_backlinks.cpp](library/weak_backlinks.cpp): 弱反向链接打破所有权环
+130. [factory_initializer_lists.cpp](library/factory_initializer_lists.cpp): 智能指针工厂转发列表对象
+131. [shared_factory_allocation.cpp](library/shared_factory_allocation.cpp): 共享工厂与类专属分配函数
+132. [array_element_moves.cpp](library/array_element_moves.cpp): array 逐元素转移所有权
+133. [emplace_positions.cpp](library/emplace_positions.cpp): 序列容器的置入位置接口
+134. [emplace_immovable.cpp](library/emplace_immovable.cpp): 直接构造不可移动元素与键值部分
+135. [regex_emplacement.cpp](library/regex_emplacement.cpp): 置入函数调用 explicit 构造函数
+136. [emplace_owned_resource.cpp](library/emplace_owned_resource.cpp): 容器分配前先建立资源所有权
+137. [future_results.cpp](concurrency/future_results.cpp): 通过 future 获取任务结果和异常
+138. [async_launch_policies.cpp](concurrency/async_launch_policies.cpp): 显式异步与延迟执行策略
+139. [future_deferred_status.cpp](concurrency/future_deferred_status.cpp): 等待逻辑显式处理延迟状态
+140. [forced_async.cpp](concurrency/forced_async.cpp): 转发参数并固定异步策略
+141. [promise_future.cpp](concurrency/promise_future.cpp): promise 设置 future 的结果
+142. [thread_joinable_states.cpp](concurrency/thread_joinable_states.cpp): 线程句柄的可结合状态
+143. [joining_thread.cpp](concurrency/joining_thread.cpp): RAII 在线程退出路径上完成 join
+144. [shared_future_results.cpp](concurrency/shared_future_results.cpp): 多个 future 读取同一共享结果
+145. [future_scope_exit.cpp](concurrency/future_scope_exit.cpp): future 析构与共享状态的来源
+146. [packaged_task_thread.cpp](concurrency/packaged_task_thread.cpp): packaged_task 传递线程计算结果
+147. [one_shot_signal.cpp](concurrency/one_shot_signal.cpp): void future 传递一次性事件
+148. [condition_variable_predicate.cpp](concurrency/condition_variable_predicate.cpp): 持久条件配合条件变量等待
+149. [broadcast_release_guard.cpp](concurrency/broadcast_release_guard.cpp): 共享事件与异常路径释放等待者
+150. [atomic_publication.cpp](concurrency/atomic_publication.cpp): 原子标记发布普通数据

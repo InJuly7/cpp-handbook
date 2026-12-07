@@ -17,8 +17,12 @@
     "同一个 promise 重复设置会报错"
   ],
   "prerequisites": [
-    "advanced.concurrency.future_results",
-    "advanced.concurrency.thread_joinable_states"
+    "advanced.concurrency.thread_start_join",
+    "advanced.concurrency.promise_future",
+    "advanced.lambdas.lambda_captures",
+    "advanced.object_model.move_semantics",
+    "basic.11_exceptions.throw_catch",
+    "advanced.library.reference_wrapper"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/promise.html"

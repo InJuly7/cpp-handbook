@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.library.unique_ptr",
-    "advanced.lambdas.lambda_captures"
+    "advanced.lambdas.lambda_captures",
+    "advanced.lambdas.bind_placeholders"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/utility/functional/bind.html"

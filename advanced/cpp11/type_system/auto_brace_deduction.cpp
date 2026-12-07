@@ -18,7 +18,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.auto_deduction",
-    "advanced.type_system.initializer_list"
+    "advanced.type_system.initializer_list",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/language/auto.html",

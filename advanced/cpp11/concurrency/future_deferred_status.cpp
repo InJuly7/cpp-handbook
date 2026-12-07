@@ -17,7 +17,8 @@
     "默认策略的具体选择保持自由"
   ],
   "prerequisites": [
-    "advanced.concurrency.async_launch_policies"
+    "advanced.concurrency.async_launch_policies",
+    "advanced.library.duration"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/thread/async.html"

@@ -12,16 +12,16 @@
   ],
   "knowledge_points": [
     "类型条件的 value",
-    "is_same 检查两个类型是否完全相同",
     " remove_reference 去掉引用",
     " decay 将数组类型退化为指针"
   ],
   "prerequisites": [
-    "basic.01_values.enum_typedef",
     "basic.10_templates.dependent_typename",
     "advanced.constant_evaluation.static_assert",
     "basic.04_functions.reference_parameters",
-    "basic.05_arrays.array"
+    "basic.05_arrays.array",
+    "advanced.type_system.type_aliases",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/is_same.html"
@@ -38,9 +38,8 @@ int main() {
     static_assert(!std::is_integral<double>::value, "floating point");
     // 类型变换通过 ::type 给出结果; remove_reference 去引用, decay 还执行退化.
     // 将 std::remove_reference<int&> 的结果类型命名为 Value.
-    typedef std::remove_reference<int&>::type Value;
-    typedef std::decay<int[3]>::type Pointer;
-    // 用 std::is_same<Value, int>::value 检查 Value 和 int 是否是同一类型.
+    using Value = std::remove_reference<int&>::type;
+    using Pointer = std::decay<int[3]>::type;
     static_assert(std::is_same<Value, int>::value, "remove reference");
     static_assert(std::is_same<Pointer, int*>::value, "array decay");
 }

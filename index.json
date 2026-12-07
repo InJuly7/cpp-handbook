@@ -20,13 +20,14 @@
       ],
       "prerequisites": [
         "advanced.concurrency.future_results",
-        "advanced.object_model.thread_local"
+        "advanced.object_model.thread_local",
+        "advanced.library.duration"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/async_launch_policies.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.concurrency.atomic_publication",
@@ -46,14 +47,15 @@
         "volatile 无法替代此同步协议"
       ],
       "prerequisites": [
-        "advanced.concurrency.atomic_read_modify_write",
-        "basic.18_language_topics.volatile_access"
+        "basic.18_language_topics.volatile_access",
+        "advanced.concurrency.atomic_value_snapshot",
+        "advanced.concurrency.thread_start_join"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/atomic/memory_order.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_publication.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.concurrency.atomic_read_modify_write",
@@ -73,13 +75,14 @@
         "join 后验证多线程计数结果"
       ],
       "prerequisites": [
-        "advanced.concurrency.thread_joinable_states"
+        "advanced.concurrency.atomic_value_snapshot",
+        "advanced.concurrency.thread_start_join"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_read_modify_write.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.concurrency.atomic_value_snapshot",
@@ -100,14 +103,13 @@
       ],
       "prerequisites": [
         "advanced.type_system.auto_deduction",
-        "advanced.metaprogramming.type_traits",
-        "advanced.concurrency.atomic_read_modify_write"
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_value_snapshot.cpp",
-      "lines": 48
+      "lines": 47
     },
     {
       "id": "advanced.concurrency.broadcast_release_guard",
@@ -132,13 +134,14 @@
         "advanced.concurrency.async_launch_policies",
         "advanced.concurrency.atomic_read_modify_write",
         "advanced.type_system.range_for",
-        "advanced.object_model.deleted_functions"
+        "advanced.object_model.deleted_functions",
+        "advanced.concurrency.promise_future"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/broadcast_release_guard.cpp",
-      "lines": 90
+      "lines": 91
     },
     {
       "id": "advanced.concurrency.condition_variable_predicate",
@@ -159,8 +162,8 @@
       ],
       "prerequisites": [
         "advanced.library.mutex",
-        "advanced.concurrency.thread_joinable_states",
-        "advanced.type_system.range_for"
+        "advanced.type_system.range_for",
+        "advanced.concurrency.thread_start_join"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/condition_variable.html"
@@ -189,13 +192,14 @@
         "advanced.concurrency.async_launch_policies",
         "advanced.object_model.perfect_forwarding",
         "advanced.metaprogramming.variadic_templates",
-        "advanced.metaprogramming.pack_expansion"
+        "advanced.metaprogramming.pack_expansion",
+        "advanced.library.reference_wrapper"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/forced_async.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.concurrency.future_deferred_status",
@@ -215,13 +219,14 @@
         "默认策略的具体选择保持自由"
       ],
       "prerequisites": [
-        "advanced.concurrency.async_launch_policies"
+        "advanced.concurrency.async_launch_policies",
+        "advanced.library.duration"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_deferred_status.cpp",
-      "lines": 49
+      "lines": 50
     },
     {
       "id": "advanced.concurrency.future_results",
@@ -270,13 +275,14 @@
       ],
       "prerequisites": [
         "advanced.concurrency.async_launch_policies",
-        "advanced.concurrency.shared_future_results"
+        "advanced.concurrency.shared_future_results",
+        "advanced.concurrency.promise_future"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/future/~future.html"
       ],
       "path": "advanced/cpp11/concurrency/future_scope_exit.cpp",
-      "lines": 55
+      "lines": 56
     },
     {
       "id": "advanced.concurrency.joining_thread",
@@ -325,14 +331,18 @@
         "同一个 promise 重复设置会报错"
       ],
       "prerequisites": [
-        "advanced.concurrency.future_results",
-        "advanced.concurrency.thread_joinable_states"
+        "advanced.concurrency.thread_start_join",
+        "advanced.concurrency.promise_future",
+        "advanced.lambdas.lambda_captures",
+        "advanced.object_model.move_semantics",
+        "basic.11_exceptions.throw_catch",
+        "advanced.library.reference_wrapper"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/one_shot_signal.cpp",
-      "lines": 65
+      "lines": 69
     },
     {
       "id": "advanced.concurrency.packaged_task_thread",
@@ -353,14 +363,40 @@
       ],
       "prerequisites": [
         "advanced.concurrency.future_results",
-        "advanced.concurrency.thread_joinable_states",
-        "advanced.concurrency.joining_thread"
+        "advanced.concurrency.thread_joinable_states"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/packaged_task.html"
       ],
       "path": "advanced/cpp11/concurrency/packaged_task_thread.cpp",
-      "lines": 46
+      "lines": 45
+    },
+    {
+      "id": "advanced.concurrency.promise_future",
+      "learned": false,
+      "title": "promise 设置 future 的结果",
+      "standard": "c++11",
+      "section": "concurrency",
+      "kind": "library",
+      "tags": [
+        "concurrency",
+        "promise"
+      ],
+      "knowledge_points": [
+        "get_future 取得接收端",
+        "set_value 使共享状态就绪",
+        "future 的 get 取走结果并释放关联"
+      ],
+      "prerequisites": [
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/thread/promise/get_future.html",
+        "https://en.cppreference.com/w/cpp/thread/promise/set_value.html",
+        "https://en.cppreference.com/w/cpp/thread/future/get.html"
+      ],
+      "path": "advanced/cpp11/concurrency/promise_future.cpp",
+      "lines": 42
     },
     {
       "id": "advanced.concurrency.shared_future_results",
@@ -380,15 +416,16 @@
         "get 返回共享状态中结果的 const 引用"
       ],
       "prerequisites": [
-        "advanced.concurrency.future_results",
         "advanced.library.unique_ptr",
-        "advanced.concurrency.one_shot_signal"
+        "advanced.concurrency.promise_future",
+        "advanced.metaprogramming.is_same",
+        "advanced.type_system.decltype"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/shared_future.html"
       ],
       "path": "advanced/cpp11/concurrency/shared_future_results.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.concurrency.thread_joinable_states",
@@ -408,15 +445,44 @@
         "detach 后通过独立信号等待线程退出"
       ],
       "prerequisites": [
-        "advanced.concurrency.future_results",
-        "advanced.object_model.move_semantics"
+        "advanced.object_model.move_semantics",
+        "advanced.concurrency.thread_start_join",
+        "advanced.concurrency.promise_future",
+        "advanced.lambdas.lambda_captures"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/thread.html",
         "https://en.cppreference.com/w/cpp/thread/promise/set_value_at_thread_exit.html"
       ],
       "path": "advanced/cpp11/concurrency/thread_joinable_states.cpp",
-      "lines": 57
+      "lines": 59
+    },
+    {
+      "id": "advanced.concurrency.thread_start_join",
+      "learned": false,
+      "title": "启动线程与 join",
+      "standard": "c++11",
+      "section": "concurrency",
+      "kind": "library",
+      "tags": [
+        "concurrency",
+        "thread"
+      ],
+      "knowledge_points": [
+        "thread 从函数和实参启动线程",
+        "join 等待线程完成",
+        "join 返回后可读取线程写入的结果"
+      ],
+      "prerequisites": [
+        "basic.04_functions.function_pointer",
+        "basic.06_pointers.address_dereference"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/thread/thread/thread.html",
+        "https://en.cppreference.com/w/cpp/thread/thread/join.html"
+      ],
+      "path": "advanced/cpp11/concurrency/thread_start_join.cpp",
+      "lines": 43
     },
     {
       "id": "advanced.constant_evaluation.const_and_constexpr",
@@ -575,13 +641,14 @@
       "prerequisites": [
         "advanced.constant_evaluation.constexpr_function",
         "basic.06_pointers.pointer_const",
-        "advanced.type_system.decltype"
+        "advanced.type_system.decltype",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_pointers.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.constant_evaluation.constexpr_recursion",
@@ -612,7 +679,7 @@
     },
     {
       "id": "advanced.constant_evaluation.static_assert",
-      "learned": false,
+      "learned": true,
       "title": "static_assert 编译期断言",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -679,9 +746,9 @@
         "用确定的逻辑时钟观察差异"
       ],
       "prerequisites": [
-        "advanced.lambdas.bind_move_storage",
         "advanced.lambdas.lambda_captures",
-        "advanced.lambdas.bind_reference_storage"
+        "advanced.lambdas.bind_reference_storage",
+        "advanced.library.reference_wrapper"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
@@ -706,8 +773,8 @@
         "同一个 bind 对象支持多种参数类型"
       ],
       "prerequisites": [
-        "advanced.lambdas.bind_move_storage",
-        "basic.10_templates.function_template"
+        "basic.10_templates.function_template",
+        "advanced.lambdas.bind_placeholders"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
@@ -734,13 +801,42 @@
       ],
       "prerequisites": [
         "advanced.library.unique_ptr",
-        "advanced.lambdas.lambda_captures"
+        "advanced.lambdas.lambda_captures",
+        "advanced.lambdas.bind_placeholders"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_move_storage.cpp",
-      "lines": 53
+      "lines": 54
+    },
+    {
+      "id": "advanced.lambdas.bind_placeholders",
+      "learned": false,
+      "title": "bind 固定参数与占位符",
+      "standard": "c++11",
+      "section": "lambdas",
+      "kind": "library",
+      "tags": [
+        "lambdas",
+        "bind"
+      ],
+      "knowledge_points": [
+        "绑定对象保存普通实参的值",
+        "占位符按调用位置选择实参",
+        "调换占位符可改变实参顺序"
+      ],
+      "prerequisites": [
+        "advanced.type_system.auto_deduction",
+        "basic.04_functions.function_pointer",
+        "basic.15_algorithms.functor_transform"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/functional/bind.html",
+        "https://en.cppreference.com/w/cpp/utility/functional/placeholders.html"
+      ],
+      "path": "advanced/cpp11/lambdas/bind_placeholders.cpp",
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.bind_reference_storage",
@@ -761,13 +857,14 @@
       ],
       "prerequisites": [
         "advanced.lambdas.lambda_captures",
-        "advanced.lambdas.bind_move_storage"
+        "advanced.lambdas.bind_placeholders",
+        "advanced.library.reference_wrapper"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_reference_storage.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.closure_types",
@@ -787,7 +884,7 @@
       ],
       "prerequisites": [
         "advanced.lambdas.lambda_captures",
-        "advanced.metaprogramming.type_traits"
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/lambda.html"
@@ -972,13 +1069,14 @@
       ],
       "prerequisites": [
         "basic.12_organization.namespaces",
-        "advanced.type_system.trailing_return"
+        "advanced.type_system.trailing_return",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp11/library/adl_readonly_begin.cpp",
-      "lines": 57
+      "lines": 58
     },
     {
       "id": "advanced.library.array_element_moves",
@@ -1059,13 +1157,14 @@
         "advanced.object_model.thread_local",
         "basic.18_language_topics.mutable",
         "advanced.concurrency.atomic_read_modify_write",
-        "advanced.object_model.noexcept"
+        "advanced.object_model.noexcept",
+        "advanced.concurrency.thread_start_join"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"
       ],
       "path": "advanced/cpp11/library/const_atomic_counter.cpp",
-      "lines": 63
+      "lines": 64
     },
     {
       "id": "advanced.library.const_iterator_positions",
@@ -1087,13 +1186,14 @@
       "prerequisites": [
         "basic.15_algorithms.find_count",
         "basic.14_containers.vector",
-        "advanced.type_system.auto_deduction"
+        "advanced.type_system.auto_deduction",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/container/vector/insert.html"
       ],
       "path": "advanced/cpp11/library/const_iterator_positions.cpp",
-      "lines": 48
+      "lines": 49
     },
     {
       "id": "advanced.library.const_member_cache",
@@ -1115,13 +1215,14 @@
       "prerequisites": [
         "advanced.library.mutex",
         "basic.18_language_topics.mutable",
-        "advanced.concurrency.thread_joinable_states"
+        "advanced.concurrency.thread_start_join",
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/const_member_cache.cpp",
-      "lines": 70
+      "lines": 71
     },
     {
       "id": "advanced.library.duration",
@@ -1341,6 +1442,33 @@
       "lines": 46
     },
     {
+      "id": "advanced.library.reference_wrapper",
+      "learned": false,
+      "title": "ref 与 cref 引用包装器",
+      "standard": "c++11",
+      "section": "library",
+      "kind": "library",
+      "tags": [
+        "library",
+        "reference_wrapper"
+      ],
+      "knowledge_points": [
+        "ref 创建可写引用包装器",
+        "cref 创建只读引用包装器",
+        "复制包装器后仍引用原对象"
+      ],
+      "prerequisites": [
+        "basic.04_functions.reference_parameters",
+        "basic.10_templates.class_template"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/utility/functional/ref.html",
+        "https://en.cppreference.com/w/cpp/utility/functional/reference_wrapper.html"
+      ],
+      "path": "advanced/cpp11/library/reference_wrapper.cpp",
+      "lines": 43
+    },
+    {
       "id": "advanced.library.regex_emplacement",
       "learned": false,
       "title": "置入函数调用 explicit 构造函数",
@@ -1391,13 +1519,14 @@
         "advanced.library.shared_ptr",
         "advanced.lambdas.lambda_captures",
         "advanced.object_model.noexcept",
-        "advanced.type_system.nullptr"
+        "advanced.type_system.nullptr",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/shared_custom_deleters.cpp",
-      "lines": 62
+      "lines": 63
     },
     {
       "id": "advanced.library.shared_factory_allocation",
@@ -1663,13 +1792,14 @@
       "prerequisites": [
         "advanced.library.unique_ptr",
         "advanced.object_model.noexcept",
-        "advanced.type_system.decltype"
+        "advanced.type_system.decltype",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_custom_deleters.cpp",
-      "lines": 59
+      "lines": 60
     },
     {
       "id": "advanced.library.unique_ptr",
@@ -1877,7 +2007,7 @@
       ],
       "prerequisites": [
         "advanced.type_system.type_aliases",
-        "advanced.metaprogramming.type_traits"
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/types/conditional.html"
@@ -1904,13 +2034,14 @@
       "prerequisites": [
         "advanced.type_system.decltype",
         "basic.07_classes.constructor",
-        "advanced.type_system.type_aliases"
+        "advanced.type_system.type_aliases",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/declval.html"
       ],
       "path": "advanced/cpp11/metaprogramming/declval.cpp",
-      "lines": 44
+      "lines": 45
     },
     {
       "id": "advanced.metaprogramming.deduced_type_checks",
@@ -1929,9 +2060,9 @@
         "声明未定义模板可用于诊断观察"
       ],
       "prerequisites": [
-        "advanced.metaprogramming.type_traits",
         "advanced.type_system.decltype",
-        "basic.10_templates.function_template"
+        "basic.10_templates.function_template",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/decltype.html"
@@ -2041,13 +2172,14 @@
       ],
       "prerequisites": [
         "advanced.type_system.type_aliases",
-        "basic.04_functions.overloading"
+        "basic.04_functions.overloading",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/types/integral_constant.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_constant.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.metaprogramming.integral_tag_dispatch",
@@ -2069,13 +2201,42 @@
       "prerequisites": [
         "advanced.metaprogramming.integral_constant",
         "advanced.object_model.perfect_forwarding",
-        "advanced.library.string_conversions"
+        "advanced.library.string_conversions",
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/types/is_integral.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp",
-      "lines": 65
+      "lines": 66
+    },
+    {
+      "id": "advanced.metaprogramming.is_same",
+      "learned": false,
+      "title": "is_same 判断类型相同",
+      "standard": "c++11",
+      "section": "metaprogramming",
+      "kind": "library",
+      "tags": [
+        "metaprogramming",
+        "is_same"
+      ],
+      "knowledge_points": [
+        "通过 value 读取类型比较结果",
+        "类型别名和原类型相同",
+        "const 和引用影响比较结果"
+      ],
+      "prerequisites": [
+        "advanced.constant_evaluation.static_assert",
+        "basic.01_values.enum_typedef",
+        "basic.01_values.constants",
+        "basic.04_functions.reference_parameters"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/types/is_same.html"
+      ],
+      "path": "advanced/cpp11/metaprogramming/is_same.cpp",
+      "lines": 40
     },
     {
       "id": "advanced.metaprogramming.pack_expansion",
@@ -2142,22 +2303,22 @@
       ],
       "knowledge_points": [
         "类型条件的 value",
-        "is_same 检查两个类型是否完全相同",
         " remove_reference 去掉引用",
         " decay 将数组类型退化为指针"
       ],
       "prerequisites": [
-        "basic.01_values.enum_typedef",
         "basic.10_templates.dependent_typename",
         "advanced.constant_evaluation.static_assert",
         "basic.04_functions.reference_parameters",
-        "basic.05_arrays.array"
+        "basic.05_arrays.array",
+        "advanced.type_system.type_aliases",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/types/is_same.html"
       ],
       "path": "advanced/cpp11/metaprogramming/type_traits.cpp",
-      "lines": 46
+      "lines": 45
     },
     {
       "id": "advanced.metaprogramming.variadic_templates",
@@ -2643,13 +2804,15 @@
       "prerequisites": [
         "basic.10_templates.function_template",
         "basic.04_functions.reference_parameters",
-        "advanced.type_system.type_aliases"
+        "advanced.type_system.type_aliases",
+        "advanced.object_model.value_categories",
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_references.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "advanced.object_model.forwarding_setter",
@@ -2838,13 +3001,14 @@
         "advanced.object_model.noexcept",
         "advanced.object_model.move_semantics",
         "advanced.type_system.decltype",
-        "advanced.object_model.deleted_functions"
+        "advanced.object_model.deleted_functions",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/move_if_noexcept.html"
       ],
       "path": "advanced/cpp11/object_model/move_if_noexcept_selection.cpp",
-      "lines": 65
+      "lines": 66
     },
     {
       "id": "advanced.object_model.move_semantics",
@@ -2864,13 +3028,15 @@
       ],
       "prerequisites": [
         "advanced.type_system.list_initialization",
-        "basic.08_lifetime.copy_constructor"
+        "basic.08_lifetime.copy_constructor",
+        "advanced.object_model.rvalue_references",
+        "basic.14_containers.vector"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/object_model/move_semantics.cpp",
-      "lines": 40
+      "lines": 42
     },
     {
       "id": "advanced.object_model.noexcept",
@@ -2997,13 +3163,14 @@
       ],
       "prerequisites": [
         "advanced.object_model.move_semantics",
-        "advanced.type_system.auto_deduction"
+        "advanced.type_system.auto_deduction",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "advanced/cpp11/object_model/ref_qualified_access.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.object_model.reference_collapsing",
@@ -3026,13 +3193,14 @@
         "advanced.object_model.forwarding_references",
         "advanced.type_system.type_aliases",
         "advanced.type_system.auto_deduction",
-        "advanced.object_model.noexcept"
+        "advanced.object_model.noexcept",
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/reference.html"
       ],
       "path": "advanced/cpp11/object_model/reference_collapsing.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "advanced.object_model.return_move_eligibility",
@@ -3095,6 +3263,34 @@
       "lines": 70
     },
     {
+      "id": "advanced.object_model.rvalue_references",
+      "learned": false,
+      "title": "右值引用绑定临时对象",
+      "standard": "c++11",
+      "section": "object_model",
+      "kind": "language",
+      "tags": [
+        "object_model",
+        "rvalue_reference"
+      ],
+      "knowledge_points": [
+        "T&& 声明右值引用",
+        "右值引用可绑定临时对象",
+        "直接绑定延长所绑定临时对象的生命周期"
+      ],
+      "prerequisites": [
+        "basic.04_functions.reference_parameters",
+        "basic.04_functions.const_reference",
+        "basic.13_strings.string_operations"
+      ],
+      "references": [
+        "https://en.cppreference.com/w/cpp/language/reference.html",
+        "https://en.cppreference.com/w/cpp/language/reference_initialization.html"
+      ],
+      "path": "advanced/cpp11/object_model/rvalue_references.cpp",
+      "lines": 39
+    },
+    {
       "id": "advanced.object_model.shared_incomplete_type",
       "learned": false,
       "title": "共享指针成员与不完整类型",
@@ -3140,7 +3336,7 @@
       "prerequisites": [
         "advanced.lambdas.lambda_captures",
         "basic.12_organization.static_local",
-        "advanced.concurrency.thread_joinable_states"
+        "advanced.concurrency.thread_start_join"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/storage_duration.html"
@@ -3222,15 +3418,16 @@
         "重载验证表达式类别"
       ],
       "prerequisites": [
-        "advanced.object_model.forwarding_references",
         "advanced.type_system.decltype",
-        "advanced.object_model.move_semantics"
+        "advanced.object_model.move_semantics",
+        "advanced.object_model.rvalue_references",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/value_category.html"
       ],
       "path": "advanced/cpp11/object_model/value_categories.cpp",
-      "lines": 45
+      "lines": 46
     },
     {
       "id": "advanced.object_model.value_parameter_sink",
@@ -3281,14 +3478,15 @@
         "advanced.type_system.type_aliases",
         "basic.10_templates.dependent_typename",
         "basic.04_functions.function_pointer",
-        "basic.14_containers.list"
+        "basic.14_containers.list",
+        "advanced.metaprogramming.type_traits"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/type_alias.html",
         "https://en.cppreference.com/w/cpp/types/remove_cv.html"
       ],
       "path": "advanced/cpp11/type_system/alias_dependent_types.cpp",
-      "lines": 63
+      "lines": 64
     },
     {
       "id": "advanced.type_system.alignment",
@@ -3335,14 +3533,15 @@
       ],
       "prerequisites": [
         "advanced.type_system.auto_deduction",
-        "advanced.type_system.initializer_list"
+        "advanced.type_system.initializer_list",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/auto.html",
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/type_system/auto_brace_deduction.cpp",
-      "lines": 66
+      "lines": 67
     },
     {
       "id": "advanced.type_system.auto_deduction",
@@ -3365,7 +3564,7 @@
         "basic.04_functions.reference_parameters",
         "advanced.type_system.decltype",
         "advanced.constant_evaluation.static_assert",
-        "advanced.metaprogramming.type_traits"
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/auto.html"
@@ -3394,13 +3593,14 @@
         "advanced.type_system.auto_deduction",
         "advanced.library.unordered_containers",
         "advanced.type_system.range_for",
-        "advanced.library.std_function"
+        "advanced.library.std_function",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_native_types.cpp",
-      "lines": 58
+      "lines": 59
     },
     {
       "id": "advanced.type_system.auto_reference_forms",
@@ -3421,13 +3621,14 @@
       ],
       "prerequisites": [
         "advanced.type_system.auto_deduction",
-        "advanced.object_model.reference_collapsing"
+        "advanced.object_model.reference_collapsing",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/auto_reference_forms.cpp",
-      "lines": 56
+      "lines": 57
     },
     {
       "id": "advanced.type_system.decltype",
@@ -3448,7 +3649,7 @@
       "prerequisites": [
         "basic.04_functions.reference_parameters",
         "advanced.constant_evaluation.static_assert",
-        "advanced.metaprogramming.type_traits"
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/decltype.html"
@@ -3475,13 +3676,14 @@
       ],
       "prerequisites": [
         "advanced.type_system.decltype",
-        "advanced.object_model.value_categories"
+        "advanced.object_model.value_categories",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/decltype_expression_categories.cpp",
-      "lines": 52
+      "lines": 53
     },
     {
       "id": "advanced.type_system.enum_forward_declarations",
@@ -3558,13 +3760,14 @@
       ],
       "prerequisites": [
         "advanced.type_system.auto_deduction",
-        "basic.02_operators.conversions"
+        "basic.02_operators.conversions",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp11/type_system/explicit_numeric_initializer.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.type_system.factory_initialization_syntax",
@@ -3725,13 +3928,14 @@
       "prerequisites": [
         "basic.06_pointers.address_dereference",
         "basic.04_functions.overloading",
-        "advanced.type_system.decltype"
+        "advanced.type_system.decltype",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr.cpp",
-      "lines": 43
+      "lines": 44
     },
     {
       "id": "advanced.type_system.nullptr_template_calls",
@@ -3754,13 +3958,14 @@
         "advanced.type_system.nullptr",
         "advanced.library.mutex",
         "advanced.library.shared_ptr",
-        "advanced.type_system.trailing_return"
+        "advanced.type_system.trailing_return",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/nullptr.html"
       ],
       "path": "advanced/cpp11/type_system/nullptr_template_calls.cpp",
-      "lines": 64
+      "lines": 65
     },
     {
       "id": "advanced.type_system.object_or_function_declaration",
@@ -3808,13 +4013,14 @@
       ],
       "prerequisites": [
         "advanced.type_system.auto_deduction",
-        "basic.14_containers.vector"
+        "basic.14_containers.vector",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/container/vector_bool/reference.html"
       ],
       "path": "advanced/cpp11/type_system/proxy_snapshot.cpp",
-      "lines": 54
+      "lines": 55
     },
     {
       "id": "advanced.type_system.range_for",
@@ -3887,13 +4093,14 @@
       "prerequisites": [
         "advanced.type_system.trailing_return",
         "advanced.type_system.decltype",
-        "advanced.type_system.proxy_snapshot"
+        "advanced.type_system.proxy_snapshot",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/type_system/subscript_return_types.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.type_system.trailing_return",
@@ -3914,13 +4121,14 @@
       "prerequisites": [
         "advanced.type_system.decltype",
         "basic.10_templates.function_template",
-        "advanced.type_system.auto_deduction"
+        "advanced.type_system.auto_deduction",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/type_system/trailing_return.cpp",
-      "lines": 41
+      "lines": 42
     },
     {
       "id": "advanced.type_system.type_aliases",
@@ -3941,7 +4149,7 @@
       "prerequisites": [
         "basic.01_values.enum_typedef",
         "basic.10_templates.class_template",
-        "advanced.metaprogramming.type_traits"
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/language/type_alias.html"

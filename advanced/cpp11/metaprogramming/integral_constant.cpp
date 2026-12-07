@@ -17,7 +17,8 @@
   ],
   "prerequisites": [
     "advanced.type_system.type_aliases",
-    "basic.04_functions.overloading"
+    "basic.04_functions.overloading",
+    "advanced.metaprogramming.is_same"
   ],
   "references": [
     "https://en.cppreference.com/w/cpp/types/integral_constant.html"
