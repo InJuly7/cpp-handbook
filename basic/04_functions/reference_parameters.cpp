@@ -44,4 +44,10 @@ int main() {
     int& alias = a;
     alias = 9;
     assert(a == 9);
+    assert(&alias == &a);
+
+    // 引用不能重新绑定; alias = b 修改 a 的值, 不改变 alias 与 a 的绑定.
+    alias = b;  // 把 b 的值赋给 a.
+    assert(a == 2 && alias == 2);
+    assert(&alias == &a);
 }

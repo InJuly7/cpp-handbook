@@ -12,11 +12,11 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [union.cpp](union.cpp): union 当前活动成员 | union 成员共享存储; 切换活动成员; 只读取活动成员 | [struct.cpp](../07_classes/struct.cpp) | [ ] |
-| [member_pointer.cpp](member_pointer.cpp): 成员指针 | 数据成员指针; 成员函数指针; .* 访问成员; .* 调用成员函数 | [struct.cpp](../07_classes/struct.cpp), [function_pointer.cpp](../04_functions/function_pointer.cpp) | [ ] |
-| [const_cast.cpp](const_cast.cpp): 恢复原本可变对象的可写视图 | 移除指针视图上的 const; 修改原本可变的对象; 真正 const 对象的写入边界 | [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [ ] |
-| [rtti.cpp](rtti.cpp): typeid 查询多态对象类型 | typeid 查询多态对象动态类型; type_info 比较; 基类引用保留派生类型 | [virtual_function.cpp](../09_inheritance/virtual_function.cpp) | [ ] |
-| [value_initialization.cpp](value_initialization.cpp): C++03 值初始化 | 空括号值初始化; 标量零初始化; 聚合成员的值初始化 | [struct.cpp](../07_classes/struct.cpp), [constants.cpp](../01_values/constants.cpp) | [ ] |
-| [mutable.cpp](mutable.cpp): const 对象中的 mutable 缓存 | mutable 成员; const 成员函数更新辅助状态; const 对象保留只读接口 | [const_member.cpp](../07_classes/const_member.cpp) | [ ] |
-| [typeid_qualifiers.cpp](typeid_qualifiers.cpp): typeid 的引用与限定符规则 | typeid 忽略引用和顶层 cv; 指向 const 对象的指针保留底层限定; 使用 type_info 比较类型身份 | [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [ ] |
-| [volatile_access.cpp](volatile_access.cpp): volatile 限定对象的显式访问 | 普通 int 与 volatile int 的访问语义对照; 通过 volatile 左值执行读取和写入; 复制出的普通数值具有独立状态; 数值断言不能验证访问是否被优化掉 | [constants.cpp](../01_values/constants.cpp), [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [ ] |
+| [union.cpp](union.cpp): union 当前活动成员 | union 成员共享存储; 切换活动成员; 只读取活动成员 | [struct.cpp](../07_classes/struct.cpp) | [x] |
+| [member_pointer.cpp](member_pointer.cpp): 成员指针 | 数据成员指针; 成员函数指针; .* 访问成员; .* 调用成员函数 | [struct.cpp](../07_classes/struct.cpp), [function_pointer.cpp](../04_functions/function_pointer.cpp) | [x] |
+| [const_cast.cpp](const_cast.cpp): 恢复原本可变对象的可写视图 | 移除指针视图上的 const; 修改原本可变的对象; 真正 const 对象的写入边界 | [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [x] |
+| [rtti.cpp](rtti.cpp): typeid 查询多态对象类型 | typeid 查询多态对象动态类型; type_info 比较; 基类引用保留派生类型 | [virtual_function.cpp](../09_inheritance/virtual_function.cpp) | [x] |
+| [value_initialization.cpp](value_initialization.cpp): C++03 值初始化 | 空括号值初始化; 标量零初始化; 聚合成员的值初始化 | [struct.cpp](../07_classes/struct.cpp), [constants.cpp](../01_values/constants.cpp) | [x] |
+| [mutable.cpp](mutable.cpp): const 对象中的 mutable 缓存 | mutable 成员; const 成员函数更新辅助状态; const 对象保留只读接口 | [const_member.cpp](../07_classes/const_member.cpp) | [x] |
+| [typeid_qualifiers.cpp](typeid_qualifiers.cpp): typeid 的引用与限定符规则 | typeid 忽略引用和顶层 cv; 指向 const 对象的指针保留底层限定; 使用 type_info 比较类型身份 | [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [x] |
+| [volatile_access.cpp](volatile_access.cpp): volatile 限定对象的显式访问 | 普通 int 与 volatile int 的访问语义对照; 通过 volatile 左值执行读取和写入; 复制出的普通数值具有独立状态; 数值断言不能验证访问是否被优化掉 | [constants.cpp](../01_values/constants.cpp), [pointer_const.cpp](../06_pointers/pointer_const.cpp) | [x] |

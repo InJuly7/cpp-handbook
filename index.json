@@ -5841,7 +5841,7 @@
         "引用作为对象别名"
       ],
       "path": "basic/04_functions/reference_parameters.cpp",
-      "lines": 47
+      "lines": 53
     },
     {
       "id": "basic.04_functions.reference_return",
@@ -8057,7 +8057,7 @@
     },
     {
       "id": "basic.16_utilities.bitset",
-      "learned": false,
+      "learned": true,
       "title": "bitset 固定位数的位集合",
       "standard": "c++98",
       "section": "16_utilities",
@@ -8079,11 +8079,11 @@
         "to_ulong"
       ],
       "path": "basic/16_utilities/bitset.cpp",
-      "lines": 44
+      "lines": 47
     },
     {
       "id": "basic.16_utilities.complex",
-      "learned": false,
+      "learned": true,
       "title": "complex 复数运算",
       "standard": "c++98",
       "section": "16_utilities",
@@ -8109,7 +8109,7 @@
     },
     {
       "id": "basic.16_utilities.math",
-      "learned": false,
+      "learned": true,
       "title": "cmath 与浮点误差容限",
       "standard": "c++98",
       "section": "16_utilities",
@@ -8129,10 +8129,11 @@
         "sqrt 平方根",
         "fabs 绝对值",
         "误差容限比较",
-        "floor 与 ceil"
+        "floor 与 ceil",
+        "pow 幂运算, log10 常用对数, cos 余弦"
       ],
       "path": "basic/16_utilities/math.cpp",
-      "lines": 41
+      "lines": 46
     },
     {
       "id": "basic.16_utilities.numeric_limits",
@@ -8162,7 +8163,7 @@
     },
     {
       "id": "basic.16_utilities.pair",
-      "learned": false,
+      "learned": true,
       "title": "pair 与字典序比较",
       "standard": "c++98",
       "section": "16_utilities",
@@ -8189,7 +8190,7 @@
     },
     {
       "id": "basic.16_utilities.valarray",
-      "learned": false,
+      "learned": true,
       "title": "valarray 逐元素运算",
       "standard": "c++98",
       "section": "16_utilities",
@@ -8211,11 +8212,11 @@
         "sum 求和"
       ],
       "path": "basic/16_utilities/valarray.cpp",
-      "lines": 39
+      "lines": 40
     },
     {
       "id": "basic.17_streams.formatting",
-      "learned": false,
+      "learned": true,
       "title": "流格式控制",
       "standard": "c++98",
       "section": "17_streams",
@@ -8225,23 +8226,30 @@
         "formatting"
       ],
       "prerequisites": [
-        "basic.17_streams.string_stream"
+        "basic.17_streams.string_stream",
+        "basic.09_inheritance.virtual_function"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/io/manip.html"
+        "https://en.cppreference.com/w/cpp/io/manip.html",
+        "https://en.cppreference.com/w/cpp/locale/locale/classic.html",
+        "https://en.cppreference.com/w/cpp/io/ios_base/imbue.html",
+        "https://en.cppreference.com/w/cpp/locale/numpunct/decimal_point.html",
+        "https://en.cppreference.com/w/cpp/locale/locale/locale.html"
       ],
       "knowledge_points": [
         "hex 与 dec 进制",
         "setfill 与 setw",
         "fixed 与 setprecision",
-        "classic locale 固定格式"
+        "classic locale 与 imbue 设置区域规则",
+        "自定义 numpunct 对比小数分隔符",
+        "连续写入与 str() 取得格式化结果"
       ],
       "path": "basic/17_streams/formatting.cpp",
-      "lines": 44
+      "lines": 86
     },
     {
       "id": "basic.17_streams.getline",
-      "learned": false,
+      "learned": true,
       "title": "getline 读取内存中的一行",
       "standard": "c++98",
       "section": "17_streams",
@@ -8268,7 +8276,7 @@
     },
     {
       "id": "basic.17_streams.stream_state",
-      "learned": false,
+      "learned": true,
       "title": "流失败状态与恢复",
       "standard": "c++98",
       "section": "17_streams",
@@ -8294,7 +8302,7 @@
     },
     {
       "id": "basic.17_streams.string_stream",
-      "learned": false,
+      "learned": true,
       "title": "字符串流的格式化与解析",
       "standard": "c++98",
       "section": "17_streams",
@@ -8316,11 +8324,11 @@
         ">> 提取多个值"
       ],
       "path": "basic/17_streams/string_stream.cpp",
-      "lines": 44
+      "lines": 52
     },
     {
       "id": "basic.18_language_topics.const_cast",
-      "learned": false,
+      "learned": true,
       "title": "恢复原本可变对象的可写视图",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8341,11 +8349,11 @@
         "真正 const 对象的写入边界"
       ],
       "path": "basic/18_language_topics/const_cast.cpp",
-      "lines": 38
+      "lines": 43
     },
     {
       "id": "basic.18_language_topics.member_pointer",
-      "learned": false,
+      "learned": true,
       "title": "成员指针",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8368,11 +8376,11 @@
         ".* 调用成员函数"
       ],
       "path": "basic/18_language_topics/member_pointer.cpp",
-      "lines": 47
+      "lines": 55
     },
     {
       "id": "basic.18_language_topics.mutable",
-      "learned": false,
+      "learned": true,
       "title": "const 对象中的 mutable 缓存",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8397,7 +8405,7 @@
     },
     {
       "id": "basic.18_language_topics.rtti",
-      "learned": false,
+      "learned": true,
       "title": "typeid 查询多态对象类型",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8418,11 +8426,11 @@
         "基类引用保留派生类型"
       ],
       "path": "basic/18_language_topics/rtti.cpp",
-      "lines": 42
+      "lines": 45
     },
     {
       "id": "basic.18_language_topics.typeid_qualifiers",
-      "learned": false,
+      "learned": true,
       "title": "typeid 的引用与限定符规则",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8443,11 +8451,11 @@
         "https://en.cppreference.com/w/cpp/language/typeid.html"
       ],
       "path": "basic/18_language_topics/typeid_qualifiers.cpp",
-      "lines": 40
+      "lines": 45
     },
     {
       "id": "basic.18_language_topics.union",
-      "learned": false,
+      "learned": true,
       "title": "union 当前活动成员",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8468,11 +8476,11 @@
         "只读取活动成员"
       ],
       "path": "basic/18_language_topics/union.cpp",
-      "lines": 43
+      "lines": 42
     },
     {
       "id": "basic.18_language_topics.value_initialization",
-      "learned": false,
+      "learned": true,
       "title": "C++03 值初始化",
       "standard": "c++03",
       "section": "18_language_topics",
@@ -8494,11 +8502,11 @@
         "聚合成员的值初始化"
       ],
       "path": "basic/18_language_topics/value_initialization.cpp",
-      "lines": 42
+      "lines": 45
     },
     {
       "id": "basic.18_language_topics.volatile_access",
-      "learned": false,
+      "learned": true,
       "title": "volatile 限定对象的显式访问",
       "standard": "c++98",
       "section": "18_language_topics",
@@ -8525,7 +8533,7 @@
     },
     {
       "id": "basic.19_library_topics.allocator",
-      "learned": false,
+      "learned": true,
       "title": "allocator 分离分配与构造",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8545,14 +8553,16 @@
         "allocate 分配原始存储",
         "construct 构造对象",
         "destroy 析构",
-        "deallocate 释放存储"
+        "deallocate 释放存储",
+        "逐个构造和销毁多个元素",
+        "复制构造类对象并验证析构"
       ],
       "path": "basic/19_library_topics/allocator.cpp",
-      "lines": 42
+      "lines": 77
     },
     {
       "id": "basic.19_library_topics.character_classification",
-      "learned": false,
+      "learned": true,
       "title": "字符分类与 unsigned char",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8578,7 +8588,7 @@
     },
     {
       "id": "basic.19_library_topics.function_adapters",
-      "learned": false,
+      "learned": true,
       "title": "C++98 函数适配器",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8595,16 +8605,17 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind12.html"
       ],
       "knowledge_points": [
-        "greater 比较函数对象",
-        "bind2nd 绑定第二个参数",
-        "find_if 应用谓词"
+        "greater 比较函数对象与二元谓词",
+        "bind1st 与 bind2nd 绑定参数, 得到一元谓词",
+        "用函数返回值作为绑定值",
+        "find_if 逐个调用谓词"
       ],
       "path": "basic/19_library_topics/function_adapters.cpp",
-      "lines": 38
+      "lines": 56
     },
     {
       "id": "basic.19_library_topics.locale",
-      "learned": false,
+      "learned": true,
       "title": "locale facet 字符分类",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8631,7 +8642,7 @@
     },
     {
       "id": "basic.19_library_topics.object_representation",
-      "learned": false,
+      "learned": true,
       "title": "通过字符缓冲区复制对象表示",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8643,22 +8654,23 @@
       "knowledge_points": [
         "unsigned char 缓冲区容纳对象表示",
         "memcpy 复制字节",
-        "按原类型恢复值",
+        "经 void* 复制回同类型对象并恢复指针类型",
         "缓冲区大小由 sizeof 推导"
       ],
       "prerequisites": [
         "basic.01_values.sizeof_operator",
-        "basic.06_pointers.address_dereference"
+        "basic.06_pointers.void_pointer"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/string/byte/memcpy.html"
+        "https://en.cppreference.com/w/cpp/string/byte/memcpy.html",
+        "https://en.cppreference.com/w/cpp/language/static_cast.html"
       ],
       "path": "basic/19_library_topics/object_representation.cpp",
-      "lines": 41
+      "lines": 46
     },
     {
       "id": "basic.19_library_topics.strtol",
-      "learned": false,
+      "learned": true,
       "title": "strtol 转换与结束位置",
       "standard": "c++98",
       "section": "19_library_topics",
@@ -8681,11 +8693,11 @@
         "无转换时的返回值"
       ],
       "path": "basic/19_library_topics/strtol.cpp",
-      "lines": 46
+      "lines": 48
     },
     {
       "id": "basic.19_library_topics.time_format",
-      "learned": false,
+      "learned": true,
       "title": "格式化固定日期",
       "standard": "c++03",
       "section": "19_library_topics",

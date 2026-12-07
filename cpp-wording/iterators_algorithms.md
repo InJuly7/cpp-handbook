@@ -42,3 +42,13 @@ auto variable_1 = std::count_if(container_1.begin(), container_1.end(), object);
 // 调用 accumulate, 传入区间和初值 0, 用返回值初始化 variable_2.
 int variable_2 = std::accumulate(container_1.begin(), container_1.end(), 0);
 ```
+
+## 函数适配器与查找
+
+```cpp
+std::greater<int> object_1;
+// 调用 std::bind2nd, 将 2 绑定到 object_1 的第二个形参, 用返回的函数对象初始化 object_2.
+std::binder2nd<std::greater<int> > object_2 = std::bind2nd(object_1, 2);
+// 调用 std::find_if, 传入区间 [first, last) 和一元谓词 object_2, 用返回值初始化 iterator.
+int* iterator = std::find_if(first, last, object_2);
+```

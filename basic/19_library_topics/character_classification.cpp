@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "basic.19_library_topics.character_classification",
-  "learned": false,
+  "learned": true,
   "title": "字符分类与 unsigned char",
   "standard": "c++98",
   "section": "19_library_topics",
@@ -35,5 +35,5 @@ int main() {
     const unsigned char letter = static_cast<unsigned char>('A');
     assert(std::isalpha(letter) != 0);
     assert(std::tolower(letter) == 'a');
-    // cctype 接受 EOF 或可表示为 unsigned char 的值.
+    // <cctype> 中的 isdigit 和 isalpha 等函数接收 int 参数, 其值须为 EOF 或可用 unsigned char 表示.
 }
