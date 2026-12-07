@@ -38,6 +38,7 @@ int main() {
     source[0].reset(new int(3));
     source[1].reset(new int(7));
     // array 的元素直接存于对象内, 移动时分别移动各个 unique_ptr 元素.
+    // 用 std::move(source) 移动构造 moved, 逐个移动 array 中的独占指针元素.
     auto moved = std::move(source);
     assert(!source[0] && !source[1] && *moved[0] == 3 && *moved[1] == 7);
     std::vector<std::unique_ptr<int>> dynamic;

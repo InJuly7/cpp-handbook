@@ -30,6 +30,7 @@
 
 template <class T>
 // 条件为 true 时产生 int 返回类型; 为 false 时缺少 type, 替换失败并移除候选.
+// 用 std::enable_if 检查 std::is_integral<T>::value, 以其成员类型 type 作为 category 的返回类型.
 typename std::enable_if<std::is_integral<T>::value, int>::type category(T) {
     return 1;
 }

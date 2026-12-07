@@ -32,10 +32,11 @@
 int select(int) { return 1; }
 int select(int*) { return 2; }
 int main() {
+    // 用空指针字面量 nullptr 初始化 int* 指针 pointer.
     int* pointer = nullptr;
     static_assert(std::is_same<decltype(nullptr), std::nullptr_t>::value, "null type");
     assert(pointer == nullptr);
     assert(select(0) == 1);
-    // nullptr 具有专门的 nullptr_t 类型, 这里转换为指针并选择指针重载.
+    // 用 nullptr 调用 select, 匹配 int* 形参的重载. nullptr 有独立的 std::nullptr_t 类型, 可隐式转换为 int*.
     assert(select(nullptr) == 2);
 }

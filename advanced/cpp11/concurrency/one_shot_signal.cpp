@@ -34,6 +34,7 @@
 #include <utility>
 
 int main() {
+    // 定义不携带结果值的 std::promise<void> 对象 start, 下方用 get_future() 取得接收信号的 future.
     std::promise<void> start;
     auto signal = start.get_future();
     int result = 0;

@@ -35,6 +35,7 @@ int main() {
     // 目标函数接收 const 引用, 但 bind 仍默认保存实参的值副本.
     auto copied = std::bind(read, value);
     // std::ref 改为保存对原对象的引用语义, 后续可观察 value 的新值.
+    // 将 std::ref(value) 创建的引用包装器绑定给 read, 用绑定结果初始化 referenced.
     auto referenced = std::bind(read, std::ref(value));
     auto snapshot = [value] { return read(value); };
     auto live = [&value] { return read(value); };

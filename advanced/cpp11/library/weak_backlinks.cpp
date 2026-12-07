@@ -32,6 +32,7 @@ struct Node {
     int& deleted;
     std::shared_ptr<Node> child;
     // 反向链接使用弱引用, 让父子关系形成树形所有权, 父节点可独立释放.
+    // 声明观察父节点的弱指针 parent; 上方的 child 持有子节点的共享所有权.
     std::weak_ptr<Node> parent;
     explicit Node(int& count) : deleted(count) {}
     ~Node() { ++deleted; }

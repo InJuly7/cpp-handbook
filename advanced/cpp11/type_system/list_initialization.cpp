@@ -33,8 +33,10 @@ struct Point {
 };
 int main() {
     // 空花括号把 int 值初始化为 0, 非空花括号给出初值.
+    // 用空列表对 zero 进行值初始化, 用 {3} 对 count 进行直接列表初始化.
     int zero{};
     int count{3};
+    // 用 {2, 4} 对 Point 对象 point 进行聚合初始化.
     Point point{2, 4};
     assert(zero == 0 && count == 3);
     assert(point.x == 2 && point.y == 4);

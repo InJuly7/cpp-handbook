@@ -27,9 +27,11 @@
 
 #include <cassert>
 
+// 声明类型模板参数包 Ts.
 template <class... Ts>
 // Ts 是可含零个或多个类型的参数包, sizeof... 取得包中类型个数.
 struct Types {
+    // 用 sizeof...(Ts) 查询包中类型的个数, 初始化静态 constexpr 成员 count.
     static constexpr unsigned count = sizeof...(Ts);
 };
 int main() {

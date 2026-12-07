@@ -46,6 +46,7 @@ int main() {
     Base original(0);
     const Base fixed(0);
     // 非 const 左值精确匹配 T&&, 比需要添加 const 的拷贝构造更合适.
+    // 用非 const 左值 original 直接初始化 unexpected, 选中 Base 的转发构造函数.
     Base unexpected(original);
     Base copy(fixed);
     Base move(std::move(original));

@@ -33,6 +33,7 @@
 
 class Square {
     int input_;
+    // 声明 mutable 互斥量 mutex_; const 成员函数可通过它加锁并更新下方的 mutable 缓存成员.
     mutable std::mutex mutex_;
     mutable bool ready_ = false;
     mutable int cached_ = 0;

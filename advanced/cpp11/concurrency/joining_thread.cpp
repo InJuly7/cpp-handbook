@@ -47,7 +47,8 @@ class JoiningThread {
         }
         return *this;
     }
-    // 作用域退出时自动 join, 异常展开也先等工作线程完成.
+    // 在 JoiningThread 的析构函数中, 若 thread_ 仍关联线程则调用 join.
+    // 异常展开时, 析构同样会等工作线程完成.
     ~JoiningThread() {
         if (thread_.joinable()) {
             thread_.join();

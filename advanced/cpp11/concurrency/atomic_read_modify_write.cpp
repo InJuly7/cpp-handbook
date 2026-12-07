@@ -30,6 +30,7 @@
 #include <thread>
 
 int main() {
+    // 定义 std::atomic<int> 原子对象 value, 用 0 初始化它.
     std::atomic<int> value{0};
     // 按一种合法交错顺序模拟两个任务各自执行 load 和 store.
     int first_read = value.load();
@@ -42,6 +43,7 @@ int main() {
     // fetch_add 将读取, 加法和写回合成一次原子操作, 并发更新可全部保留.
     auto increment = [&value] {
         for (int i = 0; i < 1000; ++i) {
+            // 调用 value.fetch_add, 以 relaxed 内存序原子地将 value 加 1.
             value.fetch_add(1, std::memory_order_relaxed);
         }
     };

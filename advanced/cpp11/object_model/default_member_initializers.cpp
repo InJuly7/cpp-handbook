@@ -29,6 +29,7 @@
 
 class Settings {
    public:
+    // 在成员声明处为 count 和 enabled 分别提供默认成员初始值 3 和 true.
     int count = 3;
     bool enabled = true;
     Settings() = default;

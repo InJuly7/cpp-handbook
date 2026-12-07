@@ -50,10 +50,12 @@ class Release {
 void run(bool interrupt, std::atomic<int>& completed) {
     std::promise<void> signal;
     // 每个任务保存 shared_future 副本, 一次 set_value 同时放行所有等待方.
+    // 调用 signal.get_future().share(), 用可复制的 std::shared_future<void> 初始化 ready.
     auto ready = signal.get_future().share();
     std::vector<std::future<void>> tasks;
     tasks.reserve(2);
     // 逆序析构: release 先发信号, 然后 tasks 等待异步任务完成.
+    // 用 signal 初始化作用域守卫 release, 让它在析构时发送信号.
     Release release(signal);
     for (int i = 0; i < 2; ++i) {
         tasks.emplace_back(std::async(std::launch::async, [ready, &completed] {

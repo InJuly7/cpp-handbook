@@ -30,6 +30,7 @@
 int current_value() { return 5; }
 int main() {
     // const 只要求初始化后保持值不变, constexpr 还要求初值可作常量表达式.
+    // 用普通函数 current_value() 的返回值初始化 const int 对象 runtime_value.
     const int runtime_value = current_value();
     constexpr int compile_time_value = 7;
     static_assert(compile_time_value == 7, "constant expression");

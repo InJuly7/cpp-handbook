@@ -29,9 +29,11 @@
 #include <vector>
 #include <type_traits>
 
+// 用 using 将 Count 定义为 unsigned int 的类型别名.
 using Count = unsigned int;
 template <class T>
 // 别名模板把 T 传给 vector; Sequence<int> 仍是 vector<int> 本身.
+// 定义别名模板 Sequence, 将 Sequence<T> 命名为 std::vector<T>.
 using Sequence = std::vector<T>;
 int main() {
     Sequence<int> values(3, 7);

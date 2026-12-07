@@ -27,9 +27,11 @@
 
 #include <cassert>
 
+// 定义 constexpr 函数 square, 形参和返回类型均为 int.
 constexpr int square(int value) { return value * value; }
 int main() {
     // constexpr 变量要求常量表达式初值, 同一个 constexpr 函数也可接收运行期实参.
+    // 用 square(3) 的常量表达式结果初始化 constexpr int 对象 area.
     constexpr int area = square(3);
     static_assert(area == 9, "compile-time result");
     int input = 4;

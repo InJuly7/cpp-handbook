@@ -31,6 +31,7 @@
 template <class T, unsigned N>
 struct Fixed {
     // 实例化时在编译期检查条件, 失败则给出指定的诊断文本.
+    // 写出静态断言, 条件为 N > 0, 诊断消息为 "size must be positive".
     static_assert(N > 0, "size must be positive");
     static_assert(std::is_integral<T>::value, "integer elements required");
     T values[N];

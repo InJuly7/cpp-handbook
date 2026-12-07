@@ -39,6 +39,7 @@ struct Legacy {
 };
 template <class T>
 struct Group {
+    // 将 direct 声明为 List<T> 类型; nested 通过 typename 使用依赖的嵌套类型 Legacy<T>::type.
     List<T> direct;
     typename Legacy<T>::type nested;
     // List<T> 仍依赖 T, 但已知它命名的是类型.
@@ -46,6 +47,7 @@ struct Group {
 template <class T>
 // 先去引用再去 const, 因为引用类型自身没有可供 remove_const 去除的顶层 const.
 using Plain = typename std::remove_const<typename std::remove_reference<T>::type>::type;
+// 将 Transform 定义为函数指针的类型别名, 所指函数接收并返回 int.
 using Transform = int (*)(int);
 int triple(int value) { return value * 3; }
 int main() {

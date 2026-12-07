@@ -30,6 +30,7 @@
 
 int main() {
     // array 把元素类型和固定数量写进类型, 并提供 size, at, fill 等容器接口.
+    // 定义含 3 个 int 元素的 std::array 对象 values, 用 {{1, 2, 3}} 进行聚合初始化.
     std::array<int, 3> values = {{1, 2, 3}};
     assert(values.size() == 3 && values.at(1) == 2);
     values.fill(7);

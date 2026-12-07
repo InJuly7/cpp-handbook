@@ -41,6 +41,7 @@ class Named {
                                               !std::is_integral<typename std::remove_reference<T>::type>::value &&
                                               std::is_constructible<std::string, T&&>::value>::type>
     // 只让兼容字符串的实参进入转发构造; 自身, 派生类和整数交给对应普通构造.
+    // 定义接收 T&& 的 Named 构造函数模板, 用 std::enable_if 约束此构造函数模板.
     explicit Named(T&& text) : name_(std::forward<T>(text)) {}
     explicit Named(int index) : name_(std::to_string(index)) {}
     const std::string& name() const { return name_; }

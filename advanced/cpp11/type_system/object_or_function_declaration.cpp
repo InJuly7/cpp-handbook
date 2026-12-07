@@ -32,9 +32,11 @@ struct Counter {
     int value = 0;
 };
 // 类型名后接名字和空圆括号是函数声明; 用空花括号定义对象.
+// 声明无形参的函数 declaration, 返回类型为 Counter.
 Counter declaration();
 int main() {
     Counter object{};
+    // 用 std::is_function 查询 decltype(declaration) 是否为函数类型.
     static_assert(std::is_function<decltype(declaration)>::value, "function declaration");
     static_assert(std::is_same<decltype(object), Counter>::value, "object definition");
     assert(object.value == 0);

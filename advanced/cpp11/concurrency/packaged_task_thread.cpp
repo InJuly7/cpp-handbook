@@ -33,8 +33,10 @@
 
 int main() {
     // packaged_task 把函数结果或异常写入共享状态, future 从另一端读取.
+    // 定义签名为 int(int) 的 std::packaged_task 对象 task, 用平方 Lambda 初始化它.
     std::packaged_task<int(int)> task([](int value) { return value * value; });
     auto result = task.get_future();
+    // 构造线程句柄 worker, 将 task 移入线程并传入实参 6.
     std::thread worker(std::move(task), 6);
     // 先处理线程句柄, 再调用可能重抛任务异常的 get.
     worker.join();

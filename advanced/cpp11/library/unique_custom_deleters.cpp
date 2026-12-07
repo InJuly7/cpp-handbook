@@ -44,6 +44,7 @@ int main() {
     bool caught = false;
     try {
         // 删除器类型写进 unique_ptr 类型中, 其状态随拥有者保存并用于析构清理.
+        // 定义 owner, 用 CountDelete 指定删除器类型, 用 CountDelete{&deleted} 初始化保存的删除器.
         std::unique_ptr<int, CountDelete> owner(new int(7), CountDelete{&deleted});
         assert(*owner == 7);
         throw std::runtime_error("stop");

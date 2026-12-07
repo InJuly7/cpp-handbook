@@ -31,6 +31,7 @@
 struct Value {
     int number;
     // 显式请求编译器生成默认特殊成员函数, 拷贝操作按成员执行.
+    // 用 = default 显式默认化 Value 的默认构造, 拷贝构造和拷贝赋值函数.
     Value() = default;
     Value(const Value&) = default;
     Value& operator=(const Value&) = default;

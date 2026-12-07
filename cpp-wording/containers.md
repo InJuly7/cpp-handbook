@@ -44,3 +44,11 @@ container_2[7] += 1;
 // 用 make_pair(7, 2) 构造键值对, 传给 container_2.insert, 用返回值初始化 pair 对象 object.
 std::pair<std::map<int, int>::iterator, bool> object = container_2.insert(std::make_pair(7, 2));
 ```
+
+## 分段构造键值对
+
+```cpp
+std::map<int, std::string> container;
+// 用 piecewise_construct 分别传入键和值的构造实参组, 用 emplace 的结果初始化 object.
+auto object = container.emplace(std::piecewise_construct, std::forward_as_tuple(7), std::forward_as_tuple(3, 'x'));
+```

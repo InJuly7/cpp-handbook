@@ -31,6 +31,7 @@
 #include <utility>
 
 int main() {
+    // 定义独占所有权智能指针 owner, 管理由 new int(3) 创建的对象.
     std::unique_ptr<int> owner(new int(3));
     // 移动转交独占所有权, 原 unique_ptr 变为空.
     std::unique_ptr<int> next(std::move(owner));
@@ -38,6 +39,7 @@ int main() {
     // reset 先接管新指针并释放原资源; release 交出指针但保留资源供调用者接管.
     next.reset(new int(7));
     assert(*next == 7);
+    // 调用 next.release(), 用交出的原始指针初始化 raw.
     int* raw = next.release();
     assert(!next && *raw == 7);
     delete raw;

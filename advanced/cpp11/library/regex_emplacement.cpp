@@ -36,6 +36,7 @@ int main() {
     static_assert(!std::is_convertible<const char*, std::regex>::value, "explicit constructor");
     std::vector<std::regex> patterns;
     // emplace_back 直接初始化 regex, 可调用 explicit 的字符串构造函数.
+    // 调用 patterns.emplace_back, 用 "[a-z]+" 直接构造 std::regex 元素.
     patterns.emplace_back("[a-z]+");
     // push_back 接收 regex, 因而这里先显式构造再传入.
     patterns.push_back(std::regex("[0-9]+"));

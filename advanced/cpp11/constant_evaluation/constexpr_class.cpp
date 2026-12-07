@@ -35,7 +35,9 @@ class Rectangle {
     int height_;
 
    public:
+    // 定义 constexpr 构造函数 Rectangle, 分别用 width 和 height 初始化对应成员.
     constexpr Rectangle(int width, int height) : width_(width), height_(height) {}
+    // 定义 constexpr const 成员函数 area, 返回 width_ 与 height_ 的乘积.
     constexpr int area() const { return width_ * height_; }
 };
 int main() {

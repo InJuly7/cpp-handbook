@@ -29,6 +29,7 @@
 #include <initializer_list>
 
 // initializer_list 接收花括号元素序列, 其中的元素以 const 方式访问.
+// 定义 sum, 形参 values 的类型为 std::initializer_list<int>.
 int sum(std::initializer_list<int> values) {
     int result = 0;
     for (int value : values) {
@@ -37,6 +38,7 @@ int sum(std::initializer_list<int> values) {
     return result;
 }
 int main() {
+    // 调用 sum, 用 {1, 2, 3} 列表初始化形参 values.
     assert(sum({1, 2, 3}) == 6);
     assert(sum({}) == 0);
 }

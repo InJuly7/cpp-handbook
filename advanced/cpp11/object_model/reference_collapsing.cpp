@@ -45,6 +45,7 @@ int relay(T&& value) {
     return category(forward_named<T>(value));
 }
 int main() {
+    // 检查 Left 和 Right 分别与 & 或 && 组合后的类型; 两项都是 && 时结果才是 int&&.
     static_assert(std::is_same<Left&, int&>::value, "left and left");
     static_assert(std::is_same<Left&&, int&>::value, "left and right");
     static_assert(std::is_same<Right&, int&>::value, "right and left");

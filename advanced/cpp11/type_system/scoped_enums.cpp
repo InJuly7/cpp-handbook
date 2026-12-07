@@ -27,9 +27,10 @@
 #include <cassert>
 #include <type_traits>
 
-// enum class 将枚举名限定在 Color 中, 冒号后显式指定底层类型.
+// 定义限域枚举 Color, 底层类型为 unsigned int, 枚举项为 red 和 green.
 enum class Color : unsigned int { red = 1, green = 2 };
 int main() {
+    // 用限定名 Color::green 初始化 Color 对象 color.
     Color color = Color::green;
     static_assert(std::is_same<std::underlying_type<Color>::type, unsigned int>::value, "underlying type");
     assert(static_cast<unsigned int>(color) == 2u);

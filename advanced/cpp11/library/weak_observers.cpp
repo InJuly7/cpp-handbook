@@ -35,6 +35,7 @@ struct Observer {
     void receive(int value) { total += value; }
 };
 class Subject {
+    // 声明弱指针容器 observers_, 每个元素观察一个 Observer.
     std::vector<std::weak_ptr<Observer>> observers_;
 
    public:

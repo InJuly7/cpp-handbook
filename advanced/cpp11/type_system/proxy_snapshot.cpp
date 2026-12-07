@@ -34,8 +34,10 @@ std::vector<bool> flags() { return {true, false}; }
 int main() {
     auto storage = flags();
     // auto 保存下标返回的代理类型, 给代理赋值仍会修改原 vector<bool>.
+    // 用 storage[0] 的代理对象初始化 proxy.
     auto proxy = storage[0];
     // 显式转 bool 才取得独立值, 同样可在临时容器销毁前取出快照.
+    // 将 storage[0] 显式转换为 bool, 用结果推导并初始化 snapshot.
     auto snapshot = static_cast<bool>(storage[0]);
     static_assert(std::is_same<decltype(proxy), std::vector<bool>::reference>::value, "proxy type");
     static_assert(std::is_same<decltype(snapshot), bool>::value, "owned bool");

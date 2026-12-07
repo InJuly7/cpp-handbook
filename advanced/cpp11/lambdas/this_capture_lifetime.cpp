@@ -36,6 +36,7 @@ class Threshold {
     void set(int value) { limit_ = value; }
     std::function<bool(int)> live() const {
         // 捕获 this 保存指针, 调用时读取原对象的成员, 依赖原对象仍存活.
+        // 返回捕获 this 的 Lambda, 通过保存的 this 指针读取 limit_.
         return [this](int value) { return value >= limit_; };
     }
     std::function<bool(int)> snapshot() const {

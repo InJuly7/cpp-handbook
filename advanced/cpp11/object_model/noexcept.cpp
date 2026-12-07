@@ -26,10 +26,12 @@
 
 #include <cassert>
 
+// 定义带 noexcept 异常说明的函数 safe.
 int safe() noexcept { return 3; }
 int ordinary() { return 5; }
 template <class F>
 // 内层 noexcept 查询调用是否承诺无异常, 外层把结果用作包装器的异常说明.
+// 定义 call, 用 noexcept(operation()) 的查询结果作为外层 noexcept 异常说明的条件.
 int call(F operation) noexcept(noexcept(operation())) {
     return operation();
 }

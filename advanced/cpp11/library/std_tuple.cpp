@@ -31,8 +31,10 @@
 #include <string>
 
 int main() {
+    // 调用 std::make_tuple, 将 int 和 std::string 实参组成 tuple, 用结果初始化 item.
     std::tuple<int, std::string> item = std::make_tuple(3, std::string("cat"));
     static_assert(std::tuple_size<decltype(item)>::value == 2, "tuple size");
+    // 以 0 和 1 为索引模板实参调用 std::get, 分别访问 item 的两个元素.
     assert(std::get<0>(item) == 3 && std::get<1>(item) == "cat");
     int count = 0;
     std::string name;

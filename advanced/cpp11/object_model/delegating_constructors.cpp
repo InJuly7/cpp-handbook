@@ -32,6 +32,7 @@ class Counter {
    public:
     explicit Counter(int value) : value_(value) {}
     // 委托给同类的带参构造, 目标构造先完成对象初始化.
+    // 定义 Counter 的默认构造函数, 用 Counter(3) 委托给同类的带参构造函数.
     Counter() : Counter(3) {}
     int value() const { return value_; }
 };

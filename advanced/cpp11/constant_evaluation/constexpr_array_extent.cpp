@@ -36,6 +36,7 @@ constexpr std::size_t extent(T (&)[N]) noexcept {
 int main() {
     int source[] = {2, 4, 6};
     // 只读取数组类型推导出的 N, constexpr 返回值可用作 array 的编译期长度.
+    // 将 extent(source) 的常量结果作为 std::array 的元素数量模板实参, 定义 target.
     std::array<int, extent(source)> target{};
     static_assert(extent(source) == 3, "array extent");
     static_assert(noexcept(extent(source)), "query is nonthrowing");

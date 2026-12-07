@@ -31,6 +31,7 @@ class Token {
    public:
     Token() = default;
     // = delete 让这个操作参与接口声明, 选中它的调用在编译期报错.
+    // 用 = delete 定义 Token 的拷贝构造和拷贝赋值函数为删除函数.
     Token(const Token&) = delete;
     Token& operator=(const Token&) = delete;
     int value() const { return 7; }

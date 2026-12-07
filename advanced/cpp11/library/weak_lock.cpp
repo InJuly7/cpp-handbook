@@ -36,9 +36,11 @@ struct Item {
 int main() {
     int alive = 0;
     auto owner = std::make_shared<Item>(alive);
+    // 用共享指针 owner 初始化非拥有观察指针 weak.
     std::weak_ptr<Item> weak = owner;
     assert(owner.use_count() == 1 && !weak.expired());
     // lock 一次完成存活检查和强引用获取, 成功后 retained 延长对象生存期.
+    // 调用 weak.lock(), 用返回的 std::shared_ptr<Item> 初始化 retained.
     auto retained = weak.lock();
     owner.reset();
     assert(retained && alive == 1);

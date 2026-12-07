@@ -40,6 +40,7 @@ int main() {
     int exact = 3;
     std::string label = "tree";
     // short 左值可精确匹配转发模板; 普通 int 重载还需要整数提升.
+    // 用 short 左值 index 调用 select, 选中转发引用形参的函数模板.
     assert(select(index) == forwarded);
     // int 的两种候选匹配同样好时, 普通函数优于函数模板.
     assert(select(exact) == indexed);

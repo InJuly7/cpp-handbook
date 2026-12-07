@@ -34,6 +34,7 @@
 // 接口区域.
 class Ledger {
     struct Impl;
+    // 声明独占指针成员 impl_, 所指的嵌套类型 Impl 此时只有前置声明.
     std::unique_ptr<Impl> impl_;
 
    public:

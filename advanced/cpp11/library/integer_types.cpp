@@ -31,6 +31,7 @@
 
 int main() {
     // leastN 类型保证至少 N 位, 实际可表示范围仍用 numeric_limits 查询.
+    // 将至少 16 位的无符号整数类型 std::uint_least16_t 命名为 Unsigned, 下方用 Signed 命名至少 32 位的有符号整数类型.
     using Unsigned = std::uint_least16_t;
     using Signed = std::int_least32_t;
     static_assert(std::numeric_limits<Unsigned>::digits >= 16, "minimum value bits");

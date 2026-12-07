@@ -36,6 +36,7 @@ int main() {
     auto items = {3, 8};
     // 先给花括号序列一个 initializer_list 类型, 工厂即可推导并转发它.
     auto elements = std::make_shared<std::vector<int>>(items);
+    // 向 std::allocate_shared<std::vector<int>> 传入分配器和列表对象 items, 用返回的共享指针初始化 allocated.
     auto allocated = std::allocate_shared<std::vector<int>>(std::allocator<std::vector<int>>{}, items);
     assert(repeated->size() == 3 && repeated->at(2) == 8);
     assert(elements->size() == 2 && elements->at(0) == 3);

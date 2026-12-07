@@ -35,6 +35,7 @@ struct Entry {
     explicit Entry(int key) : id(key) {}
 };
 class Cache {
+    // 声明缓存映射 entries_, 值类型为观察 const Entry 的 std::weak_ptr.
     std::unordered_map<int, std::weak_ptr<const Entry>> entries_;
     int loads_ = 0;
 

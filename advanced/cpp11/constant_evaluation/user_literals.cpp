@@ -27,8 +27,10 @@
 #include <cassert>
 
 // 用户自定义字面量运算符接收后缀前的整数, 这里统一转换为秒.
+// 定义整数用户自定义字面量运算符 operator"" _minutes.
 constexpr unsigned long long operator"" _minutes(unsigned long long value) { return value * 60; }
 int main() {
+    // 用用户自定义字面量 3_minutes 初始化 seconds.
     constexpr unsigned long long seconds = 3_minutes;
     static_assert(seconds == 180, "unit conversion");
 }

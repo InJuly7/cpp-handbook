@@ -36,12 +36,14 @@ struct Item {
 int main() {
     Item item{7};
     const Item fixed{9};
+    // decltype(item.value) 查询成员声明类型; decltype((item.value)) 按左值表达式得到 int&.
     static_assert(std::is_same<decltype(item.value), int>::value, "declared member type");
     static_assert(std::is_same<decltype((item.value)), int&>::value, "lvalue expression");
     // 未加括号的成员访问取声明类型 int; 加括号后才按表达式保留 const 和左值性质.
     static_assert(std::is_same<decltype(fixed.value), int>::value, "member declaration");
     static_assert(std::is_same<decltype((fixed.value)), const int&>::value, "const lvalue");
     // 一般表达式按类别映射: 左值为 T&, 将亡值为 T&&, 纯右值为 T.
+    // 对将亡值 std::move(item).value 应用 decltype 得到 int&&; 对纯右值 item.value + 1 应用 decltype 得到 int.
     static_assert(std::is_same<decltype((std::move(item).value)), int&&>::value, "xvalue expression");
     static_assert(std::is_same<decltype(item.value + 1), int>::value, "prvalue expression");
     decltype((item.value)) alias = item.value;

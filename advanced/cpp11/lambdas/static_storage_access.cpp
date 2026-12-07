@@ -29,6 +29,7 @@
 
 int main() {
     static int threshold = 3;
+    // 用空捕获列表的 Lambda 初始化 live, 函数体直接通过名称读取 threshold.
     auto live = [](int value) { return value >= threshold; };
     int copy = threshold;
     auto snapshot = [copy](int value) { return value >= copy; };

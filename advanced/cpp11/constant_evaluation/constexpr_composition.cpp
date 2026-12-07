@@ -44,6 +44,7 @@ constexpr Interval covering(const Interval& a, const Interval& b) {
 int main() {
     constexpr Interval a(2, 5), b(4, 9);
     // 常量对象的成员查询与构造继续组合求值, 得到新的 constexpr 对象.
+    // 用 covering(a, b) 的常量结果初始化 combined, 由 auto 推导出 Interval.
     constexpr auto combined = covering(a, b);
     static_assert(combined.width() == 7, "composed constant");
     std::array<int, combined.width()> storage{};

@@ -28,7 +28,7 @@
 #include <cassert>
 #include <thread>
 
-// 每个线程各有一份 counter, 子线程从自己的初值 0 开始.
+// 定义具有线程存储期的 int 变量 counter, 用 0 初始化每个线程中的实例.
 thread_local int counter = 0;
 int main() {
     counter = 7;

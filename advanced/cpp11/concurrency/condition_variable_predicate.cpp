@@ -35,6 +35,7 @@ int main() {
     const bool modes[] = {true, false};
     for (bool early : modes) {
         std::mutex mutex;
+        // 定义条件变量 changed, 发布方通过它通知等待方.
         std::condition_variable changed;
         bool ready = false;
         int payload = 0, result = 0;
@@ -52,6 +53,7 @@ int main() {
         std::thread consumer([&] {
             std::unique_lock<std::mutex> lock(mutex);
             // 持锁检查 ready, 未就绪则原子地解锁并等待; 唤醒后重新加锁检查谓词.
+            // 调用 changed.wait, 传入独占锁 lock 和按引用捕获 ready 的等待谓词.
             changed.wait(lock, [&ready] { return ready; });
             result = payload;
         });

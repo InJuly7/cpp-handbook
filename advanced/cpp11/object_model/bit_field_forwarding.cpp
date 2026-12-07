@@ -30,6 +30,7 @@
 #include <utility>
 
 struct Flags {
+    // 声明 unsigned 类型的位域 count, 宽度为 6 位.
     unsigned count : 6;
 };
 unsigned consume(unsigned value) { return value; }

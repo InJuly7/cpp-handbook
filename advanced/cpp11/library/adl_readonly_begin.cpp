@@ -40,6 +40,7 @@ namespace access {
 // 引入标准重载, 再用非限定 begin(container) 让 ADL 补充容器命名空间的重载.
 using std::begin;
 template <class C>
+// 定义 readonly_begin, 以 const 引用接收 container, 用非限定调用 begin(container) 的结果类型作为返回类型.
 auto readonly_begin(const C& container) -> decltype(begin(container)) {
     return begin(container);
 }

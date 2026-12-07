@@ -51,3 +51,12 @@ std::pair object(1, 2);
 // 结构化绑定, 此处以引用方式给两个成员引入名字. C++17 起.
 auto& [variable_2, variable_3] = object;
 ```
+
+## 枚举的前置声明
+
+```cpp
+// 前置声明限域枚举 Type_1, 默认底层类型为 int.
+enum class Type_1;
+// 前置声明非限域枚举 Type_2, 指定底层类型为 unsigned int.
+enum Type_2 : unsigned int;
+```

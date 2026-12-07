@@ -30,6 +30,7 @@
 #include <memory>
 #include <vector>
 
+// 定义 Task, 公开继承 std::enable_shared_from_this<Task>.
 class Task : public std::enable_shared_from_this<Task> {
     int& deleted_;
     explicit Task(int& deleted) : deleted_(deleted) {}
@@ -38,6 +39,7 @@ class Task : public std::enable_shared_from_this<Task> {
     static std::shared_ptr<Task> create(int& deleted) { return std::shared_ptr<Task>(new Task(deleted)); }
     ~Task() { ++deleted_; }
     // 共享所有权已经由 create 建立, shared_from_this 复用这一组所有权.
+    // 调用 shared_from_this() 取得参与现有所有权组的 shared_ptr, 将它存入 tasks.
     void retain(std::vector<std::shared_ptr<Task>>& tasks) { tasks.push_back(shared_from_this()); }
     int value() const { return 8; }
 };

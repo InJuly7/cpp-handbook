@@ -43,5 +43,6 @@ int main() {
     static_assert(index(Field::count) == 1, "constant index");
     assert(std::get<label>(entry) == "green");
     // 把限域枚举显式转换为底层整数, constexpr 结果可用作 get 的索引模板实参.
+    // 将 index(Field::count) 用作 std::get 的索引模板实参, 从 entry 读取对应元素.
     assert(std::get<index(Field::count)>(entry) == 9);
 }

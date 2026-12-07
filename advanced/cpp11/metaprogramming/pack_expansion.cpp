@@ -29,8 +29,10 @@
 #include <array>
 
 template <class... Ts>
+// 定义 doubled, values 是函数参数包.
 std::array<int, sizeof...(Ts)> doubled(Ts... values) {
     // ... 将前面的模式对每个实参展开一次, 空包生成零元素数组.
+    // 在数组初始值列表中展开 (static_cast<int>(values) * 2) 模式.
     return {{(static_cast<int>(values) * 2)...}};
 }
 int main() {
