@@ -28,6 +28,8 @@ std::size_t variable_2 = sizeof(++variable_1);
 alignas(double) unsigned char array[sizeof(double)];
 // 用 alignof(double) 查询 double 的对齐要求, 初始化 variable_3.
 std::size_t variable_3 = alignof(double);
+// 用 sizeof 查询类型 char 的大小, 初始化 std::size_t 变量 variable_4.
+std::size_t variable_4 = sizeof(char);
 // 用 decltype 获取 std::declval<const std::string&>().size() 的类型, 定义类型别名 Alias.
 using Alias = decltype(std::declval<const std::string&>().size());
 ```

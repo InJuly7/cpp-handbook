@@ -3502,17 +3502,20 @@
       "knowledge_points": [
         "alignas 指定对齐要求",
         " alignof 查询对齐要求",
-        " 使用另一类型的对齐要求"
+        " 使用另一类型的对齐要求",
+        "sizeof 查询包含填充的对象大小"
       ],
       "prerequisites": [
+        "basic.01_values.sizeof_operator",
         "basic.07_classes.struct",
         "advanced.constant_evaluation.static_assert"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/language/alignas.html"
+        "https://en.cppreference.com/w/cpp/language/alignas.html",
+        "https://en.cppreference.com/w/cpp/language/sizeof.html"
       ],
       "path": "advanced/cpp11/type_system/alignment.cpp",
-      "lines": 40
+      "lines": 47
     },
     {
       "id": "advanced.type_system.auto_brace_deduction",
