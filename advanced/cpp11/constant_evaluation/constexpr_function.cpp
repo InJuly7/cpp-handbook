@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_function",
-  "learned": false,
+  "learned": true,
   "title": "constexpr 常量与函数",
   "standard": "c++11",
   "section": "constant_evaluation",
@@ -29,6 +29,7 @@
 #include <cassert>
 
 // 定义 constexpr 函数 square, 形参和返回类型均为 int.
+// 修饰函数: square 函数可以参与编译期求值, 也可以接受运行时的值
 constexpr int square(int value) { return value * value; }
 int main() {
     // constexpr 变量要求常量表达式初值, 同一个 constexpr 函数也可接收运行期实参.

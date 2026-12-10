@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.pack_expansion",
-  "learned": false,
+  "learned": true,
   "title": "参数包展开",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -28,8 +28,9 @@
 #include <cassert>
 #include <array>
 
+// 类型模板参数包 Ts
 template <class... Ts>
-// 定义 doubled, values 是函数参数包.
+// values 是函数 doubled 的函数参数包
 std::array<int, sizeof...(Ts)> doubled(Ts... values) {
     // ... 将前面的模式对每个实参展开一次, 空包生成零元素数组.
     // 在数组初始值列表中展开 (static_cast<int>(values) * 2) 模式.

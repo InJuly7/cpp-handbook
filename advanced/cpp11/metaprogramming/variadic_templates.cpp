@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.variadic_templates",
-  "learned": false,
+  "learned": true,
   "title": "可变参数模板与参数包大小",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -28,7 +28,7 @@
 
 #include <cassert>
 
-// 声明类型模板参数包 Ts.
+// 声明了一个能接收零个或多个类型模板参数包 Ts.
 template <class... Ts>
 // Ts 是可含零个或多个类型的参数包, sizeof... 取得包中类型个数.
 struct Types {

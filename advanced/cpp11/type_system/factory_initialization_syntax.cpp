@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.factory_initialization_syntax",
-  "learned": false,
+  "learned": true,
   "title": "工厂模板中的初始化语法",
   "standard": "c++11",
   "section": "type_system",
@@ -45,8 +45,12 @@ T with_braces(Args&&... args) {
     return T{std::forward<Args>(args)...};
 }
 int main() {
+    // 显示推导T: std::vector<int>
+    // Args隐式推导为 int, args 声明类型是 int&&,
+    // std::vector<int>(3,8)
     auto repeated = with_parentheses<std::vector<int>>(3, 8);
+    // std::vector<int>{3,8}
     auto elements = with_braces<std::vector<int>>(3, 8);
-    assert(repeated.size() == 3 && repeated[0] == 8 && repeated[2] == 8);
+    assert(repeated.size() == 3 && repeated[0] == 8 && repeated[2] == 8 && repeated[1] == 8);
     assert(elements.size() == 2 && elements[0] == 3 && elements[1] == 8);
 }

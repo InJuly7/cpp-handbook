@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.range_for",
-  "learned": false,
+  "learned": true,
   "title": "范围 for 循环",
   "standard": "c++11",
   "section": "type_system",
@@ -40,6 +40,7 @@ int main() {
     for (int& value : values) {
         value *= 2;
     }
+    // {2, 4, 6}
     int sum = 0;
     for (const int& value : values) {
         sum += value;

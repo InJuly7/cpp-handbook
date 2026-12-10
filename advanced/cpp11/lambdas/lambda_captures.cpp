@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.lambda_captures",
-  "learned": false,
+  "learned": true,
   "title": "Lambda 捕获与可变闭包",
   "standard": "c++11",
   "section": "lambdas",
@@ -29,12 +29,15 @@
 
 int main() {
     int value = 3;
-    // 按值捕获保存创建闭包时的快照, 按引用捕获访问外部原对象.
+    // 闭包 (closure) 是一个能在调用时使用它创建时捕获的外层变量的函数.
     // 用 Lambda 初始化闭包对象 snapshot, 捕获列表 [value] 按值捕获 value.
+    // 创建 snapshot 时, 把外层变量 value 当时的值复制到闭包里.
     auto snapshot = [value]() { return value; };
     // 用按引用捕获 value 的 Lambda 初始化 update, amount 是调用形参.
+    // 调用 update 时, 函数体直接修改外层的 value.
     auto update = [&value](int amount) { value += amount; };
     update(2);
+    // 即使后面修改了 value, 但 snapshot 仍然捕获的是 value 旧值
     assert(value == 5 && snapshot() == 3);
     // mutable 允许修改闭包中的副本, 该副本随同一个闭包的多次调用保留.
     // 用带 mutable 的按值捕获 Lambda 初始化 counter, 函数体返回 ++value.

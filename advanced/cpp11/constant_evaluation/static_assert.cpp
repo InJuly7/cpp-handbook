@@ -35,6 +35,7 @@ struct Fixed {
     T values[N];
 };
 int main() {
+    // 聚合初始化, 外层{} 初始化 Fixed, 内层{} 初始化 fixed.values
     Fixed<int, 3> fixed = {{1, 2, 3}};
     assert(fixed.values[2] == 3);
     /*

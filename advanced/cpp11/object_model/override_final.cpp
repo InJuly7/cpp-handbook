@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.override_final",
-  "learned": false,
+  "learned": true,
   "title": "override 与 final",
   "standard": "c++11",
   "section": "object_model",
@@ -31,7 +31,8 @@ struct Base {
     virtual ~Base() = default;
     virtual int value() const { return 1; }
 };
-// final 类终止后续继承; override 在编译期核对成员是否确实重写基类虚函数.
+// final 类终止后续继承;
+// override 在编译期核对成员是否确实重写基类虚函数.
 // 定义继承 Base 的 final 类 Derived.
 struct Derived final : Base {
     // 定义 Derived::value, 用 override 标明它重写 Base::value.

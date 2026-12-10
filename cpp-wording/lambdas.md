@@ -28,7 +28,8 @@ struct Type {
     // 定义 const 函数调用运算符 operator(), 形参和返回类型均为 int.
     int operator()(int parameter) const { return parameter * 2; }
 };
-// std::function 包装可调用对象; 模板实参 int(int) 描述调用签名. C++11 起.
+// 定义调用包装器 object_1, 用 Type() 创建的函数对象初始化.
+// 模板实参 int(int) 表示调用 object_1 时接收一个 int, 返回 int.
 std::function<int(int)> object_1 = Type();
 // 调用 std::bind, 将 3 和占位符 _1 绑定到 std::plus<int> 函数对象.
 auto object_2 = std::bind(std::plus<int>(), 3, std::placeholders::_1);

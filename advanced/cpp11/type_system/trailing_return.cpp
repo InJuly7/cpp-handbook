@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.trailing_return",
-  "learned": false,
+  "learned": true,
   "title": "尾置返回类型",
   "standard": "c++11",
   "section": "type_system",

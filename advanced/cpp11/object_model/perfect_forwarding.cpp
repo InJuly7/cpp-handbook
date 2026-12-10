@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.perfect_forwarding",
-  "learned": false,
+  "learned": true,
   "title": "完美转发保持值类别",
   "standard": "c++11",
   "section": "object_model",
@@ -26,18 +26,22 @@
 */
 
 #include <cassert>
+#include <type_traits>
 #include <utility>
 
 int category(int&) { return 1; }
 int category(int&&) { return 2; }
 template <class T>
-// 有名字的 value 表达式本身是左值; forward<T> 按原实参类别转发给重载.
+// 有名字的 value 表达式本身是左值;
+// forward<T> 按原实参类别转发给重载.
 int relay(T&& value) {
     // 将 std::forward<T>(value) 作为实参调用 category, 返回所选重载的结果.
     return category(std::forward<T>(value));
 }
 int main() {
     int value = 3;
+    int&& value_ = 10;
+    static_assert(std::is_same<decltype(std::forward<int>(value_)), int&&>::value, "std::forward<int> should return int&&");
     assert(relay(value) == 1);
     assert(relay(3) == 2);
 }

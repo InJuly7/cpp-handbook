@@ -32,7 +32,7 @@
 #include <cstddef>
 
 // 请求至少满足 double 的对齐要求, 再用 alignof 核对标准保证的下界.
-// 定义结构体 Buffer, 用 alignas(double) 指定对齐要求.
+// 定义结构体 Buffer, 用 alignas(double) 指定对齐要求, 本机实测为 8 字节对齐.
 struct alignas(double) Buffer {
     char value;
 };

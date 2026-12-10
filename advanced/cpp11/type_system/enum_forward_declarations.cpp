@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.enum_forward_declarations",
-  "learned": false,
+  "learned": true,
   "title": "枚举前置声明与底层类型",
   "standard": "c++11",
   "section": "type_system",
@@ -30,8 +30,9 @@
 #include <type_traits>
 
 // 限域枚举默认底层类型为 int, 普通枚举前置声明则需要明确底层类型.
-// 前置声明限域枚举 Mode, 下方前置声明底层类型为 unsigned int 的非限域枚举 State.
+// 前置声明限域枚举 Mode.
 enum class Mode;
+// 前置声明底层类型为 unsigned int 的非限域枚举 State
 enum State : unsigned int;
 struct Record {
     Mode mode;
@@ -45,7 +46,10 @@ int main() {
     // 用 std::underlying_type<Mode>::type 取得 Mode 的底层类型.
     static_assert(std::is_same<std::underlying_type<Mode>::type, int>::value, "default underlying type");
     static_assert(std::is_same<std::underlying_type<State>::type, unsigned int>::value, "fixed underlying type");
+    // 编辑时确定能否i进行隐式类型转换
+    // 限域 enum 不能隐式转化为 int
     static_assert(!std::is_convertible<Mode, int>::value, "scoped boundary");
+    // 非限域枚举/普通枚举可以进行隐式转换为底层类型
     static_assert(std::is_convertible<State, unsigned int>::value, "unscoped conversion");
     assert(idle == 4 && record.mode == Mode::idle && record.state == ready);
 }

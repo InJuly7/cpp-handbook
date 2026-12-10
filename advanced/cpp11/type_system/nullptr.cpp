@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.nullptr",
-  "learned": false,
+  "learned": true,
   "title": "nullptr 与空指针重载",
   "standard": "c++11",
   "section": "type_system",
@@ -39,6 +39,7 @@ int main() {
     static_assert(std::is_same<decltype(nullptr), std::nullptr_t>::value, "null type");
     assert(pointer == nullptr);
     assert(select(0) == 1);
-    // 用 nullptr 调用 select, 匹配 int* 形参的重载. nullptr 有独立的 std::nullptr_t 类型, 可隐式转换为 int*.
+    // 用 nullptr 调用 select, 匹配 int* 形参的重载.
+    // nullptr 有独立的 std::nullptr_t 类型, 可隐式转换为 int*.
     assert(select(nullptr) == 2);
 }

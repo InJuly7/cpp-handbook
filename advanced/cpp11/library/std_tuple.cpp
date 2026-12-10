@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_tuple",
-  "learned": false,
+  "learned": true,
   "title": "tuple 异构值与解包",
   "standard": "c++11",
   "section": "library",
@@ -39,6 +39,10 @@ int main() {
     int count = 0;
     std::string name;
     // tie 创建引用组成的 tuple, 赋值时分别写入已有变量.
-    std::tie(count, name) = item;
+    std::tuple<int&, std::string&> refs = std::tie(count, name);
+    refs = item;
     assert(count == 3 && name == "cat");
+    std::get<0>(refs) = 10;
+    std::get<1>(refs) = "dog";
+    assert(count == 10 && name == "dog");
 }
