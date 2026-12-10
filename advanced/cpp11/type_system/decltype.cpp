@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.decltype",
-  "learned": false,
+  "learned": true,
   "title": "decltype 与表达式类型",
   "standard": "c++11",
   "section": "type_system",
@@ -32,8 +32,9 @@
 int main() {
     int value = 3;
     // 用 decltype(value) 取得 value 的声明类型 int, 定义并初始化 copy.
+    // 未加括号的名字取声明类型;
     decltype(value) copy = value;
-    // 未加括号的名字取声明类型; (value) 作为左值表达式使 decltype 产生 int&.
+    // (value) 作为左值表达式使 decltype 产生 int&.
     // 用 decltype((value)) 取得 int&, 定义 alias 并绑定到 value.
     decltype((value)) alias = value;
     static_assert(std::is_same<decltype(copy), int>::value, "declared type");

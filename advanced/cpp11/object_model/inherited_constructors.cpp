@@ -35,6 +35,8 @@ struct Derived : Base {
     using Base::Base;
 };
 int main() {
+    // 注意默认构造函数是所有类都有,
+    // 不要把基类和派生类都有的默认构造函数当成派生类继承基类
     Derived object(7);
     assert(object.value == 7);
 }

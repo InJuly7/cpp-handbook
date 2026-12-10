@@ -10,7 +10,7 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [lambda_captures.cpp](lambda_captures.cpp): Lambda 捕获与可变闭包 | 按值捕获保存快照;  按引用捕获修改外部变量;  mutable 修改闭包内部副本 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [reference_parameters.cpp](../../../basic/04_functions/reference_parameters.cpp) | [ ] |
+| [lambda_captures.cpp](lambda_captures.cpp): Lambda 捕获与可变闭包 | 按值捕获保存快照;  按引用捕获修改外部变量;  mutable 修改闭包内部副本 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [reference_parameters.cpp](../../../basic/04_functions/reference_parameters.cpp) | [x] |
 | [lambda_results.cpp](lambda_results.cpp): Lambda 显式返回类型与分支结果 | 显式指定 Lambda 返回类型; 多分支返回同一结果类型; 花括号构造 pair 结果; 用结果字段表达成功与失败 | [lambda_captures.cpp](lambda_captures.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) | [ ] |
 | [escaping_value_capture.cpp](escaping_value_capture.cpp): 让捕获值与闭包一起存活 | 按值捕获保存工厂中的局部数据; 返回闭包后仍可使用快照; 同步算法中的引用捕获依赖当前作用域 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |
 | [this_capture_lifetime.cpp](this_capture_lifetime.cpp): 捕获 this 与保存成员快照 | this 捕获保存对象指针而非成员副本; 复制局部成员值让闭包独立于原对象; 原对象存活时才调用依赖 this 的闭包 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |

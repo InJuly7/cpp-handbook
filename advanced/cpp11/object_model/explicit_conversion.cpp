@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.explicit_conversion",
-  "learned": false,
+  "learned": true,
   "title": "显式类型转换函数",
   "standard": "c++11",
   "section": "object_model",
@@ -40,9 +40,11 @@ int main() {
     Flag flag(true);
     bool entered = false;
     // explicit operator bool 可用于 if 等条件上下文, 也可由 static_cast 显式调用.
+    // 可以按上下文转换
     if (flag) {
         entered = true;
     }
+    // 不可以隐式转换
     static_assert(!std::is_convertible<Flag, bool>::value, "explicit conversion");
     assert(entered && static_cast<bool>(flag));
 }

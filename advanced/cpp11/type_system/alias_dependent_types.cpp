@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.alias_dependent_types",
-  "learned": false,
+  "learned": true,
   "title": "别名模板与依赖类型名称",
   "standard": "c++11",
   "section": "type_system",
@@ -51,6 +51,7 @@ template <class T>
 // 先去引用再去 const, 因为引用类型自身没有可供 remove_const 去除的顶层 const.
 using Plain = typename std::remove_const<typename std::remove_reference<T>::type>::type;
 // 将 Transform 定义为函数指针的类型别名, 所指函数接收并返回 int.
+// using 为函数指针提供别名,
 using Transform = int (*)(int);
 int triple(int value) { return value * 3; }
 int main() {

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_ptr",
-  "learned": false,
+  "learned": true,
   "title": "shared_ptr 共享所有权",
   "standard": "c++11",
   "section": "library",
@@ -30,6 +30,7 @@
 #include <memory>
 
 int main() {
+    // 多个所有者可以一起让对象存活, 最后一个所有者放手时, 才能销毁对象
     // 调用 std::make_shared<int>(3), 用返回的共享所有权指针初始化 first.
     std::shared_ptr<int> first = std::make_shared<int>(3);
     assert(first.use_count() == 1);

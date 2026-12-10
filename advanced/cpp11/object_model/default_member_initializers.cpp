@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.default_member_initializers",
-  "learned": false,
+  "learned": true,
   "title": "默认成员初始化器",
   "standard": "c++11",
   "section": "object_model",

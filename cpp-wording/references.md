@@ -42,4 +42,7 @@ int&& reference_3 = std::move(variable_1);
 // variable_1 是左值表达式, 3 和 variable_1 + 3 是纯右值表达式.
 // 用加法表达式 variable_1 + 3 初始化 int 变量 variable_2.
 int variable_2 = variable_1 + 3;
+int function();
+// 用按值返回 int 的 function 调用表达式初始化右值引用 reference_4.
+int&& reference_4 = function();
 ```

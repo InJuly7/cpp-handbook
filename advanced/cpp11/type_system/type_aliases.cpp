@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.type_aliases",
-  "learned": false,
+  "learned": true,
   "title": "using 与别名模板",
   "standard": "c++11",
   "section": "type_system",
@@ -32,12 +32,16 @@
 
 // 用 using 将 Count 定义为 unsigned int 的类型别名.
 using Count = unsigned int;
-template <class T>
+
+// 把类型别名 using 与 类型模板参数 T 结合使用
 // 别名模板把 T 传给 vector; Sequence<int> 仍是 vector<int> 本身.
 // 定义别名模板 Sequence, 将 Sequence<T> 命名为 std::vector<T>.
+template <class T>
 using Sequence = std::vector<T>;
 int main() {
+    // std::vector<int>
     Sequence<int> values(3, 7);
+    // unsigned int
     Count count = 3;
     static_assert(std::is_same<Sequence<int>, std::vector<int>>::value, "same type");
     assert(values.size() == count && values[0] == 7);

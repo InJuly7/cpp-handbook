@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_array",
-  "learned": false,
+  "learned": true,
   "title": "array 固定大小容器",
   "standard": "c++11",
   "section": "library",
@@ -34,6 +34,7 @@ int main() {
     // 定义含 3 个 int 元素的 std::array 对象 values, 用 {{1, 2, 3}} 进行聚合初始化.
     std::array<int, 3> values = {{1, 2, 3}};
     assert(values.size() == 3 && values.at(1) == 2);
+    // {1,2,3} --> {7,7,7}
     values.fill(7);
     assert(values.front() == 7 && values.back() == 7);
     std::array<int, 0> empty = {{}};

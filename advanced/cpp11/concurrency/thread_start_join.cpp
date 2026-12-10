@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.thread_start_join",
-  "learned": false,
+  "learned": true,
   "title": "启动线程与 join",
   "standard": "c++11",
   "section": "concurrency",
@@ -35,7 +35,7 @@ void write_result(int input, int* output) {
 
 int main() {
     int result = 0;
-    // 创建线程对象 worker, 让新线程调用 write_result(4, &result).
+    // 创建线程对象 worker, 新线程自动调用 write_result(4, &result).
     std::thread worker(write_result, 4, &result);
     // 调用 worker.join() 等待该线程结束, 随后读取它写入的 result.
     worker.join();

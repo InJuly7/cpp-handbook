@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.explicit_numeric_initializer",
-  "learned": false,
+  "learned": true,
   "title": "显式数值初始化控制 auto 结果",
   "standard": "c++11",
   "section": "type_system",

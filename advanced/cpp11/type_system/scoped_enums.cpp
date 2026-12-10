@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.scoped_enums",
-  "learned": false,
+  "learned": true,
   "title": "枚举类与底层类型",
   "standard": "c++11",
   "section": "type_system",
@@ -33,6 +33,7 @@ enum class Color : unsigned int { red = 1, green = 2 };
 int main() {
     // 用限定名 Color::green 初始化 Color 对象 color.
     Color color = Color::green;
+    // 取枚举 Color 的底层整数类型
     static_assert(std::is_same<std::underlying_type<Color>::type, unsigned int>::value, "underlying type");
     assert(static_cast<unsigned int>(color) == 2u);
 }

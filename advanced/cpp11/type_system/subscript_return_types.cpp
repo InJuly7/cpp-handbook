@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.subscript_return_types",
-  "learned": false,
+  "learned": true,
   "title": "尾置返回类型保留下标结果",
   "standard": "c++11",
   "section": "type_system",
@@ -43,7 +43,14 @@ int main() {
     const std::vector<int>& fixed = values;
     static_assert(std::is_same<decltype(element(values, 0)), int&>::value, "reference");
     static_assert(std::is_same<decltype(element(fixed, 0)), const int&>::value, "const reference");
+    // element(values, 1) 是 int 左值, 指代 values[1].
+    // auto 推导为 int. 初始化时发生左值到右值转换, 读出 8 (int 纯右值).
+    auto copy = element(values, 1); // 用 8 拷贝初始化 copy. copy: int
+    auto& ref = element(values, 1); // auto 推导为 int, ref: int&
+    auto&& ref_ = element(values, 1); // auto 转发引用推导为 int&, 引用折叠 (int&)&& --> ref_: int&
     element(values, 1) = 8;
+    assert(copy == 5 && ref == 8 && ref_ == 8);
+    // 代理类型 std::vector<int> 容器的 operator[] 返回 std::vector<bool>::reference>
     std::vector<bool> flags{false};
     static_assert(std::is_same<decltype(element(flags, 0)), std::vector<bool>::reference>::value, "proxy");
     element(flags, 0) = true;

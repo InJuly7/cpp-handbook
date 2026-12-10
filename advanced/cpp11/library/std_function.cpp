@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.std_function",
-  "learned": false,
+  "learned": true,
   "title": "function 保存可调用对象",
   "standard": "c++11",
   "section": "library",
@@ -31,11 +31,13 @@
 
 int twice(int value) { return value * 2; }
 int main() {
-    // function 按调用签名统一包装不同可调用类型, 可重新绑定兼容签名的对象.
-    // 用函数 twice 初始化调用包装器 operation, int(int) 表示接收 int 并返回 int 的签名.
+    // 定义调用包装器 operation, 用指向 twice 的函数指针初始化.
+    // 模板实参 int(int) 描述 operation 的调用方式: 接收一个 int, 返回 int.
     std::function<int(int)> operation = twice;
     assert(operation(3) == 6);
     int offset = 4;
+    // 给 operation 赋值, 用 Lambda 生成的闭包对象替换原来保存的函数指针.
+    // 新目标可以有不同的类型, 只要它可复制, 能用一个 int 调用, 且结果能隐式转换为 int.
     operation = [offset](int value) { return value + offset; };
     assert(operation(3) == 7);
     std::function<int(int)> empty;

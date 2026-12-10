@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.enum_tuple_indices",
-  "learned": false,
+  "learned": true,
   "title": "枚举值命名 tuple 索引",
   "standard": "c++11",
   "section": "type_system",
@@ -42,8 +42,10 @@ constexpr typename std::underlying_type<Enum>::type index(Enum value) noexcept {
 }
 int main() {
     auto entry = std::make_tuple(std::string("green"), 9);
-    static_assert(index(Field::count) == 1, "constant index");
+    // 非限域枚举的隐式转换
     assert(std::get<label>(entry) == "green");
+    // Enum 推导为 Field
+    static_assert(index(Field::count) == 1, "constant index");
     // 把限域枚举显式转换为底层整数, constexpr 结果可用作 get 的索引模板实参.
     // 将 index(Field::count) 用作 std::get 的索引模板实参, 从 entry 读取对应元素.
     assert(std::get<index(Field::count)>(entry) == 9);

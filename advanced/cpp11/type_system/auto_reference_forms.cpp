@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_reference_forms",
-  "learned": false,
+  "learned": true,
   "title": "auto 引用形式与退化规则",
   "standard": "c++11",
   "section": "type_system",
@@ -37,6 +37,7 @@ int main() {
     // auto&& 按初始化表达式的值类别推导并折叠引用. 按值推导会让数组和函数退化, auto& 则保留它们的类型.
     // 用 auto&& 定义 left, constant 和 temporary, 分别绑定到 value, fixed 和由 6 实体化的临时对象.
     auto&& left = value;
+    // 保留fixed 的 顶层 const
     auto&& constant = fixed;
     auto&& temporary = 6;
     static_assert(std::is_same<decltype(left), int&>::value, "lvalue");
@@ -44,8 +45,10 @@ int main() {
     static_assert(std::is_same<decltype(temporary), int&&>::value, "rvalue");
     const char text[] = "sun";
     // 用 auto 从 text 推导出指针类型, 用 auto& 从 text 推导出数组引用类型.
+    // 数组类型 char[] 退化为数组指针类型 char*
     auto pointer = text;
     auto& array = text;
+    // 函数类型 int(int) 退化为函数指针类型 int(*)(int)
     auto function_pointer = twice;
     auto& function = twice;
     static_assert(std::is_same<decltype(pointer), const char*>::value, "array decay");

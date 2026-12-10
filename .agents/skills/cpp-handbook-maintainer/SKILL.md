@@ -1,6 +1,6 @@
 ---
 name: cpp-handbook-maintainer
-description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 用于学习特性, 理解概念和整理示例.
+description: 为 cpp-handbook 在本地新增或维护独立 C++ demo. 用于学习特性, 理解概念和整理示例.
 ---
 
 # C++ handbook 维护
@@ -28,8 +28,7 @@ description: 为 cpp-handbook 新增或维护独立 C++ demo, 通过 PR 交付. 
    - knowledge_points 列出代码实际展示的小知识点, prerequisites 引用具体先修 CPP 的稳定 id, references 指向实际查阅的具体 cppreference 页面.
    - `curriculum.json` 和 `advanced/curriculum.json` 保存学习顺序与章节 summary. 用工具生成基础与高级导览, 各标准和主题的 `README.md` 及 `index.json`. 主题 README 列出 demo, 小知识点和先修 .cpp 链接.
 
-5. 验证后通过 `codex/` 分支向 `https://github.com/InJuly7/cpp-handbook` 提交 PR. 任何新增 CPP 的请求都走此流程, 包括学习特性, 理解概念和整理示例; 修改或移动 demo 也一样. 交付以 PR 为终点, 合并由用户决定.
+5. 在当前工作区完成修改和验证. 仅在用户明确要求时, 通过 `codex/` 分支向 `https://github.com/InJuly7/cpp-handbook` 提交 PR. 合并由用户决定.
    - 执行 `python3 tools/handbook.py index`, `python3 tools/handbook.py check`, `python3 -m unittest discover -s tests`.
    - 用 GCC 和 Clang 的对应严格标准模式编译并运行所有受影响示例, 保持断言启用. 完整基础区交付时运行全部示例.
-   - 验证结果区分通过, 失败和跳过. 工具, 文件, 编译器或远端权限缺失时说明具体阻碍并保留本地分支, 远端条件具备后继续提交 PR.
-   - 交付简要列出 PR 链接, 主题, 标准和实际验证结果.
+   - 交付简要列出主题, 标准和实际验证结果. 如已按要求创建 PR, 附上链接.

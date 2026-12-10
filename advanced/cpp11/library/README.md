@@ -10,13 +10,13 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [unordered_containers.cpp](unordered_containers.cpp): 无序关联容器 | unordered_map 的键值访问;  unordered_set 去重;  find 与 count;  按键验证结果 | [map.cpp](../../../basic/14_containers/map.cpp), [list_initialization.cpp](../type_system/list_initialization.cpp) | [ ] |
-| [std_function.cpp](std_function.cpp): function 保存可调用对象 | 保存普通函数;  保存捕获 Lambda;  重新绑定可调用对象;  检查空包装器 | [lambda_captures.cpp](../lambdas/lambda_captures.cpp), [function_pointer.cpp](../../../basic/04_functions/function_pointer.cpp) | [ ] |
-| [std_array.cpp](std_array.cpp): array 固定大小容器 | 固定元素数量;  双层花括号初始化;  size 与 at 访问;  与原生数组的类型区别 | [array.cpp](../../../basic/05_arrays/array.cpp), [list_initialization.cpp](../type_system/list_initialization.cpp) | [ ] |
-| [mutex.cpp](mutex.cpp): 互斥量与作用域锁 | lock_guard 作用域管理互斥量;  unique_lock 查询所有权;  显式解锁 | [raii.cpp](../../../basic/08_lifetime/raii.cpp) | [ ] |
-| [unique_ptr.cpp](unique_ptr.cpp): unique_ptr 独占资源 | 独占所有权;  std::move 转移所有权;  reset 释放并替换资源;  release 移交原始指针 | [move_semantics.cpp](../object_model/move_semantics.cpp), [raii.cpp](../../../basic/08_lifetime/raii.cpp) | [ ] |
-| [shared_ptr.cpp](shared_ptr.cpp): shared_ptr 共享所有权 | make_shared 构造共享对象; 拷贝共享同一资源; 单线程下查询 use_count; reset 释放当前持有的所有权 | [unique_ptr.cpp](unique_ptr.cpp), [destructor.cpp](../../../basic/08_lifetime/destructor.cpp) | [ ] |
-| [std_tuple.cpp](std_tuple.cpp): tuple 异构值与解包 | make_tuple 创建异构值;  get 按索引访问;  tuple_size 查询元素数;  tie 赋值到已有变量 | [pair.cpp](../../../basic/16_utilities/pair.cpp), [decltype.cpp](../type_system/decltype.cpp) | [ ] |
+| [unordered_containers.cpp](unordered_containers.cpp): 无序关联容器 | unordered_map 的键值访问;  unordered_set 去重;  find 与 count;  按键验证结果 | [map.cpp](../../../basic/14_containers/map.cpp), [list_initialization.cpp](../type_system/list_initialization.cpp) | [x] |
+| [std_function.cpp](std_function.cpp): function 保存可调用对象 | 保存普通函数;  保存捕获 Lambda;  重新绑定可调用对象;  检查空包装器 | [lambda_captures.cpp](../lambdas/lambda_captures.cpp), [function_pointer.cpp](../../../basic/04_functions/function_pointer.cpp) | [x] |
+| [std_array.cpp](std_array.cpp): array 固定大小容器 | 固定元素数量;  双层花括号初始化;  size 与 at 访问;  与原生数组的类型区别 | [array.cpp](../../../basic/05_arrays/array.cpp), [list_initialization.cpp](../type_system/list_initialization.cpp) | [x] |
+| [mutex.cpp](mutex.cpp): 互斥量与作用域锁 | lock_guard 作用域管理互斥量;  unique_lock 查询所有权;  显式解锁 | [raii.cpp](../../../basic/08_lifetime/raii.cpp) | [x] |
+| [unique_ptr.cpp](unique_ptr.cpp): unique_ptr 独占资源 | 独占所有权;  std::move 转移所有权;  reset 释放并替换资源;  release 移交原始指针 | [move_semantics.cpp](../object_model/move_semantics.cpp), [raii.cpp](../../../basic/08_lifetime/raii.cpp) | [x] |
+| [shared_ptr.cpp](shared_ptr.cpp): shared_ptr 共享所有权 | make_shared 构造共享对象; 拷贝共享同一资源; 单线程下查询 use_count; reset 释放当前持有的所有权 | [unique_ptr.cpp](unique_ptr.cpp), [destructor.cpp](../../../basic/08_lifetime/destructor.cpp) | [x] |
+| [std_tuple.cpp](std_tuple.cpp): tuple 异构值与解包 | make_tuple 创建异构值;  get 按索引访问;  tuple_size 查询元素数;  tie 赋值到已有变量 | [pair.cpp](../../../basic/16_utilities/pair.cpp), [decltype.cpp](../type_system/decltype.cpp) | [x] |
 | [adl_readonly_begin.cpp](adl_readonly_begin.cpp): 通过 ADL 获取只读范围起点 | const 引用让普通容器产生只读迭代器; std::begin 支持原生数组; 非限定调用通过 ADL 找到自由函数 | [namespaces.cpp](../../../basic/12_organization/namespaces.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [is_same.cpp](../metaprogramming/is_same.cpp) | [ ] |
 | [string_conversions.cpp](string_conversions.cpp): 字符串与数值转换 | to_string 创建十进制字符串;  stoi 解析前缀并报告位置;  非法输入的异常 | [string_operations.cpp](../../../basic/13_strings/string_operations.cpp), [throw_catch.cpp](../../../basic/11_exceptions/throw_catch.cpp) | [ ] |
 | [reference_wrapper.cpp](reference_wrapper.cpp): ref 与 cref 引用包装器 | ref 创建可写引用包装器; cref 创建只读引用包装器; 复制包装器后仍引用原对象 | [reference_parameters.cpp](../../../basic/04_functions/reference_parameters.cpp), [class_template.cpp](../../../basic/10_templates/class_template.cpp) | [ ] |
