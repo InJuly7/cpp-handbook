@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.alignment",
-  "learned": false,
+  "learned": true,
   "title": "alignas 与 alignof",
   "standard": "c++11",
   "section": "type_system",

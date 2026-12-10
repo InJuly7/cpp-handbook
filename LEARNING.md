@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 193 / 336, 未学习 143.
+已学习 198 / 336, 未学习 138.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,10 +269,10 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 194, 51/194)</summary>
+  <summary>advanced/ (demo 194, 56/194)</summary>
 
   - <details>
-    <summary>cpp11/ (demo 150, 50/150)</summary>
+    <summary>cpp11/ (demo 150, 55/150)</summary>
 
     - <details>
       <summary>concurrency/ (demo 17, 1/17)</summary>
@@ -390,7 +390,7 @@
       </details>
 
     - <details>
-      <summary>object_model/ (demo 40, 12/40)</summary>
+      <summary>object_model/ (demo 40, 15/40)</summary>
 
       - [assignment_parameter_strategies.cpp](advanced/cpp11/object_model/assignment_parameter_strategies.cpp) ⬜
       - [bit_field_forwarding.cpp](advanced/cpp11/object_model/bit_field_forwarding.cpp) ⬜
@@ -398,7 +398,7 @@
       - [constrained_forwarding_constructor.cpp](advanced/cpp11/object_model/constrained_forwarding_constructor.cpp) ⬜
       - [default_member_initializers.cpp](advanced/cpp11/object_model/default_member_initializers.cpp) ✅ 12-10 09:57
       - [defaulted_functions.cpp](advanced/cpp11/object_model/defaulted_functions.cpp) ✅ 12-10 09:57
-      - [delegating_constructors.cpp](advanced/cpp11/object_model/delegating_constructors.cpp) ⬜
+      - [delegating_constructors.cpp](advanced/cpp11/object_model/delegating_constructors.cpp) ✅ 12-10 10:04
       - [deleted_functions.cpp](advanced/cpp11/object_model/deleted_functions.cpp) ✅ 12-10 09:57
       - [deleted_overloads.cpp](advanced/cpp11/object_model/deleted_overloads.cpp) ⬜
       - [destructor_exception_specification.cpp](advanced/cpp11/object_model/destructor_exception_specification.cpp) ⬜
@@ -411,7 +411,7 @@
       - [forwarding_references.cpp](advanced/cpp11/object_model/forwarding_references.cpp) ✅ 12-10 09:57
       - [forwarding_setter.cpp](advanced/cpp11/object_model/forwarding_setter.cpp) ⬜
       - [implicit_move_generation.cpp](advanced/cpp11/object_model/implicit_move_generation.cpp) ⬜
-      - [inherited_constructors.cpp](advanced/cpp11/object_model/inherited_constructors.cpp) ⬜
+      - [inherited_constructors.cpp](advanced/cpp11/object_model/inherited_constructors.cpp) ✅ 12-10 10:04
       - [member_templates_special_members.cpp](advanced/cpp11/object_model/member_templates_special_members.cpp) ⬜
       - [move_cast_semantics.cpp](advanced/cpp11/object_model/move_cast_semantics.cpp) ⬜
       - [move_copy_fallback.cpp](advanced/cpp11/object_model/move_copy_fallback.cpp) ⬜
@@ -425,7 +425,7 @@
       - [reference_collapsing.cpp](advanced/cpp11/object_model/reference_collapsing.cpp) ✅ 12-10 09:57
       - [return_move_eligibility.cpp](advanced/cpp11/object_model/return_move_eligibility.cpp) ⬜
       - [rule_of_five.cpp](advanced/cpp11/object_model/rule_of_five.cpp) ⬜
-      - [rvalue_references.cpp](advanced/cpp11/object_model/rvalue_references.cpp) ⬜
+      - [rvalue_references.cpp](advanced/cpp11/object_model/rvalue_references.cpp) ✅ 12-10 10:04
       - [shared_incomplete_type.cpp](advanced/cpp11/object_model/shared_incomplete_type.cpp) ⬜
       - [thread_local.cpp](advanced/cpp11/object_model/thread_local.cpp) ✅ 12-10 09:57
       - [typed_overload_alternatives.cpp](advanced/cpp11/object_model/typed_overload_alternatives.cpp) ⬜
@@ -436,10 +436,10 @@
       </details>
 
     - <details>
-      <summary>type_system/ (demo 25, 23/25)</summary>
+      <summary>type_system/ (demo 25, 25/25)</summary>
 
       - [alias_dependent_types.cpp](advanced/cpp11/type_system/alias_dependent_types.cpp) ✅ 12-10 09:57
-      - [alignment.cpp](advanced/cpp11/type_system/alignment.cpp) ⬜
+      - [alignment.cpp](advanced/cpp11/type_system/alignment.cpp) ✅ 12-10 10:04
       - [auto_brace_deduction.cpp](advanced/cpp11/type_system/auto_brace_deduction.cpp) ✅ 12-10 09:57
       - [auto_deduction.cpp](advanced/cpp11/type_system/auto_deduction.cpp) ✅ 12-08 11:18
       - [auto_native_types.cpp](advanced/cpp11/type_system/auto_native_types.cpp) ✅ 12-10 09:57
@@ -451,7 +451,7 @@
       - [explicit_numeric_initializer.cpp](advanced/cpp11/type_system/explicit_numeric_initializer.cpp) ✅ 12-10 09:57
       - [factory_initialization_syntax.cpp](advanced/cpp11/type_system/factory_initialization_syntax.cpp) ✅ 12-10 09:57
       - [initializer_constructor_priority.cpp](advanced/cpp11/type_system/initializer_constructor_priority.cpp) ✅ 12-10 09:57
-      - [initializer_list.cpp](advanced/cpp11/type_system/initializer_list.cpp) ⬜
+      - [initializer_list.cpp](advanced/cpp11/type_system/initializer_list.cpp) ✅ 12-10 10:04
       - [list_conversion_constructor.cpp](advanced/cpp11/type_system/list_conversion_constructor.cpp) ✅ 12-10 09:57
       - [list_initialization.cpp](advanced/cpp11/type_system/list_initialization.cpp) ✅ 12-08 11:18
       - [nullptr.cpp](advanced/cpp11/type_system/nullptr.cpp) ✅ 12-08 11:18

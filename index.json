@@ -2516,7 +2516,7 @@
     },
     {
       "id": "advanced.object_model.delegating_constructors",
-      "learned": false,
+      "learned": true,
       "title": "委托构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2872,7 +2872,7 @@
     },
     {
       "id": "advanced.object_model.inherited_constructors",
-      "learned": false,
+      "learned": true,
       "title": "继承构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -3264,7 +3264,7 @@
     },
     {
       "id": "advanced.object_model.rvalue_references",
-      "learned": false,
+      "learned": true,
       "title": "右值引用绑定临时对象",
       "standard": "c++11",
       "section": "object_model",
@@ -3491,7 +3491,7 @@
     },
     {
       "id": "advanced.type_system.alignment",
-      "learned": false,
+      "learned": true,
       "title": "alignas 与 alignof",
       "standard": "c++11",
       "section": "type_system",
@@ -3833,7 +3833,7 @@
     },
     {
       "id": "advanced.type_system.initializer_list",
-      "learned": false,
+      "learned": true,
       "title": "initializer_list 列表参数",
       "standard": "c++11",
       "section": "type_system",
