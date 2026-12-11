@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.ref_qualified_access",
-  "learned": false,
+  "learned": true,
   "title": "按对象值类别选择成员访问",
   "standard": "c++11",
   "section": "object_model",
@@ -36,11 +36,14 @@ class Batch {
     std::vector<int> values_{2, 4};
 
    public:
-    // 定义带 & 引用限定的 data, 返回 values_ 的左值引用; 下方保留 const 左值访问重载.
+    // 选择 data 的重载时, 用 . 左侧的表达式匹配隐式对象参数.
+    // 隐式对象参数就是成员函数用来接收"这次要操作哪个对象"的参数. 它的实参写在 . 左边, 所以即使 data() 的括号是空的, 编译器仍然会拿左边的对象来选重载
+    // data() 末尾的 & 使隐式对象参数按 Batch& 匹配, 返回 values_ 的可修改左值引用.
     std::vector<int>& data() & { return values_; }
+    // data() 末尾的 const& 使隐式对象参数按 const Batch& 匹配, 返回 values_ 的只读左值引用.
     const std::vector<int>& data() const& { return values_; }
-    // 右值访问器返回拥有资源的值, 临时 Batch 析构后结果仍可继续使用.
-    // 定义带 && 引用限定的 data, 将 values_ 移动到按值返回的结果.
+    // data() 末尾的 && 使隐式对象参数按 Batch&& 匹配, 将 values_ 移动到按值返回的结果.
+    // 返回的 vector 拥有自己的资源, 临时 Batch 析构后仍可使用.
     std::vector<int> data() && { return std::move(values_); }
 };
 int main() {
@@ -53,5 +56,8 @@ int main() {
     auto snapshot = batch.data();
     batch.data()[0] = 9;
     auto owned = Batch{}.data();
-    assert(snapshot[0] == 2 && batch.data()[0] == 9 && owned[1] == 4);
+    // auto 推导为 std::vector<int>, snapshot 保存 batch.data() 返回容器的副本.
+    assert(snapshot[0] == 2 && snapshot[1] == 4);
+    assert(batch.data()[0] == 9 && batch.data()[1] == 4);
+    assert(owned[0] == 2 && owned[1] == 4);
 }
