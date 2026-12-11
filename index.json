@@ -1053,7 +1053,7 @@
     },
     {
       "id": "advanced.library.adl_readonly_begin",
-      "learned": false,
+      "learned": true,
       "title": "通过 ADL 获取只读范围起点",
       "standard": "c++11",
       "section": "library",
@@ -1076,7 +1076,7 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp11/library/adl_readonly_begin.cpp",
-      "lines": 58
+      "lines": 73
     },
     {
       "id": "advanced.library.array_element_moves",
@@ -2017,7 +2017,7 @@
     },
     {
       "id": "advanced.metaprogramming.declval",
-      "learned": false,
+      "learned": true,
       "title": "declval 用于未求值表达式",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2041,7 +2041,7 @@
         "https://en.cppreference.com/w/cpp/utility/declval.html"
       ],
       "path": "advanced/cpp11/metaprogramming/declval.cpp",
-      "lines": 45
+      "lines": 48
     },
     {
       "id": "advanced.metaprogramming.deduced_type_checks",
@@ -2129,7 +2129,7 @@
     },
     {
       "id": "advanced.metaprogramming.expression_sfinae",
-      "learned": false,
+      "learned": true,
       "title": "表达式 SFINAE 检测成员",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2152,11 +2152,11 @@
         "https://en.cppreference.com/w/cpp/language/sfinae.html"
       ],
       "path": "advanced/cpp11/metaprogramming/expression_sfinae.cpp",
-      "lines": 43
+      "lines": 50
     },
     {
       "id": "advanced.metaprogramming.integral_constant",
-      "learned": false,
+      "learned": true,
       "title": "integral_constant 把值编码为类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2179,7 +2179,7 @@
         "https://en.cppreference.com/w/cpp/types/integral_constant.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_constant.cpp",
-      "lines": 42
+      "lines": 46
     },
     {
       "id": "advanced.metaprogramming.integral_tag_dispatch",
@@ -2405,7 +2405,7 @@
     },
     {
       "id": "advanced.object_model.conditional_swap_noexcept",
-      "learned": false,
+      "learned": true,
       "title": "交换操作传播条件 noexcept",
       "standard": "c++11",
       "section": "object_model",
@@ -2429,7 +2429,7 @@
         "https://en.cppreference.com/w/cpp/algorithm/swap.html"
       ],
       "path": "advanced/cpp11/object_model/conditional_swap_noexcept.cpp",
-      "lines": 62
+      "lines": 70
     },
     {
       "id": "advanced.object_model.constrained_forwarding_constructor",
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "advanced.object_model.delegating_constructors",
-      "learned": false,
+      "learned": true,
       "title": "委托构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2590,7 +2590,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/deleted_overloads.cpp",
-      "lines": 50
+      "lines": 51
     },
     {
       "id": "advanced.object_model.destructor_exception_specification",
@@ -2868,11 +2868,11 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/implicit_move_generation.cpp",
-      "lines": 68
+      "lines": 92
     },
     {
       "id": "advanced.object_model.inherited_constructors",
-      "learned": false,
+      "learned": true,
       "title": "继承构造函数",
       "standard": "c++11",
       "section": "object_model",
@@ -2897,7 +2897,7 @@
     },
     {
       "id": "advanced.object_model.member_templates_special_members",
-      "learned": false,
+      "learned": true,
       "title": "成员模板与隐式特殊成员",
       "standard": "c++11",
       "section": "object_model",
@@ -2922,7 +2922,7 @@
         "https://en.cppreference.com/w/cpp/language/copy_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/member_templates_special_members.cpp",
-      "lines": 60
+      "lines": 72
     },
     {
       "id": "advanced.object_model.move_cast_semantics",
@@ -2982,7 +2982,7 @@
     },
     {
       "id": "advanced.object_model.move_if_noexcept_selection",
-      "learned": false,
+      "learned": true,
       "title": "按异常保证选择移动或拷贝",
       "standard": "c++11",
       "section": "object_model",
@@ -3008,7 +3008,7 @@
         "https://en.cppreference.com/w/cpp/utility/move_if_noexcept.html"
       ],
       "path": "advanced/cpp11/object_model/move_if_noexcept_selection.cpp",
-      "lines": 66
+      "lines": 74
     },
     {
       "id": "advanced.object_model.move_semantics",
@@ -3092,7 +3092,7 @@
     },
     {
       "id": "advanced.object_model.override_qualifiers",
-      "learned": false,
+      "learned": true,
       "title": "虚函数重写的 cv 与引用限定",
       "standard": "c++11",
       "section": "object_model",
@@ -3116,7 +3116,7 @@
         "https://en.cppreference.com/w/cpp/language/override.html"
       ],
       "path": "advanced/cpp11/object_model/override_qualifiers.cpp",
-      "lines": 61
+      "lines": 62
     },
     {
       "id": "advanced.object_model.perfect_forwarding",
@@ -3146,7 +3146,7 @@
     },
     {
       "id": "advanced.object_model.ref_qualified_access",
-      "learned": false,
+      "learned": true,
       "title": "按对象值类别选择成员访问",
       "standard": "c++11",
       "section": "object_model",
@@ -3170,7 +3170,7 @@
         "https://en.cppreference.com/w/cpp/language/member_functions.html"
       ],
       "path": "advanced/cpp11/object_model/ref_qualified_access.cpp",
-      "lines": 57
+      "lines": 63
     },
     {
       "id": "advanced.object_model.reference_collapsing",
@@ -3233,7 +3233,7 @@
     },
     {
       "id": "advanced.object_model.rule_of_five",
-      "learned": false,
+      "learned": true,
       "title": "资源类的五个特殊成员函数",
       "standard": "c++11",
       "section": "object_model",
@@ -3260,11 +3260,11 @@
         "https://en.cppreference.com/w/cpp/language/rule_of_three.html"
       ],
       "path": "advanced/cpp11/object_model/rule_of_five.cpp",
-      "lines": 70
+      "lines": 77
     },
     {
       "id": "advanced.object_model.rvalue_references",
-      "learned": false,
+      "learned": true,
       "title": "右值引用绑定临时对象",
       "standard": "c++11",
       "section": "object_model",
@@ -3294,7 +3294,7 @@
     },
     {
       "id": "advanced.object_model.shared_incomplete_type",
-      "learned": false,
+      "learned": true,
       "title": "共享指针成员与不完整类型",
       "standard": "c++11",
       "section": "object_model",
@@ -3377,7 +3377,7 @@
     },
     {
       "id": "advanced.object_model.unique_pimpl",
-      "learned": false,
+      "learned": true,
       "title": "在完整实现类型之后定义特殊成员",
       "standard": "c++11",
       "section": "object_model",
@@ -3400,7 +3400,7 @@
         "https://en.cppreference.com/w/cpp/language/pimpl.html"
       ],
       "path": "advanced/cpp11/object_model/unique_pimpl.cpp",
-      "lines": 88
+      "lines": 90
     },
     {
       "id": "advanced.object_model.value_categories",
@@ -3491,7 +3491,7 @@
     },
     {
       "id": "advanced.type_system.alignment",
-      "learned": false,
+      "learned": true,
       "title": "alignas 与 alignof",
       "standard": "c++11",
       "section": "type_system",
@@ -3833,7 +3833,7 @@
     },
     {
       "id": "advanced.type_system.initializer_list",
-      "learned": false,
+      "learned": true,
       "title": "initializer_list 列表参数",
       "standard": "c++11",
       "section": "type_system",

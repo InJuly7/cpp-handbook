@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.move_if_noexcept_selection",
-  "learned": false,
+  "learned": true,
   "title": "按异常保证选择移动或拷贝",
   "standard": "c++11",
   "section": "object_model",
@@ -37,6 +37,7 @@ struct Risky {
     int route = 0;
     Risky() = default;
     Risky(const Risky&) : route(1) {}
+    // noexcept(false) 允许异常传到调用方
     Risky(Risky&&) noexcept(false) : route(2) {}
 };
 struct Safe {
@@ -54,13 +55,20 @@ int main() {
     Risky risky;
     Safe safe;
     MoveOnly only;
+    // 规则: 移动构造可能抛异常, 而且可以拷贝时, 返回 const T&. 其余情况返回 T&&
+    // 移动构造可能抛出异常, 可以拷贝 --> const T&
     static_assert(std::is_same<decltype(std::move_if_noexcept(risky)), const Risky&>::value, "copy fallback");
+    // 移动构造保证不抛出异常时 --> T&&
     static_assert(std::is_same<decltype(std::move_if_noexcept(safe)), Safe&&>::value, "safe move");
+    // 移动构造可能抛出异常, 不可以拷贝(delete) --> T&&
     static_assert(std::is_same<decltype(std::move_if_noexcept(only)), MoveOnly&&>::value, "move only");
-    // 可拷贝且移动可能抛出时给出 const 左值引用, 从而选择拷贝构造.
+
+    // 此处按返回引用类型选择构造函数: 安全移动时用移动构造, 移动可能抛出且可拷贝时用拷贝构造.
+    // 移动可能抛出异常时且可拷贝 --> 给出 const 左值引用, 从而选择拷贝构造.
     // 用 std::move_if_noexcept(risky) 直接初始化 copied, 所得 const Risky& 匹配拷贝构造.
     Risky copied(std::move_if_noexcept(risky));
+    assert(copied.route == 1);
     // 移动承诺无异常时给出右值引用; 仅能移动的类型也保留右值路径.
     Safe moved(std::move_if_noexcept(safe));
-    assert(copied.route == 1 && moved.route == 2);
+    assert(moved.route == 2);
 }

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.unique_pimpl",
-  "learned": false,
+  "learned": true,
   "title": "在完整实现类型之后定义特殊成员",
   "standard": "c++11",
   "section": "object_model",
@@ -50,6 +50,7 @@ class Ledger {
 // 实现区域, 在同一 CPP 中保持定义顺序.
 struct Ledger::Impl {
     std::vector<int> values;
+    // 构造含一个元素的 values, 元素初值为 value.
     explicit Impl(int value) : values(1, value) {}
 };
 Ledger::Ledger(int value) : impl_(new Impl(value)) {}
@@ -81,6 +82,7 @@ int main() {
     copy.set(9);
     assert(assigned.value() == 7);
     Ledger moved(std::move(original));
+    // 移交所有权后 original.impl_ 为空, original.set(11) 执行 else 分支并重新创建实现对象.
     original.set(11);
     assert(moved.value() == 3 && original.value() == 11);
     assigned = std::move(moved);

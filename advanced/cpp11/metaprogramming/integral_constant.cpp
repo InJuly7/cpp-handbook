@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.integral_constant",
-  "learned": false,
+  "learned": true,
   "title": "integral_constant 把值编码为类型",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -37,6 +37,10 @@ int main() {
     using Count = std::integral_constant<int, 3>;
     static_assert(Count::value == 3, "encoded constant");
     static_assert(!std::is_same<Count, std::integral_constant<int, 4>>::value, "distinct types");
+    // 把 true/false 编码进类型
     assert(select(std::true_type{}) == 1);
     assert(select(std::false_type{}) == 2);
+    static_assert(std::is_same<std::true_type::value_type, bool>::value, "true_type value type");
+    assert(std::true_type::value == true);
+    static_assert(std::is_same<decltype(std::true_type::value), const bool>::value, "value is const bool");
 }

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.rvalue_references",
-  "learned": false,
+  "learned": true,
   "title": "右值引用绑定临时对象",
   "standard": "c++11",
   "section": "object_model",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.override_qualifiers",
-  "learned": false,
+  "learned": true,
   "title": "虚函数重写的 cv 与引用限定",
   "standard": "c++11",
   "section": "object_model",
@@ -37,8 +37,9 @@ struct Base {
 };
 struct Derived : Base {
     // 重写要求 const 和引用限定匹配.
-    // 以 const& 限定重写 read, 以 && 限定重写下方的 take.
+    // 以 const& 限定重写 read,
     int read() const& override { return 3; }
+    // 以 && 限定重写 take
     int take() && override { return 4; }
     /*
      * 错误用法, 不执行:

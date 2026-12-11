@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.rule_of_five",
-  "learned": false,
+  "learned": true,
   "title": "资源类的五个特殊成员函数",
   "standard": "c++11",
   "section": "object_model",
@@ -41,10 +41,14 @@ class Box {
     explicit Box(int value) : value_(new int(value)) {}
     ~Box() = default;
     Box(const Box& other) : value_(other.value_ ? new int(*other.value_) : nullptr) {}
+    // 返回类实例的引用
     Box& operator=(const Box& other) {
-        // 先深拷贝出临时对象, 成功后交换资源; 若构造抛出, 原目标仍保持原值.
+        // 用 other 深拷贝构造 copy. 若构造抛出, 目标对象保持原值.
+        // 将 std::move(copy.value_) 移动赋值给 value_, 接管新资源并释放旧资源.
+        // 也可交换两个指针, 让 copy 在析构时释放旧资源.
         Box copy(other);
-        value_.swap(copy.value_);
+        // value_.swap(copy.value_);
+        value_ = std::move(copy.value_);
         return *this;
     }
     // 将 Box 的移动构造和移动赋值显式默认化, 并声明为 noexcept.
@@ -60,11 +64,14 @@ int main() {
     copy.set(7);
     assert(original.value() == 3 && copy.value() == 7);
     Box assigned(0);
+    // 将左值 copy 绑定到 const Box& 形参 other, 调用 assigned 的拷贝赋值运算符.
     assigned = copy;
     copy.set(9);
     assert(assigned.value() == 7 && copy.value() == 9);
+    // 将亡值表达式 std::move(original) 绑定到 Box&& 形参, 调用移动构造函数初始化 moved.
     Box moved(std::move(original));
     assert(moved.value() == 3 && original.empty());
+    // 将亡值表达式 std::move(copy) 绑定到 Box&& 形参, 调用 assigned 的移动赋值运算符.
     assigned = std::move(copy);
     assert(assigned.value() == 9 && copy.empty());
 }
