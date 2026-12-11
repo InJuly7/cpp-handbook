@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.string_conversions",
-  "learned": false,
+  "learned": true,
   "title": "字符串与数值转换",
   "standard": "c++11",
   "section": "library",

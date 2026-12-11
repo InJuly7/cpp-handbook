@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.typed_overload_alternatives",
-  "learned": false,
+  "learned": true,
   "title": "通过明确类型和名称选择接口",
   "standard": "c++11",
   "section": "object_model",
@@ -54,11 +54,14 @@ class Entry {
 };
 int main() {
     std::string text = "oak";
-    short index = 4;
     Registry registry;
     registry.add_name(text);
+    assert(registry.names().size() == 1 && registry.names().at(0) == "oak");
+    short index = 4;
     registry.add_index(index);
+    assert(registry.names().size() == 2 && registry.names().at(1) == "4");
+    // short 提升到 int, 重载 Entry(int)构造函数
+    // "elm" 从字面量构造字符串
     Entry named(text), indexed(index), literal("elm");
-    assert(text == "oak" && registry.names()[0] == "oak" && registry.names()[1] == "4");
     assert(named.name() == "oak" && indexed.name() == "4" && literal.name() == "elm");
 }

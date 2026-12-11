@@ -17,6 +17,8 @@ struct Type_2 final : public Type_1 {
     // 定义 const 成员函数 function, 用 override 指明它重写基类虚函数.
     int function() const override { return 7; }
 };
+// 在编译期断言 Type_1 是 Type_2 的基类.
+static_assert(std::is_base_of<Type_1, Type_2>::value, "base class");
 Type_2 object;
 // 定义 Type_1 左值引用 reference, 绑定到派生类对象 object.
 Type_1& reference = object;

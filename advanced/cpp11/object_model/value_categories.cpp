@@ -44,4 +44,7 @@ int main() {
     // std::move 把表达式变成右值, 即产生将亡值, int&& 形参才能绑定它
     assert(category(std::move(named)) == 2);
     assert(category(3) == 2);
+    int name_ = 10;
+    // 重载到 int(int&)
+    assert(category(name_) == 1);
 }

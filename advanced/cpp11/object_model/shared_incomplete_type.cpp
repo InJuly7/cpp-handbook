@@ -32,7 +32,7 @@
 
 struct Implementation;
 class SharedState {
-    // 声明共享指针成员 impl_, 模板实参 Implementation 此处是不完整类型.
+    // 声明共享指针成员 impl_, 模板实参 Implementation 此处仅声明未定义.
     std::shared_ptr<Implementation> impl_;
 
    public:
@@ -49,11 +49,15 @@ SharedState::SharedState(int value) : impl_(std::make_shared<Implementation>(val
 int SharedState::value() const { return impl_ ? impl_->value : 0; }
 void SharedState::set(int value) { impl_->value = value; }
 int main() {
+    // 调用带参构造函数
     SharedState first(3);
-    // 默认拷贝共享同一个实现对象, 因此 copy.set 也会改变 first 观察到的状态.
+    // 默认拷贝共享同一个实现对象, first 与 copy 共享同一个 Implementation
+    // copy.set 会改变 first 观察到的状态.
     SharedState copy(first);
     copy.set(7);
     assert(first.value() == 7);
+    // first 与 moved 共享同一个 Implementation.
     SharedState moved(std::move(copy));
-    assert(moved.value() == 7 && copy.value() == 0);
+    assert(copy.value() == 0);
+    assert(moved.value() == 7 && first.value() == 7);
 }

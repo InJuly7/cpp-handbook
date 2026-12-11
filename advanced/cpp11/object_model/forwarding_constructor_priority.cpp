@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.forwarding_constructor_priority",
-  "learned": false,
+  "learned": true,
   "title": "转发构造函数与拷贝移动的竞争",
   "standard": "c++11",
   "section": "object_model",
@@ -45,18 +45,29 @@ struct Derived : Base {
     Derived(Derived&& other) : Base(std::move(other)) {}
 };
 int main() {
+    // T 推导为: int, 重载为 Base(T&&)
     Base original(0);
     const Base fixed(0);
     // 非 const 左值精确匹配 T&&, 比需要添加 const 的拷贝构造更合适.
     // 用非 const 左值 original 直接初始化 unexpected, 选中 Base 的转发构造函数.
+    // 重载为 Base(T&&) T 推导为: Base&, 引用折叠 (Base&)&& --> Base&
     Base unexpected(original);
-    Base copy(fixed);
-    Base move(std::move(original));
     assert(unexpected.route == Base::forwarded);
-    assert(copy.route == Base::copied && move.route == Base::moved);
+    // 重载为 Base(const Base&)
+    Base copy(fixed);
+    assert(copy.route == Base::copied);
+    // 重载为 Base(Base&&)
+    Base move(std::move(original));
+    assert(move.route == Base::moved);
+
     Derived source;
-    // 基类初始化接收 Derived 时, 转发模板精确匹配, 优于派生到基类的转换.
+    assert(source.route == Base::forwarded);
+    // 基类初始化接收 Derived 时, 转发模板精确匹配, 优于派生到基类的转换, 重载选择 Base(T&&)
+    // Derived 拷贝构造执行 Base(other), other 是 const Derived 左值.
+    // T 推导为 const Derived&, 形参折叠为 const Derived&.
     Derived derived_copy(source);
+    // Derived 移动构造执行 Base(std::move(other)), 实参是 Derived 右值.
+    // T 推导为 Derived, 形参为 Derived&&.
     Derived derived_move(std::move(source));
     assert(derived_copy.route == Base::forwarded && derived_move.route == Base::forwarded);
 }

@@ -45,14 +45,14 @@ int main() {
     static_assert(std::is_same<decltype(temporary), int&&>::value, "rvalue");
     const char text[] = "sun";
     // 用 auto 从 text 推导出指针类型, 用 auto& 从 text 推导出数组引用类型.
-    // 数组类型 char[] 退化为数组指针类型 char*
+    // const char[4] 数组按值推导时退化为 const char*, 不是指向整个数组的指针.
     auto pointer = text;
     auto& array = text;
+    static_assert(std::is_same<decltype(pointer), const char*>::value, "array decay");
+    static_assert(std::is_same<decltype(array), const char(&)[4]>::value, "array reference");
     // 函数类型 int(int) 退化为函数指针类型 int(*)(int)
     auto function_pointer = twice;
     auto& function = twice;
-    static_assert(std::is_same<decltype(pointer), const char*>::value, "array decay");
-    static_assert(std::is_same<decltype(array), const char(&)[4]>::value, "array reference");
     static_assert(std::is_same<decltype(function_pointer), int (*)(int)>::value, "function decay");
     static_assert(std::is_same<decltype(function), int (&)(int)>::value, "function reference");
     left = 7;

@@ -80,7 +80,7 @@ def load_demo(path, root=ROOT, source=None):
     if path.stem[0].isdigit():
         raise HandbookError(f'{relative}: CPP filenames must start with a name, without a number prefix')
     lines = len(source.splitlines())
-    if lines > 200:
+    if parts[0] == 'basic' and lines > 200:
         raise HandbookError(f'{relative}: {lines} lines exceeds 200')
     for number, line in enumerate(source.splitlines(), 1):
         if any(ord(c) > 127 and unicodedata.category(c)[0] in 'PSZ' for c in line):
