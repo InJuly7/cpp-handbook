@@ -78,11 +78,24 @@ class HandbookTests(unittest.TestCase):
         with self.assertRaisesRegex(handbook.HandbookError, 'directory'):
             handbook.collect(self.root)
 
-    def test_line_limit_counts_metadata_and_blanks(self):
-        self.code += '\n' * 201
+    def test_basic_line_limit_counts_metadata_and_blanks(self):
+        line_count = len(self.path.read_text(encoding='utf-8').splitlines())
+        self.code += '\n' * (200 - line_count)
+        self.write()
+        self.assertEqual(handbook.load_demo(self.path, self.root)['lines'], 200)
+
+        self.code += '\n'
         self.write()
         with self.assertRaisesRegex(handbook.HandbookError, 'exceeds 200'):
-            handbook.collect(self.root)
+            handbook.load_demo(self.path, self.root)
+
+    def test_cpp11_demo_can_exceed_200_lines(self):
+        self.path = self.root / 'advanced' / 'cpp11' / '01_values' / 'value.cpp'
+        self.path.parent.mkdir(parents=True)
+        self.meta.update(id='advanced.01_values.value', standard='c++11')
+        self.code += '\n' * 201
+        self.write()
+        self.assertGreater(handbook.load_demo(self.path, self.root)['lines'], 200)
 
     def test_project_include_rejected(self):
         self.code = '#include "other.cpp"\n' + self.code

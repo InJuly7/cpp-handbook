@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.enable_if",
-  "learned": false,
+  "learned": true,
   "title": "enable_if 与条件重载",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -36,10 +36,15 @@ typename std::enable_if<std::is_integral<T>::value, int>::type category(T) {
     return 1;
 }
 template <class T>
-typename std::enable_if<std::is_floating_point<T>::value, int>::type category(T) {
-    return 2;
+typename std::enable_if<std::is_floating_point<T>::value, float>::type category(T) {
+    return 2.0;
 }
 int main() {
+    // T: int
+    // std::enable_if<true, int>::type == int
     assert(category(3) == 1);
-    assert(category(0.5) == 2);
+    // T 推导为 double.
+    // std::enable_if<false, int>::type 没有 type, SFINAE: 当前重载替换失败, 移除候选, 继续检查其他重载
+    assert(std::is_floating_point<double>::value == true);
+    assert(category(0.5) == 2.0);
 }

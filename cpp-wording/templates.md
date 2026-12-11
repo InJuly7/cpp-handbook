@@ -67,6 +67,8 @@ auto function_3(Types... parameter_pack) { return (0 + ... + parameter_pack); }
 // 用 remove_reference 类型特征移除 int& 的引用, 将所得类型定义为别名 Alias.
 using Alias = std::remove_reference<int&>::type;
 static_assert(std::is_same<Alias, int>::value, "same type");
+// 取 const int& 经过 std::decay 退化后的类型, 将它命名为 Decayed.
+using Decayed = std::decay<const int&>::type;
 // 用 enable_if 在返回类型中写出 is_integral<T> 约束, 采用 SFINAE 写法.
 template <class T>
 typename std::enable_if<std::is_integral<T>::value, T>::type function_1(T parameter) {
