@@ -59,7 +59,7 @@
     },
     {
       "id": "advanced.concurrency.atomic_read_modify_write",
-      "learned": false,
+      "learned": true,
       "title": "原子读改写与分步操作",
       "standard": "c++11",
       "section": "concurrency",
@@ -82,11 +82,11 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_read_modify_write.cpp",
-      "lines": 56
+      "lines": 60
     },
     {
       "id": "advanced.concurrency.atomic_value_snapshot",
-      "learned": false,
+      "learned": true,
       "title": "原子对象与普通数值快照",
       "standard": "c++11",
       "section": "concurrency",
@@ -109,7 +109,7 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_value_snapshot.cpp",
-      "lines": 47
+      "lines": 50
     },
     {
       "id": "advanced.concurrency.broadcast_release_guard",
@@ -730,7 +730,7 @@
     },
     {
       "id": "advanced.lambdas.bind_evaluation_time",
-      "learned": false,
+      "learned": true,
       "title": "bind 实参保存与延迟求值",
       "standard": "c++11",
       "section": "lambdas",
@@ -754,11 +754,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_evaluation_time.cpp",
-      "lines": 49
+      "lines": 58
     },
     {
       "id": "advanced.lambdas.bind_generic_callable",
-      "learned": false,
+      "learned": true,
       "title": "bind 保存具有模板调用运算符的对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -780,11 +780,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_generic_callable.cpp",
-      "lines": 45
+      "lines": 50
     },
     {
       "id": "advanced.lambdas.bind_move_storage",
-      "learned": false,
+      "learned": true,
       "title": "bind 保存移动资源并传入 Lambda",
       "standard": "c++11",
       "section": "lambdas",
@@ -808,11 +808,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_move_storage.cpp",
-      "lines": 54
+      "lines": 70
     },
     {
       "id": "advanced.lambdas.bind_placeholders",
-      "learned": false,
+      "learned": true,
       "title": "bind 固定参数与占位符",
       "standard": "c++11",
       "section": "lambdas",
@@ -836,11 +836,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/placeholders.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_placeholders.cpp",
-      "lines": 46
+      "lines": 60
     },
     {
       "id": "advanced.lambdas.bind_reference_storage",
-      "learned": false,
+      "learned": true,
       "title": "bind 的副本与显式引用保存",
       "standard": "c++11",
       "section": "lambdas",
@@ -864,11 +864,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp11/lambdas/bind_reference_storage.cpp",
-      "lines": 46
+      "lines": 51
     },
     {
       "id": "advanced.lambdas.closure_types",
-      "learned": false,
+      "learned": true,
       "title": "闭包类型身份与副本状态",
       "standard": "c++11",
       "section": "lambdas",
@@ -890,7 +890,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/closure_types.cpp",
-      "lines": 45
+      "lines": 56
     },
     {
       "id": "advanced.lambdas.escaping_value_capture",
@@ -974,7 +974,7 @@
     },
     {
       "id": "advanced.lambdas.move_owned_functor",
-      "learned": false,
+      "learned": true,
       "title": "手写拥有独占资源的函数对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -997,11 +997,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional.html"
       ],
       "path": "advanced/cpp11/lambdas/move_owned_functor.cpp",
-      "lines": 48
+      "lines": 83
     },
     {
       "id": "advanced.lambdas.static_storage_access",
-      "learned": false,
+      "learned": true,
       "title": "闭包访问静态存储期对象",
       "standard": "c++11",
       "section": "lambdas",
@@ -1023,11 +1023,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/static_storage_access.cpp",
-      "lines": 39
+      "lines": 60
     },
     {
       "id": "advanced.lambdas.this_capture_lifetime",
-      "learned": false,
+      "learned": true,
       "title": "捕获 this 与保存成员快照",
       "standard": "c++11",
       "section": "lambdas",
@@ -1049,7 +1049,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/this_capture_lifetime.cpp",
-      "lines": 58
+      "lines": 83
     },
     {
       "id": "advanced.library.adl_readonly_begin",
@@ -1109,7 +1109,7 @@
     },
     {
       "id": "advanced.library.binary16_decode",
-      "learned": false,
+      "learned": true,
       "title": "二进制浮点编码的数学解码",
       "standard": "c++11",
       "section": "library",
@@ -1134,11 +1134,11 @@
         "https://en.cppreference.com/w/cpp/numeric/math/ldexp"
       ],
       "path": "advanced/cpp11/library/binary16_decode.cpp",
-      "lines": 89
+      "lines": 96
     },
     {
       "id": "advanced.library.const_atomic_counter",
-      "learned": false,
+      "learned": true,
       "title": "原子计数器记录 const 调用",
       "standard": "c++11",
       "section": "library",
@@ -1164,11 +1164,11 @@
         "https://en.cppreference.com/w/cpp/atomic/atomic/fetch_add.html"
       ],
       "path": "advanced/cpp11/library/const_atomic_counter.cpp",
-      "lines": 64
+      "lines": 68
     },
     {
       "id": "advanced.library.const_iterator_positions",
-      "learned": false,
+      "learned": true,
       "title": "使用 const_iterator 指定插入位置",
       "standard": "c++11",
       "section": "library",
@@ -1193,11 +1193,11 @@
         "https://en.cppreference.com/w/cpp/container/vector/insert.html"
       ],
       "path": "advanced/cpp11/library/const_iterator_positions.cpp",
-      "lines": 49
+      "lines": 52
     },
     {
       "id": "advanced.library.const_member_cache",
-      "learned": false,
+      "learned": true,
       "title": "互斥量保护 const 成员缓存",
       "standard": "c++11",
       "section": "library",
@@ -1222,11 +1222,11 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/const_member_cache.cpp",
-      "lines": 71
+      "lines": 76
     },
     {
       "id": "advanced.library.duration",
-      "learned": false,
+      "learned": true,
       "title": "chrono 时长与单位转换",
       "standard": "c++11",
       "section": "library",
@@ -1248,7 +1248,7 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp11/library/duration.cpp",
-      "lines": 42
+      "lines": 46
     },
     {
       "id": "advanced.library.emplace_immovable",
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "advanced.library.integer_types",
-      "learned": false,
+      "learned": true,
       "title": "可移植整数类型与最低位数",
       "standard": "c++11",
       "section": "library",
@@ -1388,7 +1388,7 @@
         "https://en.cppreference.com/w/cpp/types/integer.html"
       ],
       "path": "advanced/cpp11/library/integer_types.cpp",
-      "lines": 46
+      "lines": 52
     },
     {
       "id": "advanced.library.mutex",
@@ -1413,11 +1413,11 @@
         "https://en.cppreference.com/w/cpp/thread/mutex.html"
       ],
       "path": "advanced/cpp11/library/mutex.cpp",
-      "lines": 51
+      "lines": 53
     },
     {
       "id": "advanced.library.random_engine",
-      "learned": false,
+      "learned": true,
       "title": "随机引擎与分布",
       "standard": "c++11",
       "section": "library",
@@ -1439,11 +1439,11 @@
         "https://en.cppreference.com/w/cpp/numeric/random.html"
       ],
       "path": "advanced/cpp11/library/random_engine.cpp",
-      "lines": 46
+      "lines": 49
     },
     {
       "id": "advanced.library.reference_wrapper",
-      "learned": false,
+      "learned": true,
       "title": "ref 与 cref 引用包装器",
       "standard": "c++11",
       "section": "library",
@@ -1466,7 +1466,7 @@
         "https://en.cppreference.com/w/cpp/utility/functional/reference_wrapper.html"
       ],
       "path": "advanced/cpp11/library/reference_wrapper.cpp",
-      "lines": 43
+      "lines": 45
     },
     {
       "id": "advanced.library.regex_emplacement",
@@ -1720,7 +1720,7 @@
     },
     {
       "id": "advanced.library.uniform_real_distribution",
-      "learned": false,
+      "learned": true,
       "title": "实数随机分布",
       "standard": "c++11",
       "section": "library",
@@ -1742,7 +1742,7 @@
         "https://en.cppreference.com/w/cpp/numeric/random/uniform_real_distribution.html"
       ],
       "path": "advanced/cpp11/library/uniform_real_distribution.cpp",
-      "lines": 41
+      "lines": 45
     },
     {
       "id": "advanced.library.unique_array_ownership",
