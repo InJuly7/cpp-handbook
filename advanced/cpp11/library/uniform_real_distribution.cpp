@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.uniform_real_distribution",
-  "learned": false,
+  "learned": true,
   "title": "实数随机分布",
   "standard": "c++11",
   "section": "library",
@@ -29,12 +29,16 @@
 #include <random>
 
 int main() {
+    // 用固定种子 19 初始化 engine, 每次运行都从相同的引擎状态开始.
     std::mt19937 engine(19);
-    // 实数均匀分布的契约区间为 [a, b), 右端点排除在外.
-    // 用 -1.0 和 1.0 初始化 double 类型的均匀实数分布 distribution.
+    // 用 -1.0 和 1.0 初始化均匀实数分布 distribution. 区间 [-1.0, 1.0) 包含左端点, 排除右端点.
     std::uniform_real_distribution<double> distribution(-1.0, 1.0);
+    // [a, b)
+    // a() 和 b() 读取设置的上下界, 不会生成随机数.
     assert(distribution.a() == -1.0 && distribution.b() == 1.0);
     for (int i = 0; i < 32; ++i) {
+        // 每次调用 distribution(engine) 生成一个 double, 逐个检查它是否落在区间内.
+        // 将随机数引擎产生的数映射到 [-1.0, 1.0) 区间.
         const double value = distribution(engine);
         assert(value >= distribution.a() && value < distribution.b());
     }

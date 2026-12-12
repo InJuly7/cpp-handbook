@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.integer_types",
-  "learned": false,
+  "learned": true,
   "title": "可移植整数类型与最低位数",
   "standard": "c++11",
   "section": "library",
@@ -31,16 +31,22 @@
 #include <limits>
 
 int main() {
-    // leastN 类型保证至少 N 位, 实际可表示范围仍用 numeric_limits 查询.
-    // 将至少 16 位的无符号整数类型 std::uint_least16_t 命名为 Unsigned, 下方用 Signed 命名至少 32 位的有符号整数类型.
+    // least 表示至少达到指定位宽. Unsigned 至少 16 位, Signed 至少 32 位.
     using Unsigned = std::uint_least16_t;
     using Signed = std::int_least32_t;
+
+    // 对整数类型, numeric_limits<T>::digits 给出有效值位数, 不含符号位.
+    // Unsigned 至少有 16 个值位. 扣除符号位后, Signed 至少有 31 个值位, long long 至少有 63 个.
     static_assert(std::numeric_limits<Unsigned>::digits >= 16, "minimum value bits");
     static_assert(std::numeric_limits<Signed>::digits >= 31, "minimum signed value bits");
     static_assert(std::numeric_limits<long long>::digits >= 63, "long long minimum range");
+
+    // 16 个无符号值位能表示 0 到 65535. 用 uintmax_t 保存 value, 数值保持不变.
     Unsigned value = 65535u;
     std::uintmax_t wide = value;
+    assert(wide == 65535u);
+    // 负数用有符号的 intmax_t 保存, signed_wide 仍为 -100000.
     Signed negative = -100000L;
     std::intmax_t signed_wide = negative;
-    assert(wide == 65535u && signed_wide == -100000L);
+    assert(signed_wide == -100000L);
 }

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.bind_reference_storage",
-  "learned": false,
+  "learned": true,
   "title": "bind 的副本与显式引用保存",
   "standard": "c++11",
   "section": "lambdas",
@@ -33,13 +33,18 @@
 int read(const int& value) { return value; }
 int main() {
     int value = 3;
-    // 目标函数接收 const 引用, 但 bind 仍默认保存实参的值副本.
+    // 创建 copied 时, std::bind 保存一个值为 3 的 int 副本.
+    // 调用 copied() 时, read 的 const int& 形参绑定到这个副本.
     auto copied = std::bind(read, value);
-    // std::ref 改为保存对原对象的引用语义, 后续可观察 value 的新值.
-    // 将 std::ref(value) 创建的引用包装器绑定给 read, 用绑定结果初始化 referenced.
+    // 创建 referenced 时, std::bind 保存 std::ref(value) 返回的引用包装器.
+    // 调用 referenced() 时, std::bind 解开包装器, 把 main 里的 value 传给 read.
     auto referenced = std::bind(read, std::ref(value));
+
+    // 用 Lambda 表达同样的区别. [value] 保存副本, [&value] 引用原变量.
     auto snapshot = [value] { return read(value); };
     auto live = [&value] { return read(value); };
+
+    // 赋值前四个对象都能读到 3. 赋值后只有 referenced 和 live 读到 8.
     value = 8;
     assert(copied() == 3 && snapshot() == 3);
     assert(referenced() == 8 && live() == 8);
