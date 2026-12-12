@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.assignment_parameter_strategies",
-  "learned": false,
+  "learned": true,
   "title": "已有对象的引用赋值与按值接收",
   "standard": "c++11",
   "section": "object_model",
@@ -42,11 +42,22 @@ class Buffer {
     const std::string& value() const { return value_; }
 };
 int main() {
+    const std::string repeated(5, 'x');
+    assert(repeated == "xxxxx");
     Buffer copied(std::string(40, 'x'));
+    assert(copied.value().size() == 40);
     Buffer received(std::string(40, 'x'));
+    assert(received.value().size() == 40);
     std::string replacement = "short";
+    // 只读引用/const std::string 的左值引用绑定到 replacement, 直接拷贝赋值
     copied.copy_from(replacement);
+    assert(copied.value().size() == 5);
+    assert(copied.value() == "short");
+    // 先拷贝构造, 再移动赋值
+    // replacement 是左值, 先用它拷贝构造独立的形参 value
     received.take_value(replacement);
-    assert(replacement == "short" && copied.value() == "short" && received.value() == "short");
-    // 拷贝赋值可复用已有存储, 具体分配次数和容量变化由实现决定.
+    assert(received.value().size() == 5);
+    assert(received.value() == "short");
+    assert(replacement == "short");
+    // 拷贝赋值可复用已有存储 "x:40" 来放下 "short", 具体分配次数和容量变化由实现决定.
 }

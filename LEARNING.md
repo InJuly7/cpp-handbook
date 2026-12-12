@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 223 / 336, 未学习 113.
+已学习 243 / 336, 未学习 93.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,10 +269,10 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 194, 81/194)</summary>
+  <summary>advanced/ (demo 194, 101/194)</summary>
 
   - <details>
-    <summary>cpp11/ (demo 150, 80/150)</summary>
+    <summary>cpp11/ (demo 150, 100/150)</summary>
 
     - <details>
       <summary>concurrency/ (demo 17, 1/17)</summary>
@@ -298,22 +298,22 @@
       </details>
 
     - <details>
-      <summary>constant_evaluation/ (demo 9, 2/9)</summary>
+      <summary>constant_evaluation/ (demo 9, 9/9)</summary>
 
-      - [const_and_constexpr.cpp](advanced/cpp11/constant_evaluation/const_and_constexpr.cpp) ⬜
-      - [constexpr_array_extent.cpp](advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp) ⬜
-      - [constexpr_class.cpp](advanced/cpp11/constant_evaluation/constexpr_class.cpp) ⬜
-      - [constexpr_composition.cpp](advanced/cpp11/constant_evaluation/constexpr_composition.cpp) ⬜
+      - [const_and_constexpr.cpp](advanced/cpp11/constant_evaluation/const_and_constexpr.cpp) ✅ 12-12 16:44
+      - [constexpr_array_extent.cpp](advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp) ✅ 12-12 16:44
+      - [constexpr_class.cpp](advanced/cpp11/constant_evaluation/constexpr_class.cpp) ✅ 12-12 16:23
+      - [constexpr_composition.cpp](advanced/cpp11/constant_evaluation/constexpr_composition.cpp) ✅ 12-12 16:54
       - [constexpr_function.cpp](advanced/cpp11/constant_evaluation/constexpr_function.cpp) ✅ 12-10 09:57
-      - [constexpr_pointers.cpp](advanced/cpp11/constant_evaluation/constexpr_pointers.cpp) ⬜
-      - [constexpr_recursion.cpp](advanced/cpp11/constant_evaluation/constexpr_recursion.cpp) ⬜
+      - [constexpr_pointers.cpp](advanced/cpp11/constant_evaluation/constexpr_pointers.cpp) ✅ 12-12 16:44
+      - [constexpr_recursion.cpp](advanced/cpp11/constant_evaluation/constexpr_recursion.cpp) ✅ 12-12 16:44
       - [static_assert.cpp](advanced/cpp11/constant_evaluation/static_assert.cpp) ✅ 12-07 18:00
-      - [user_literals.cpp](advanced/cpp11/constant_evaluation/user_literals.cpp) ⬜
+      - [user_literals.cpp](advanced/cpp11/constant_evaluation/user_literals.cpp) ✅ 12-12 16:23
 
       </details>
 
     - <details>
-      <summary>lambdas/ (demo 12, 1/12)</summary>
+      <summary>lambdas/ (demo 12, 3/12)</summary>
 
       - [bind_evaluation_time.cpp](advanced/cpp11/lambdas/bind_evaluation_time.cpp) ⬜
       - [bind_generic_callable.cpp](advanced/cpp11/lambdas/bind_generic_callable.cpp) ⬜
@@ -321,9 +321,9 @@
       - [bind_placeholders.cpp](advanced/cpp11/lambdas/bind_placeholders.cpp) ⬜
       - [bind_reference_storage.cpp](advanced/cpp11/lambdas/bind_reference_storage.cpp) ⬜
       - [closure_types.cpp](advanced/cpp11/lambdas/closure_types.cpp) ⬜
-      - [escaping_value_capture.cpp](advanced/cpp11/lambdas/escaping_value_capture.cpp) ⬜
+      - [escaping_value_capture.cpp](advanced/cpp11/lambdas/escaping_value_capture.cpp) ✅ 12-12 16:54
       - [lambda_captures.cpp](advanced/cpp11/lambdas/lambda_captures.cpp) ✅ 12-10 09:57
-      - [lambda_results.cpp](advanced/cpp11/lambdas/lambda_results.cpp) ⬜
+      - [lambda_results.cpp](advanced/cpp11/lambdas/lambda_results.cpp) ✅ 12-12 16:54
       - [move_owned_functor.cpp](advanced/cpp11/lambdas/move_owned_functor.cpp) ⬜
       - [static_storage_access.cpp](advanced/cpp11/lambdas/static_storage_access.cpp) ⬜
       - [this_capture_lifetime.cpp](advanced/cpp11/lambdas/this_capture_lifetime.cpp) ⬜
@@ -371,29 +371,29 @@
       </details>
 
     - <details>
-      <summary>metaprogramming/ (demo 13, 8/13)</summary>
+      <summary>metaprogramming/ (demo 13, 13/13)</summary>
 
-      - [conditional_type.cpp](advanced/cpp11/metaprogramming/conditional_type.cpp) ⬜
+      - [conditional_type.cpp](advanced/cpp11/metaprogramming/conditional_type.cpp) ✅ 12-12 14:17
       - [declval.cpp](advanced/cpp11/metaprogramming/declval.cpp) ✅ 12-10 10:52
-      - [deduced_type_checks.cpp](advanced/cpp11/metaprogramming/deduced_type_checks.cpp) ⬜
-      - [deleted_specializations.cpp](advanced/cpp11/metaprogramming/deleted_specializations.cpp) ⬜
+      - [deduced_type_checks.cpp](advanced/cpp11/metaprogramming/deduced_type_checks.cpp) ✅ 12-12 14:17
+      - [deleted_specializations.cpp](advanced/cpp11/metaprogramming/deleted_specializations.cpp) ✅ 12-12 14:17
       - [enable_if.cpp](advanced/cpp11/metaprogramming/enable_if.cpp) ✅ 12-11 17:39
       - [expression_sfinae.cpp](advanced/cpp11/metaprogramming/expression_sfinae.cpp) ✅ 12-10 17:11
       - [integral_constant.cpp](advanced/cpp11/metaprogramming/integral_constant.cpp) ✅ 12-10 10:52
-      - [integral_tag_dispatch.cpp](advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp) ⬜
+      - [integral_tag_dispatch.cpp](advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp) ✅ 12-12 15:44
       - [is_same.cpp](advanced/cpp11/metaprogramming/is_same.cpp) ✅ 12-08 11:18
       - [pack_expansion.cpp](advanced/cpp11/metaprogramming/pack_expansion.cpp) ✅ 12-10 09:57
-      - [polymorphic_traits.cpp](advanced/cpp11/metaprogramming/polymorphic_traits.cpp) ⬜
+      - [polymorphic_traits.cpp](advanced/cpp11/metaprogramming/polymorphic_traits.cpp) ✅ 12-12 14:17
       - [type_traits.cpp](advanced/cpp11/metaprogramming/type_traits.cpp) ✅ 12-08 11:18
       - [variadic_templates.cpp](advanced/cpp11/metaprogramming/variadic_templates.cpp) ✅ 12-10 09:57
 
       </details>
 
     - <details>
-      <summary>object_model/ (demo 40, 34/40)</summary>
+      <summary>object_model/ (demo 40, 40/40)</summary>
 
-      - [assignment_parameter_strategies.cpp](advanced/cpp11/object_model/assignment_parameter_strategies.cpp) ⬜
-      - [bit_field_forwarding.cpp](advanced/cpp11/object_model/bit_field_forwarding.cpp) ⬜
+      - [assignment_parameter_strategies.cpp](advanced/cpp11/object_model/assignment_parameter_strategies.cpp) ✅ 12-12 14:17
+      - [bit_field_forwarding.cpp](advanced/cpp11/object_model/bit_field_forwarding.cpp) ✅ 12-12 13:04
       - [conditional_swap_noexcept.cpp](advanced/cpp11/object_model/conditional_swap_noexcept.cpp) ✅ 12-10 17:11
       - [constrained_forwarding_constructor.cpp](advanced/cpp11/object_model/constrained_forwarding_constructor.cpp) ✅ 12-11 19:09
       - [default_member_initializers.cpp](advanced/cpp11/object_model/default_member_initializers.cpp) ✅ 12-10 09:57
@@ -401,11 +401,11 @@
       - [delegating_constructors.cpp](advanced/cpp11/object_model/delegating_constructors.cpp) ✅ 12-10 10:04
       - [deleted_functions.cpp](advanced/cpp11/object_model/deleted_functions.cpp) ✅ 12-10 09:57
       - [deleted_overloads.cpp](advanced/cpp11/object_model/deleted_overloads.cpp) ✅ 12-11 17:39
-      - [destructor_exception_specification.cpp](advanced/cpp11/object_model/destructor_exception_specification.cpp) ⬜
+      - [destructor_exception_specification.cpp](advanced/cpp11/object_model/destructor_exception_specification.cpp) ✅ 12-12 13:21
       - [explicit_conversion.cpp](advanced/cpp11/object_model/explicit_conversion.cpp) ✅ 12-10 09:57
       - [forwarding_constructor_priority.cpp](advanced/cpp11/object_model/forwarding_constructor_priority.cpp) ✅ 12-11 17:39
-      - [forwarding_function_names.cpp](advanced/cpp11/object_model/forwarding_function_names.cpp) ⬜
-      - [forwarding_initializer_lists.cpp](advanced/cpp11/object_model/forwarding_initializer_lists.cpp) ⬜
+      - [forwarding_function_names.cpp](advanced/cpp11/object_model/forwarding_function_names.cpp) ✅ 12-12 12:45
+      - [forwarding_initializer_lists.cpp](advanced/cpp11/object_model/forwarding_initializer_lists.cpp) ✅ 12-12 11:52
       - [forwarding_overload_priority.cpp](advanced/cpp11/object_model/forwarding_overload_priority.cpp) ✅ 12-11 17:39
       - [forwarding_reference_boundaries.cpp](advanced/cpp11/object_model/forwarding_reference_boundaries.cpp) ✅ 12-11 11:03
       - [forwarding_references.cpp](advanced/cpp11/object_model/forwarding_references.cpp) ✅ 12-10 09:57
@@ -431,7 +431,7 @@
       - [typed_overload_alternatives.cpp](advanced/cpp11/object_model/typed_overload_alternatives.cpp) ✅ 12-11 17:39
       - [unique_pimpl.cpp](advanced/cpp11/object_model/unique_pimpl.cpp) ✅ 12-11 09:39
       - [value_categories.cpp](advanced/cpp11/object_model/value_categories.cpp) ✅ 12-10 09:57
-      - [value_parameter_sink.cpp](advanced/cpp11/object_model/value_parameter_sink.cpp) ⬜
+      - [value_parameter_sink.cpp](advanced/cpp11/object_model/value_parameter_sink.cpp) ✅ 12-12 13:04
 
       </details>
 

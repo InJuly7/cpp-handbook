@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.conditional_type",
-  "learned": false,
+  "learned": true,
   "title": "conditional 编译期选择类型",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -36,5 +36,8 @@ int main() {
     static_assert(std::is_same<Number<true>, double>::value, "wide choice");
     static_assert(std::is_same<Number<false>, int>::value, "narrow choice");
     Number<true> value = 0.5;
+    // Number<false> 是 int, 显式转换会舍去 0.5 的小数部分.
+    Number<false> value_ = static_cast<Number<false>>(0.5);
     assert(value == 0.5);
+    assert(value_ == 0);
 }

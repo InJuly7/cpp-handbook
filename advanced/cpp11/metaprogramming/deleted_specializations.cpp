@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.deleted_specializations",
-  "learned": false,
+  "learned": true,
   "title": "删除函数模板的特定实例",
   "standard": "c++11",
   "section": "metaprogramming",
@@ -12,7 +12,7 @@
   ],
   "knowledge_points": [
     "显式特化可声明为 delete",
-    "const 指针具有独立的模板实参",
+    "const void* 使 T 推导为 const void, 与 void* 对应不同的特化.",
     "成员模板在命名空间中声明删除特化"
   ],
   "prerequisites": [
@@ -42,6 +42,7 @@ template <>
 // 将 readable<void> 的显式特化定义为删除函数.
 bool readable<void>(void*) = delete;
 template <>
+// const void* 使 T 推导为 const void, 与 void* 对应不同的特化.
 bool readable<const void>(const void*) = delete;
 template <>
 bool readable<char>(char*) = delete;
@@ -69,5 +70,7 @@ int main() {
     static_assert(!decltype(allowed<char>(0))::value, "char deleted");
     static_assert(!decltype(allowed<const char>(0))::value, "const char deleted");
     Reader reader;
-    assert(readable(&value) && reader.accepts(&value));
+    // T 推导为 int
+    assert(readable(&value));
+    assert(reader.accepts(&value));
 }

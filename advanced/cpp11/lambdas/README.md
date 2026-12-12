@@ -11,8 +11,8 @@
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
 | [lambda_captures.cpp](lambda_captures.cpp): Lambda 捕获与可变闭包 | 按值捕获保存快照;  按引用捕获修改外部变量;  mutable 修改闭包内部副本 | [auto_deduction.cpp](../type_system/auto_deduction.cpp), [reference_parameters.cpp](../../../basic/04_functions/reference_parameters.cpp) | [x] |
-| [lambda_results.cpp](lambda_results.cpp): Lambda 显式返回类型与分支结果 | 显式指定 Lambda 返回类型; 多分支返回同一结果类型; 花括号构造 pair 结果; 用结果字段表达成功与失败 | [lambda_captures.cpp](lambda_captures.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) | [ ] |
-| [escaping_value_capture.cpp](escaping_value_capture.cpp): 让捕获值与闭包一起存活 | 按值捕获保存工厂中的局部数据; 返回闭包后仍可使用快照; 同步算法中的引用捕获依赖当前作用域 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |
+| [lambda_results.cpp](lambda_results.cpp): Lambda 显式返回类型与分支结果 | 显式指定 Lambda 返回类型; 多分支返回同一结果类型; 花括号构造 pair 结果; 用结果字段表达成功与失败 | [lambda_captures.cpp](lambda_captures.cpp), [trailing_return.cpp](../type_system/trailing_return.cpp), [pair.cpp](../../../basic/16_utilities/pair.cpp) | [x] |
+| [escaping_value_capture.cpp](escaping_value_capture.cpp): 让捕获值与闭包一起存活 | 按值捕获保存工厂中的局部数据; 返回闭包后仍可使用快照; 同步算法中的引用捕获依赖当前作用域 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [x] |
 | [this_capture_lifetime.cpp](this_capture_lifetime.cpp): 捕获 this 与保存成员快照 | this 捕获保存对象指针而非成员副本; 复制局部成员值让闭包独立于原对象; 原对象存活时才调用依赖 this 的闭包 | [lambda_captures.cpp](lambda_captures.cpp), [std_function.cpp](../library/std_function.cpp) | [ ] |
 | [static_storage_access.cpp](static_storage_access.cpp): 闭包访问静态存储期对象 | 静态存储期对象通过名称访问; 空捕获列表也可读取静态对象; 局部值快照与静态对象变化独立 | [lambda_captures.cpp](lambda_captures.cpp), [static_local.cpp](../../../basic/12_organization/static_local.cpp) | [ ] |
 | [closure_types.cpp](closure_types.cpp): 闭包类型身份与副本状态 | 同一 Lambda 的副本具有相同闭包类型; 不同 Lambda 表达式具有不同类型; mutable 更新各自的值捕获副本 | [lambda_captures.cpp](lambda_captures.cpp), [is_same.cpp](../metaprogramming/is_same.cpp) | [ ] |

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.const_and_constexpr",
-  "learned": false,
+  "learned": true,
   "title": "const 与常量表达式",
   "standard": "c++11",
   "section": "constant_evaluation",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_pointers",
-  "learned": false,
+  "learned": true,
   "title": "constexpr 指针与引用",
   "standard": "c++11",
   "section": "constant_evaluation",
@@ -42,7 +42,11 @@ constexpr const int* view = &fixed;
 constexpr const int& alias = fixed;
 int main() {
     static_assert(std::is_same<decltype(writable), int* const>::value, "constant pointer");
-    static_assert(*view == 7 && alias == 7, "constant object access");
+    static_assert(std::is_same<decltype(view), const int* const>::value, "constant pointer to const int");
+    static_assert(std::is_same<decltype(fixed), const int>::value, "constant int");
+    static_assert(std::is_same<decltype(alias), const int&>::value, "lvalue reference to const int");
     *writable = 5;
     assert(changing == 5);
+    static_assert(*view == 7 && alias == 7, "constant object access");
+
 }

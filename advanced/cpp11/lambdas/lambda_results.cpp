@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.lambda_results",
-  "learned": false,
+  "learned": true,
   "title": "Lambda 显式返回类型与分支结果",
   "standard": "c++11",
   "section": "lambdas",
@@ -43,5 +43,6 @@ int main() {
     auto below = square_if_small(-1);
     auto above = square_if_small(6);
     assert(accepted.first && accepted.second == 9);
-    assert(!below.first && !above.first);
+    assert(!below.first && below.second == 0);
+    assert(!above.first && above.second == 0);
 }
