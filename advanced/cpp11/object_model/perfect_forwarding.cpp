@@ -43,5 +43,6 @@ int main() {
     int&& value_ = 10;
     static_assert(std::is_same<decltype(std::forward<int>(value_)), int&&>::value, "std::forward<int> should return int&&");
     assert(relay(value) == 1);
+    assert(relay(std::move(value_)) == 2);
     assert(relay(3) == 2);
 }

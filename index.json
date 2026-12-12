@@ -486,7 +486,7 @@
     },
     {
       "id": "advanced.constant_evaluation.const_and_constexpr",
-      "learned": false,
+      "learned": true,
       "title": "const 与常量表达式",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -512,7 +512,7 @@
     },
     {
       "id": "advanced.constant_evaluation.constexpr_array_extent",
-      "learned": false,
+      "learned": true,
       "title": "编译期提取原生数组长度",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -536,11 +536,11 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_array_extent.cpp",
-      "lines": 46
+      "lines": 47
     },
     {
       "id": "advanced.constant_evaluation.constexpr_class",
-      "learned": false,
+      "learned": true,
       "title": "constexpr 构造与字面值类",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -564,11 +564,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_class.cpp",
-      "lines": 49
+      "lines": 52
     },
     {
       "id": "advanced.constant_evaluation.constexpr_composition",
-      "learned": false,
+      "learned": true,
       "title": "组合 constexpr 对象与函数",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -592,7 +592,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_composition.cpp",
-      "lines": 56
+      "lines": 61
     },
     {
       "id": "advanced.constant_evaluation.constexpr_function",
@@ -623,7 +623,7 @@
     },
     {
       "id": "advanced.constant_evaluation.constexpr_pointers",
-      "learned": false,
+      "learned": true,
       "title": "constexpr 指针与引用",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -648,11 +648,11 @@
         "https://en.cppreference.com/w/cpp/language/constant_expression.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_pointers.cpp",
-      "lines": 48
+      "lines": 52
     },
     {
       "id": "advanced.constant_evaluation.constexpr_recursion",
-      "learned": false,
+      "learned": true,
       "title": "constexpr 递归计算",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -675,7 +675,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp11/constant_evaluation/constexpr_recursion.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.constant_evaluation.static_assert",
@@ -705,7 +705,7 @@
     },
     {
       "id": "advanced.constant_evaluation.user_literals",
-      "learned": false,
+      "learned": true,
       "title": "用户定义字面量",
       "standard": "c++11",
       "section": "constant_evaluation",
@@ -894,7 +894,7 @@
     },
     {
       "id": "advanced.lambdas.escaping_value_capture",
-      "learned": false,
+      "learned": true,
       "title": "让捕获值与闭包一起存活",
       "standard": "c++11",
       "section": "lambdas",
@@ -916,7 +916,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/escaping_value_capture.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "advanced.lambdas.lambda_captures",
@@ -946,7 +946,7 @@
     },
     {
       "id": "advanced.lambdas.lambda_results",
-      "learned": false,
+      "learned": true,
       "title": "Lambda 显式返回类型与分支结果",
       "standard": "c++11",
       "section": "lambdas",
@@ -970,7 +970,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/lambdas/lambda_results.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.lambdas.move_owned_functor",
@@ -1991,7 +1991,7 @@
     },
     {
       "id": "advanced.metaprogramming.conditional_type",
-      "learned": false,
+      "learned": true,
       "title": "conditional 编译期选择类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2013,7 +2013,7 @@
         "https://en.cppreference.com/w/cpp/types/conditional.html"
       ],
       "path": "advanced/cpp11/metaprogramming/conditional_type.cpp",
-      "lines": 40
+      "lines": 43
     },
     {
       "id": "advanced.metaprogramming.declval",
@@ -2045,7 +2045,7 @@
     },
     {
       "id": "advanced.metaprogramming.deduced_type_checks",
-      "learned": false,
+      "learned": true,
       "title": "用静态断言核对推导类型",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2068,11 +2068,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deduced_type_checks.cpp",
-      "lines": 52
+      "lines": 58
     },
     {
       "id": "advanced.metaprogramming.deleted_specializations",
-      "learned": false,
+      "learned": true,
       "title": "删除函数模板的特定实例",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2083,7 +2083,7 @@
       ],
       "knowledge_points": [
         "显式特化可声明为 delete",
-        "const 指针具有独立的模板实参",
+        "const void* 使 T 推导为 const void, 与 void* 对应不同的特化.",
         "成员模板在命名空间中声明删除特化"
       ],
       "prerequisites": [
@@ -2098,7 +2098,7 @@
         "https://en.cppreference.com/w/cpp/language/template_specialization.html"
       ],
       "path": "advanced/cpp11/metaprogramming/deleted_specializations.cpp",
-      "lines": 73
+      "lines": 76
     },
     {
       "id": "advanced.metaprogramming.enable_if",
@@ -2183,7 +2183,7 @@
     },
     {
       "id": "advanced.metaprogramming.integral_tag_dispatch",
-      "learned": false,
+      "learned": true,
       "title": "用类型标签分派整数和文本参数",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2208,7 +2208,7 @@
         "https://en.cppreference.com/w/cpp/types/is_integral.html"
       ],
       "path": "advanced/cpp11/metaprogramming/integral_tag_dispatch.cpp",
-      "lines": 66
+      "lines": 73
     },
     {
       "id": "advanced.metaprogramming.is_same",
@@ -2266,7 +2266,7 @@
     },
     {
       "id": "advanced.metaprogramming.polymorphic_traits",
-      "learned": false,
+      "learned": true,
       "title": "多态类型的标准性质查询",
       "standard": "c++11",
       "section": "metaprogramming",
@@ -2288,7 +2288,7 @@
         "https://en.cppreference.com/w/cpp/types/is_polymorphic.html"
       ],
       "path": "advanced/cpp11/metaprogramming/polymorphic_traits.cpp",
-      "lines": 45
+      "lines": 48
     },
     {
       "id": "advanced.metaprogramming.type_traits",
@@ -2349,7 +2349,7 @@
     },
     {
       "id": "advanced.object_model.assignment_parameter_strategies",
-      "learned": false,
+      "learned": true,
       "title": "已有对象的引用赋值与按值接收",
       "standard": "c++11",
       "section": "object_model",
@@ -2372,11 +2372,11 @@
         "https://en.cppreference.com/w/cpp/string/basic_string/operator%3D.html"
       ],
       "path": "advanced/cpp11/object_model/assignment_parameter_strategies.cpp",
-      "lines": 52
+      "lines": 63
     },
     {
       "id": "advanced.object_model.bit_field_forwarding",
-      "learned": false,
+      "learned": true,
       "title": "位域转发前提取普通值",
       "standard": "c++11",
       "section": "object_model",
@@ -2401,7 +2401,7 @@
         "https://en.cppreference.com/w/cpp/language/bit_field.html"
       ],
       "path": "advanced/cpp11/object_model/bit_field_forwarding.cpp",
-      "lines": 60
+      "lines": 73
     },
     {
       "id": "advanced.object_model.conditional_swap_noexcept",
@@ -2599,7 +2599,7 @@
     },
     {
       "id": "advanced.object_model.destructor_exception_specification",
-      "learned": false,
+      "learned": true,
       "title": "析构函数的默认异常说明",
       "standard": "c++11",
       "section": "object_model",
@@ -2622,7 +2622,7 @@
         "https://en.cppreference.com/w/cpp/language/destructor.html"
       ],
       "path": "advanced/cpp11/object_model/destructor_exception_specification.cpp",
-      "lines": 50
+      "lines": 52
     },
     {
       "id": "advanced.object_model.explicit_conversion",
@@ -2681,7 +2681,7 @@
     },
     {
       "id": "advanced.object_model.forwarding_function_names",
-      "learned": false,
+      "learned": true,
       "title": "转发重载函数和函数模板",
       "standard": "c++11",
       "section": "object_model",
@@ -2694,21 +2694,24 @@
         "目标函数指针类型可筛选重载集",
         "转发前显式提供函数签名",
         "显式模板实参确定函数实例",
-        "static_cast 使用目标签名消除歧义"
+        "static_cast 使用目标签名消除歧义",
+        "用枚举核对 T 是函数指针左值引用, 函数指针类型还是函数左值引用"
       ],
       "prerequisites": [
         "advanced.object_model.perfect_forwarding",
-        "basic.04_functions.function_pointer"
+        "basic.04_functions.function_pointer",
+        "advanced.metaprogramming.is_same"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/language/overloaded_address.html"
+        "https://en.cppreference.com/w/cpp/language/overloaded_address.html",
+        "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_function_names.cpp",
-      "lines": 63
+      "lines": 102
     },
     {
       "id": "advanced.object_model.forwarding_initializer_lists",
-      "learned": false,
+      "learned": true,
       "title": "花括号转发前提供明确类型",
       "standard": "c++11",
       "section": "object_model",
@@ -2731,7 +2734,7 @@
         "https://en.cppreference.com/w/cpp/language/template_argument_deduction.html"
       ],
       "path": "advanced/cpp11/object_model/forwarding_initializer_lists.cpp",
-      "lines": 56
+      "lines": 62
     },
     {
       "id": "advanced.object_model.forwarding_overload_priority",
@@ -3147,7 +3150,7 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp11/object_model/perfect_forwarding.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.object_model.ref_qualified_access",
@@ -3437,7 +3440,7 @@
     },
     {
       "id": "advanced.object_model.value_parameter_sink",
-      "learned": false,
+      "learned": true,
       "title": "按值接收并保存可拷贝参数",
       "standard": "c++11",
       "section": "object_model",
@@ -3461,7 +3464,7 @@
         "https://en.cppreference.com/w/cpp/language/function.html"
       ],
       "path": "advanced/cpp11/object_model/value_parameter_sink.cpp",
-      "lines": 52
+      "lines": 56
     },
     {
       "id": "advanced.type_system.alias_dependent_types",
@@ -8232,7 +8235,7 @@
         "transform 逐元素写入目标区间"
       ],
       "path": "basic/15_algorithms/functor_transform.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "basic.15_algorithms.inserter",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_recursion",
-  "learned": false,
+  "learned": true,
   "title": "constexpr 递归计算",
   "standard": "c++11",
   "section": "constant_evaluation",
@@ -34,8 +34,10 @@ constexpr unsigned int digit_sum(unsigned int value) {
     return value < 10u ? value : value % 10u + digit_sum(value / 10u);
 }
 int main() {
+    // static_assert 要求条件是编译期常量表达式
     static_assert(digit_sum(0) == 0, "termination case");
     static_assert(digit_sum(456) == 15, "recursive constant result");
-    unsigned int input = 123;
+    // 用运行期实参调用同一函数
+    unsigned int input = digit_sum(456);
     assert(digit_sum(input) == 6);
 }

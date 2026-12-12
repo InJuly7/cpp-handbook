@@ -42,6 +42,8 @@ int main() {
     // transform 对每个输入元素调用函数对象, 依次写入目标区间.
     // transform 遍历输入区间, 对每个元素调用 Multiply 对象的 operator() 操作, 将返回值依次写入result
     // 如果一个类实例支持通过 operator() 像函数一样调用, 就称实例为函数对象 也叫仿函数
-    std::transform(values, values + 3, result, Multiply(3));
+    Multiply m(3);
+    // m.operator()(values[0]) 与 m(values[0]) 调用同一个函数调用运算符.
+    std::transform(values, values + 3, result, m);
     assert(result[0] == 3 && result[2] == 9);
 }

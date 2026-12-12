@@ -14,6 +14,20 @@ int variable_1 = function(3);
 double variable_2 = function<double>(3);
 ```
 
+## 引用形参
+
+```cpp
+// 声明函数模板 function_1, parameter 是 T 的左值引用.
+template <class T>
+void function_1(T& parameter);
+// 声明函数模板 function_2, parameter 是 const T 的左值引用.
+template <class T>
+void function_2(const T& parameter);
+// 声明函数模板 function_3, parameter 是 const T 的右值引用.
+template <class T>
+void function_3(const T&& parameter);
+```
+
 ## 类模板, 非类型形参, 全特化与偏特化
 
 ```cpp

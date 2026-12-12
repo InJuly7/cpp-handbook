@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.value_parameter_sink",
-  "learned": false,
+  "learned": true,
   "title": "按值接收并保存可拷贝参数",
   "standard": "c++11",
   "section": "object_model",
@@ -45,8 +45,12 @@ int main() {
     Names names;
     std::string source = "oak";
     names.add(source);
+    // value 可以通过 std::string 纯右值初始化 也可以通过字面量值初始化 (const char[] 类型的左值)
+    // std::string 纯右值
     names.add(std::string("elm"));
+    // 字符串字面量 "fir" 是 const char[4] 类型的左值, 转为 const char* 后构造形参 value.
     names.add("fir");
+    // 被移动的是从 source 拷贝构造的形参 value, 所以 source 保持原值.
     assert(source == "oak");
     assert(names.values()[0] == "oak" && names.values()[1] == "elm" && names.values()[2] == "fir");
 }

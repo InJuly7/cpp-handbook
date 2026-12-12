@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_composition",
-  "learned": false,
+  "learned": true,
   "title": "组合 constexpr 对象与函数",
   "standard": "c++11",
   "section": "constant_evaluation",
@@ -48,9 +48,14 @@ int main() {
     // 用 covering(a, b) 的常量结果初始化 combined, 由 auto 推导出 Interval.
     constexpr auto combined = covering(a, b);
     static_assert(combined.width() == 7, "composed constant");
+    static_assert(combined.first() == 2, "composed constant");
+    static_assert(combined.last() == 9, "composed constant");
     std::array<int, combined.width()> storage{};
     int end = 12;
     Interval runtime(3, end);
     auto result = covering(runtime, b);
-    assert(storage.size() == 7 && result.width() == 9);
+    assert(result.first() == 3);
+    assert(result.last() == 12);
+    assert(result.width() == 9);
+    assert(storage.size() == 7);
 }
