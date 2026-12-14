@@ -31,7 +31,7 @@
     },
     {
       "id": "advanced.concurrency.atomic_publication",
-      "learned": false,
+      "learned": true,
       "title": "原子标记发布普通数据",
       "standard": "c++11",
       "section": "concurrency",
@@ -55,7 +55,7 @@
         "https://en.cppreference.com/w/cpp/atomic/memory_order.html"
       ],
       "path": "advanced/cpp11/concurrency/atomic_publication.cpp",
-      "lines": 51
+      "lines": 60
     },
     {
       "id": "advanced.concurrency.atomic_read_modify_write",
@@ -113,7 +113,7 @@
     },
     {
       "id": "advanced.concurrency.broadcast_release_guard",
-      "learned": false,
+      "learned": true,
       "title": "共享事件与异常路径释放等待者",
       "standard": "c++11",
       "section": "concurrency",
@@ -141,11 +141,11 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/broadcast_release_guard.cpp",
-      "lines": 91
+      "lines": 111
     },
     {
       "id": "advanced.concurrency.condition_variable_predicate",
-      "learned": false,
+      "learned": true,
       "title": "持久条件配合条件变量等待",
       "standard": "c++11",
       "section": "concurrency",
@@ -162,18 +162,19 @@
       ],
       "prerequisites": [
         "advanced.library.mutex",
-        "advanced.type_system.range_for",
         "advanced.concurrency.thread_start_join"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/thread/condition_variable.html"
+        "https://en.cppreference.com/w/cpp/thread/condition_variable.html",
+        "https://en.cppreference.com/w/cpp/thread/condition_variable/wait.html",
+        "https://en.cppreference.com/w/cpp/thread/condition_variable/notify_one.html"
       ],
       "path": "advanced/cpp11/concurrency/condition_variable_predicate.cpp",
-      "lines": 68
+      "lines": 111
     },
     {
       "id": "advanced.concurrency.forced_async",
-      "learned": false,
+      "learned": true,
       "title": "转发参数并固定异步策略",
       "standard": "c++11",
       "section": "concurrency",
@@ -199,7 +200,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/forced_async.cpp",
-      "lines": 50
+      "lines": 56
     },
     {
       "id": "advanced.concurrency.future_deferred_status",
@@ -258,7 +259,7 @@
     },
     {
       "id": "advanced.concurrency.future_scope_exit",
-      "learned": false,
+      "learned": true,
       "title": "future 析构与共享状态的来源",
       "standard": "c++11",
       "section": "concurrency",
@@ -282,11 +283,11 @@
         "https://en.cppreference.com/w/cpp/thread/future/~future.html"
       ],
       "path": "advanced/cpp11/concurrency/future_scope_exit.cpp",
-      "lines": 56
+      "lines": 70
     },
     {
       "id": "advanced.concurrency.joining_thread",
-      "learned": false,
+      "learned": true,
       "title": "RAII 在线程退出路径上完成 join",
       "standard": "c++11",
       "section": "concurrency",
@@ -298,24 +299,28 @@
       "knowledge_points": [
         "析构时结合仍可结合的线程",
         "异常路径先完成线程再离开作用域",
-        "移动构造转移线程句柄",
-        "移动赋值先处理目标已有线程"
+        "绑定右值引用保留原关联, 移动构造转移线程句柄",
+        "移动赋值先 join 目标原有的线程, 再接管源线程"
       ],
       "prerequisites": [
         "advanced.concurrency.thread_joinable_states",
+        "advanced.concurrency.promise_future",
         "advanced.object_model.move_semantics",
         "advanced.object_model.noexcept",
         "advanced.object_model.defaulted_functions"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/thread/thread.html"
+        "https://en.cppreference.com/w/cpp/utility/move.html",
+        "https://en.cppreference.com/w/cpp/thread/thread/thread.html",
+        "https://en.cppreference.com/w/cpp/thread/thread/join.html",
+        "https://en.cppreference.com/w/cpp/thread/promise/set_value.html"
       ],
       "path": "advanced/cpp11/concurrency/joining_thread.cpp",
-      "lines": 80
+      "lines": 134
     },
     {
       "id": "advanced.concurrency.one_shot_signal",
-      "learned": false,
+      "learned": true,
       "title": "void future 传递一次性事件",
       "standard": "c++11",
       "section": "concurrency",
@@ -342,11 +347,11 @@
         "https://en.cppreference.com/w/cpp/thread/promise.html"
       ],
       "path": "advanced/cpp11/concurrency/one_shot_signal.cpp",
-      "lines": 69
+      "lines": 75
     },
     {
       "id": "advanced.concurrency.packaged_task_thread",
-      "learned": false,
+      "learned": true,
       "title": "packaged_task 传递线程计算结果",
       "standard": "c++11",
       "section": "concurrency",
@@ -373,7 +378,7 @@
     },
     {
       "id": "advanced.concurrency.promise_future",
-      "learned": false,
+      "learned": true,
       "title": "promise 设置 future 的结果",
       "standard": "c++11",
       "section": "concurrency",
@@ -396,11 +401,11 @@
         "https://en.cppreference.com/w/cpp/thread/future/get.html"
       ],
       "path": "advanced/cpp11/concurrency/promise_future.cpp",
-      "lines": 42
+      "lines": 44
     },
     {
       "id": "advanced.concurrency.shared_future_results",
-      "learned": false,
+      "learned": true,
       "title": "多个 future 读取同一共享结果",
       "standard": "c++11",
       "section": "concurrency",
@@ -425,11 +430,11 @@
         "https://en.cppreference.com/w/cpp/thread/shared_future.html"
       ],
       "path": "advanced/cpp11/concurrency/shared_future_results.cpp",
-      "lines": 51
+      "lines": 60
     },
     {
       "id": "advanced.concurrency.thread_joinable_states",
-      "learned": false,
+      "learned": true,
       "title": "线程句柄的可结合状态",
       "standard": "c++11",
       "section": "concurrency",
@@ -455,7 +460,7 @@
         "https://en.cppreference.com/w/cpp/thread/promise/set_value_at_thread_exit.html"
       ],
       "path": "advanced/cpp11/concurrency/thread_joinable_states.cpp",
-      "lines": 59
+      "lines": 69
     },
     {
       "id": "advanced.concurrency.thread_start_join",

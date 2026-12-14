@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.future_scope_exit",
-  "learned": false,
+  "learned": true,
   "title": "future 析构与共享状态的来源",
   "standard": "c++11",
   "section": "concurrency",
@@ -33,24 +33,38 @@
 int main() {
     int completed = 0;
     {
-        // 调用异步 future 的 share(), 用返回的 shared_future 初始化 result.
+        // 指定 launch::async 让另一个线程写入 completed. share() 返回可复制的 shared_future.
+        // result 类型 shared_future
         auto result = std::async(std::launch::async, [&completed] { completed = 7; }).share();
         {
+            // copy 先析构, 此时 result 还在, 不能据此判断任务已经完成.
             auto copy = result;
         }
     }
-    // 此处最后一个 async 共享状态句柄已经释放, 工作线程完成后才继续.
+    // result 是最后一个持有该异步结果的对象. 它析构返回前, 写入 7 的线程已完成.
     assert(completed == 7);
+
     int deferred_calls = 0;
     {
         auto skipped = std::async(std::launch::deferred, [&deferred_calls] { ++deferred_calls; });
     }
-    // deferred 状态在尚未启动时被销毁, 任务体保持未执行.
+    // skipped 析构前没有调用 wait() 或 get(), 延迟任务从未启动, 计数仍为 0.
     assert(deferred_calls == 0);
+
     std::promise<int> producer;
     {
+        // abandoned 来自 promise. 它析构时无需等 producer 写入结果 set_value().
         auto abandoned = producer.get_future();
     }
-    // consumer 已销毁, producer 仍可完成共享状态.
+    // 即使接收方已经销毁, producer 仍可写入 9.
     producer.set_value(9);
+
+    /*
+     * 错误用法, 不执行:
+     * 同一个 promise 只能成功调用一次 get_future(), 先前取得的 future 析构后也不能再次获取.
+     * 此代码可以编译, 运行时抛出 std::future_error, 错误码为 future_already_retrieved.
+     * GCC 14 / libstdc++ 的 what() 消息示例:
+     * std::future_error: Future already retrieved
+     * auto consumer = producer.get_future();
+     */
 }

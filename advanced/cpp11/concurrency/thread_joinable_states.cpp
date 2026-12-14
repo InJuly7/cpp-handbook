@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.thread_joinable_states",
-  "learned": false,
+  "learned": true,
   "title": "线程句柄的可结合状态",
   "standard": "c++11",
   "section": "concurrency",
@@ -35,25 +35,35 @@
 #include <utility>
 
 int main() {
+    // joinable() 查询线程对象是否还关联着一个线程. 默认构造的 empty 没有关联线程.
     std::thread empty;
     assert(!empty.joinable());
     std::promise<void> exited;
+    // completion 类型 std::future<void>
     auto completion = exited.get_future();
+    // 在当前线程退出时, 销毁所有拥有线程存储期的对象后, 再令状态就绪
+    // 工作线程 running 调用 set_value_at_thread_exit(), 到线程退出时才让 completion 就绪.
     std::thread running([&exited] { exited.set_value_at_thread_exit(); });
+
     completion.get();
-    // 用 running.joinable() 查询 running 是否关联线程. 线程结束后, 直到 join 或 detach 仍保持关联.
+    assert(completion.valid() == false);
+    // 工作线程已经执行完, running 仍关联它, 所以 joinable() 仍返回 true.
     assert(running.joinable());
-    // 移动转交线程关联, join 或 detach 则解除当前句柄的关联.
+    // 移动构造把这个关联从 running 转交给 moved. 线程对象 running 解除关联
     std::thread moved(std::move(running));
     assert(!running.joinable() && moved.joinable());
+    // moved.join() 等待线程执行结束, 并解除关联
     moved.join();
     assert(!moved.joinable());
     std::promise<int> signal;
+    // done 类型 std::future<int>
     auto done = signal.get_future();
+    // 把 signal 移入新线程, 再传给按值形参 owned. 移动之后 done 和 owned 关联着同一个共享状态
+    // 线程退出时, 才让 done 就绪.
     std::thread detached([](std::promise<int> owned) { owned.set_value_at_thread_exit(9); }, std::move(signal));
-    // 调用 detached.detach(), 分离所关联的线程.
+    // detach() 解除关联, 不等待线程退出. 通过独立的 done.get() 等待退出信号.
     detached.detach();
-    // detach 后用独立的 future 等待退出信号, 线程持有自己的 promise.
+    assert(!detached.joinable());
     int value = done.get();
-    assert(!detached.joinable() && value == 9);
+    assert(value == 9 && done.valid() == false);
 }
