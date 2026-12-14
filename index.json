@@ -3,7 +3,7 @@
   "demos": [
     {
       "id": "advanced.concurrency.async_launch_policies",
-      "learned": false,
+      "learned": true,
       "title": "显式异步与延迟执行策略",
       "standard": "c++11",
       "section": "concurrency",
@@ -27,7 +27,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/async_launch_policies.cpp",
-      "lines": 56
+      "lines": 63
     },
     {
       "id": "advanced.concurrency.atomic_publication",
@@ -203,7 +203,7 @@
     },
     {
       "id": "advanced.concurrency.future_deferred_status",
-      "learned": false,
+      "learned": true,
       "title": "等待逻辑显式处理延迟状态",
       "standard": "c++11",
       "section": "concurrency",
@@ -226,11 +226,11 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_deferred_status.cpp",
-      "lines": 50
+      "lines": 55
     },
     {
       "id": "advanced.concurrency.future_results",
-      "learned": false,
+      "learned": true,
       "title": "通过 future 获取任务结果和异常",
       "standard": "c++11",
       "section": "concurrency",
@@ -254,7 +254,7 @@
         "https://en.cppreference.com/w/cpp/thread/async.html"
       ],
       "path": "advanced/cpp11/concurrency/future_results.cpp",
-      "lines": 52
+      "lines": 61
     },
     {
       "id": "advanced.concurrency.future_scope_exit",
@@ -1080,7 +1080,7 @@
     },
     {
       "id": "advanced.library.array_element_moves",
-      "learned": false,
+      "learned": true,
       "title": "array 逐元素转移所有权",
       "standard": "c++11",
       "section": "library",
@@ -1093,7 +1093,7 @@
         "array 的移动分别构造各个元素",
         "unique_ptr 元素移动后为空",
         "vector 的移动接管动态存储",
-        "按资源结果验证而非假定移动耗时"
+        "移动后的 vector 仍可查询和清空, 具体大小未指定"
       ],
       "prerequisites": [
         "advanced.library.std_array",
@@ -1102,10 +1102,11 @@
         "advanced.type_system.auto_deduction"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/container/array.html"
+        "https://en.cppreference.com/w/cpp/container/array.html",
+        "https://en.cppreference.com/w/cpp/utility/move.html"
       ],
       "path": "advanced/cpp11/library/array_element_moves.cpp",
-      "lines": 50
+      "lines": 57
     },
     {
       "id": "advanced.library.binary16_decode",
@@ -1252,7 +1253,7 @@
     },
     {
       "id": "advanced.library.emplace_immovable",
-      "learned": false,
+      "learned": true,
       "title": "直接构造不可移动元素与键值部分",
       "standard": "c++11",
       "section": "library",
@@ -1276,11 +1277,11 @@
         "https://en.cppreference.com/w/cpp/container/map/emplace.html"
       ],
       "path": "advanced/cpp11/library/emplace_immovable.cpp",
-      "lines": 54
+      "lines": 63
     },
     {
       "id": "advanced.library.emplace_owned_resource",
-      "learned": false,
+      "learned": true,
       "title": "容器分配前先建立资源所有权",
       "standard": "c++11",
       "section": "library",
@@ -1290,26 +1291,31 @@
         "emplace_owned_resource"
       ],
       "knowledge_points": [
-        "先用共享指针接管资源",
-        "容器节点分配失败时拥有者仍可清理",
-        "成功置入时移动拥有者",
-        "确定的分配失败验证异常路径"
+        "插入前先用共享指针接管资源",
+        "分配器的相等比较",
+        "区分 std::move, 节点分配和元素移动构造",
+        "分配失败时原拥有者仍持有资源",
+        "区分清空链表时的对象销毁和节点存储释放"
       ],
       "prerequisites": [
         "advanced.library.shared_custom_deleters",
         "basic.19_library_topics.allocator",
-        "advanced.type_system.type_aliases"
+        "advanced.type_system.type_aliases",
+        "advanced.object_model.move_semantics"
       ],
       "references": [
         "https://en.cppreference.com/w/cpp/container/list/emplace_back.html",
+        "https://en.cppreference.com/w/cpp/container/list/clear.html",
+        "https://en.cppreference.com/w/cpp/utility/move.html",
+        "https://en.cppreference.com/w/cpp/memory/shared_ptr/~shared_ptr.html",
         "https://en.cppreference.com/w/cpp/named_req/Allocator.html"
       ],
       "path": "advanced/cpp11/library/emplace_owned_resource.cpp",
-      "lines": 92
+      "lines": 160
     },
     {
       "id": "advanced.library.emplace_positions",
-      "learned": false,
+      "learned": true,
       "title": "序列容器的置入位置接口",
       "standard": "c++11",
       "section": "library",
@@ -1333,11 +1339,11 @@
         "https://en.cppreference.com/w/cpp/container/vector/emplace_back.html"
       ],
       "path": "advanced/cpp11/library/emplace_positions.cpp",
-      "lines": 52
+      "lines": 56
     },
     {
       "id": "advanced.library.factory_initializer_lists",
-      "learned": false,
+      "learned": true,
       "title": "智能指针工厂转发列表对象",
       "standard": "c++11",
       "section": "library",
@@ -1361,7 +1367,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/factory_initializer_lists.cpp",
-      "lines": 53
+      "lines": 59
     },
     {
       "id": "advanced.library.integer_types",
@@ -1470,7 +1476,7 @@
     },
     {
       "id": "advanced.library.regex_emplacement",
-      "learned": false,
+      "learned": true,
       "title": "置入函数调用 explicit 构造函数",
       "standard": "c++11",
       "section": "library",
@@ -1496,11 +1502,11 @@
         "https://en.cppreference.com/w/cpp/regex/basic_regex/basic_regex.html"
       ],
       "path": "advanced/cpp11/library/regex_emplacement.cpp",
-      "lines": 55
+      "lines": 61
     },
     {
       "id": "advanced.library.shared_custom_deleters",
-      "learned": false,
+      "learned": true,
       "title": "共享指针隐藏删除器类型",
       "standard": "c++11",
       "section": "library",
@@ -1510,6 +1516,7 @@
         "shared_custom_deleters"
       ],
       "knowledge_points": [
+        "用引用成员的初始化演示 Lambda 的引用捕获",
         "不同删除器产生相同 shared_ptr 类型",
         "get_deleter 查询保存的删除器",
         "共享指针可统一存入容器",
@@ -1523,14 +1530,15 @@
         "advanced.metaprogramming.is_same"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
+        "https://en.cppreference.com/w/cpp/memory/shared_ptr.html",
+        "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp11/library/shared_custom_deleters.cpp",
-      "lines": 63
+      "lines": 92
     },
     {
       "id": "advanced.library.shared_factory_allocation",
-      "learned": false,
+      "learned": true,
       "title": "共享工厂与类专属分配函数",
       "standard": "c++11",
       "section": "library",
@@ -1554,11 +1562,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp11/library/shared_factory_allocation.cpp",
-      "lines": 67
+      "lines": 78
     },
     {
       "id": "advanced.library.shared_from_this",
-      "learned": false,
+      "learned": true,
       "title": "从成员函数共享已有所有权",
       "standard": "c++11",
       "section": "library",
@@ -1571,7 +1579,8 @@
         "公开继承 enable_shared_from_this",
         "工厂在成员调用前建立共享所有权",
         "shared_from_this 复用同一所有权组",
-        "容器持有共享指针延长生命周期"
+        "容器持有共享指针延长生命周期",
+        "用 weak_ptr 观察强引用计数归零"
       ],
       "prerequisites": [
         "advanced.library.shared_ptr",
@@ -1579,10 +1588,12 @@
         "advanced.type_system.auto_deduction"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html"
+        "https://en.cppreference.com/w/cpp/memory/enable_shared_from_this.html",
+        "https://en.cppreference.com/w/cpp/memory/shared_ptr/owner_before.html",
+        "https://en.cppreference.com/w/cpp/memory/weak_ptr/use_count.html"
       ],
       "path": "advanced/cpp11/library/shared_from_this.cpp",
-      "lines": 58
+      "lines": 82
     },
     {
       "id": "advanced.library.shared_ptr",
@@ -1746,7 +1757,7 @@
     },
     {
       "id": "advanced.library.unique_array_ownership",
-      "learned": false,
+      "learned": true,
       "title": "独占数组的访问与统一销毁",
       "standard": "c++11",
       "section": "library",
@@ -1758,8 +1769,8 @@
       "knowledge_points": [
         "unique_ptr<T[]> 选择数组删除形式",
         "下标访问数组元素",
-        "移动后源数组指针为空",
-        "作用域结束析构每个元素"
+        "移动构造转移数组所有权, 源指针变空, 元素仍存活",
+        "所有者析构或调用 reset() 时销毁数组元素"
       ],
       "prerequisites": [
         "advanced.library.unique_ptr",
@@ -1767,14 +1778,16 @@
         "advanced.type_system.auto_deduction"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html",
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr/unique_ptr.html",
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr/reset.html"
       ],
       "path": "advanced/cpp11/library/unique_array_ownership.cpp",
-      "lines": 51
+      "lines": 67
     },
     {
       "id": "advanced.library.unique_custom_deleters",
-      "learned": false,
+      "learned": true,
       "title": "独占指针的删除器类型与异常清理",
       "standard": "c++11",
       "section": "library",
@@ -1796,10 +1809,11 @@
         "advanced.metaprogramming.is_same"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html",
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr/~unique_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_custom_deleters.cpp",
-      "lines": 60
+      "lines": 82
     },
     {
       "id": "advanced.library.unique_ptr",
@@ -1830,7 +1844,7 @@
     },
     {
       "id": "advanced.library.unique_to_shared",
-      "learned": false,
+      "learned": true,
       "title": "从独占所有权升级为共享所有权",
       "standard": "c++11",
       "section": "library",
@@ -1854,7 +1868,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr.html"
       ],
       "path": "advanced/cpp11/library/unique_to_shared.cpp",
-      "lines": 53
+      "lines": 56
     },
     {
       "id": "advanced.library.unordered_containers",
@@ -1885,7 +1899,7 @@
     },
     {
       "id": "advanced.library.weak_backlinks",
-      "learned": false,
+      "learned": true,
       "title": "弱反向链接打破所有权环",
       "standard": "c++11",
       "section": "library",
@@ -1907,11 +1921,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_backlinks.cpp",
-      "lines": 53
+      "lines": 67
     },
     {
       "id": "advanced.library.weak_cache",
-      "learned": false,
+      "learned": true,
       "title": "弱引用缓存按需复用对象",
       "standard": "c++11",
       "section": "library",
@@ -1934,11 +1948,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_cache.cpp",
-      "lines": 67
+      "lines": 77
     },
     {
       "id": "advanced.library.weak_lock",
-      "learned": false,
+      "learned": true,
       "title": "弱引用锁定与过期处理",
       "standard": "c++11",
       "section": "library",
@@ -1961,11 +1975,11 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_lock.cpp",
-      "lines": 61
+      "lines": 67
     },
     {
       "id": "advanced.library.weak_observers",
-      "learned": false,
+      "learned": true,
       "title": "观察者列表使用非拥有引用",
       "standard": "c++11",
       "section": "library",
@@ -1987,7 +2001,7 @@
         "https://en.cppreference.com/w/cpp/memory/weak_ptr.html"
       ],
       "path": "advanced/cpp11/library/weak_observers.cpp",
-      "lines": 69
+      "lines": 76
     },
     {
       "id": "advanced.metaprogramming.conditional_type",

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_to_shared",
-  "learned": false,
+  "learned": true,
   "title": "从独占所有权升级为共享所有权",
   "standard": "c++11",
   "section": "library",
@@ -41,13 +41,16 @@ struct Cleanup {
 int main() {
     int deleted = 0;
     std::unique_ptr<int, Cleanup> exclusive(new int(6), Cleanup{&deleted});
-    // 从 unique_ptr 移动接管指针和删除器, 后续由最后一个共享拥有者触发清理.
-    // 用 std::move(exclusive) 初始化 shared, 将独占所有权交给共享指针.
+    // 用 std::move(exclusive) 构造 shared, 由 shared 接管指针和删除器 Cleanup, exclusive 变为空.
     std::shared_ptr<int> shared(std::move(exclusive));
+    // 拷贝 shared 得到 other. 两者共同管理同一个整数 6, 共享拥有者从 1 个变成 2 个.
     auto other = shared;
     assert(!exclusive && shared.use_count() == 2 && *other == 6);
+
+    // shared 放弃所有权后还剩 other, 此时不会调用删除器.
     shared.reset();
     assert(deleted == 0 && other.use_count() == 1);
+    // other 也放弃所有权, 最后一个拥有者消失, Cleanup 把 deleted 加 1 并释放整数.
     other.reset();
     assert(deleted == 1);
 }
