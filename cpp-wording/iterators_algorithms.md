@@ -20,6 +20,16 @@ auto iterator_3 = container.rbegin();
 auto iterator_4 = std::lower_bound(container.begin(), container.end(), 2);
 ```
 
+## 非成员函数 cbegin 与 crbegin
+
+```cpp
+int array[] = {2, 4, 6};
+// 调用 std::cbegin(array), 用返回的 const int* 初始化 iterator_1.
+auto iterator_1 = std::cbegin(array);
+// 调用 std::crbegin(array), 用返回的只读反向迭代器初始化 iterator_2.
+auto iterator_2 = std::crbegin(array);
+```
+
 ## remove, erase, unique, 输出迭代器与谓词
 
 ```cpp

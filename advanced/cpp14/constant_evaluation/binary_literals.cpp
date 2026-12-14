@@ -27,10 +27,12 @@
 #include <cassert>
 
 int main() {
-    // 0b 前缀让字面量按二进制书写, 每个数字直接对应一位.
+    // 0b 表示二进制. 从右往左数, readable 的第 0 位为 1, writable 的第 1 位为 1.
     constexpr unsigned readable = 0b0001u;
     constexpr unsigned writable = 0b0010u;
+    // flags 的低两位都是 1, 同时包含 readable 和 writable 两个标志.
     constexpr unsigned flags = 0b0011u;
+
     static_assert(readable == (1u << 0), "first bit");
     static_assert(writable == (1u << 1), "second bit");
     assert((flags & readable) != 0 && (flags & writable) != 0);

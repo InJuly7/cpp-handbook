@@ -4,6 +4,10 @@
 
 [高级主题](../README.md)
 
+[从第一个示例开始](#学习顺序)
+
+## 按主题查阅
+
 | 文件夹 | 主题 | 学习内容 |
 | --- | --- | --- |
 | [type_system/](type_system/README.md) | 类型与声明 | 掌握类型推导, 声明与初始化规则, 用断言验证值与类型. |
@@ -12,3 +16,32 @@
 | [library/](library/README.md) | 标准库工具 | 使用标准容器, 资源管理, 可调用包装器和其他独立工具. |
 | [constant_evaluation/](constant_evaluation/README.md) | 常量求值 | 区分编译期求值和运行期调用, 练习字面量与常量表达式. |
 | [attributes/](attributes/README.md) | 标准属性 | 通过属性表达接口约定和编译诊断意图. |
+
+## 学习顺序
+
+按先修关系跨主题排列. 基础先修见各主题的先修 .cpp 列.
+
+1. [return_deduction.cpp](type_system/return_deduction.cpp): 函数返回类型推导
+2. [decltype_auto.cpp](type_system/decltype_auto.cpp): decltype(auto) 保留返回引用
+3. [forwarded_access.cpp](type_system/forwarded_access.cpp): 转发容器与返回结果的生命周期
+4. [generic_lambda.cpp](lambdas/generic_lambda.cpp): 泛型 Lambda
+5. [auto_deduction_contexts.cpp](type_system/auto_deduction_contexts.cpp): 返回值和泛型形参中的 auto 推导
+6. [init_capture.cpp](lambdas/init_capture.cpp): Lambda 初始化捕获
+7. [member_init_capture.cpp](lambdas/member_init_capture.cpp): 初始化捕获保存成员值
+8. [make_unique.cpp](library/make_unique.cpp): make_unique 创建独占对象
+9. [move_capture.cpp](lambdas/move_capture.cpp): 移动捕获独占资源
+10. [generic_forwarding_wrapper.cpp](lambdas/generic_forwarding_wrapper.cpp): 泛型 Lambda 转发可调用对象和参数
+11. [lambda_bind_predicates.cpp](lambdas/lambda_bind_predicates.cpp): Lambda 短路与 bind 谓词组合
+12. [variable_templates.cpp](metaprogramming/variable_templates.cpp): 变量模板
+13. [integer_sequence.cpp](metaprogramming/integer_sequence.cpp): 整数序列与索引展开
+14. [trait_aliases.cpp](metaprogramming/trait_aliases.cpp): 类型萃取的 _t 别名
+15. [polymorphic_owners.cpp](library/polymorphic_owners.cpp): 独占所有权的多态容器
+16. [nonmember_const_iterators.cpp](library/nonmember_const_iterators.cpp): 标准非成员只读迭代器接口
+17. [unique_polymorphic_factory.cpp](library/unique_polymorphic_factory.cpp): 工厂返回带局部删除器的独占指针
+18. [factory_exception_safety.cpp](library/factory_exception_safety.cpp): 智能指针工厂与参数异常安全
+19. [chrono_literals.cpp](library/chrono_literals.cpp): 标准时长字面量与单位转换
+20. [binary_literals.cpp](constant_evaluation/binary_literals.cpp): 二进制字面量
+21. [digit_separators.cpp](constant_evaluation/digit_separators.cpp): 数字分隔符
+22. [relaxed_constexpr.cpp](constant_evaluation/relaxed_constexpr.cpp): constexpr 函数中的循环
+23. [constexpr_member_mutation.cpp](constant_evaluation/constexpr_member_mutation.cpp): constexpr 成员函数修改对象
+24. [deprecated_attribute.cpp](attributes/deprecated_attribute.cpp): deprecated 标记弃用接口

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.member_init_capture",
-  "learned": false,
+  "learned": true,
   "title": "初始化捕获保存成员值",
   "standard": "c++14",
   "section": "lambdas",
@@ -32,8 +32,9 @@ class Scale {
 
    public:
     explicit Scale(int factor) : factor_(factor) {}
-    // 初始化表达式读取原成员 factor_, 新闭包成员 factor 独立保存这个值.
+
     auto snapshot() const {
+        // [factor = factor_] 读取当前对象的 factor_, 把它的值保存到闭包里的 factor.
         return [factor = factor_](int value) { return value * factor; };
     }
 };
@@ -43,5 +44,6 @@ auto saved_scale() {
 }
 int main() {
     auto scale = saved_scale();
+    // saved_scale 返回后 local 已销毁. scale(3) 用保存的 (local.factor_) 4 计算 3 * 4, 无需访问 local.
     assert(scale(3) == 12);
 }

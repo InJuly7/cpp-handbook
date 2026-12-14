@@ -4,13 +4,13 @@
 
 使用标准容器, 资源管理, 可调用包装器和其他独立工具.
 
-[C++14 导览](../README.md)
+[C++14 学习顺序](../README.md#学习顺序)
 
 学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [make_unique.cpp](make_unique.cpp): make_unique 创建独占对象 | 创建单个对象;  创建值初始化数组;  通过 unique_ptr 管理生命周期 | [unique_ptr.cpp](../../cpp11/library/unique_ptr.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp) | [ ] |
+| [make_unique.cpp](make_unique.cpp): make_unique 创建独占对象 | 创建单个对象;  创建值初始化数组;  通过 unique_ptr 管理生命周期 | [unique_ptr.cpp](../../cpp11/library/unique_ptr.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp) | [x] |
 | [polymorphic_owners.cpp](polymorphic_owners.cpp): 独占所有权的多态容器 | 容器保存 unique_ptr 基类指针; make_unique 创建派生对象; 基类接口保留动态分派; 作用域统一管理所有对象生命周期 | [make_unique.cpp](make_unique.cpp), [abstract_class.cpp](../../../basic/09_inheritance/abstract_class.cpp), [vector.cpp](../../../basic/14_containers/vector.cpp) | [ ] |
 | [nonmember_const_iterators.cpp](nonmember_const_iterators.cpp): 标准非成员只读迭代器接口 | std::cbegin 和 std::cend 适配容器与数组; std::crbegin 和 std::crend 反向遍历; 统一执行只读算法 | [const_iterator_positions.cpp](../../cpp11/library/const_iterator_positions.cpp) | [ ] |
 | [unique_polymorphic_factory.cpp](unique_polymorphic_factory.cpp): 工厂返回带局部删除器的独占指针 | auto 返回类型封装局部 Lambda 删除器; 转发参数构造派生对象; 虚析构配合基类接口; 删除器状态随所有权移动 | [unique_custom_deleters.cpp](../../cpp11/library/unique_custom_deleters.cpp), [return_deduction.cpp](../type_system/return_deduction.cpp), [perfect_forwarding.cpp](../../cpp11/object_model/perfect_forwarding.cpp) | [ ] |

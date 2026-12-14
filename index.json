@@ -3005,7 +3005,7 @@
         "https://en.cppreference.com/w/cpp/language/move_constructor.html"
       ],
       "path": "advanced/cpp11/object_model/move_copy_fallback.cpp",
-      "lines": 93
+      "lines": 94
     },
     {
       "id": "advanced.object_model.move_if_noexcept_selection",
@@ -4211,7 +4211,7 @@
         "https://en.cppreference.com/w/cpp/language/attributes/deprecated.html"
       ],
       "path": "advanced/cpp14/attributes/deprecated_attribute.cpp",
-      "lines": 40
+      "lines": 41
     },
     {
       "id": "advanced.constant_evaluation.binary_literals",
@@ -4236,7 +4236,7 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/binary_literals.cpp",
-      "lines": 37
+      "lines": 39
     },
     {
       "id": "advanced.constant_evaluation.constexpr_member_mutation",
@@ -4263,7 +4263,7 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp",
-      "lines": 50
+      "lines": 55
     },
     {
       "id": "advanced.constant_evaluation.digit_separators",
@@ -4289,7 +4289,7 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/digit_separators.cpp",
-      "lines": 36
+      "lines": 37
     },
     {
       "id": "advanced.constant_evaluation.relaxed_constexpr",
@@ -4315,11 +4315,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp",
-      "lines": 42
+      "lines": 46
     },
     {
       "id": "advanced.lambdas.generic_forwarding_wrapper",
-      "learned": false,
+      "learned": true,
       "title": "泛型 Lambda 转发可调用对象和参数",
       "standard": "c++14",
       "section": "lambdas",
@@ -4343,11 +4343,11 @@
         "https://en.cppreference.com/w/cpp/utility/forward.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_forwarding_wrapper.cpp",
-      "lines": 57
+      "lines": 71
     },
     {
       "id": "advanced.lambdas.generic_lambda",
-      "learned": false,
+      "learned": true,
       "title": "泛型 Lambda",
       "standard": "c++14",
       "section": "lambdas",
@@ -4369,11 +4369,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/generic_lambda.cpp",
-      "lines": 37
+      "lines": 42
     },
     {
       "id": "advanced.lambdas.init_capture",
-      "learned": false,
+      "learned": true,
       "title": "Lambda 初始化捕获",
       "standard": "c++14",
       "section": "lambdas",
@@ -4394,11 +4394,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/init_capture.cpp",
-      "lines": 37
+      "lines": 42
     },
     {
       "id": "advanced.lambdas.lambda_bind_predicates",
-      "learned": false,
+      "learned": true,
       "title": "Lambda 短路与 bind 谓词组合",
       "standard": "c++14",
       "section": "lambdas",
@@ -4422,11 +4422,11 @@
         "https://en.cppreference.com/w/cpp/utility/functional/bind.html"
       ],
       "path": "advanced/cpp14/lambdas/lambda_bind_predicates.cpp",
-      "lines": 56
+      "lines": 72
     },
     {
       "id": "advanced.lambdas.member_init_capture",
-      "learned": false,
+      "learned": true,
       "title": "初始化捕获保存成员值",
       "standard": "c++14",
       "section": "lambdas",
@@ -4448,11 +4448,11 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/member_init_capture.cpp",
-      "lines": 47
+      "lines": 49
     },
     {
       "id": "advanced.lambdas.move_capture",
-      "learned": false,
+      "learned": true,
       "title": "移动捕获独占资源",
       "standard": "c++14",
       "section": "lambdas",
@@ -4475,7 +4475,7 @@
         "https://en.cppreference.com/w/cpp/language/lambda.html"
       ],
       "path": "advanced/cpp14/lambdas/move_capture.cpp",
-      "lines": 44
+      "lines": 54
     },
     {
       "id": "advanced.library.chrono_literals",
@@ -4502,7 +4502,7 @@
         "https://en.cppreference.com/w/cpp/chrono/duration.html"
       ],
       "path": "advanced/cpp14/library/chrono_literals.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "advanced.library.factory_exception_safety",
@@ -4530,11 +4530,11 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp14/library/factory_exception_safety.cpp",
-      "lines": 71
+      "lines": 78
     },
     {
       "id": "advanced.library.make_unique",
-      "learned": false,
+      "learned": true,
       "title": "make_unique 创建独占对象",
       "standard": "c++14",
       "section": "library",
@@ -4556,7 +4556,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique.html"
       ],
       "path": "advanced/cpp14/library/make_unique.cpp",
-      "lines": 39
+      "lines": 41
     },
     {
       "id": "advanced.library.nonmember_const_iterators",
@@ -4581,7 +4581,7 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp14/library/nonmember_const_iterators.cpp",
-      "lines": 43
+      "lines": 47
     },
     {
       "id": "advanced.library.polymorphic_owners",
@@ -4609,7 +4609,7 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/polymorphic_owners.cpp",
-      "lines": 55
+      "lines": 58
     },
     {
       "id": "advanced.library.unique_polymorphic_factory",
@@ -4637,11 +4637,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/unique_polymorphic_factory.cpp",
-      "lines": 62
+      "lines": 68
     },
     {
       "id": "advanced.metaprogramming.integer_sequence",
-      "learned": false,
+      "learned": true,
       "title": "整数序列与索引展开",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4651,9 +4651,9 @@
         "integer_sequence"
       ],
       "knowledge_points": [
-        "make_index_sequence 生成索引类型包",
-        " index_sequence 接收索引",
-        " 按索引展开 tuple 元素"
+        "make_index_sequence 生成索引序列类型",
+        "从 index_sequence 推导非类型模板参数包",
+        "按索引展开 tuple 元素"
       ],
       "prerequisites": [
         "advanced.metaprogramming.pack_expansion",
@@ -4663,7 +4663,7 @@
         "https://en.cppreference.com/w/cpp/utility/integer_sequence.html"
       ],
       "path": "advanced/cpp14/metaprogramming/integer_sequence.cpp",
-      "lines": 42
+      "lines": 55
     },
     {
       "id": "advanced.metaprogramming.trait_aliases",
@@ -4689,11 +4689,11 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp14/metaprogramming/trait_aliases.cpp",
-      "lines": 42
+      "lines": 45
     },
     {
       "id": "advanced.metaprogramming.variable_templates",
-      "learned": false,
+      "learned": true,
       "title": "变量模板",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4715,11 +4715,11 @@
         "https://en.cppreference.com/w/cpp/language/variable_template.html"
       ],
       "path": "advanced/cpp14/metaprogramming/variable_templates.cpp",
-      "lines": 39
+      "lines": 47
     },
     {
       "id": "advanced.type_system.auto_deduction_contexts",
-      "learned": false,
+      "learned": true,
       "title": "返回值和泛型形参中的 auto 推导",
       "standard": "c++14",
       "section": "type_system",
@@ -4743,11 +4743,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/auto_deduction_contexts.cpp",
-      "lines": 58
+      "lines": 67
     },
     {
       "id": "advanced.type_system.decltype_auto",
-      "learned": false,
+      "learned": true,
       "title": "decltype(auto) 保留返回引用",
       "standard": "c++14",
       "section": "type_system",
@@ -4769,11 +4769,11 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/decltype_auto.cpp",
-      "lines": 43
+      "lines": 49
     },
     {
       "id": "advanced.type_system.forwarded_access",
-      "learned": false,
+      "learned": true,
       "title": "转发容器与返回结果的生命周期",
       "standard": "c++14",
       "section": "type_system",
@@ -4796,11 +4796,11 @@
         "https://en.cppreference.com/w/cpp/language/decltype.html"
       ],
       "path": "advanced/cpp14/type_system/forwarded_access.cpp",
-      "lines": 54
+      "lines": 64
     },
     {
       "id": "advanced.type_system.return_deduction",
-      "learned": false,
+      "learned": true,
       "title": "函数返回类型推导",
       "standard": "c++14",
       "section": "type_system",
@@ -4822,7 +4822,7 @@
         "https://en.cppreference.com/w/cpp/language/auto.html"
       ],
       "path": "advanced/cpp14/type_system/return_deduction.cpp",
-      "lines": 40
+      "lines": 44
     },
     {
       "id": "advanced.attributes.fallthrough",
