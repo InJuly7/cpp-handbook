@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 263 / 336, 未学习 73.
+已学习 282 / 336, 未学习 54.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,23 +269,23 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 194, 121/194)</summary>
+  <summary>advanced/ (demo 194, 140/194)</summary>
 
   - <details>
-    <summary>cpp11/ (demo 150, 120/150)</summary>
+    <summary>cpp11/ (demo 150, 139/150)</summary>
 
     - <details>
-      <summary>concurrency/ (demo 17, 3/17)</summary>
+      <summary>concurrency/ (demo 17, 6/17)</summary>
 
-      - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ⬜
+      - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ✅ 12-14 10:10
       - [atomic_publication.cpp](advanced/cpp11/concurrency/atomic_publication.cpp) ⬜
       - [atomic_read_modify_write.cpp](advanced/cpp11/concurrency/atomic_read_modify_write.cpp) ✅ 12-13 00:05
       - [atomic_value_snapshot.cpp](advanced/cpp11/concurrency/atomic_value_snapshot.cpp) ✅ 12-13 00:05
       - [broadcast_release_guard.cpp](advanced/cpp11/concurrency/broadcast_release_guard.cpp) ⬜
       - [condition_variable_predicate.cpp](advanced/cpp11/concurrency/condition_variable_predicate.cpp) ⬜
       - [forced_async.cpp](advanced/cpp11/concurrency/forced_async.cpp) ⬜
-      - [future_deferred_status.cpp](advanced/cpp11/concurrency/future_deferred_status.cpp) ⬜
-      - [future_results.cpp](advanced/cpp11/concurrency/future_results.cpp) ⬜
+      - [future_deferred_status.cpp](advanced/cpp11/concurrency/future_deferred_status.cpp) ✅ 12-14 10:10
+      - [future_results.cpp](advanced/cpp11/concurrency/future_results.cpp) ✅ 12-14 10:10
       - [future_scope_exit.cpp](advanced/cpp11/concurrency/future_scope_exit.cpp) ⬜
       - [joining_thread.cpp](advanced/cpp11/concurrency/joining_thread.cpp) ⬜
       - [one_shot_signal.cpp](advanced/cpp11/concurrency/one_shot_signal.cpp) ⬜
@@ -331,42 +331,42 @@
       </details>
 
     - <details>
-      <summary>library/ (demo 34, 18/34)</summary>
+      <summary>library/ (demo 34, 34/34)</summary>
 
       - [adl_readonly_begin.cpp](advanced/cpp11/library/adl_readonly_begin.cpp) ✅ 12-10 17:11
-      - [array_element_moves.cpp](advanced/cpp11/library/array_element_moves.cpp) ⬜
+      - [array_element_moves.cpp](advanced/cpp11/library/array_element_moves.cpp) ✅ 12-14 10:10
       - [binary16_decode.cpp](advanced/cpp11/library/binary16_decode.cpp) ✅ 12-13 00:05
       - [const_atomic_counter.cpp](advanced/cpp11/library/const_atomic_counter.cpp) ✅ 12-13 00:05
       - [const_iterator_positions.cpp](advanced/cpp11/library/const_iterator_positions.cpp) ✅ 12-13 00:05
       - [const_member_cache.cpp](advanced/cpp11/library/const_member_cache.cpp) ✅ 12-13 00:05
       - [duration.cpp](advanced/cpp11/library/duration.cpp) ✅ 12-13 00:05
-      - [emplace_immovable.cpp](advanced/cpp11/library/emplace_immovable.cpp) ⬜
-      - [emplace_owned_resource.cpp](advanced/cpp11/library/emplace_owned_resource.cpp) ⬜
-      - [emplace_positions.cpp](advanced/cpp11/library/emplace_positions.cpp) ⬜
-      - [factory_initializer_lists.cpp](advanced/cpp11/library/factory_initializer_lists.cpp) ⬜
+      - [emplace_immovable.cpp](advanced/cpp11/library/emplace_immovable.cpp) ✅ 12-14 10:10
+      - [emplace_owned_resource.cpp](advanced/cpp11/library/emplace_owned_resource.cpp) ✅ 12-14 10:10
+      - [emplace_positions.cpp](advanced/cpp11/library/emplace_positions.cpp) ✅ 12-14 10:10
+      - [factory_initializer_lists.cpp](advanced/cpp11/library/factory_initializer_lists.cpp) ✅ 12-14 10:10
       - [integer_types.cpp](advanced/cpp11/library/integer_types.cpp) ✅ 12-13 00:05
       - [mutex.cpp](advanced/cpp11/library/mutex.cpp) ✅ 12-10 09:57
       - [random_engine.cpp](advanced/cpp11/library/random_engine.cpp) ✅ 12-13 00:05
       - [reference_wrapper.cpp](advanced/cpp11/library/reference_wrapper.cpp) ✅ 12-13 00:05
-      - [regex_emplacement.cpp](advanced/cpp11/library/regex_emplacement.cpp) ⬜
-      - [shared_custom_deleters.cpp](advanced/cpp11/library/shared_custom_deleters.cpp) ⬜
-      - [shared_factory_allocation.cpp](advanced/cpp11/library/shared_factory_allocation.cpp) ⬜
-      - [shared_from_this.cpp](advanced/cpp11/library/shared_from_this.cpp) ⬜
+      - [regex_emplacement.cpp](advanced/cpp11/library/regex_emplacement.cpp) ✅ 12-14 10:10
+      - [shared_custom_deleters.cpp](advanced/cpp11/library/shared_custom_deleters.cpp) ✅ 12-14 10:10
+      - [shared_factory_allocation.cpp](advanced/cpp11/library/shared_factory_allocation.cpp) ✅ 12-14 10:10
+      - [shared_from_this.cpp](advanced/cpp11/library/shared_from_this.cpp) ✅ 12-14 10:10
       - [shared_ptr.cpp](advanced/cpp11/library/shared_ptr.cpp) ✅ 12-10 09:57
       - [std_array.cpp](advanced/cpp11/library/std_array.cpp) ✅ 12-10 09:57
       - [std_function.cpp](advanced/cpp11/library/std_function.cpp) ✅ 12-10 09:57
       - [std_tuple.cpp](advanced/cpp11/library/std_tuple.cpp) ✅ 12-10 09:57
       - [string_conversions.cpp](advanced/cpp11/library/string_conversions.cpp) ✅ 12-11 17:39
       - [uniform_real_distribution.cpp](advanced/cpp11/library/uniform_real_distribution.cpp) ✅ 12-13 00:05
-      - [unique_array_ownership.cpp](advanced/cpp11/library/unique_array_ownership.cpp) ⬜
-      - [unique_custom_deleters.cpp](advanced/cpp11/library/unique_custom_deleters.cpp) ⬜
+      - [unique_array_ownership.cpp](advanced/cpp11/library/unique_array_ownership.cpp) ✅ 12-14 10:10
+      - [unique_custom_deleters.cpp](advanced/cpp11/library/unique_custom_deleters.cpp) ✅ 12-14 10:10
       - [unique_ptr.cpp](advanced/cpp11/library/unique_ptr.cpp) ✅ 12-10 09:57
-      - [unique_to_shared.cpp](advanced/cpp11/library/unique_to_shared.cpp) ⬜
+      - [unique_to_shared.cpp](advanced/cpp11/library/unique_to_shared.cpp) ✅ 12-13 18:52
       - [unordered_containers.cpp](advanced/cpp11/library/unordered_containers.cpp) ✅ 12-10 09:57
-      - [weak_backlinks.cpp](advanced/cpp11/library/weak_backlinks.cpp) ⬜
-      - [weak_cache.cpp](advanced/cpp11/library/weak_cache.cpp) ⬜
-      - [weak_lock.cpp](advanced/cpp11/library/weak_lock.cpp) ⬜
-      - [weak_observers.cpp](advanced/cpp11/library/weak_observers.cpp) ⬜
+      - [weak_backlinks.cpp](advanced/cpp11/library/weak_backlinks.cpp) ✅ 12-14 10:10
+      - [weak_cache.cpp](advanced/cpp11/library/weak_cache.cpp) ✅ 12-14 10:10
+      - [weak_lock.cpp](advanced/cpp11/library/weak_lock.cpp) ✅ 12-14 10:10
+      - [weak_observers.cpp](advanced/cpp11/library/weak_observers.cpp) ✅ 12-14 10:10
 
       </details>
 

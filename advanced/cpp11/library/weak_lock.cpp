@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_lock",
-  "learned": false,
+  "learned": true,
   "title": "弱引用锁定与过期处理",
   "standard": "c++11",
   "section": "library",
@@ -37,20 +37,26 @@ struct Item {
 int main() {
     int alive = 0;
     auto owner = std::make_shared<Item>(alive);
-    // 用共享指针 owner 初始化非拥有观察指针 weak.
+    // 用 owner 初始化弱指针 weak. weak 只观察 Item, 拥有者仍只有 owner 一个.
     std::weak_ptr<Item> weak = owner;
-    assert(owner.use_count() == 1 && !weak.expired());
-    // lock 一次完成存活检查和强引用获取, 成功后 retained 延长对象生存期.
-    // 调用 weak.lock(), 用返回的 std::shared_ptr<Item> 初始化 retained.
+    // weak.expired() 检查被管理对象是否已被删除
+    // weak.use_count() 查询共享所有者的数量.
+    assert(owner.use_count() == 1 && weak.use_count() == 1 && !weak.expired());
+    // weak.lock() 创建共享被管理对象的所有权的新 std::shared_ptr 对象.
+    // 如果 weak 为空或已经过期, 返回的 shared_ptr 也为空.
     auto retained = weak.lock();
+    assert(owner.use_count() == 2 && retained.use_count() == 2);
+    // 重置 owner 后还剩 retained. alive 统计存活的 Item 个数, 所以仍为 1, 未调用析构函数.
     owner.reset();
-    assert(retained && alive == 1);
+    assert(retained.use_count() == 1 && alive == 1);
+    // 重置最后一个拥有者 retained 后, Item 析构, weak 过期.
     retained.reset();
-    assert(alive == 0 && weak.expired());
+    assert(alive == 0 && weak.expired() && weak.use_count() == 0);
+    // weak 已过期, lock() 返回空的 shared_ptr.
+    // 直接用 weak 构造 shared_ptr 则抛出 std::bad_weak_ptr.
     auto absent = weak.lock();
-    assert(!absent);
+    assert(absent == nullptr);
     bool caught = false;
-    // 过期时 lock 返回空指针, 直接由 weak 构造 shared_ptr 则抛出 bad_weak_ptr.
     try {
         std::shared_ptr<Item> required(weak);
     } catch (const std::bad_weak_ptr&) {

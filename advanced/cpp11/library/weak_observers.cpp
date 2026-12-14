@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.weak_observers",
-  "learned": false,
+  "learned": true,
   "title": "观察者列表使用非拥有引用",
   "standard": "c++11",
   "section": "library",
@@ -35,7 +35,7 @@ struct Observer {
     void receive(int value) { total += value; }
 };
 class Subject {
-    // 声明弱指针容器 observers_, 每个元素观察一个 Observer.
+    // subscribe 接收 shared_ptr 的 const 引用, 存入 observers_ 的是 weak_ptr, 不增加拥有者数量.
     std::vector<std::weak_ptr<Observer>> observers_;
 
    public:
@@ -43,12 +43,15 @@ class Subject {
     void publish(int value) {
         auto position = observers_.begin();
         while (position != observers_.end()) {
-            // 每次通知只在调用期间持有强引用, 过期条目在此轮从订阅表移除.
+            // lock() 成功时, 局部的 shared_ptr 对象 observer 让订阅者存活到本轮循环结束.
             auto observer = position->lock();
             if (observer) {
                 observer->receive(value);
                 ++position;
             } else {
+                // 条目已过期.
+                // Observer 对象已销毁, 从容器中移除对应的过期弱指针.
+                // erase 返回指向下一个元素的迭代器, 若没有下一个元素则返回 end().
                 position = observers_.erase(position);
             }
         }
@@ -61,9 +64,13 @@ int main() {
     auto second = std::make_shared<Observer>();
     subject.subscribe(first);
     subject.subscribe(second);
+    assert(first.use_count() == 1 && second.use_count() == 1);
+    // 第一次通知两个订阅者, 各自的 total 都从 0 增到 3.
     subject.publish(3);
     assert(first->total == 3 && second->total == 3);
     first.reset();
+    assert(subject.size() == 2);
+    // 第二次通知时先移除 first 留下的过期条目, 再给 second->total 加 4.
     subject.publish(4);
     assert(subject.size() == 1 && second->total == 7);
 }
