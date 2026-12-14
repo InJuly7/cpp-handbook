@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 282 / 336, 未学习 54.
+已学习 293 / 336, 未学习 43.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,30 +269,30 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 194, 140/194)</summary>
+  <summary>advanced/ (demo 194, 151/194)</summary>
 
   - <details>
-    <summary>cpp11/ (demo 150, 139/150)</summary>
+    <summary>cpp11/ (demo 150, 150/150)</summary>
 
     - <details>
-      <summary>concurrency/ (demo 17, 6/17)</summary>
+      <summary>concurrency/ (demo 17, 17/17)</summary>
 
       - [async_launch_policies.cpp](advanced/cpp11/concurrency/async_launch_policies.cpp) ✅ 12-14 10:10
-      - [atomic_publication.cpp](advanced/cpp11/concurrency/atomic_publication.cpp) ⬜
+      - [atomic_publication.cpp](advanced/cpp11/concurrency/atomic_publication.cpp) ✅ 12-14 16:11
       - [atomic_read_modify_write.cpp](advanced/cpp11/concurrency/atomic_read_modify_write.cpp) ✅ 12-13 00:05
       - [atomic_value_snapshot.cpp](advanced/cpp11/concurrency/atomic_value_snapshot.cpp) ✅ 12-13 00:05
-      - [broadcast_release_guard.cpp](advanced/cpp11/concurrency/broadcast_release_guard.cpp) ⬜
-      - [condition_variable_predicate.cpp](advanced/cpp11/concurrency/condition_variable_predicate.cpp) ⬜
-      - [forced_async.cpp](advanced/cpp11/concurrency/forced_async.cpp) ⬜
+      - [broadcast_release_guard.cpp](advanced/cpp11/concurrency/broadcast_release_guard.cpp) ✅ 12-14 16:11
+      - [condition_variable_predicate.cpp](advanced/cpp11/concurrency/condition_variable_predicate.cpp) ✅ 12-14 16:11
+      - [forced_async.cpp](advanced/cpp11/concurrency/forced_async.cpp) ✅ 12-14 16:11
       - [future_deferred_status.cpp](advanced/cpp11/concurrency/future_deferred_status.cpp) ✅ 12-14 10:10
       - [future_results.cpp](advanced/cpp11/concurrency/future_results.cpp) ✅ 12-14 10:10
-      - [future_scope_exit.cpp](advanced/cpp11/concurrency/future_scope_exit.cpp) ⬜
-      - [joining_thread.cpp](advanced/cpp11/concurrency/joining_thread.cpp) ⬜
-      - [one_shot_signal.cpp](advanced/cpp11/concurrency/one_shot_signal.cpp) ⬜
-      - [packaged_task_thread.cpp](advanced/cpp11/concurrency/packaged_task_thread.cpp) ⬜
-      - [promise_future.cpp](advanced/cpp11/concurrency/promise_future.cpp) ⬜
-      - [shared_future_results.cpp](advanced/cpp11/concurrency/shared_future_results.cpp) ⬜
-      - [thread_joinable_states.cpp](advanced/cpp11/concurrency/thread_joinable_states.cpp) ⬜
+      - [future_scope_exit.cpp](advanced/cpp11/concurrency/future_scope_exit.cpp) ✅ 12-14 16:11
+      - [joining_thread.cpp](advanced/cpp11/concurrency/joining_thread.cpp) ✅ 12-14 16:11
+      - [one_shot_signal.cpp](advanced/cpp11/concurrency/one_shot_signal.cpp) ✅ 12-14 16:11
+      - [packaged_task_thread.cpp](advanced/cpp11/concurrency/packaged_task_thread.cpp) ✅ 12-14 16:11
+      - [promise_future.cpp](advanced/cpp11/concurrency/promise_future.cpp) ✅ 12-14 16:11
+      - [shared_future_results.cpp](advanced/cpp11/concurrency/shared_future_results.cpp) ✅ 12-14 16:11
+      - [thread_joinable_states.cpp](advanced/cpp11/concurrency/thread_joinable_states.cpp) ✅ 12-14 16:11
       - [thread_start_join.cpp](advanced/cpp11/concurrency/thread_start_join.cpp) ✅ 12-10 09:57
 
       </details>

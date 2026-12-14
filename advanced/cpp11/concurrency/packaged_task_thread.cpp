@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.concurrency.packaged_task_thread",
-  "learned": false,
+  "learned": true,
   "title": "packaged_task 传递线程计算结果",
   "standard": "c++11",
   "section": "concurrency",
@@ -32,13 +32,13 @@
 #include <utility>
 
 int main() {
-    // packaged_task 把函数结果或异常写入共享状态, future 从另一端读取.
-    // 定义签名为 int(int) 的 std::packaged_task 对象 task, 用平方 Lambda 初始化它.
+    // int(int) 表示接收一个 int, 返回一个 int. task 先保存求平方的 Lambda, 此时还没计算.
     std::packaged_task<int(int)> task([](int value) { return value * value; });
+    // 在移走 task 之前调用 get_future(), 取得以后用来读取结果或异常的 result.
     auto result = task.get_future();
-    // 构造线程句柄 worker, 将 task 移入线程并传入实参 6.
+    // 把 task 移入新线程, 调用时传入 6. 任务把 6 * 6 的结果 36 写入共享状态.
     std::thread worker(std::move(task), 6);
-    // 先处理线程句柄, 再调用可能重抛任务异常的 get.
+    // 先 join 再取结果. 即使 get() 重新抛出任务异常, worker 也已经不再关联线程.
     worker.join();
     int value = result.get();
     assert(value == 36 && !worker.joinable());
