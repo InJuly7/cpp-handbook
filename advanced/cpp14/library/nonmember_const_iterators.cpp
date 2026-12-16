@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.nonmember_const_iterators",
-  "learned": false,
+  "learned": true,
   "title": "标准非成员只读迭代器接口",
   "standard": "c++14",
   "section": "library",
@@ -37,11 +37,12 @@ int main() {
     auto first = std::cbegin(array);
     static_assert(std::is_same<decltype(first), const int*>::value, "const array access");
 
-    // std::cbegin 和 std::cend 也适用于容器. 从 values 的开头逐个比较 array 中的 3 个元素.
+    // std::cbegin(array) 和 std::cend(array) 指定数组 array 的整个区间, std::cbegin(values) 指向容器 values 的首元素.
+    // std::equal 将 array 的 3 个元素与 values 的前 3 个元素逐一比较.
     bool same = std::equal(std::cbegin(array), std::cend(array), std::cbegin(values));
-
+    assert(same);
     // 只读反向区间从 crbegin 开始, 到 crend 结束. 解引用起点 last 得到末元素 6.
     auto last = std::crbegin(values);
-    assert(same && *last == 6);
+    assert(*last == 6);
     assert(std::distance(std::crbegin(values), std::crend(values)) == 3);
 }

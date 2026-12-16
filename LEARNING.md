@@ -1,6 +1,6 @@
 # 学习进度
 
-已学习 306 / 336, 未学习 30.
+已学习 316 / 336, 未学习 20.
 
 点击目录展开或折叠. 目录计数: 已学习/总数. 时间使用本机时区, 格式为 MM-DD HH:MM.
 
@@ -269,7 +269,7 @@
   </details>
 
 - <details>
-  <summary>advanced/ (demo 194, 164/194)</summary>
+  <summary>advanced/ (demo 194, 174/194)</summary>
 
   - <details>
     <summary>cpp11/ (demo 150, 150/150)</summary>
@@ -470,22 +470,22 @@
     </details>
 
   - <details>
-    <summary>cpp14/ (demo 24, 14/24)</summary>
+    <summary>cpp14/ (demo 24, 24/24)</summary>
 
     - <details>
-      <summary>attributes/ (demo 1, 0/1)</summary>
+      <summary>attributes/ (demo 1, 1/1)</summary>
 
-      - [deprecated_attribute.cpp](advanced/cpp14/attributes/deprecated_attribute.cpp) ⬜
+      - [deprecated_attribute.cpp](advanced/cpp14/attributes/deprecated_attribute.cpp) ✅ 12-16 10:58
 
       </details>
 
     - <details>
-      <summary>constant_evaluation/ (demo 4, 1/4)</summary>
+      <summary>constant_evaluation/ (demo 4, 4/4)</summary>
 
       - [binary_literals.cpp](advanced/cpp14/constant_evaluation/binary_literals.cpp) ✅ 12-04 11:40
-      - [constexpr_member_mutation.cpp](advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp) ⬜
-      - [digit_separators.cpp](advanced/cpp14/constant_evaluation/digit_separators.cpp) ⬜
-      - [relaxed_constexpr.cpp](advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp) ⬜
+      - [constexpr_member_mutation.cpp](advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp) ✅ 12-16 10:58
+      - [digit_separators.cpp](advanced/cpp14/constant_evaluation/digit_separators.cpp) ✅ 12-16 10:58
+      - [relaxed_constexpr.cpp](advanced/cpp14/constant_evaluation/relaxed_constexpr.cpp) ✅ 12-16 10:58
 
       </details>
 
@@ -502,22 +502,22 @@
       </details>
 
     - <details>
-      <summary>library/ (demo 6, 1/6)</summary>
+      <summary>library/ (demo 6, 6/6)</summary>
 
-      - [chrono_literals.cpp](advanced/cpp14/library/chrono_literals.cpp) ⬜
-      - [factory_exception_safety.cpp](advanced/cpp14/library/factory_exception_safety.cpp) ⬜
+      - [chrono_literals.cpp](advanced/cpp14/library/chrono_literals.cpp) ✅ 12-16 10:58
+      - [factory_exception_safety.cpp](advanced/cpp14/library/factory_exception_safety.cpp) ✅ 12-16 10:58
       - [make_unique.cpp](advanced/cpp14/library/make_unique.cpp) ✅ 12-14 22:57
-      - [nonmember_const_iterators.cpp](advanced/cpp14/library/nonmember_const_iterators.cpp) ⬜
-      - [polymorphic_owners.cpp](advanced/cpp14/library/polymorphic_owners.cpp) ⬜
-      - [unique_polymorphic_factory.cpp](advanced/cpp14/library/unique_polymorphic_factory.cpp) ⬜
+      - [nonmember_const_iterators.cpp](advanced/cpp14/library/nonmember_const_iterators.cpp) ✅ 12-16 10:58
+      - [polymorphic_owners.cpp](advanced/cpp14/library/polymorphic_owners.cpp) ✅ 12-16 10:58
+      - [unique_polymorphic_factory.cpp](advanced/cpp14/library/unique_polymorphic_factory.cpp) ✅ 12-16 10:58
 
       </details>
 
     - <details>
-      <summary>metaprogramming/ (demo 3, 2/3)</summary>
+      <summary>metaprogramming/ (demo 3, 3/3)</summary>
 
       - [integer_sequence.cpp](advanced/cpp14/metaprogramming/integer_sequence.cpp) ✅ 12-14 22:57
-      - [trait_aliases.cpp](advanced/cpp14/metaprogramming/trait_aliases.cpp) ⬜
+      - [trait_aliases.cpp](advanced/cpp14/metaprogramming/trait_aliases.cpp) ✅ 12-16 10:58
       - [variable_templates.cpp](advanced/cpp14/metaprogramming/variable_templates.cpp) ✅ 12-14 22:57
 
       </details>
