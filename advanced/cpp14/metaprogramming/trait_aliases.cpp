@@ -28,13 +28,16 @@
 #include <cassert>
 #include <type_traits>
 
+// 用 std::enable_if_t 限制 twice 的候选范围. T 是整数类型时返回 T, 否则替换失败.
 template <class T>
 std::enable_if_t<std::is_integral<T>::value, T> twice(T value) {
     return value * 2;
 }
+
 int main() {
-    // 标准 _t 别名直接命名萃取结果类型, 等价于原形式的 ::type.
+    // std::remove_reference_t<int&> 是 std::remove_reference<int&>::type 的简写, 得到 int.
     using Value = std::remove_reference_t<int&>;
+    // 条件为 true, std::conditional_t 选中 double, 所以 Chosen 是 double 的别名.
     using Chosen = std::conditional_t<true, double, int>;
     static_assert(std::is_same<Value, int>::value, "reference removed");
     static_assert(std::is_same<Chosen, double>::value, "selected type");

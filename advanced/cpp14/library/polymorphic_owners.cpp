@@ -32,6 +32,7 @@
 #include <vector>
 
 struct Source {
+    // 通过 Source* 删除对象时, 虚析构函数保证先调用派生类的析构函数.
     virtual ~Source() = default;
     virtual int value() const = 0;
 };
@@ -43,12 +44,14 @@ class Constant : public Source {
     int value() const override { return value_; }
 };
 int main() {
-    // 容器通过基类独占指针持有派生对象, 同时保留多态调用和自动清理.
+    // objects 的元素类型是 unique_ptr<Source>. 容器销毁时, 每个元素释放自己管理的对象.
     std::vector<std::unique_ptr<Source>> objects;
+    // make_unique 创建 Constant 对象, 插入时把所有权从 unique_ptr<Constant> 转给容器元素.
     objects.push_back(std::make_unique<Constant>(3));
     objects.push_back(std::make_unique<Constant>(7));
     int sum = 0;
     for (const auto& object : objects) {
+        // 通过基类指针调用虚函数, 两次都调用 Constant::value(), 分别得到 3 和 7.
         sum += object->value();
     }
     assert(objects.size() == 2 && sum == 10);

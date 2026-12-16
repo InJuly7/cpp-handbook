@@ -4,6 +4,10 @@
 
 [高级主题](../README.md)
 
+[从第一个示例开始](#学习顺序)
+
+## 按主题查阅
+
 | 文件夹 | 主题 | 学习内容 |
 | --- | --- | --- |
 | [control_flow/](control_flow/README.md) | 条件与分支 | 通过初始化语句限制分支所需变量的作用域, 使用枚举条件选择执行路径. |
@@ -13,3 +17,28 @@
 | [attributes/](attributes/README.md) | 标准属性 | 通过属性表达接口约定和编译诊断意图. |
 | [library/](library/README.md) | 标准库工具 | 使用标准容器, 资源管理, 可调用包装器和其他独立工具. |
 | [constant_evaluation/](constant_evaluation/README.md) | 常量求值 | 用支持 constexpr 的标准容器接口生成并验证编译期数据. |
+
+## 学习顺序
+
+按先修关系跨主题排列. 基础先修见各主题的先修 .cpp 列.
+
+1. [switch_init.cpp](control_flow/switch_init.cpp): switch 初始化语句与枚举类条件
+2. [if_constexpr.cpp](metaprogramming/if_constexpr.cpp): if constexpr 编译期分支
+3. [fold_expression.cpp](metaprogramming/fold_expression.cpp): 折叠表达式
+4. [auto_nttp.cpp](metaprogramming/auto_nttp.cpp): auto 非类型模板参数
+5. [void_t.cpp](metaprogramming/void_t.cpp): void_t 检测嵌套类型
+6. [logical_traits.cpp](metaprogramming/logical_traits.cpp): 逻辑类型萃取与短路实例化
+7. [trait_variables.cpp](metaprogramming/trait_variables.cpp): 标准类型萃取的 _v 常量
+8. [class_template_deduction.cpp](type_system/class_template_deduction.cpp): 类模板实参推导
+9. [structured_bindings.cpp](type_system/structured_bindings.cpp): 结构化绑定
+10. [inline_variables.cpp](object_model/inline_variables.cpp): inline 变量与静态成员
+11. [nested_namespaces.cpp](object_model/nested_namespaces.cpp): 嵌套命名空间简写
+12. [guaranteed_copy_elision.cpp](object_model/guaranteed_copy_elision.cpp): 纯右值直接构造结果对象
+13. [nodiscard.cpp](attributes/nodiscard.cpp): nodiscard 返回值约定
+14. [maybe_unused.cpp](attributes/maybe_unused.cpp): maybe_unused 标记预留变量
+15. [fallthrough.cpp](attributes/fallthrough.cpp): fallthrough 标记有意贯穿
+16. [optional.cpp](library/optional.cpp): optional 表示可缺失的值
+17. [variant.cpp](library/variant.cpp): variant 保存多种候选类型
+18. [shared_array.cpp](library/shared_array.cpp): C++17 的共享数组所有权
+19. [weak_from_this.cpp](library/weak_from_this.cpp): weak_from_this 与共享所有权前置条件
+20. [constexpr_array_generation.cpp](constant_evaluation/constexpr_array_generation.cpp): 编译期生成 array 内容

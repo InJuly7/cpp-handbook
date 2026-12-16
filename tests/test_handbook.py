@@ -258,6 +258,29 @@ class HandbookTests(unittest.TestCase):
         self.assertIn('2. [auto_deduction.cpp](types/auto_deduction.cpp)', guide)
         self.assertNotIn('[value.cpp]', guide)
 
+    def test_guides_keep_earlier_standards_in_topic_links_only(self):
+        factory = dict(self.meta, id='advanced.library.make_unique', section='library',
+                       standard='c++14', path='advanced/cpp14/library/make_unique.cpp')
+        capture = dict(self.meta, id='advanced.lambdas.move_capture', section='lambdas',
+                       standard='c++14', path='advanced/cpp14/lambdas/move_capture.cpp',
+                       prerequisites=[factory['id']])
+        example = dict(self.meta, id='advanced.library.optional', section='library',
+                       standard='c++17', path='advanced/cpp17/library/optional.cpp',
+                       prerequisites=[capture['id']])
+        demos = [capture, factory, example]
+        sections = [dict(id=d['section'], title=d['section'], summary='示例.',
+                         standard=d['standard'], demos=[d['id']]) for d in demos]
+        outputs = handbook.generated(demos, [], sections)
+        guide14 = outputs['advanced/cpp14/README.md']
+        guide17 = outputs['advanced/cpp17/README.md']
+        self.assertIn('1. [make_unique.cpp](library/make_unique.cpp)', guide14)
+        self.assertIn('2. [move_capture.cpp](lambdas/move_capture.cpp)', guide14)
+        self.assertIn('1. [optional.cpp](library/optional.cpp)', guide17)
+        self.assertNotIn('[move_capture.cpp]', guide17)
+        topic = outputs['advanced/cpp17/library/README.md']
+        self.assertIn('../../cpp14/lambdas/move_capture.cpp', topic)
+        self.assertIn('[C++17 学习顺序](../README.md#学习顺序)', topic)
+
     def args(self, **kwargs):
         return argparse.Namespace(compiler='g++', section=None, id=None, sanitize=False, **kwargs)
 

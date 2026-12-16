@@ -40,14 +40,18 @@ struct Square : Shape {
     explicit Square(int value) : side(value) {}
     int measure() const override { return side * side; }
 };
-// auto 返回类型保留局部 Lambda 删除器的具体类型, 调用者用 auto 接收即可.
+
+// make_shape 从 return result 推导返回类型, 调用处无需写出局部 Lambda 的类型.
 template <class... Args>
 auto make_shape(int& deleted, Args&&... args) {
     auto cleanup = [&deleted](Shape* shape) noexcept {
         ++deleted;
+        // Shape 的析构函数是虚函数, 这里会先析构 Square.
         delete shape;
     };
+    // decltype(cleanup) 指定删除器类型. result 先保存删除器, 暂时不管理对象.
     std::unique_ptr<Shape, decltype(cleanup)> result(nullptr, cleanup);
+    // 把 args 转发给 Square 的构造函数, 再让 result 接管新对象.
     result.reset(new Square(std::forward<Args>(args)...));
     return result;
 }
@@ -55,8 +59,10 @@ int main() {
     int deleted = 0;
     {
         auto original = make_shape(deleted, 4);
+        // moved 接管对象和删除器, 删除器仍引用 main 里的 deleted.
         auto moved = std::move(original);
         assert(!original && moved->measure() == 16);
     }
+    // 离开作用域时只有 moved 持有对象, cleanup 只执行一次.
     assert(deleted == 1);
 }

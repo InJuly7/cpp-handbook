@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.make_unique",
-  "learned": false,
+  "learned": true,
   "title": "make_unique 创建独占对象",
   "standard": "c++14",
   "section": "library",
@@ -29,8 +29,10 @@
 #include <memory>
 
 int main() {
+    // std::make_unique<int>(7) 创建初值为 7 的 int, 返回管理它的 unique_ptr<int>.
     auto value = std::make_unique<int>(7);
-    // 数组形式接收元素数量, 各 int 元素值初始化为 0.
+
+    // 换成 int[] 后, 3 表示元素个数. 数组中的每个 int 都值初始化为 0.
     auto values = std::make_unique<int[]>(3);
     assert(*value == 7);
     assert(values[0] == 0 && values[2] == 0);

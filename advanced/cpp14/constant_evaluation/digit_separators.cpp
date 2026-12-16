@@ -28,8 +28,9 @@
 #include <cassert>
 
 int main() {
-    // 数字间的单引号只增强可读性, 保持字面量的数值与类型规则.
+    // 数字之间的单引号只用于分组, 不影响值和类型. 十进制的 1'000 就是 1000.
     constexpr int thousand = 1'000;
+    // 0x1'000 仍按十六进制读作 0x1000, 对应十进制的 16 * 16 * 16.
     constexpr int hex = 0x1'000;
     static_assert(thousand == 1000, "decimal separator");
     static_assert(hex == 4096, "hex separator");

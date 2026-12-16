@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.auto_deduction_contexts",
-  "learned": false,
+  "learned": true,
   "title": "返回值和泛型形参中的 auto 推导",
   "standard": "c++14",
   "section": "type_system",
@@ -31,26 +31,35 @@
 #include <initializer_list>
 #include <vector>
 
+// 根据 return 后的表达式, make_values 的返回类型推导为 std::vector<int>.
 auto make_values() { return std::vector<int>{2, 4}; }
+
 int main() {
     auto values = make_values();
     auto reset = [&values](const auto& replacement) { values = replacement; };
-    // 先建立有类型的列表对象, 泛型形参即可据此推导, 再调用容器的列表赋值.
+
+    // 这里的 auto 把 list 推导为 std::initializer_list<int>.
+    // reset(list) 中 replacement 绑定到 list,
+    // values 调用列表赋值运算符.
     auto list = {3, 5, 7};
     reset(list);
     assert(values.size() == 3 && values[2] == 7);
+
+    // 这次 replacement 绑定到临时 vector, values 复制它的内容.
     reset(std::vector<int>{9});
     assert(values.size() == 1 && values[0] == 9);
+    // 此泛型形参无法从裸花括号列表 {3, 5} 推导出类型.
     /*
      * 错误用法, 不执行:
-     * 裸花括号不能为泛型 Lambda 的 auto 形参推导类型.
+     * {3, 5} 本身没有类型, 无法推导 replacement 中的 auto.
      * GCC 14 诊断示例:
      * no match for call to '(main()::<lambda(const auto:1&)>) (<brace-enclosed initializer list>)'
      * reset({3, 5});
      */
     /*
      * 错误用法, 不执行:
-     * 此函数应定义在命名空间作用域, 但裸花括号仍不能用于推导 auto 返回类型.
+     * 在命名空间作用域定义 make_list 时, return {3, 5} 无法推导 auto 返回类型.
+     * auto 返回类型推导没有 auto 变量拷贝列表初始化时的 initializer_list 特殊规则.
      * GCC 14 诊断示例:
      * returning initializer list
      * auto make_list() { return {3, 5}; }

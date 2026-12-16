@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.lambdas.move_capture",
-  "learned": false,
+  "learned": true,
   "title": "移动捕获独占资源",
   "standard": "c++14",
   "section": "lambdas",
@@ -33,12 +33,22 @@
 
 int main() {
     auto owner = std::make_unique<int>(7);
-    // 初始化捕获移动接管资源; unique_ptr 成员让闭包可移动而不可拷贝.
+    // 捕获列表右边的 owner 是外层变量, 左边的 owner 属于闭包.
+    // 移动构造后, 闭包接管资源, 外层 owner 为空.
     auto read = [owner = std::move(owner)] { return *owner; };
+
+    // 闭包里保存了 unique_ptr, 所以 read 可以移动构造, 不能拷贝构造.
+    // is_copy_constructible 检查能否用该闭包类型的 const 左值引用构造同类型对象.
+    // is_move_constructible 检查能否用该闭包类型的右值构造同类型对象.
     static_assert(!std::is_copy_constructible<decltype(read)>::value, "unique capture");
     static_assert(std::is_move_constructible<decltype(read)>::value, "movable closure");
     assert(!owner);
+
+    // 移动 read 后, 由 moved 独占这个值为 7 的 int 对象.
     auto moved = std::move(read);
+    assert(moved() == 7);
+
+    // 也可以在捕获列表中直接创建资源, 由 direct 里的 value 独占.
     auto direct = [value = std::make_unique<int>(9)] { return *value; };
-    assert(moved() == 7 && direct() == 9);
+    assert(direct() == 9);
 }

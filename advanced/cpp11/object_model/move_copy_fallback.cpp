@@ -69,6 +69,7 @@ int main() {
     // 检查能否用 CopyOnly 的右值构造 CopyOnly 对象.
     // 右值可以绑定到 const CopyOnly&, 因此调用拷贝构造函数也能通过检查.
     // is_move_constructible 检查能否从右值构造对象, 并不保证实际调用移动构造函数.
+    // 此处检查能否用 CopyOnly 的右值构造同类型对象, 即使实际调用的是拷贝构造函数.
     static_assert(std::is_move_constructible<CopyOnly>::value, "rvalue can be copied");
     CopyOnly original;
     assert(original.route == Router::default_constructed);

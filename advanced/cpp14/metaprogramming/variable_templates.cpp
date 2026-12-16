@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.variable_templates",
-  "learned": false,
+  "learned": true,
   "title": "变量模板",
   "standard": "c++14",
   "section": "metaprogramming",
@@ -28,12 +28,20 @@
 #include <cassert>
 #include <type_traits>
 
+// 定义变量模板 is_pointer_v, 用 std::is_pointer<T>::value 初始化对应的 bool 常量.
 template <class T>
-// 变量模板按 T 生成对应布尔常量, 调用方可直接读取而省去 ::value.
 constexpr bool is_pointer_v = std::is_pointer<T>::value;
+
 int main() {
+    // is_pointer_v<int*> 和 is_pointer_v<int> 是两个常量, 可直接用作编译期条件.
     static_assert(is_pointer_v<int*>, "pointer");
     static_assert(!is_pointer_v<int>, "not pointer");
+
+    // const 修饰所指的 int, const int* 仍是指针类型.
     bool result = is_pointer_v<const int*>;
     assert(result);
+
+    // int const* 与 const int* 写法等价, const 都修饰所指的 int.
+    bool result_ = is_pointer_v<int const*>;
+    assert(result_);
 }

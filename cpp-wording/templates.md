@@ -75,6 +75,22 @@ template <class... Types>
 auto function_3(Types... parameter_pack) { return (0 + ... + parameter_pack); }
 ```
 
+## 变量模板, 类型别名与索引序列
+
+```cpp
+// 定义变量模板 variable, 用 std::is_pointer<T>::value 初始化对应的 bool 常量.
+template <class T>
+constexpr bool variable = std::is_pointer<T>::value;
+// 将 std::remove_reference_t<int&> 表示的类型命名为 Alias.
+using Alias = std::remove_reference_t<int&>;
+// 定义 std::index_sequence<0, 1, 2> 类型的对象 object, 用空列表直接初始化它.
+std::make_index_sequence<3> object{};
+// 声明函数模板 function, I 是 std::size_t 类型的非类型模板参数包.
+// 在形参类型 std::index_sequence<I...> 中展开 I.
+template <std::size_t... I>
+void function(std::index_sequence<I...>);
+```
+
 ## 类型萃取, SFINAE, 编译期分支
 
 ```cpp

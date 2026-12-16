@@ -42,6 +42,10 @@ int variable_4 = object_5(object_4);
 // 定义 seconds 时长对象 object_6, 用 2 初始化它; 用 duration_cast 转换为 milliseconds.
 std::chrono::seconds object_6(2);
 auto object_7 = std::chrono::duration_cast<std::chrono::milliseconds>(object_6);
+// 引入命名空间 std::chrono_literals 中的时长字面量运算符.
+using namespace std::chrono_literals;
+// 将时长字面量 1h, 30s 和 250ms 相加, 用结果初始化 object_8.
+constexpr auto object_8 = 1h + 30s + 250ms;
 ```
 
 ## 字符分类, 数值解析, locale, 日期格式化

@@ -4,12 +4,12 @@
 
 使用模板参数, 类型条件和编译期分支表达通用计算.
 
-[C++14 导览](../README.md)
+[C++14 学习顺序](../README.md#学习顺序)
 
 学完后将已学习列的 `[ ]` 改为 `[x]`, 或将 CPP 顶部的 `learned` 改为 `true`.
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [variable_templates.cpp](variable_templates.cpp): 变量模板 | 按类型参数定义变量;  constexpr 变量模板作为编译期条件;  自定义 _v 名称 | [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp), [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp) | [ ] |
-| [integer_sequence.cpp](integer_sequence.cpp): 整数序列与索引展开 | make_index_sequence 生成索引类型包;  index_sequence 接收索引;  按索引展开 tuple 元素 | [pack_expansion.cpp](../../cpp11/metaprogramming/pack_expansion.cpp), [std_tuple.cpp](../../cpp11/library/std_tuple.cpp) | [ ] |
+| [variable_templates.cpp](variable_templates.cpp): 变量模板 | 按类型参数定义变量;  constexpr 变量模板作为编译期条件;  自定义 _v 名称 | [type_traits.cpp](../../cpp11/metaprogramming/type_traits.cpp), [constexpr_function.cpp](../../cpp11/constant_evaluation/constexpr_function.cpp) | [x] |
+| [integer_sequence.cpp](integer_sequence.cpp): 整数序列与索引展开 | make_index_sequence 生成索引序列类型; 从 index_sequence 推导非类型模板参数包; 按索引展开 tuple 元素 | [pack_expansion.cpp](../../cpp11/metaprogramming/pack_expansion.cpp), [std_tuple.cpp](../../cpp11/library/std_tuple.cpp) | [x] |
 | [trait_aliases.cpp](trait_aliases.cpp): 类型萃取的 _t 别名 | remove_reference_t 简化 type 访问;  conditional_t 按条件选类型;  enable_if_t 表达约束 | [enable_if.cpp](../../cpp11/metaprogramming/enable_if.cpp), [conditional_type.cpp](../../cpp11/metaprogramming/conditional_type.cpp) | [ ] |

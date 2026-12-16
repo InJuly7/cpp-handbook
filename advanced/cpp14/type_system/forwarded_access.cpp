@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.forwarded_access",
-  "learned": false,
+  "learned": true,
   "title": "转发容器与返回结果的生命周期",
   "standard": "c++14",
   "section": "type_system",
@@ -35,14 +35,24 @@
 
 template <class Container>
 decltype(auto) element(Container&& values, std::size_t index) {
+    // std::forward 保留容器的值类别,
+    // decltype(auto) 保留下标操作返回的左值引用.
     return std::forward<Container>(values)[index];
 }
+
 int main() {
     std::vector<std::string> names{"oak", "elm"};
+    // alias 是 std::string&, 绑定到 names[0]. 给 alias 赋值就会修改这个元素.
     decltype(auto) alias = element(names, 0);
     static_assert(std::is_same<decltype(alias), std::string&>::value, "preserved reference");
     alias = "ash";
-    // 访问器返回元素引用, 此处用 auto 及时复制成独立 string, 在临时容器析构前完成.
+
+    // 临时 vector 是右值, 模板参数 Container 推导为 std::vector<std::string>.
+    // 形参 values 的类型是 std::vector<std::string>&&, 但表达式 values 是左值.
+    // std::forward<Container>(values) 将容器作为右值转发.
+    // 容器是右值, operator[] 操作仍返回左值引用 std::string&. decltype(auto) 保留这个引用,
+    // 所以 element 也返回 std::string&.
+    // auto 按值推导出 std::string, 把 "fir" 复制给 owned. 语句结束时临时 vector 才销毁.
     auto owned = element(std::vector<std::string>{"fir"}, 0);
     assert(names[0] == "ash" && owned == "fir");
     /*
