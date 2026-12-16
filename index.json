@@ -4190,7 +4190,7 @@
     },
     {
       "id": "advanced.attributes.deprecated_attribute",
-      "learned": false,
+      "learned": true,
       "title": "deprecated 标记弃用接口",
       "standard": "c++14",
       "section": "attributes",
@@ -4211,7 +4211,7 @@
         "https://en.cppreference.com/w/cpp/language/attributes/deprecated.html"
       ],
       "path": "advanced/cpp14/attributes/deprecated_attribute.cpp",
-      "lines": 41
+      "lines": 43
     },
     {
       "id": "advanced.constant_evaluation.binary_literals",
@@ -4236,11 +4236,11 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/binary_literals.cpp",
-      "lines": 39
+      "lines": 45
     },
     {
       "id": "advanced.constant_evaluation.constexpr_member_mutation",
-      "learned": false,
+      "learned": true,
       "title": "constexpr 成员函数修改对象",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -4263,11 +4263,11 @@
         "https://en.cppreference.com/w/cpp/language/constexpr.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/constexpr_member_mutation.cpp",
-      "lines": 55
+      "lines": 57
     },
     {
       "id": "advanced.constant_evaluation.digit_separators",
-      "learned": false,
+      "learned": true,
       "title": "数字分隔符",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -4289,11 +4289,11 @@
         "https://en.cppreference.com/w/cpp/language/integer_literal.html"
       ],
       "path": "advanced/cpp14/constant_evaluation/digit_separators.cpp",
-      "lines": 37
+      "lines": 38
     },
     {
       "id": "advanced.constant_evaluation.relaxed_constexpr",
-      "learned": false,
+      "learned": true,
       "title": "constexpr 函数中的循环",
       "standard": "c++14",
       "section": "constant_evaluation",
@@ -4479,7 +4479,7 @@
     },
     {
       "id": "advanced.library.chrono_literals",
-      "learned": false,
+      "learned": true,
       "title": "标准时长字面量与单位转换",
       "standard": "c++14",
       "section": "library",
@@ -4506,7 +4506,7 @@
     },
     {
       "id": "advanced.library.factory_exception_safety",
-      "learned": false,
+      "learned": true,
       "title": "智能指针工厂与参数异常安全",
       "standard": "c++14",
       "section": "library",
@@ -4530,7 +4530,7 @@
         "https://en.cppreference.com/w/cpp/memory/shared_ptr/make_shared.html"
       ],
       "path": "advanced/cpp14/library/factory_exception_safety.cpp",
-      "lines": 78
+      "lines": 87
     },
     {
       "id": "advanced.library.make_unique",
@@ -4560,7 +4560,7 @@
     },
     {
       "id": "advanced.library.nonmember_const_iterators",
-      "learned": false,
+      "learned": true,
       "title": "标准非成员只读迭代器接口",
       "standard": "c++14",
       "section": "library",
@@ -4581,11 +4581,11 @@
         "https://en.cppreference.com/w/cpp/iterator/begin.html"
       ],
       "path": "advanced/cpp14/library/nonmember_const_iterators.cpp",
-      "lines": 47
+      "lines": 48
     },
     {
       "id": "advanced.library.polymorphic_owners",
-      "learned": false,
+      "learned": true,
       "title": "独占所有权的多态容器",
       "standard": "c++14",
       "section": "library",
@@ -4609,11 +4609,11 @@
         "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
       ],
       "path": "advanced/cpp14/library/polymorphic_owners.cpp",
-      "lines": 58
+      "lines": 86
     },
     {
       "id": "advanced.library.unique_polymorphic_factory",
-      "learned": false,
+      "learned": true,
       "title": "工厂返回带局部删除器的独占指针",
       "standard": "c++14",
       "section": "library",
@@ -4625,6 +4625,7 @@
       "knowledge_points": [
         "auto 返回类型封装局部 Lambda 删除器",
         "转发参数构造派生对象",
+        "reset 替换对象时调用删除器释放旧对象",
         "虚析构配合基类接口",
         "删除器状态随所有权移动"
       ],
@@ -4634,10 +4635,11 @@
         "advanced.object_model.perfect_forwarding"
       ],
       "references": [
-        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr.html",
+        "https://en.cppreference.com/w/cpp/memory/unique_ptr/reset.html"
       ],
       "path": "advanced/cpp14/library/unique_polymorphic_factory.cpp",
-      "lines": 68
+      "lines": 73
     },
     {
       "id": "advanced.metaprogramming.integer_sequence",
@@ -4667,7 +4669,7 @@
     },
     {
       "id": "advanced.metaprogramming.trait_aliases",
-      "learned": false,
+      "learned": true,
       "title": "类型萃取的 _t 别名",
       "standard": "c++14",
       "section": "metaprogramming",
@@ -4689,7 +4691,7 @@
         "https://en.cppreference.com/w/cpp/types/enable_if.html"
       ],
       "path": "advanced/cpp14/metaprogramming/trait_aliases.cpp",
-      "lines": 45
+      "lines": 47
     },
     {
       "id": "advanced.metaprogramming.variable_templates",

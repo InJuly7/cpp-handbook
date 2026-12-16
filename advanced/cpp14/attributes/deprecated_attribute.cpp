@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.deprecated_attribute",
-  "learned": false,
+  "learned": true,
   "title": "deprecated 标记弃用接口",
   "standard": "c++14",
   "section": "attributes",
@@ -26,7 +26,9 @@
 
 #include <cassert>
 
-// 用 [[deprecated]] 把 old_value 标记为已弃用, 消息 "use current_value" 指出替代函数.
+// C++11 引入 [[...]] 属性说明符语法, C++14 引入 deprecated 属性.
+// 定义无参函数 old_value, 返回类型为 int. 属性说明符中的属性名是 deprecated, 属性实参是 "use current_value".
+// 该属性将 old_value 标记为已弃用, 消息提示改用 current_value.
 [[deprecated("use current_value")]] int old_value() { return 1; }
 int current_value() { return 2; }
 int main() {

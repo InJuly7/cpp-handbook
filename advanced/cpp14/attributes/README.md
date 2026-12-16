@@ -10,4 +10,4 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [deprecated_attribute.cpp](deprecated_attribute.cpp): deprecated 标记弃用接口 | deprecated 声明;  附带迁移消息;  使用替代接口 | [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [ ] |
+| [deprecated_attribute.cpp](deprecated_attribute.cpp): deprecated 标记弃用接口 | deprecated 声明;  附带迁移消息;  使用替代接口 | [value_parameters.cpp](../../../basic/04_functions/value_parameters.cpp) | [x] |
