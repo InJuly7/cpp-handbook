@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.unique_polymorphic_factory",
-  "learned": false,
+  "learned": true,
   "title": "工厂返回带局部删除器的独占指针",
   "standard": "c++14",
   "section": "library",
@@ -13,6 +13,7 @@
   "knowledge_points": [
     "auto 返回类型封装局部 Lambda 删除器",
     "转发参数构造派生对象",
+    "reset 替换对象时调用删除器释放旧对象",
     "虚析构配合基类接口",
     "删除器状态随所有权移动"
   ],
@@ -22,7 +23,8 @@
     "advanced.object_model.perfect_forwarding"
   ],
   "references": [
-    "https://en.cppreference.com/w/cpp/memory/unique_ptr.html"
+    "https://en.cppreference.com/w/cpp/memory/unique_ptr.html",
+    "https://en.cppreference.com/w/cpp/memory/unique_ptr/reset.html"
   ]
 }
 */
@@ -49,9 +51,10 @@ auto make_shape(int& deleted, Args&&... args) {
         // Shape 的析构函数是虚函数, 这里会先析构 Square.
         delete shape;
     };
-    // decltype(cleanup) 指定删除器类型. result 先保存删除器, 暂时不管理对象.
-    std::unique_ptr<Shape, decltype(cleanup)> result(nullptr, cleanup);
-    // 把 args 转发给 Square 的构造函数, 再让 result 接管新对象.
+    // decltype(cleanup) 指定删除器类型. result 初始管理边长为 3 的 Square.
+    std::unique_ptr<Shape, decltype(cleanup)> result(new Square(3), cleanup);
+    assert(result->measure() == 9);
+    // 把 args 转发给 Square 的构造函数. reset 先接管新对象, 再调用 cleanup 删除边长为 3 的旧对象.
     result.reset(new Square(std::forward<Args>(args)...));
     return result;
 }
@@ -59,10 +62,12 @@ int main() {
     int deleted = 0;
     {
         auto original = make_shape(deleted, 4);
+        assert(deleted == 1);
+        assert(original.get()->measure() == 16);
         // moved 接管对象和删除器, 删除器仍引用 main 里的 deleted.
         auto moved = std::move(original);
         assert(!original && moved->measure() == 16);
     }
-    // 离开作用域时只有 moved 持有对象, cleanup 只执行一次.
-    assert(deleted == 1);
+    // 离开作用域时, moved 再次调用 cleanup, 删除边长为 4 的 Square.
+    assert(deleted == 2);
 }

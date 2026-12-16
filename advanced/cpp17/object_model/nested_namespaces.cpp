@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.nested_namespaces",
-  "learned": false,
+  "learned": true,
   "title": "嵌套命名空间简写",
   "standard": "c++17",
   "section": "object_model",
@@ -30,6 +30,7 @@
 namespace app::text {
 int width() { return 3; }
 }  // namespace app::text
+
 namespace app::text {
 int height() { return 2; }
 }  // namespace app::text

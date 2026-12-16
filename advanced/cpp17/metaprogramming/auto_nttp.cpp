@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.auto_nttp",
-  "learned": false,
+  "learned": true,
   "title": "auto 非类型模板参数",
   "standard": "c++17",
   "section": "metaprogramming",
@@ -37,5 +37,6 @@ int main() {
     static_assert(Constant<3>::value == 3, "integer parameter");
     static_assert(Constant<true>::value, "boolean parameter");
     static_assert(std::is_same<decltype(Constant<true>::value), const bool>::value, "deduced bool");
+    static_assert(std::is_same<decltype(Constant<1>::value), const int>::value, "deduced int");
     static_assert(!std::is_same<Constant<1>, Constant<true>>::value, "different argument types");
 }

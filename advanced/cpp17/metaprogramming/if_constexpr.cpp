@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.if_constexpr",
-  "learned": false,
+  "learned": true,
   "title": "if constexpr 编译期分支",
   "standard": "c++17",
   "section": "metaprogramming",
@@ -31,14 +31,18 @@
 
 template <class T>
 int count(const T& value) {
-    // 按编译期条件选择分支; 对当前模板实例, 舍弃分支中的依赖代码无需实例化.
+    // 编译器根据 T 的类型选择分支,未选中的分支无需针对该类型生成具体代码;
     if constexpr (std::is_integral<T>::value) {
         return static_cast<int>(value);
     } else {
+        // 虽然 int 没有 size(), 未选中的分支不会为 int 类型生成代码
+        // 编译器不会报错
         return static_cast<int>(value.size());
     }
 }
 int main() {
     assert(count(3) == 3);
+    // sizeof("hello") == 6
+    // sizeof(std::string) 查询字符串对象自身的大小, 不表示其中保存的字符数.
     assert(count(std::string("hello")) == 5);
 }

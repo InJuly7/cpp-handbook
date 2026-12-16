@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.trait_aliases",
-  "learned": false,
+  "learned": true,
   "title": "类型萃取的 _t 别名",
   "standard": "c++14",
   "section": "metaprogramming",
@@ -29,6 +29,7 @@
 #include <type_traits>
 
 // 用 std::enable_if_t 限制 twice 的候选范围. T 是整数类型时返回 T, 否则替换失败.
+// 调用 twice(3) 时, T 推导为 int, 所以 std::is_integral<int>::value 为 true.
 template <class T>
 std::enable_if_t<std::is_integral<T>::value, T> twice(T value) {
     return value * 2;
@@ -41,5 +42,6 @@ int main() {
     using Chosen = std::conditional_t<true, double, int>;
     static_assert(std::is_same<Value, int>::value, "reference removed");
     static_assert(std::is_same<Chosen, double>::value, "selected type");
+    assert(std::is_integral<int>::value == true);
     assert(twice(3) == 6);
 }

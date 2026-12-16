@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.variant",
-  "learned": false,
+  "learned": true,
   "title": "variant 保存多种候选类型",
   "standard": "c++17",
   "section": "library",
@@ -31,9 +31,12 @@
 #include <string>
 
 int main() {
-    // variant 每次保存一个候选类型, 默认构造这里的首个 monostate 作为初始状态.
+    // std::variant 可以让一个变量保存多种不同类型的值,但同一时刻只保存其中一种候选类型
+    // 默认构造时,variant 会初始化第一个候选类型 std::monostate 空占位类型,表示暂时没有实际数据
     std::variant<std::monostate, int, std::string> value;
+    // std::holds_alternative<T>(value) 判断 value 当前保存的是否 T 类型的对象
     assert(std::holds_alternative<std::monostate>(value));
+    // value 内部保存的对象从 std::monostate 切换为 int
     value = 3;
     assert(std::get<int>(value) == 3);
     value = std::string("cat");

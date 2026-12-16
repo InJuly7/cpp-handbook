@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.fallthrough",
-  "learned": false,
+  "learned": true,
   "title": "fallthrough 标记有意贯穿",
   "standard": "c++17",
   "section": "attributes",
@@ -34,6 +34,8 @@ int steps_for(int stage) {
         case 1:
             steps += 1;
             // 属性说明这里有意不写 break; 不改变原有控制流.
+            // [[fallthrough]]; 后必须接本 switch 的 case 或 default 标签.
+            // 后面不能再插入其他可执行语句
             [[fallthrough]];
         case 2:
             // 即使 stage 是 1, 也继续执行这里, 不再比较是否等于 2.
@@ -43,7 +45,6 @@ int steps_for(int stage) {
             steps = -1;
             break;
     }
-    // [[fallthrough]]; 后必须接本 switch 的 case 或 default 标签.
     return steps;
 }
 

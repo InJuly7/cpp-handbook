@@ -27,7 +27,13 @@
 #include <cassert>
 
 int main() {
-    // 0b 表示二进制. 从右往左数, readable 的第 0 位为 1, writable 的第 1 位为 1.
+    // 同一个整数 10 可以用四种进制表示.
+    // 十进制写作 10, 不加前缀.
+    // 八进制写作 012, 前缀是 0.
+    // 十六进制写作 0xA, 前缀是 0x 或 0X.
+    // 二进制写作 0b1010, 前缀是 0b 或 0B (C++14 起).
+
+    // 后缀 u 表示无符号. 从右往左数, readable 的第 0 位为 1, writable 的第 1 位为 1.
     constexpr unsigned readable = 0b0001u;
     constexpr unsigned writable = 0b0010u;
     // flags 的低两位都是 1, 同时包含 readable 和 writable 两个标志.

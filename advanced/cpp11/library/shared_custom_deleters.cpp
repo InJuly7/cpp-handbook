@@ -42,7 +42,7 @@ struct first_cleanup_Lambda {
 
     // 构造时, 在成员初始化列表中把引用成员 count 绑定到 deleted 所引用的整数.
     explicit first_cleanup_Lambda(int& deleted) noexcept : count(deleted) {}
-
+    // 未使用 mutable 的 Lambda, 其 operator() 默认为 const 成员函数.
     void operator()(int* p) const noexcept {
         ++count;
         delete p;
