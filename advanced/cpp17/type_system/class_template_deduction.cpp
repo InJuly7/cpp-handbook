@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.type_system.class_template_deduction",
-  "learned": false,
+  "learned": true,
   "title": "类模板实参推导",
   "standard": "c++17",
   "section": "type_system",
@@ -34,6 +34,7 @@ struct Box {
     explicit Box(T initial) : value(initial) {}
 };
 int main() {
+    // 编译器可以自动推导类模板实参了
     // 从构造函数参数推导出 T 为 int, 可省去显式的 Box<int>.
     Box number(3);
     // 由已有 Box<int> 复制时, 类模板实参仍推导为 int.

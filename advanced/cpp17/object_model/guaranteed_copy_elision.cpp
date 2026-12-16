@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.object_model.guaranteed_copy_elision",
-  "learned": false,
+  "learned": true,
   "title": "纯右值直接构造结果对象",
   "standard": "c++17",
   "section": "object_model",
@@ -40,6 +40,9 @@ class Token {
 // 返回同类型纯右值时直接构造最终结果对象, C++17 保证此路径无需拷贝或移动.
 Token make_token() { return Token(7); }
 int main() {
+    // C++17 直接构造 token, 这里只调用一次 Token(int).
+    // C++11 要求相关拷贝或移动构造可用, 本例将两者删除, 因此不能按 C++11 编译.
+    // 这是对象初始化, 不调用赋值运算符; 也不能把可省略的构造次数当作固定保证.
     Token token = make_token();
     assert(token.value() == 7);
 }

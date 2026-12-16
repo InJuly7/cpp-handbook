@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.fold_expression",
-  "learned": false,
+  "learned": true,
   "title": "折叠表达式",
   "standard": "c++17",
   "section": "metaprogramming",
@@ -27,13 +27,19 @@
 
 #include <cassert>
 
+// 假设传入 1, 2, 3. 一元折叠只用参数包 values, 二元折叠还指定初始值 0.
+// (... + values)      一元左折叠  ((1 + 2) + 3)
+// (values + ...)      一元右折叠  (1 + (2 + 3))
+// (0 + ... + values)  二元左折叠  (((0 + 1) + 2) + 3)
+// (values + ... + 0)  二元右折叠  (1 + (2 + (3 + 0)))
+
 template <class... T>
-// 二元折叠以 0 开头, 空参数包也得到 0.
+// 二元左折叠以 0 开头, 空参数包也得到 0.
 constexpr int sum(T... values) {
     return (0 + ... + values);
 }
 template <class... T>
-// && 的一元折叠具有空包单位元 true.
+// && 的一元右折叠具有空包单位元 true.
 constexpr bool all(T... values) {
     return (values && ...);
 }

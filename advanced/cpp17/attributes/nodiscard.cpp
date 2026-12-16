@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.attributes.nodiscard",
-  "learned": false,
+  "learned": true,
   "title": "nodiscard 返回值约定",
   "standard": "c++17",
   "section": "attributes",
@@ -28,6 +28,7 @@
 
 [[nodiscard]] int available() { return 3; }
 int main() {
+    // available(); 丢弃 nodiscard 返回值会触发警告
     int count = available();
     assert(count == 3);
     /*

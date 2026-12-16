@@ -14,6 +14,13 @@ int variable_1 = std::get<0>(object_2);
 // 默认初始化 optional<int> 对象 object_3; 调用 value_or(3), 用返回值初始化 variable_2.
 std::optional<int> object_3;
 int variable_2 = object_3.value_or(3);
+// 调用 object_3 的 emplace, 传入实参 3.
+object_3.emplace(3);
+// 调用 has_value() 查询 object_3 是否有值, 有值时解引用 object_3 并与 3 比较.
+assert(object_3.has_value() && *object_3 == 3);
+// 调用 object_3 的 reset, 再检查 object_3 是否等于 std::nullopt.
+object_3.reset();
+assert(object_3 == std::nullopt);
 // 定义候选类型为 monostate, int 和 std::string 的 variant 对象 object_4.
 std::variant<std::monostate, int, std::string> object_4;
 // 将 7 赋给 object_4, 再用 get_if<int> 取得 int 候选值的指针, 初始化 pointer.

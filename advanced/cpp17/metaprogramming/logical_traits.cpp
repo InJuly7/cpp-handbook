@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.metaprogramming.logical_traits",
-  "learned": false,
+  "learned": true,
   "title": "逻辑类型萃取与短路实例化",
   "standard": "c++17",
   "section": "metaprogramming",
@@ -30,12 +30,16 @@
 
 struct Incomplete;
 int main() {
+    // &&
+    // std::conjunction 的正常逻辑是依次检查每个类型的 ::value.
     using All = std::conjunction<std::is_integral<int>, std::is_signed<int>>;
-    using Any = std::disjunction<std::false_type, std::true_type>;
-    // 前项为 false 时短路, 无需查询后续 Incomplete::value.
-    using Guard = std::conjunction<std::false_type, Incomplete>;
     static_assert(All::value, "all predicates");
-    static_assert(Any::value, "any predicate");
-    static_assert(std::negation<std::false_type>::value, "negated predicate");
+    // 前项为 false 时短路,不需要检查 Incomplete 是否具有 value 成员, 因此可以通过编译.
+    using Guard = std::conjunction<std::false_type, Incomplete>;
     static_assert(!Guard::value, "short-circuit instantiation");
+    // ||
+    using Any = std::disjunction<std::false_type, std::true_type>;
+    static_assert(Any::value, "any predicate");
+    // !
+    static_assert(std::negation<std::false_type>::value, "negated predicate");
 }

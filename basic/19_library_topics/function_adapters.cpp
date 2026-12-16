@@ -33,7 +33,8 @@
 int get_limit() { return 3; }
 
 int main() {
-    // 谓词是一个可调用的判断条件, 用真或假表示条件是否成立. 二元谓词接收两个实参.
+    // 谓词(Predicate)就是用于判断条件是否成立的可调用对象,返回结果可以作为布尔值使用.
+    // 用真或假表示条件是否成立. 二元谓词接收两个实参.
     // 定义比较对象 compare, compare(a, b) 判断 a > b.
     std::greater<int> compare;
     assert(!compare(3, 5));

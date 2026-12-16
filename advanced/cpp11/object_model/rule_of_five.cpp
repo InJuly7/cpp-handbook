@@ -15,7 +15,7 @@
     "深拷贝保持独立资源",
     "默认移动转移 unique_ptr",
     "noexcept 移动接口",
-    "拷贝赋值先构造后交换"
+    "拷贝赋值先深拷贝构造临时对象再移动赋值"
   ],
   "prerequisites": [
     "basic.08_lifetime.rule_of_three",

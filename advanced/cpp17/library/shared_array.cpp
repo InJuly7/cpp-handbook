@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.library.shared_array",
-  "learned": false,
+  "learned": true,
   "title": "C++17 的共享数组所有权",
   "standard": "c++17",
   "section": "library",
@@ -37,13 +37,24 @@ struct Item {
 };
 int Item::alive = 0;
 int main() {
-    // shared_ptr 的数组特化支持下标和数组销毁, 拷贝后共享同一组元素.
+    // 用 std::shared_ptr<Item[]> 对象 owner 管理 new Item[2] 创建的数组.
+    // use_count() 统计整个数组的拥有者数量, Item::alive 统计存活的元素数量.
     std::shared_ptr<Item[]> owner(new Item[2]);
+    assert(owner.use_count() == 1 && Item::alive == 2);
     owner[1].value = 9;
+
+    // 拷贝 owner 后, owner 和 copy 共享同一个数组, 两者读到的是同一份计数.
     auto copy = owner;
+    assert(owner.use_count() == 2 && copy.use_count() == 2);
+    assert(Item::alive == 2);
+
+    // owner 变空, 只剩 copy 持有数组, 两个元素仍然存活.
     owner.reset();
+    assert(owner.use_count() == 0 && copy.use_count() == 1);
     assert(Item::alive == 2 && copy[1].value == 9);
+
+    // 最后一个拥有者 copy 释放所有权, delete[] 销毁两个元素并释放数组存储.
     copy.reset();
-    assert(Item::alive == 0);
+    assert(copy.use_count() == 0 && Item::alive == 0);
     // make_shared<T[]> 的数组重载从 C++20 起提供.
 }

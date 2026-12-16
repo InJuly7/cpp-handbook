@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.constexpr_member_mutation",
-  "learned": false,
+  "learned": true,
   "title": "constexpr 成员函数修改对象",
   "standard": "c++14",
   "section": "constant_evaluation",
@@ -33,9 +33,11 @@ class Accumulator {
 
    public:
     constexpr Accumulator(int initial) : total_(initial) {}
+    // C++11 中,constexpr 非静态成员函数(构造函数除外)隐含 const
     // C++14 起, constexpr 成员函数不再隐含 const. add 可以修改 total_.
+    // constexpr:允许在满足条件时进行编译期求值.const:限制成员函数对当前对象的修改.
     constexpr void add(int value) { total_ += value; }
-    constexpr int value() const { return total_; }
+    constexpr int value() const { return total_; }  // 不能修改 total_
 };
 
 constexpr int build_total() {
@@ -48,7 +50,7 @@ constexpr int build_total() {
 int main() {
     static_assert(build_total() == 7, "mutation during constant evaluation");
 
-    // 运行时也能调用 add, 这里修改的是 main 里的另一个对象.
+    // 也可在普通运行期上下文中调用 add.
     Accumulator value(1);
     value.add(2);
     assert(value.value() == 3);

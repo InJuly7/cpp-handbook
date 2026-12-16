@@ -5,7 +5,7 @@
 ## 标准属性: deprecated, maybe_unused, nodiscard
 
 ```cpp
-// 声明函数 function_1, 添加 deprecated 属性, 消息为 "use current".
+// 声明无参函数 function_1, 返回类型为 int. 属性说明符中的属性名是 deprecated, 属性实参是 "use current".
 [[deprecated("use current")]] int function_1();
 // 定义 int 变量 variable, 添加 maybe_unused 属性.
 [[maybe_unused]] int variable = 0;

@@ -1,7 +1,7 @@
 /* demo-meta
 {
   "id": "advanced.constant_evaluation.relaxed_constexpr",
-  "learned": false,
+  "learned": true,
   "title": "constexpr 函数中的循环",
   "standard": "c++14",
   "section": "constant_evaluation",

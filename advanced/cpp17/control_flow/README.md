@@ -10,4 +10,4 @@
 
 | Demo | 小知识点 | 先修 .cpp | 已学习 |
 | --- | --- | --- | --- |
-| [switch_init.cpp](switch_init.cpp): switch 初始化语句与枚举类条件 | 初始化语句与条件由分号分隔; auto 推导初始化变量类型; enum class 无需转 int 即可分派; 初始化变量的 switch 作用域 | [switch.cpp](../../../basic/03_control_flow/switch.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [scoped_enums.cpp](../../cpp11/type_system/scoped_enums.cpp), [c_string.cpp](../../../basic/05_arrays/c_string.cpp) | [ ] |
+| [switch_init.cpp](switch_init.cpp): switch 初始化语句与枚举类条件 | 初始化语句与条件由分号分隔; auto 推导初始化变量类型; enum class 无需转 int 即可分派; 初始化变量的 switch 作用域 | [switch.cpp](../../../basic/03_control_flow/switch.cpp), [auto_deduction.cpp](../../cpp11/type_system/auto_deduction.cpp), [scoped_enums.cpp](../../cpp11/type_system/scoped_enums.cpp), [c_string.cpp](../../../basic/05_arrays/c_string.cpp) | [x] |
